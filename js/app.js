@@ -69,6 +69,7 @@
     ['index.html', 'Today'],
     ['board.html', 'The Board'],
     ['auctions.html', 'Live Auctions'],
+    ['community.html', 'Community'],
     ['archive.html', 'Archive'],
     ['about.html', 'About'],
   ];
@@ -83,6 +84,7 @@
         <div class="wrap header-row">
           <a class="brand" href="index.html" aria-label="Bullpen Market home"><img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54"></a>
           <nav class="nav" id="nav" aria-label="Main">${NAV.map(([h, l]) => `<a href="${h}" ${h.startsWith(page) ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
+          <a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a>
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
       </header>
@@ -103,9 +105,16 @@
           <div class="foot-grid">
             <div>
               <img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54">
-              <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: 25 vintage cards, 25 modern cards, the news that moves them, and the auctions worth watching. A new edition every morning.</p>
+              <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: the day’s top 25 vintage and top 25 modern movers, the news that moves them, and the auctions worth watching. A new edition every morning.</p>
             </div>
             <div><h4>Read</h4><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
+            <div><h4>Members</h4><ul>
+              <li><a href="account.html">Sign in / Join</a></li>
+              <li><a href="portfolio.html">My Portfolio</a></li>
+              <li><a href="pro.html">Bullpen Pro</a></li>
+              <li><a href="rules.html">Community Rules</a></li>
+              <li><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></li>
+            </ul></div>
             <div><h4>Follow</h4><ul>
               <li>YouTube <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
               <li>Instagram <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
@@ -146,7 +155,7 @@
     const col = up ? '#22B573' : '#E5484D';
     const ticks = [max, (max + min) / 2, min];
     const lbl = (v) => (v >= 10000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v).toLocaleString('en-US'));
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day price chart (sample data)">
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day price chart${c.sample ? ' (sample data)' : ''}">
       <defs><linearGradient id="g-${c.id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
       ${ticks.map((t) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(243,240,232,.08)"/><text x="${W - pad.r + 8}" y="${y(t) + 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${lbl(t)}</text>`).join('')}
       <path d="${area}" fill="url(#g-${c.id})"/>
@@ -175,6 +184,7 @@
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
           ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this at launch.</p>' : ''}
         </div>
+        <div class="save-row"><button class="btn primary" data-save="${c.id}" data-status="watching">Add to watchlist</button><button class="btn" data-save="${c.id}" data-status="own">I own this</button><span class="note save-msg" role="status"></span></div>
         <div class="chart-wrap">${bigChart(c)}</div>
         <div class="stat-grid">
           <div><div class="lbl">1 day</div><div class="v ${dir(c.change.d1)}">${pct(c.change.d1)}</div></div>
@@ -194,7 +204,19 @@
     d.scrollTop = 0;
     history.replaceState(null, '', '#' + id);
   }
-  document.addEventListener('click', (e) => {
+  document.addEventListener('click', async (e) => {
+    const sv = e.target.closest('[data-save]');
+    if (sv) {
+      e.preventDefault();
+      const msg = sv.parentElement.querySelector('.save-msg');
+      if (!window.BPM_AUTH) return;
+      sv.disabled = true;
+      const r = await window.BPM_AUTH.saveCard(byId[sv.dataset.save], sv.dataset.status);
+      sv.disabled = false;
+      if (r.redirect) return;
+      msg.innerHTML = r.error ? esc(r.error.message) : 'Saved. <a href="portfolio.html">View portfolio</a>';
+      return;
+    }
     const t = e.target.closest('[data-card]');
     if (!t) return;
     if (t.classList.contains('tape-item') && document.body.dataset.page !== 'board') return; // follow link to board
