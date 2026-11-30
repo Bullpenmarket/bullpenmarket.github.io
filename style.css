@@ -320,7 +320,7 @@ dialog.drawer[open] { animation: slidein 260ms cubic-bezier(.2,.8,.2,1); }
 .price-line { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
 .price-line .big { font-family: var(--font-mono); font-size: 2.4rem; font-weight: 700; }
 .chart-wrap { background: var(--ink); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 12px 12px 6px; }
-.chart-wrap svg { width: 100%; height: 180px; }
+.chart-wrap svg { width: 100%; height: auto; }
 .stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; }
 .stat-grid > div { background: var(--ink-2); padding: 12px; }
 .stat-grid .lbl { font-family: var(--font-mono); font-size: 10.5px; color: var(--slate); text-transform: uppercase; letter-spacing: .1em; }
@@ -425,3 +425,4 @@ dialog.drawer[open] { animation: slidein 260ms cubic-bezier(.2,.8,.2,1); }
   .rows.collapsed li:nth-child(n+9) { display: none; }
   .rows.collapsed + .show-more { display: block; }
 }
+.source-list li, .steps li, .rows li, .news-item, .watch-list li, .rel-list li, .recurring li, .lot, .archive-list li, .drawer-news li, .board-cards li { max-width: none; }

@@ -146,7 +146,7 @@
     const col = up ? '#22B573' : '#E5484D';
     const ticks = [max, (max + min) / 2, min];
     const lbl = (v) => (v >= 10000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v).toLocaleString('en-US'));
-    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${days}-day price chart (sample data)">
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day price chart (sample data)">
       <defs><linearGradient id="g-${c.id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
       ${ticks.map((t) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(243,240,232,.08)"/><text x="${W - pad.r + 8}" y="${y(t) + 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${lbl(t)}</text>`).join('')}
       <path d="${area}" fill="url(#g-${c.id})"/>
@@ -182,7 +182,7 @@
           <div><div class="lbl">30 days</div><div class="v ${dir(c.change.d30)}">${pct(c.change.d30)}</div></div>
           <div><div class="lbl">90 days</div><div class="v ${dir(c.change.d90)}">${pct(c.change.d90)}</div></div>
         </div>
-        <div class="snap-row" style="border:1px solid var(--line);border-radius:var(--radius-md);padding:12px 14px"><span class="muted">Last sale${c.sample ? ' (sample)' : ''}</span><span><b class="mono">${moneyFull(c.lastSale.price)}</b> <span class="muted">· ${esc(c.lastSale.venue)} · ${esc(c.lastSale.date)}</span></span></div>
+        <div class="snap-row" style="border:1px solid var(--line);border-radius:var(--radius-md);padding:12px 14px"><span class="muted">Last sale${c.sample ? ' (sample)' : ''}</span><span><b class="mono">${moneyFull(c.lastSale.price)}</b> <span class="muted">· ${esc(c.lastSale.venue)} · ${esc(new Date(c.lastSale.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</span></span></div>
         ${news.length ? `<div><div class="dd-title">In today’s report</div><ul class="drawer-news">${news.map((n) => `<li><b>${esc(n.title)}</b><span class="muted">${esc(n.effectText || '')}</span></li>`).join('')}</ul></div>` : ''}
         <div>
           <div class="dd-title">Dive deeper</div>

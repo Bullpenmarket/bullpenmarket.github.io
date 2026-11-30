@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Board — Bullpen Market</title>
+  <meta name="description" content="All 50 cards on the Bullpen Market watchlist: 25 vintage, 25 modern, with prices, trends and links to live listings.">
+  <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
+  <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute read every morning.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="board">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-head"><div class="wrap">
+      <p class="kicker">The Bullpen 50</p>
+      <h1>The Board</h1>
+      <p class="lede">The same 50 cards every day, so you can follow the trend: 25 vintage classics and 25 modern stars. Tap a card to see its chart, recent sale and links to sold comps and live auctions.</p>
+    </div></section>
+    <section class="section tight" style="border-top:0;padding-top:0"><div class="wrap">
+      <div class="board-summary" id="board-summary"></div>
+      <div class="board-tools">
+        <label class="sr-only" for="q">Search cards</label>
+        <input class="input" id="q" type="search" placeholder="Search player, set or team" autocomplete="off">
+        <div class="seg" role="group" aria-label="Era" id="era">
+          <button aria-pressed="true" data-v="all">All 50</button><button aria-pressed="false" data-v="vintage">Vintage</button><button aria-pressed="false" data-v="modern">Modern</button>
+        </div>
+        <label class="sr-only" for="sport">Sport</label>
+        <select class="select" id="sport"><option value="all">All sports</option></select>
+        <label class="sr-only" for="win">Change window</label>
+        <select class="select" id="win"><option value="sig">Signal window (7D modern / 30D vintage)</option><option value="d1">1 day</option><option value="d7">7 days</option><option value="d30">30 days</option><option value="d90">90 days</option></select>
+      </div>
+      <div class="panel board-table-wrap">
+        <table class="board-table">
+          <thead><tr>
+            <th scope="col"><button data-sort="player">Card</button></th>
+            <th scope="col">Era</th>
+            <th scope="col"><button data-sort="sport">Sport</button></th>
+            <th scope="col" class="r"><button data-sort="value">Value</button></th>
+            <th scope="col" class="r"><button data-sort="d1">1D</button></th>
+            <th scope="col" class="r"><button data-sort="d7">7D</button></th>
+            <th scope="col" class="r"><button data-sort="d30">30D</button></th>
+            <th scope="col" class="r"><button data-sort="win" data-active="true">Move ▼</button></th>
+            <th scope="col" class="r">30-day trend</th>
+          </tr></thead>
+          <tbody id="board-body"></tbody>
+        </table>
+      </div>
+      <ul class="board-cards" id="board-cards" role="list"></ul>
+      <div class="empty panel" id="board-empty" hidden><p><b>No cards match that search.</b></p><p class="note" style="margin:8px auto 14px">Try a player's last name or clear the filters.</p><button class="btn" id="reset">Clear filters</button></div>
+      <p class="note" style="margin-top:14px">Values are the most recent sale or Card Ladder value for that exact card and grade. Vintage cards trade less often, so we watch them on 30-day moves.</p>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data-cards.js"></script>
+  <script src="js/data-edition.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/board.js"></script>
+</body>
+</html>
