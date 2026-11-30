@@ -9,6 +9,7 @@
   const friendly = (e) => {
     const t = (e && e.message) || 'Something went wrong. Try again.';
     if (/duplicate key|profiles_username_key|already registered|User already|Database error saving new user/i.test(t)) return 'That username or email is already taken.';
+    if (/not authorized|rate limit|sending|smtp/i.test(t)) return 'We couldn’t send your confirmation email right now. Please try again in a little while.';
     if (/Invalid login/i.test(t)) return 'Email or password is incorrect.';
     if (/Email not confirmed/i.test(t)) return 'Please confirm your email first. Check your inbox for the link.';
     return t;

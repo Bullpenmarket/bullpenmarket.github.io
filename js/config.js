@@ -1,8 +1,8 @@
 /* Bullpen Market — public site config.
    The Supabase anon key is a public key by design; row-level security protects the data. */
 window.BPM_CONFIG = {
-  supabaseUrl: '',
-  supabaseAnonKey: '',
+  supabaseUrl: 'https://nfnddrzcidfiejwyfyvv.supabase.co',
+  supabaseAnonKey: 'sb_publishable_TqyHsHCtR0um6XyAGl_gWQ_r9bClrL4',
   // Stripe Payment Links for Bullpen Pro (filled in after Stripe is connected)
   proMonthlyLink: '',
   proYearlyLink: '',
