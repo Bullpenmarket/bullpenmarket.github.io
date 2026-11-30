@@ -16,30 +16,79 @@
     });
   }
 
-  async function loadProfile() {
-    profile = null;
-    if (!session) return;
-    const { data } = await client.from('profiles').select('*').eq('id', session.user.id).maybeSingle();
-    profile = data;
+  // Remember who's signed in so the header can show it right away on the next page (no "Sign in" flicker)
+  const ME_LS = 'bpm_me';
+  const TOKEN_KEY = enabled ? 'sb-' + new URL(CFG.supabaseUrl).hostname.split('.')[0] + '-auth-token' : '';
+  function cachedMe() {
+    try { return localStorage.getItem(TOKEN_KEY) ? JSON.parse(localStorage.getItem(ME_LS) || 'null') : null; } catch (e) { return null; }
   }
 
-  function isPro() {
-    return !!(profile && profile.is_pro && (!profile.pro_until || new Date(profile.pro_until) > new Date()));
+  async function loadProfile() {
+    profile = null;
+    if (!session) { localStorage.removeItem(ME_LS); return; }
+    const { data } = await client.from('profiles').select('*').eq('id', session.user.id).maybeSingle();
+    profile = data;
+    if (data) localStorage.setItem(ME_LS, JSON.stringify({ username: data.username, is_pro: data.is_pro, pro_until: data.pro_until, role: data.role }));
+  }
+
+  function isPro(p = profile) {
+    return !!(p && p.is_pro && (!p.pro_until || new Date(p.pro_until) > new Date()));
   }
 
   function paintHeader() {
     const a = document.getElementById('acct-link');
     if (!a) return;
-    if (session && profile) {
-      a.textContent = '@' + profile.username;
-      a.href = 'portfolio.html';
+    const me = ready ? (session && profile) : cachedMe();
+    const menu = document.getElementById('acct-menu');
+    if (me) {
+      a.innerHTML = '@' + String(me.username).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]) + (isPro(me) ? ' <span class="chip gold pro-chip">Pro</span>' : '') +
+        '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+      a.href = 'account.html';
       a.classList.remove('primary');
-      if (isPro()) a.insertAdjacentHTML('beforeend', ' <span class="chip gold pro-chip">Pro</span>');
+      a.setAttribute('aria-haspopup', 'menu');
+      a.setAttribute('aria-expanded', menu && !menu.hidden ? 'true' : 'false');
+      a.dataset.signedIn = '1';
+      if (menu) menu.innerHTML = `<a href="account.html" role="menuitem"><b>My account</b><span>Profile, membership, teams</span></a>
+        <a href="portfolio.html" role="menuitem"><b>My portfolio</b><span>Cards and players you save</span></a>
+        <a href="vault.html" role="menuitem"><b>Card Vault</b><span>Your collections</span></a>
+        ${me.role === 'admin' ? '<a href="admin.html" role="menuitem"><b>Admin</b><span>Reports, members, contests</span></a>' : ''}
+        <button type="button" role="menuitem" id="acct-signout"><b>Sign out</b></button>`;
     } else {
       a.textContent = 'Sign in';
       a.href = 'account.html';
+      a.classList.add('primary');
+      a.removeAttribute('aria-haspopup'); a.removeAttribute('aria-expanded');
+      delete a.dataset.signedIn;
+      if (menu) { menu.hidden = true; menu.innerHTML = ''; }
     }
   }
+
+  async function signOut() {
+    localStorage.removeItem(ME_LS);
+    if (client) await client.auth.signOut();
+    location.href = 'index.html';
+  }
+
+  // Account menu: tap your name to open it
+  document.addEventListener('click', (e) => {
+    const menu = document.getElementById('acct-menu');
+    const a = e.target.closest('#acct-link');
+    if (e.target.closest('#acct-signout')) { e.preventDefault(); ready ? signOut() : waiters.push(signOut); return; }
+    if (a && a.dataset.signedIn && menu) {
+      e.preventDefault();
+      menu.hidden = !menu.hidden;
+      a.setAttribute('aria-expanded', String(!menu.hidden));
+      return;
+    }
+    if (menu && !menu.hidden && !e.target.closest('#acct-menu')) {
+      menu.hidden = true;
+      const l = document.getElementById('acct-link'); if (l) l.setAttribute('aria-expanded', 'false');
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    const menu = document.getElementById('acct-menu');
+    if (e.key === 'Escape' && menu && !menu.hidden) { menu.hidden = true; const l = document.getElementById('acct-link'); if (l) { l.setAttribute('aria-expanded', 'false'); l.focus(); } }
+  });
 
   function done() {
     ready = true;
@@ -150,6 +199,7 @@
     searchCards,
     photoUrls,
     paintHeader,
+    signOut,
     getTeams,
     setTeams,
   };

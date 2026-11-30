@@ -107,6 +107,6 @@
     const paintTeams = (keys) => { $('#acct-teams').innerHTML = keys.length ? keys.map((k) => `<span class="team-tag on">${esc(TP.NAME[k] || k)}</span>`).join('') : '<span class="muted">None yet. Your teams\u2019 news shows up first on Today and News.</span>'; };
     paintTeams(await A.getTeams());
     $('#acct-pick').addEventListener('click', () => TP.open(paintTeams));
-    $('#signout').addEventListener('click', async () => { await A.client.auth.signOut(); location.href = 'index.html'; });
+    $('#signout').addEventListener('click', () => A.signOut());
   }
 })();

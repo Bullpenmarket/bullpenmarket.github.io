@@ -91,11 +91,12 @@
           <nav class="nav" id="nav" aria-label="Main">${NAV.map(([h, l], i) => Array.isArray(l)
             ? `<div class="nav-group"><button type="button" class="nav-top ${l.some(([a]) => a.startsWith(page)) ? 'current' : ''}" aria-expanded="false" aria-controls="nav-sub-${i}">${h}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav-sub" id="nav-sub-${i}">${l.map(([a, b, c]) => `<a href="${a}" ${a.startsWith(page) ? 'aria-current="page"' : ''}><b>${b}</b><span>${c}</span></a>`).join('')}</div></div>`
             : `<a href="${h}" ${h.startsWith(page) ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
-          <a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a>
+          <div class="acct-wrap"><a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a><div class="acct-menu" id="acct-menu" role="menu" hidden></div></div>
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
       </header>${window.BPM_CARDS && window.BPM_CARDS.sample ? '<div class="preview-bar" role="note"><div class="wrap"><b>Preview:</b> card prices, charts and % moves on this site are sample numbers while we load live Card Ladder values. News, auction and release items are real and link to their sources.</div></div>' : ''}
       `;
+    if (window.BPM_AUTH) window.BPM_AUTH.paintHeader();
     const btn = document.querySelector('.menu-btn');
     btn.addEventListener('click', () => {
       const nav = document.getElementById('nav');
