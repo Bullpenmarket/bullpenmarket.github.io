@@ -1,0 +1,114 @@
+/* Today's Report page */
+document.addEventListener('DOMContentLoaded', () => {
+  const { CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, signal, short, spark, countdown, ext } = window.BPM;
+  const $ = (s) => document.querySelector(s);
+  document.querySelectorAll('[data-icon]').forEach((h) => h.insertAdjacentHTML('afterbegin', icon(h.dataset.icon)));
+
+  // Masthead
+  $('#edition-line').innerHTML = `<span class="chip gold">Edition No. ${String(ED.number).padStart(3, '0')}</span><span>${esc(ED.dateLabel)}</span><span class="dot"></span><span>${ED.readMinutes} min read</span><span class="dot"></span><span>New every morning · we aim to post by 4 AM ET</span>`;
+  $('#headline').textContent = ED.headline;
+  $('#dek').textContent = ED.dek;
+  const linkrow = (ls) => `<div class="linkrow">${ls.map((l) => `<a href="${l.url}" ${ext}>${esc(l.label)}${icon('out')}</a>`).join('')}</div>`;
+  $('#quick').innerHTML = ED.quick.map((q) => `<div class="quick-item"><div><span class="chip" style="margin-bottom:8px">${esc(q.tag)}</span><p>${esc(q.text)}</p>${linkrow(q.links)}</div></div>`).join('');
+
+  // Snapshot
+  $('#indexes').innerHTML = ED.indexes.map((i) => `<a class="idx" href="${i.url}" ${ext}><div class="idx-name">${esc(i.name)}</div><div class="idx-val ${dir(i.value)}">${icon(i.value >= 0 ? 'tri_up' : 'tri_down')}${pct(i.value)}</div><div class="idx-sub">${esc(i.source)}</div></a>`).join('');
+  const c = ED.composite, v = ED.volume;
+  $('#composite').innerHTML = `
+    <div class="composite"><div><div class="idx-name">${esc(c.name)}</div><div class="big">${esc(c.level)}</div></div><div style="text-align:right">${pill(c.value)}<div class="idx-sub" style="margin-top:4px">${esc(c.window)}</div></div></div>
+    <p class="note" style="padding:10px 0;border-bottom:1px solid var(--line)">${esc(c.note)} <a href="${c.url}" ${ext}>${esc(c.source)}</a></p>
+    <div class="snap-row"><span class="muted">${esc(v.label)}</span><span><span class="mono">${esc(v.value)}</span> <span class="muted">· ${esc(v.sub)}</span></span></div>
+    <p class="note">Source: <a href="${v.url}" ${ext}>${esc(v.source)}</a></p>`;
+  const ups = CARDS.filter((x) => signal(x) > 0.05).length, downs = CARDS.filter((x) => signal(x) < -0.05).length;
+  $('#breadth').innerHTML = `<div class="snap-row" style="border:0;padding-bottom:0"><span class="muted">Bullpen 50 breadth <span class="chip" style="font-size:10px;padding:2px 6px">Sample</span></span><span class="mono"><span class="up">${ups} up</span> · <span class="down">${downs} down</span></span></div><div class="breadth-bar" aria-hidden="true"><span style="width:${(ups / 50) * 100}%"></span><span style="width:${(downs / 50) * 100}%"></span></div>`;
+
+  // Movers
+  function renderMovers(f) {
+    const pool = CARDS.filter((x) => f === 'all' || x.era === f);
+    const risers = pool.filter((x) => signal(x) > 0.05).sort((a, b) => signal(b) - signal(a)).slice(0, f === 'all' ? 20 : 12);
+    const fallers = pool.filter((x) => signal(x) < -0.05).sort((a, b) => signal(a) - signal(b)).slice(0, 5);
+    const row = (x, i) => `<li><button class="row" data-card="${x.id}" aria-label="${esc(x.player)} ${esc(x.title)} details"><span class="rank">${String(i + 1).padStart(2, '0')}</span><span class="who"><b>${esc(x.player)}</b><span><span class="era-tag">${x.era === 'vintage' ? 'VIN' : 'MOD'}</span>${esc(x.title)} · ${esc(x.grade)}</span></span>${spark(x.series, 84, 28, x.era === 'modern' ? 8 : 31)}<span class="val">${money(x.value)}</span>${pill(signal(x))}</button></li>`;
+    $('#risers').innerHTML = risers.length ? risers.map(row).join('') : '<li class="empty">No risers in this group today. That happens in a cold tape.</li>';
+    $('#fallers').innerHTML = fallers.length ? fallers.map(row).join('') : '<li class="empty">Nothing down in this group today.</li>';
+    $('#risers-count').textContent = `${risers.length} shown`;
+    $('#fallers-count').textContent = `Top ${fallers.length}`;
+  }
+  renderMovers('all');
+  $('#show-more').addEventListener('click', () => $('#risers').classList.remove('collapsed'));
+  const avg = (arr) => arr.reduce((a, b) => a + b, 0) / (arr.length || 1);
+  const vin = CARDS.filter((x) => x.era === 'vintage'), mod = CARDS.filter((x) => x.era === 'modern');
+  const best = CARDS.slice().sort((a, b) => signal(b) - signal(a))[0];
+  $('#averages').innerHTML = `<div class="panel-head"><h3>Board Averages</h3><span class="chip">Sample</span></div>
+    <div style="padding:4px 18px 10px">
+      <div class="snap-row"><span>Vintage 25 <span class="muted">· 30-day avg</span></span>${pill(avg(vin.map(signal)))}</div>
+      <div class="snap-row"><span>Modern 25 <span class="muted">· 7-day avg</span></span>${pill(avg(mod.map(signal)))}</div>
+      <div class="snap-row"><span>Hottest card</span><button class="card-chip" data-card="${best.id}">${esc(best.player)} <span class="mono up">${pct(signal(best))}</span></button></div>
+    </div>`;
+  $('#mover-seg').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    $('#mover-seg').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    renderMovers(b.dataset.f);
+  });
+
+  // Why it moved
+  const effLabel = { bullish: '▲ Likely up', bearish: '▼ Likely down', mixed: '● Mixed', watch: '● Watch' };
+  const chips = (ids) => ids.filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))} <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span></button>`; }).join('');
+  $('#why').innerHTML = ED.why.map((w, i) => `
+    <article class="panel why">
+      <div style="display:grid;gap:14px;align-content:start">
+        <span class="why-num">0${i + 1} / WHY IT MOVED</span>
+        <h3>${esc(w.title)}</h3>
+        <p>${esc(w.body)}</p>
+        ${linkrow(w.links)}
+      </div>
+      <div style="display:grid;gap:14px;align-content:start">
+        <div class="effect-box"><span class="effect ${w.effect}">${effLabel[w.effect]}</span><p>${esc(w.effectText)}</p></div>
+        ${w.cards.length ? `<div><p class="note" style="margin-bottom:8px">Cards on the board</p><div class="card-chips">${chips(w.cards)}</div></div>` : ''}
+      </div>
+    </article>`).join('');
+
+  // News
+  const sports = ['All', ...new Set(ED.news.map((n) => n.sport))];
+  $('#news-filter').innerHTML = sports.map((s, i) => `<button aria-pressed="${i === 0}" data-s="${s}">${s}<span>${s === 'All' ? ED.news.length : ED.news.filter((n) => n.sport === s).length}</span></button>`).join('');
+  function renderNews(s) {
+    $('#news').innerHTML = ED.news.filter((n) => s === 'All' || n.sport === s).map((n) => `
+      <li class="news-item">
+        <div class="news-meta"><span class="sport">${esc(n.sport)}</span><span>${esc(n.type)}</span><span>${esc(n.time)}</span></div>
+        <div class="news-body">
+          <h3 class="h4">${esc(n.title)}</h3>
+          <p>${esc(n.what)}</p>
+          <div class="effect-line"><span class="effect ${n.effect}">${effLabel[n.effect]}</span><span>${esc(n.effectText)}</span></div>
+          ${n.cards.length ? `<div class="affects">Cards affected <div class="card-chips">${chips(n.cards)}</div></div>` : ''}
+          ${linkrow(n.links)}
+        </div>
+      </li>`).join('');
+  }
+  renderNews('All');
+  $('#news-filter').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    $('#news-filter').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    renderNews(b.dataset.s);
+  });
+
+  // Sales
+  $('#sales tbody').innerHTML = ED.sales.map((s) => `<tr><td><a href="${s.url}" ${ext}><b>${esc(s.title)}</b></a><span class="sub">${esc([s.grade, s.date, s.note].filter(Boolean).join(' · '))}</span></td><td class="muted">${esc(s.venue)}</td><td class="num ${s.down ? 'down' : ''}">${moneyFull(s.price)}</td></tr>`).join('');
+
+  // Watch + releases
+  $('#watch').innerHTML = ED.watch.map((w) => `<li><span class="when">${esc(w.when)}</span><span>${esc(w.what)}<span class="why2">${esc(w.why)}</span></span></li>`).join('');
+  const mon = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short' }).toUpperCase();
+  const day = (d) => new Date(d + 'T12:00:00').getDate();
+  $('#releases').innerHTML = ED.releases.map((r) => `<li><span class="rel-date">${mon(r.date)}<b>${day(r.date)}</b></span><span>${esc(r.name)}</span>${r.hot ? '<span class="chip outline-gold">Big one</span>' : '<span></span>'}</li>`).join('');
+  $('#rel-src').href = ED.releasesSource.url;
+  $('#rel-src').textContent = 'Source: ' + ED.releasesSource.label.split(' ')[0] + ' ' + ED.releasesSource.label.split(' ')[1];
+
+  // Auctions
+  const A = window.BPM_AUCTIONS;
+  const renderAuctions = () => {
+    $('#auctions').innerHTML = A.events.slice().sort((a, b) => new Date(a.ends) - new Date(b.ends)).map((a) => {
+      const ms = new Date(a.ends) - Date.now();
+      return `<a class="panel auction ${ms < 3 * 864e5 ? 'urgent' : ''}" href="${a.url}" ${ext}><span class="go">${icon('out')}</span><span class="house">${esc(a.house)}</span><span class="name">${esc(a.name)}</span><span class="muted" style="font-size:var(--text-sm)">${esc(a.type)} · ends ${esc(a.endsLabel)}</span><span class="countdown"><small>Closes in</small>${countdown(a.ends)}</span></a>`;
+    }).join('') ;
+  };
+  renderAuctions();
+  setInterval(renderAuctions, 60000);
+});

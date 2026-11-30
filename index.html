@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bullpen Market — The Daily Sports Card Market Report</title>
+  <meta name="description" content="Your morning sports card market report: 25 vintage and 25 modern cards, the biggest movers, the news that moves prices, and live auctions worth watching.">
+  <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
+  <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute read every morning.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="masthead">
+      <div class="wrap">
+        <div class="edition-line" id="edition-line"></div>
+        <div class="mast-grid">
+          <div>
+            <h1 id="headline"></h1>
+            <p class="lede" id="dek"></p>
+            <p class="quick-label">The 60-second version</p>
+            <div class="quick" id="quick"></div>
+          </div>
+          <aside class="panel snapshot" aria-labelledby="snap-h">
+            <div class="snapshot-title"><h2 id="snap-h">Market Snapshot</h2><span class="chip">Nov MTD</span></div>
+            <div class="idx-grid" id="indexes"></div>
+            <div id="composite"></div>
+            <div class="breadth" id="breadth"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="movers-h">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="kicker">The Bullpen 50</p><h2 id="movers-h">Today’s Movers</h2></div>
+          <div class="seg" role="group" aria-label="Filter movers" id="mover-seg">
+            <button aria-pressed="true" data-f="all">All 50</button>
+            <button aria-pressed="false" data-f="vintage">Vintage</button>
+            <button aria-pressed="false" data-f="modern">Modern</button>
+          </div>
+        </div>
+        <div class="movers-grid">
+          <div class="panel">
+            <div class="mover-col-head"><h3 class="up" data-icon="up">Risers</h3><span class="muted mono" style="font-size:12px" id="risers-count"></span></div>
+            <ol class="rows collapsed" id="risers" role="list"></ol><button class="show-more" id="show-more">Show all risers</button>
+          </div>
+          <div class="stack side-stack"><div class="panel fallers">
+            <div class="mover-col-head"><h3 class="down" data-icon="down">Fallers</h3><span class="muted mono" style="font-size:12px" id="fallers-count"></span></div>
+            <ol class="rows" id="fallers" role="list"></ol>
+          </div>
+          <div class="panel" id="averages"></div>
+          <div class="panel">
+            <div class="panel-head"><h3>What to Watch</h3><span class="chip">Today &amp; this week</span></div>
+            <ul class="watch-list" id="watch" role="list"></ul>
+          </div>
+          </div>
+        </div>
+        <div class="movers-foot">
+          <p class="note">Modern cards are ranked on 7-day change and vintage on 30-day change, because vintage trades less often. Tap any card for its chart, last sale and links to live listings.</p>
+          <a class="btn" href="board.html">See all 50 on The Board →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-h">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Explained</p><h2 id="why-h">Why It Moved</h2></div></div>
+        <div class="why-grid" id="why"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="news-h">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Player &amp; sports news</p><h2 id="news-h">News That Moves Cards</h2></div></div>
+        <div class="news-layout">
+          <div class="news-filter" id="news-filter" role="group" aria-label="Filter news by sport"></div>
+          <ol class="news-list" id="news" role="list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="sales-h">
+      <div class="wrap three">
+        <div class="panel">
+          <div class="panel-head"><h3 id="sales-h">Big Sales This Week</h3><span class="chip">Real results</span></div>
+          <table class="sales-table" id="sales"><thead><tr><th scope="col">Card</th><th scope="col">Venue</th><th scope="col" style="text-align:right">Price</th></tr></thead><tbody></tbody></table>
+        </div>
+        <div class="stack">
+          <div class="panel">
+            <div class="panel-head"><h3>Release Calendar</h3><a class="note" id="rel-src" target="_blank" rel="noopener noreferrer">Source</a></div>
+            <ul class="rel-list" id="releases" role="list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="auc-h">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="kicker">Bid now</p><h2 id="auc-h">Auctions Closing Soon</h2></div>
+          <a class="btn primary" href="auctions.html">All live auctions →</a>
+        </div>
+        <div class="auction-grid" id="auctions"></div>
+        <p class="note" style="margin-top:14px">Countdowns are approximate. Check the auction house page for exact close times; many catalogs close lot by lot.</p>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data-cards.js"></script>
+  <script src="js/data-edition.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/today.js"></script>
+</body>
+</html>

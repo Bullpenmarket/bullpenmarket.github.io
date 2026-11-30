@@ -1,0 +1,221 @@
+/* Bullpen Market — shared layout + helpers */
+(function () {
+  const CARDS = (window.BPM_CARDS && window.BPM_CARDS.cards) || [];
+  const ED = window.BPM_EDITION || {};
+  const byId = Object.fromEntries(CARDS.map((c) => [c.id, c]));
+
+  const ICON = {
+    out: '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
+    x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    menu: '<line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/>',
+    up: '<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>',
+    down: '<polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/>',
+    cal: '<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>',
+    search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+    tri_up: '<path d="M12 5l8 13H4z" fill="currentColor" stroke="none"/>',
+    tri_down: '<path d="M12 19L4 6h16z" fill="currentColor" stroke="none"/>',
+  };
+  const icon = (n) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
+
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+  const money = (n) => {
+    if (n == null) return '—';
+    if (n >= 1e6) return '$' + (n / 1e6).toFixed(n >= 1e7 ? 1 : 2).replace(/\.?0+$/, '') + 'M';
+    return '$' + Math.round(n).toLocaleString('en-US');
+  };
+  const moneyFull = (n) => '$' + Math.round(n).toLocaleString('en-US');
+  const dir = (v) => (v > 0.05 ? 'up' : v < -0.05 ? 'down' : 'flat');
+  const pct = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
+  const pill = (v) => `<span class="pill ${dir(v)}">${dir(v) === 'up' ? '▲' : dir(v) === 'down' ? '▼' : '■'} ${pct(v)}</span>`;
+  const chg = (v) => `<span class="chg ${dir(v)}">${pct(v)}</span>`;
+  // Signal window: modern moves on 7 days, vintage on 30 days
+  const signal = (c) => (c.era === 'modern' ? c.change.d7 : c.change.d30);
+  const signalLabel = (c) => (c.era === 'modern' ? '7D' : '30D');
+  const ext = 'target="_blank" rel="noopener noreferrer"';
+  const short = (c) => {
+    const p = c.player;
+    if (p.includes('/')) return 'Bird/Magic';
+    if (p.includes('De La Cruz')) return 'De La Cruz';
+    const parts = p.replace(/ Jr\.?$/, '').split(' ');
+    return parts[parts.length - 1];
+  };
+
+  function spark(series, w = 84, h = 28, days = 30) {
+    const s = series.slice(-days);
+    const min = Math.min(...s), max = Math.max(...s), r = max - min || 1;
+    const pts = s.map((v, i) => [(i / (s.length - 1)) * w, h - 2 - ((v - min) / r) * (h - 4)]);
+    const d = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
+    const col = s[s.length - 1] >= s[0] ? 'var(--up)' : 'var(--down)';
+    return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>`;
+  }
+
+  // ---------- Deep-dive links ----------
+  function links(c) {
+    const full = encodeURIComponent(c.query);
+    const short = encodeURIComponent(`${c.player.split('/')[0].trim()} ${c.year.slice(0, 4)} ${c.set.replace(/\(.*\)/, '').trim()}`.trim());
+    return [
+      { name: 'Card Ladder', sub: 'Price history & sales', url: 'https://app.cardladder.com/' },
+      { name: 'eBay sold', sub: 'Recent sold listings', url: `https://www.ebay.com/sch/i.html?_nkw=${full}&LH_Sold=1&LH_Complete=1` },
+      { name: 'eBay live auctions', sub: 'Ending soonest', url: `https://www.ebay.com/sch/i.html?_nkw=${full}&LH_Auction=1&_sop=1` },
+      { name: 'Goldin', sub: 'Search live lots', url: `https://goldin.co/buy?search=${short}` },
+      { name: 'Fanatics Collect', sub: 'Weekly auction search', url: `https://www.fanaticscollect.com/weekly-auction?q=${short}&type=WEEKLY` },
+      { name: 'Heritage', sub: 'Search lots & archives', url: `https://sports.ha.com/c/search-results.zx?N=0&Ntt=${short}` },
+      { name: 'Pristine', sub: 'Trading card auctions', url: 'https://www.pristineauction.com/auction/category/trading-cards' },
+    ];
+  }
+
+  // ---------- Layout ----------
+  const NAV = [
+    ['index.html', 'Today'],
+    ['board.html', 'The Board'],
+    ['auctions.html', 'Live Auctions'],
+    ['archive.html', 'Archive'],
+    ['about.html', 'About'],
+  ];
+  function header() {
+    const page = document.body.dataset.page;
+    const tapeItems = CARDS.map((c) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc(c.year.slice(0, 4))}</span><span class="${dir(signal(c))}">${dir(signal(c)) === 'up' ? '▲' : dir(signal(c)) === 'down' ? '▼' : '■'} ${pct(signal(c))}</span></a>`).join('');
+    const el = document.getElementById('site-header');
+    el.outerHTML = `
+      <a class="skip" href="#main">Skip to content</a>
+      <div class="tape" role="region" aria-label="Bullpen 50 ticker"><span class="tape-label">BULLPEN 50</span><div class="tape-track">${tapeItems}${tapeItems}</div></div>
+      <header class="site-header">
+        <div class="wrap header-row">
+          <a class="brand" href="index.html" aria-label="Bullpen Market home"><img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54"></a>
+          <nav class="nav" id="nav" aria-label="Main">${NAV.map(([h, l]) => `<a href="${h}" ${h.startsWith(page) ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
+          <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
+        </div>
+      </header>
+      ${window.BPM_CARDS && window.BPM_CARDS.sample ? `<div class="preview-bar" role="note"><div class="wrap"><span class="chip outline-gold">Preview</span><p>Card prices and charts are sample values until our Card Ladder feed is connected. News, record sales and auctions are real, with links to the sources.</p></div></div>` : ''}`;
+    const btn = document.querySelector('.menu-btn');
+    btn.addEventListener('click', () => {
+      const nav = document.getElementById('nav');
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  }
+  function footer() {
+    const el = document.getElementById('site-footer');
+    if (!el) return;
+    el.outerHTML = `
+      <footer class="site-footer">
+        <div class="wrap">
+          <div class="foot-grid">
+            <div>
+              <img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54">
+              <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: 25 vintage cards, 25 modern cards, the news that moves them, and the auctions worth watching. A new edition every morning.</p>
+            </div>
+            <div><h4>Read</h4><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
+            <div><h4>Follow</h4><ul>
+              <li>YouTube <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
+              <li>Instagram <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
+              <li>X <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
+              <li>TikTok <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
+              <li>Facebook <span class="muted mono" style="font-size:11px">Bullpen Market</span></li>
+            </ul></div>
+          </div>
+          <div class="disclaimer">
+            <p>Bullpen Market is for information and entertainment only and is not financial advice. Prices come from public sales and the sources listed on each card and may change. Always check sold comps and the cert number before you buy.</p>
+            <p>© 2026 Bullpen Market · bullpenmarket.com</p>
+          </div>
+        </div>
+      </footer>`;
+  }
+
+  // ---------- Card drawer ----------
+  let dlg;
+  function ensureDrawer() {
+    if (dlg) return dlg;
+    dlg = document.createElement('dialog');
+    dlg.className = 'drawer';
+    dlg.setAttribute('aria-labelledby', 'drawer-title');
+    document.body.appendChild(dlg);
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', () => { if (location.hash && byId[location.hash.slice(1)]) history.replaceState(null, '', location.pathname + location.search); });
+    return dlg;
+  }
+  function bigChart(c, days = 90) {
+    const s = c.series.slice(-days);
+    const W = 520, H = 180, pad = { l: 4, r: 56, t: 10, b: 20 };
+    const min = Math.min(...s), max = Math.max(...s), r = max - min || 1;
+    const x = (i) => pad.l + (i / (s.length - 1)) * (W - pad.l - pad.r);
+    const y = (v) => pad.t + (1 - (v - min) / r) * (H - pad.t - pad.b);
+    const line = s.map((v, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1)).join(' ');
+    const area = line + ` L${x(s.length - 1)} ${H - pad.b} L${x(0)} ${H - pad.b} Z`;
+    const up = s[s.length - 1] >= s[0];
+    const col = up ? '#22B573' : '#E5484D';
+    const ticks = [max, (max + min) / 2, min];
+    const lbl = (v) => (v >= 10000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v).toLocaleString('en-US'));
+    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${days}-day price chart (sample data)">
+      <defs><linearGradient id="g-${c.id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
+      ${ticks.map((t) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(243,240,232,.08)"/><text x="${W - pad.r + 8}" y="${y(t) + 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${lbl(t)}</text>`).join('')}
+      <path d="${area}" fill="url(#g-${c.id})"/>
+      <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="${x(s.length - 1)}" cy="${y(s[s.length - 1])}" r="3.5" fill="${col}"/>
+      <text x="${pad.l}" y="${H - 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${days} days ago</text>
+      <text x="${W - pad.r}" y="${H - 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono" text-anchor="end">Today</text>
+    </svg>`;
+  }
+  function openCard(id) {
+    const c = byId[id];
+    if (!c) return;
+    const d = ensureDrawer();
+    const news = (ED.news || []).filter((n) => (n.cards || []).includes(id)).concat((ED.why || []).filter((w) => (w.cards || []).includes(id)));
+    d.innerHTML = `
+      <div class="drawer-head">
+        <div>
+          <span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${c.era === 'vintage' ? 'Vintage' : 'Modern'} · ${esc(c.sport)}</span>
+          <h2 id="drawer-title" style="margin-top:10px">${esc(c.player)}</h2>
+          <p class="sub">${esc(c.title)} · ${esc(c.grade)}${c.team ? ' · ' + esc(c.team) : ''}</p>
+        </div>
+        <button class="close-btn" aria-label="Close card details">${icon('x')}</button>
+      </div>
+      <div class="drawer-body">
+        <div>
+          <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
+          ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this at launch.</p>' : ''}
+        </div>
+        <div class="chart-wrap">${bigChart(c)}</div>
+        <div class="stat-grid">
+          <div><div class="lbl">1 day</div><div class="v ${dir(c.change.d1)}">${pct(c.change.d1)}</div></div>
+          <div><div class="lbl">7 days</div><div class="v ${dir(c.change.d7)}">${pct(c.change.d7)}</div></div>
+          <div><div class="lbl">30 days</div><div class="v ${dir(c.change.d30)}">${pct(c.change.d30)}</div></div>
+          <div><div class="lbl">90 days</div><div class="v ${dir(c.change.d90)}">${pct(c.change.d90)}</div></div>
+        </div>
+        <div class="snap-row" style="border:1px solid var(--line);border-radius:var(--radius-md);padding:12px 14px"><span class="muted">Last sale${c.sample ? ' (sample)' : ''}</span><span><b class="mono">${moneyFull(c.lastSale.price)}</b> <span class="muted">· ${esc(c.lastSale.venue)} · ${esc(c.lastSale.date)}</span></span></div>
+        ${news.length ? `<div><div class="dd-title">In today’s report</div><ul class="drawer-news">${news.map((n) => `<li><b>${esc(n.title)}</b><span class="muted">${esc(n.effectText || '')}</span></li>`).join('')}</ul></div>` : ''}
+        <div>
+          <div class="dd-title">Dive deeper</div>
+          <div class="dd-links">${links(c).map((l) => `<a href="${l.url}" ${ext}><div>${esc(l.name)}<span>${esc(l.sub)}</span></div>${icon('out')}</a>`).join('')}</div>
+        </div>
+      </div>`;
+    d.querySelector('.close-btn').addEventListener('click', () => d.close());
+    if (!d.open) d.showModal();
+    d.scrollTop = 0;
+    history.replaceState(null, '', '#' + id);
+  }
+  document.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-card]');
+    if (!t) return;
+    if (t.classList.contains('tape-item') && document.body.dataset.page !== 'board') return; // follow link to board
+    e.preventDefault();
+    openCard(t.dataset.card);
+  });
+
+  // ---------- Countdown ----------
+  function countdown(iso) {
+    const ms = new Date(iso).getTime() - Date.now();
+    if (ms <= 0) return 'Closed';
+    const d = Math.floor(ms / 864e5), h = Math.floor((ms % 864e5) / 36e5), m = Math.floor((ms % 36e5) / 6e4);
+    return d > 0 ? `${d}d ${h}h ${String(m).padStart(2, '0')}m` : `${h}h ${String(m).padStart(2, '0')}m`;
+  }
+
+  window.BPM = { CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, openCard, countdown, ext };
+
+  document.addEventListener('DOMContentLoaded', () => {
+    header();
+    footer();
+    const h = location.hash.slice(1);
+    if (h && byId[h]) setTimeout(() => openCard(h), 50);
+  });
+})();
