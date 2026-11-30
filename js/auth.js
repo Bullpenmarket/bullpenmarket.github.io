@@ -47,11 +47,15 @@
     waiters.splice(0).forEach((f) => f(api));
   }
 
+  // Capture a password-recovery link before the SDK reads and clears the URL
+  let recovery = /type=recovery/.test(location.hash) || /type=recovery/.test(location.search);
+
   async function init() {
     if (!enabled) return done();
     try {
       await loadSdk();
       client = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey, { auth: { persistSession: true, autoRefreshToken: true } });
+      client.auth.onAuthStateChange((e) => { if (e === 'PASSWORD_RECOVERY') recovery = true; });
       const { data } = await client.auth.getSession();
       session = data.session;
       await loadProfile();
@@ -137,6 +141,7 @@
     get session() { return session; },
     get user() { return session && session.user; },
     get profile() { return profile; },
+    get recovery() { return recovery; },
     isPro,
     reloadProfile: async () => { await loadProfile(); paintHeader(); return profile; },
     onReady(f) { ready ? f(api) : waiters.push(f); },

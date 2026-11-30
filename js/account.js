@@ -26,7 +26,7 @@
     const sb = A.client;
 
     // Password recovery link lands here
-    if (location.hash.includes('type=recovery')) {
+    if (A.recovery) {
       $('#auth-ui').hidden = false;
       document.querySelector('.tabs').hidden = true;
       showTab('newpass');
