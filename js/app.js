@@ -86,7 +86,7 @@
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
       </header>
-      ${window.BPM_CARDS && window.BPM_CARDS.sample ? `<div class="preview-bar" role="note"><div class="wrap"><span class="chip outline-gold">Preview</span><p>Card prices and charts are sample values until our Card Ladder feed is connected. News, record sales and auctions are real, with links to the sources.</p></div></div>` : ''}`;
+      `;
     const btn = document.querySelector('.menu-btn');
     btn.addEventListener('click', () => {
       const nav = document.getElementById('nav');

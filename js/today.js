@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-icon]').forEach((h) => h.insertAdjacentHTML('afterbegin', icon(h.dataset.icon)));
 
   // Masthead
-  $('#edition-line').innerHTML = `<span class="chip gold">Edition No. ${String(ED.number).padStart(3, '0')}</span><span>${esc(ED.dateLabel)}</span><span class="dot"></span><span>${ED.readMinutes} min read</span><span class="dot"></span><span>New every morning · we aim to post by 4 AM ET</span>`;
+  $('#edition-line').innerHTML = `<span class="chip gold">Edition No. ${String(ED.number).padStart(3, '0')}</span><span>${esc(ED.dateLabel)}</span><span class="dot"></span><span>${ED.readMinutes} min read</span><span class="dot"></span><span>New every morning</span>`;
   $('#headline').textContent = ED.headline;
   $('#dek').textContent = ED.dek;
   const linkrow = (ls) => `<div class="linkrow">${ls.map((l) => `<a href="${l.url}" ${ext}>${esc(l.label)}${icon('out')}</a>`).join('')}</div>`;
