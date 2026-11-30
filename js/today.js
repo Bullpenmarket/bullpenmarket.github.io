@@ -111,4 +111,18 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   renderAuctions();
   setInterval(renderAuctions, 60000);
+
+  // Product drops teaser
+  const DR = window.BPM_DROPS;
+  if (DR && document.getElementById('home-drops')) {
+    const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    const dd = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d); };
+    const nd = (p) => Math.round((dd(p.date) - t0) / 864e5);
+    const soon = DR.products.filter((p) => nd(p) > 0).sort((a, b) => dd(a.date) - dd(b.date)).slice(0, 3);
+    const out = DR.products.filter((p) => nd(p) <= 0).sort((a, b) => dd(b.date) - dd(a.date)).slice(0, 5 - soon.length);
+    document.getElementById('home-drops').innerHTML = [...soon, ...out].map((p) => {
+      const n = nd(p);
+      return `<a class="cal-item" href="drops.html#${p.id}"><span class="cal-date mono">${n > 0 ? 'Drops ' : 'Out '}${esc(dd(p.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</span><span class="cal-name">${esc(p.name)}</span><span class="muted cal-sub">${esc(p.company)} · Chase: ${esc(p.chase[0] ? p.chase[0].card : 'TBA')}</span></a>`;
+    }).join('');
+  }
 });
