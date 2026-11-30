@@ -38,11 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function card(p) {
     const n = daysTo(p.date);
     const status = n > 0 ? `<span class="chip outline-gold">Drops in ${n} day${n === 1 ? '' : 's'}</span>` : `<span class="chip">Out now</span>`;
-    const chase = p.chase.map((c) => {
-      const q = enc(c.q);
-      return `<li><div class="ch-main"><b>${esc(c.card)}</b><span class="muted">${esc(c.detail)}${sup(p, c.s)}</span></div>
-        <div class="ch-links"><a href="https://www.ebay.com/sch/i.html?_nkw=${q}&LH_Sold=1&LH_Complete=1" ${ext}>Sold</a><a href="https://www.ebay.com/sch/i.html?_nkw=${q}&LH_Auction=1&_sop=1" ${ext}>Live</a><a href="https://app.cardladder.com/" ${ext}>Card Ladder</a></div></li>`;
-    }).join('');
+    const chase = p.chase.map((c) => `<li><div class="ch-main"><b>${esc(c.card)}</b><span class="muted">${esc(c.detail)}${sup(p, c.s)}</span></div></li>`).join('');
     const formats = p.formats.length ? `<table class="drop-table"><thead><tr><th scope="col">Format</th><th scope="col">Price</th><th scope="col">What's inside</th></tr></thead><tbody>${p.formats.map((f) => `<tr><td><b>${esc(f.name)}</b></td><td class="mono">${esc(f.price || 'n.a.')}</td><td>${esc(f.contents || 'n.a.')}${sup(p, f.s)}</td></tr>`).join('')}</tbody></table>` : '<p class="note">Formats not announced yet.</p>';
     const odds = p.odds.length ? `<ul class="odds-list" role="list">${p.odds.map((o) => `<li><span>${esc(o.item)}</span><span class="mono">${esc(o.odds)}${sup(p, o.s)}</span></li>`).join('')}</ul>` : '<p class="note">Pack odds have not been published yet.</p>';
     return `<article class="panel drop" id="${p.id}">
@@ -52,8 +48,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <p class="drop-date mono">${fmt(p.date)} <span class="muted">· ${esc(p.dateNote)}</span></p>
       </header>
       <p class="drop-sum">${esc(p.summary)}</p>
-      <div class="drop-block"><h4>Chase cards</h4><ul class="chase-list" role="list">${chase}</ul></div>
-      ${p.names.length ? `<div class="drop-block"><h4>${p.group === 'TCG' ? 'Featured' : 'Key rookies'}</h4><div class="name-chips">${p.names.map((x) => `<a class="chip" href="https://www.ebay.com/sch/i.html?_nkw=${enc(p.name + ' ' + x.replace(/\s*\(.*\)/, ''))}&LH_Sold=1&LH_Complete=1" ${ext}>${esc(x.replace(/\s*\(.*\)/, ''))}</a>`).join('')}</div></div>` : ''}
+      <div class="drop-block"><h4>Chase cards</h4><ul class="chase-list" role="list">${chase}</ul><p class="note ch-note">Single-card prices are on <a href="board.html">The Board</a>. Product Drops covers sealed product only.</p></div>
+      ${p.names.length ? `<div class="drop-block"><h4>${p.group === 'TCG' ? 'Featured' : 'Key rookies'}</h4><div class="name-chips">${p.names.map((x) => `<span class="chip">${esc(x.replace(/\s*\(.*\)/, ''))}</span>`).join('')}</div></div>` : ''}
       <details class="drop-more"><summary>Box formats and pack odds</summary>
         <div class="drop-block"><h4>Formats</h4>${formats}</div>
         <div class="drop-block"><h4>Key odds</h4>${odds}</div>

@@ -13,6 +13,11 @@ Clone it, edit only the data files below, check them, then commit and push.
   odds, print runs or stats. If you can't find a number, leave it out.
 - Label every price with its type: MSRP, Pre-order, eBay ask, Market, or Sold.
 - Never promise an update time on the site ("every morning at 4am", etc.).
+- Sealed and singles are separate markets. Product Drops and Sealed Wax (`data-drops.js`,
+  `data-wax.js`) carry sealed box/pack prices only. Never put a single-card or player-card
+  price there (no Mendoza rookie prices, no chase-card values, no PSA comps). Chase cards
+  list only the card name, rarity, print run and odds. Single-card prices belong on The Board,
+  the daily edition, News and Card of the Week.
 - Use the exact names Card Ladder uses: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
 - Soccer and the European market count as much as US sports: Premier League, La Liga,
   Serie A, Bundesliga, Ligue 1, Champions League, plus MLS and NWSL.
@@ -62,6 +67,7 @@ Clone it, edit only the data files below, check them, then commit and push.
 4. **Sealed wax prices** → `js/data-wax.js` (`window.BPM_WAX.watch[]`)
    - For each hot sealed product, record a release price (MSRP, presale or suggested) and a
      current market price (eBay sold average or lowest ask, WaxStat, TickerMint, CardWire).
+   - Sealed products only (boxes, cases, ETBs, blasters, packs). No single cards.
    - Item: `{product, drop (product id or ""), base, baseLabel, now, nowLabel, asOf, src{name,url}}`.
    - Also refresh box `price` strings in `data-drops.js` when there's a newer eBay ask.
 

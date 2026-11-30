@@ -1463,31 +1463,31 @@ window.BPM_DROPS = {
     {
      "card": "Mega Rayquaza ex 138/103",
      "q": "Delta Reign Mega Rayquaza ex 138/103",
-     "detail": "Special Illustration Rare · about $298 TCGplayer market (Nov 29)",
+     "detail": "Special Illustration Rare",
      "s": 1
     },
     {
      "card": "Mega Rayquaza ex 141/103",
      "q": "Delta Reign Mega Rayquaza ex 141/103",
-     "detail": "Mega Hyper Rare · about $212 (Nov 29)",
+     "detail": "Mega Hyper Rare",
      "s": 1
     },
     {
      "card": "Raikou ex 136/103",
      "q": "Delta Reign Raikou ex 136/103",
-     "detail": "Special Illustration Rare · about $99 (Nov 29)",
+     "detail": "Special Illustration Rare",
      "s": 1
     },
     {
      "card": "Mega Golurk ex 137/103",
      "q": "Delta Reign Mega Golurk ex 137/103",
-     "detail": "Special Illustration Rare · about $32 (Nov 29)",
+     "detail": "Special Illustration Rare",
      "s": 1
     },
     {
      "card": "Zinnia's Trust 140/103",
      "q": "Delta Reign Zinnia's Trust 140/103",
-     "detail": "Special Illustration Rare · about $31 (Nov 29)",
+     "detail": "Special Illustration Rare",
      "s": 1
     }
    ],
