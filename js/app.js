@@ -84,7 +84,7 @@
     const el = document.getElementById('site-header');
     el.outerHTML = `
       <a class="skip" href="#main">Skip to content</a>
-      <div class="tape" role="region" aria-label="Bullpen 50 ticker"><span class="tape-label">BULLPEN 50</span><div class="tape-track">${tapeItems}${tapeItems}</div></div>
+      <div class="tape" role="region" aria-label="Bullpen 50 ticker"><span class="tape-label">BULLPEN 50${window.BPM_CARDS && window.BPM_CARDS.sample ? ' · SAMPLE' : ''}</span><div class="tape-track">${tapeItems}${tapeItems}</div></div>
       <header class="site-header">
         <div class="wrap header-row">
           <a class="brand" href="index.html" aria-label="Bullpen Market home"><img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54"></a>
@@ -94,7 +94,7 @@
           <a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a>
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
-      </header>
+      </header>${window.BPM_CARDS && window.BPM_CARDS.sample ? '<div class="preview-bar" role="note"><div class="wrap"><b>Preview:</b> card prices, charts and % moves on this site are sample numbers while we connect a licensed price feed. News, auction and release items are real and link to their sources.</div></div>' : ''}
       `;
     const btn = document.querySelector('.menu-btn');
     btn.addEventListener('click', () => {
@@ -117,7 +117,7 @@
           <div class="foot-grid">
             <div>
               <img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54">
-              <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: the day’s top 25 vintage and top 25 modern movers, the news that moves them, and the auctions worth watching. A new edition every morning.</p>
+              <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: the day’s top 25 vintage and top 25 modern movers, the news that moves them, and the auctions worth watching. A new edition most mornings.</p>
             </div>
             <div><h4>Read</h4><ul>${NAV_FLAT.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
             <div><h4>Members</h4><ul>
@@ -130,15 +130,13 @@
               <li><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></li>
             </ul></div>
             <div><h4>Follow</h4><ul>
-              <li>YouTube <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
-              <li>Instagram <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
-              <li>X <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
-              <li>TikTok <span class="muted mono" style="font-size:11px">@bullpenmarket</span></li>
-              <li>Facebook <span class="muted mono" style="font-size:11px">Bullpen Market</span></li>
+              <li class="muted">YouTube, Instagram, X, TikTok and Facebook channels are coming soon.</li>
+              <li><a href="mailto:info@bullpenmarket.com">info@bullpenmarket.com</a></li>
             </ul></div>
           </div>
           <div class="disclaimer">
-            <p>Bullpen Market is for information and entertainment only and is not financial advice. Prices come from public sales and the sources listed on each card and may change. Always check sold comps and the cert number before you buy.</p>
+            <p>Bullpen Market is for information and entertainment only and is not financial advice. Card prices shown during the preview are sample numbers, not real sales. Always check sold comps and the cert number before you buy.</p>
+            <p>Bullpen Market is an independent publication. It is not affiliated with, endorsed by or sponsored by any league, team, player, card manufacturer, grading company, auction house, marketplace or price guide. Team names, player names and other trademarks belong to their owners and are used only to identify cards and news. Questions or copyright notices: <a href="mailto:info@bullpenmarket.com">info@bullpenmarket.com</a>.</p>
             <p>© 2026 Bullpen Market · bullpenmarket.com</p>
           </div>
         </div>
@@ -196,7 +194,7 @@
       <div class="drawer-body">
         <div>
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
-          ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this at launch.</p>' : ''}
+          ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview, not a real sale or market price.</p>' : ''}
         </div>
         <div class="save-row"><button class="btn primary" data-save="${c.id}" data-status="watching">Add to watchlist</button><button class="btn" data-save="${c.id}" data-status="own">I own this</button><span class="note save-msg" role="status"></span></div>
         <div class="chart-wrap">${bigChart(c)}</div>
@@ -206,7 +204,6 @@
           <div><div class="lbl">30 days</div><div class="v ${dir(c.change.d30)}">${pct(c.change.d30)}</div></div>
           <div><div class="lbl">90 days</div><div class="v ${dir(c.change.d90)}">${pct(c.change.d90)}</div></div>
         </div>
-        <div class="snap-row" style="border:1px solid var(--line);border-radius:var(--radius-md);padding:12px 14px"><span class="muted">Last sale${c.sample ? ' (sample)' : ''}</span><span><b class="mono">${moneyFull(c.lastSale.price)}</b> <span class="muted">· ${esc(c.lastSale.venue)} · ${esc(new Date(c.lastSale.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</span></span></div>
         ${news.length ? `<div><div class="dd-title">In today’s report</div><ul class="drawer-news">${news.map((n) => `<li><b>${esc(n.title)}</b><span class="muted">${esc(n.effectText || '')}</span></li>`).join('')}</ul></div>` : ''}
         <div>
           <div class="dd-title">Dive deeper</div>

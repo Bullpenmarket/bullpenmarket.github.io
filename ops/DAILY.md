@@ -18,7 +18,7 @@ Clone it, edit only the data files below, check them, then commit and push.
   price there (no Mendoza rookie prices, no chase-card values, no PSA comps). Chase cards
   list only the card name, rarity, print run and odds. Single-card prices belong on The Board,
   the daily edition, News and Card of the Week.
-- Use the exact names Card Ladder uses: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
+- Use official product names: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
 - Soccer and the European market count as much as US sports: Premier League, La Liga,
   Serie A, Bundesliga, Ligue 1, Champions League, plus MLS and NWSL.
 - "Card angle" text is analysis. Keep it short and hedged, and don't give financial advice.
@@ -46,9 +46,10 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
      3 `why` items, about 7 `news` items, a few `sales` and 4 `watch` items. Update `indexes`,
      `composite` and `volume` if new numbers are out.
-   - Card Ladder Ladder and Index % moves are the best signal for what's hot. Use them when
-     you can reach Card Ladder (members-only; it rate-limits with HTTP 429, so slow down and
-     don't retry in a tight loop).
+   - Use only published, public articles and reports for market moves (news outlets, hobby
+     trackers' public posts, auction houses' public results pages), each with its link.
+   - Do NOT log in to Card Ladder or Market Movers, and do not copy their values, ladders or
+     indexes. Their terms allow personal, non-commercial use only.
    - Before overwriting, move yesterday's edition into `BPM_ARCHIVE` (same file).
    - Don't leave "tonight" items about games that have already been played.
 
@@ -66,10 +67,11 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 4. **Sealed wax prices** → `js/data-wax.js` (`window.BPM_WAX.watch[]`)
    - For each hot sealed product, record a release price (MSRP, presale or suggested) and a
-     current market price (eBay sold average or lowest ask, WaxStat, TickerMint, CardWire).
+     current market price as published by a public source (WaxStat, TickerMint, CardWire, a
+     retailer page or a news article). Cite the page.
    - Sealed products only (boxes, cases, ETBs, blasters, packs). No single cards.
    - Item: `{product, drop (product id or ""), base, baseLabel, now, nowLabel, asOf, src{name,url}}`.
-   - Also refresh box `price` strings in `data-drops.js` when there's a newer eBay ask.
+   - Also refresh box `price` strings in `data-drops.js` when a public source publishes a newer price.
 
 5. **Card & Player of the Week** → `js/data-week.js` (Mondays only)
    - Move the old picks into `past[]`. Pick one card and one player. Rotate sports, and use a
@@ -96,6 +98,8 @@ Then load bullpenmarket.com/news.html and drops.html to check them.
 
 ## Limits
 
-- Card Ladder has no public API and rate-limits heavy use. eBay sold data comes from
-  search pages, not a feed, so treat it as a sample.
+- No automated browsing of eBay (its User Agreement bans bots, including AI agents) and no
+  Card Ladder or Market Movers data. Plain eBay search links for readers to click are fine.
+- Card prices on the Board stay labeled Sample until a licensed price feed is connected.
+  Never invent a sale, venue or date.
 - If a source is down, skip it and note the gap. Don't publish placeholder numbers.

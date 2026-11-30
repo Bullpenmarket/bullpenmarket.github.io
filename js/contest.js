@@ -6,8 +6,7 @@
   const pctTxt = (v) => (v == null ? '—' : `<span class="${v > 0.005 ? 'up' : v < -0.005 ? 'down' : ''}">${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(2)}%</span>`);
   const when = (iso) => new Date(iso).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET';
   const LABEL = { upcoming: 'Coming up', open: 'Entries open', live: 'Live', final: 'Final' };
-  const isPro = () => A && (A.isPro() || (A.profile && A.profile.role !== 'member'));
-  const sampleNote = () => (Object.values(P).some((p) => p.source === 'sample') ? '<p class="note" style="margin-top:8px">Prices marked Sample are preview numbers until live Card Ladder prices are connected.</p>' : '');
+  const sampleNote = () => (Object.values(P).some((p) => p.source === 'sample') ? '<p class="note" style="margin-top:8px">Prices marked Sample are preview numbers, not real sales, until our licensed price feed is connected.</p>' : '');
 
   function status() {
     if (!C) { $('#ct-status').innerHTML = '<div class="panel ct-card"><p class="muted">The next Bullpen 10 will be posted soon.</p></div>'; return; }
@@ -63,7 +62,7 @@
           <div style="padding:14px 18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><span class="note">Each pick gets $1,000 in Bullpen Bucks. You can change picks until they lock.</span><button class="btn" id="ct-withdraw" style="min-height:36px;padding:6px 12px">Withdraw entry</button></div>
         </div>
         <div class="panel">
-          <div class="panel-head"><h3>Find cards</h3><span class="note">Worth $${Number(C.min_value).toLocaleString()}+ on Card Ladder</span></div>
+          <div class="panel-head"><h3>Find cards</h3><span class="note">Worth $${Number(C.min_value).toLocaleString()}+ in market value</span></div>
           <div style="padding:14px 18px"><input class="input" id="ct-q" placeholder="Search player, set or grade" style="width:100%" ${n >= 10 ? 'disabled' : ''}></div>
           <ul class="pick-list inline" id="ct-results"></ul>
         </div>
@@ -112,7 +111,7 @@
     el.innerHTML = `
       ${mine ? `<div class="panel ct-card" style="margin-top:20px"><div class="ct-top"><div><span class="lbl">Your rank</span><div class="big mono">#${mine.rank} <span class="muted" style="font-size:1rem">of ${data.length}</span></div></div><div><span class="lbl">Your gain</span><div class="big mono">${pctTxt(Number(mine.pct))}</div></div><div><span class="lbl">Bullpen Bucks</span><div class="big mono">${moneyFull(mine.bucks)}</div></div></div></div>` : ''}
       <div class="panel" style="margin-top:20px">
-        <div class="panel-head"><h3>${C.status === 'final' ? 'Final standings' : 'Leaderboard'}</h3><span class="note">${C.status === 'final' ? 'Prices as of the finish' : 'Live, from the latest Card Ladder values'}</span></div>
+        <div class="panel-head"><h3>${C.status === 'final' ? 'Final standings' : 'Leaderboard'}</h3><span class="note">${C.status === 'final' ? 'Prices as of the finish' : 'Live, from the latest market values'}</span></div>
         <ol class="lb">${data.length ? data.map((r) => `
           <li class="${r.is_me ? 'me' : ''}"><details><summary>
             <span class="rk mono">${r.rank}</span><span class="who"><b>@${esc(r.username)}</b>${r.rank == 1 ? ' <span class="chip gold" style="font-size:9px;padding:1px 5px">Leader</span>' : ''}</span>
@@ -127,11 +126,7 @@
     main.onclick = null;
     if (!A.enabled || !A.client) { main.innerHTML = ''; return; }
     if (!A.session) {
-      main.innerHTML = `<div class="panel soon"><h2>Sign in to play</h2><p class="muted" style="margin-bottom:16px">Bullpen 10 is for Pro members. Sign in to see the leaderboard.</p><a class="btn primary" href="account.html?next=contest.html">Sign in or join free</a></div>`;
-      return;
-    }
-    if (!isPro()) {
-      main.innerHTML = `<div class="panel soon"><h2>Bullpen 10 is a Pro contest</h2><p class="muted" style="margin-bottom:16px">Go Pro to make your 10 picks each month and play for the prize. You can still follow the leaderboard.</p><a class="btn primary" href="pro.html">See Bullpen Pro</a></div>`;
+      main.innerHTML = `<div class="panel soon"><h2>Sign in to play</h2><p class="muted" style="margin-bottom:16px">Bullpen 10 is free for every member. Sign in or create a free account to make your picks.</p><a class="btn primary" href="account.html?next=contest.html">Sign in or join free</a></div>`;
       return;
     }
     if (!C) { main.innerHTML = ''; return; }

@@ -776,3 +776,8 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
   .wk-stats { grid-template-columns: 1fr 1fr 1fr; }
   .story { padding: 18px; }
 }
+
+/* Preview notice (sample price data) */
+.preview-bar { background: rgba(232,178,58,.12); border-bottom: 1px solid rgba(232,178,58,.35); color: var(--text, #E6EDF3); font-size: 13px; line-height: 1.45; padding: 8px 0; }
+.preview-bar .wrap { display: block; }
+.preview-bar b { color: var(--gold); margin-right: 4px; }
