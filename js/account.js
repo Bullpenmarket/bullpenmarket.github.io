@@ -102,6 +102,10 @@
       const { error } = await A.client.from('profiles').update({ display_name: f.display_name.value.trim() || null, bio: f.bio.value.trim() || null }).eq('id', A.user.id);
       msg(f, error ? friendly(error) : 'Saved.', error ? 'err' : 'ok');
     });
+    const TP = window.BPM_TEAMPICK;
+    const paintTeams = (keys) => { $('#acct-teams').innerHTML = keys.length ? keys.map((k) => `<span class="team-tag on">${esc(TP.NAME[k] || k)}</span>`).join('') : '<span class="muted">None yet. Your teams\u2019 news shows up first on Today and News.</span>'; };
+    paintTeams(await A.getTeams());
+    $('#acct-pick').addEventListener('click', () => TP.open(paintTeams));
     $('#signout').addEventListener('click', async () => { await A.client.auth.signOut(); location.href = 'index.html'; });
   }
 })();

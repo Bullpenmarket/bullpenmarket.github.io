@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Player & Team News — Bullpen Market</title>
+  <meta name="description" content="In-depth player and team news from last night, NFL, NBA, MLB, NHL, college and soccer across Europe, with the card angle on every story.">
+  <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
+  <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute read every morning.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="news">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-head"><div class="wrap">
+      <p class="kicker">News</p>
+      <h1>Player &amp; Team News</h1>
+      <p class="lede">The full story behind last night's games and moves, with why each one matters for card prices. Pick your teams and their news shows up first.</p>
+      <p class="note mono" id="news-updated" style="margin-top:10px"></p>
+    </div></section>
+    <section class="section tight" style="border-top:0;padding-top:0"><div class="wrap">
+      <div class="panel my-teams-bar"><div><div class="dd-title">My teams</div><div class="news-teams" id="my-teams"></div></div><button class="btn primary" type="button" data-pick>Pick your teams</button></div>
+    </div></section>
+    <section class="section" aria-labelledby="news-h"><div class="wrap">
+      <div class="section-head"><div><p class="kicker">Last night</p><h2 id="news-h">The Rundown</h2></div><span class="muted mono" id="news-count" style="font-size:var(--text-sm)"></span></div>
+      <div class="drop-filters"><div class="seg seg-scroll" id="news-leagues" role="group" aria-label="League"></div></div>
+      <div class="story-list" id="news-list"></div>
+      <p class="note" style="margin-top:18px">Each story links to its original reporting. "The card angle" is our analysis, not financial advice. Cards-to-watch links open eBay sold listings.</p>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data-cards.js"></script>
+  <script src="js/data-edition.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/data-teams.js"></script>
+  <script src="js/teams.js"></script>
+  <script src="js/data-news.js"></script>
+  <script src="js/news.js"></script>
+</body>
+</html>

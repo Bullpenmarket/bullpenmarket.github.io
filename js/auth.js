@@ -101,6 +101,36 @@
     return Object.fromEntries((data || []).filter((d) => d.signedUrl).map((d) => [d.path, d.signedUrl]));
   }
 
+  // Favorite teams: saved to the account when signed in, otherwise on this device
+  const TEAM_LS = 'bpm_fav_teams';
+  const localTeams = () => { try { return JSON.parse(localStorage.getItem(TEAM_LS) || '[]'); } catch (e) { return []; } };
+  async function getTeams() {
+    if (client && session) {
+      const { data, error } = await client.from('favorite_teams').select('team_key');
+      if (!error) {
+        const keys = (data || []).map((r) => r.team_key);
+        const loc = localTeams();
+        if (!keys.length && loc.length) { await setTeams(loc); return loc; }
+        localStorage.setItem(TEAM_LS, JSON.stringify(keys));
+        return keys;
+      }
+    }
+    return localTeams();
+  }
+  async function setTeams(keys) {
+    keys = [...new Set(keys)].slice(0, 40);
+    localStorage.setItem(TEAM_LS, JSON.stringify(keys));
+    if (!(client && session)) return { ok: true, local: true };
+    const uid = session.user.id;
+    const { data } = await client.from('favorite_teams').select('team_key');
+    const have = new Set((data || []).map((r) => r.team_key));
+    const add = keys.filter((k) => !have.has(k)).map((k) => ({ user_id: uid, team_key: k }));
+    const del = [...have].filter((k) => !keys.includes(k));
+    if (del.length) { const r = await client.from('favorite_teams').delete().in('team_key', del); if (r.error) return { ok: false, error: r.error.message }; }
+    if (add.length) { const r = await client.from('favorite_teams').insert(add); if (r.error) return { ok: false, error: r.error.message }; }
+    return { ok: true };
+  }
+
   const api = {
     enabled,
     get client() { return client; },
@@ -115,6 +145,8 @@
     searchCards,
     photoUrls,
     paintHeader,
+    getTeams,
+    setTeams,
   };
   window.BPM_AUTH = api;
   document.addEventListener('DOMContentLoaded', () => setTimeout(init, 0));

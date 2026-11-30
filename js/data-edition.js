@@ -12,7 +12,7 @@ window.BPM_EDITION = {
   quick: [
     { tag: 'Baseball', text: 'MLB’s labor deal expires at 11:59 p.m. ET tonight and a lockout is widely expected. Modern baseball rookies (Skenes, Anthony, De La Cruz) are the cards most exposed to an offseason with no headlines.', links: [{ label: 'AP', url: 'https://apnews.com/article/mlb-lockout-what-to-know-7a793856c4d78cc0e698d72c3008cb73' }] },
     { tag: 'Market', text: 'November was a cooling month for modern: Collector Nation’s modern index fell 4.7% while vintage slipped only 0.6%. Fanatics Premier’s monthly total dropped to $39.3M, and 13 of 17 repeat sales sold for less.', links: [{ label: 'Collector Nation', url: 'https://thecollectornation.com/hobby-index/sports' }, { label: 'PreGrade', url: 'https://pregradecards.com/blog/this-week-in-the-hobby-november-27-2026' }] },
-    { tag: 'Football', text: 'Fernando Mendoza gets a primetime start against the Browns tonight. His cards already moved about 9,500 copies (roughly $240K) in 30 days, so a big night could add to that.', links: [{ label: 'Collector Nation', url: 'https://thecollectornation.com/' }] },
+    { tag: 'Football', text: 'Fernando Mendoza won his first NFL start Sunday night, 16-13 at Cleveland, with 174 yards and a touchdown. His cards had already sold about 9,500 copies (roughly $240K) in 30 days. He is our Card of the Week.', links: [{ label: 'AP', url: 'https://apnews.com/article/raiders-browns-score-mendoza-watson-6c3e1c09033a75f6331f454fb3912f6e' }, { label: 'Collector Nation', url: 'https://thecollectornation.com/' }, { label: 'Card of the Week', url: 'week.html' }] },
   ],
 
   // Real market indexes (sourced). Month-to-date through Nov 28.
@@ -72,12 +72,12 @@ window.BPM_EDITION = {
       links: [{ label: 'AP', url: 'https://apnews.com/article/mlb-lockout-what-to-know-7a793856c4d78cc0e698d72c3008cb73' }, { label: 'USA Today', url: 'https://www.usatoday.com/story/sports/mlb/columnist/bob-nightengale/2026/11/29/mlb-lockout-salary-cap-negotiations-update/93011412007/' }],
     },
     {
-      sport: 'Football', type: 'Game day', time: 'Tonight',
-      title: 'Fernando Mendoza gets a primetime start against the Browns',
-      what: 'Mendoza’s cards logged 9,548 sales worth about $240K in the last 30 days ahead of his Monday night start.',
+      sport: 'Football', type: 'Game result', time: 'Sunday night',
+      title: 'Fernando Mendoza wins his first start, 16-13 at Cleveland',
+      what: 'The No. 1 pick went 11-of-15 for 174 yards and a touchdown in his third start. His cards logged 9,548 sales worth about $240K in the 30 days before the game.',
       cards: ['mendoza-26'],
-      effect: 'bullish', effectText: 'Rookie QB prices react fast to national-TV games, up or down.',
-      links: [{ label: 'Collector Nation', url: 'https://thecollectornation.com/' }],
+      effect: 'bullish', effectText: 'A first win on national TV usually brings new buyers to a rookie QB’s cards.',
+      links: [{ label: 'AP', url: 'https://apnews.com/article/raiders-browns-score-mendoza-watson-6c3e1c09033a75f6331f454fb3912f6e' }, { label: 'Collector Nation', url: 'https://thecollectornation.com/' }],
     },
     {
       sport: 'Baseball', type: 'Free agency', time: 'This week',
@@ -134,7 +134,7 @@ window.BPM_EDITION = {
 
   // What to watch today and this week
   watch: [
-    { when: 'Tonight', what: 'Mendoza’s primetime start vs. the Browns', why: 'Rookie QB prices react to national-TV games' },
+    { when: 'This week', what: 'Mendoza card prices after his first win', why: 'Rookie QB prices react to national-TV games' },
     { when: 'Tonight 11:59 PM ET', what: 'MLB labor deal expires', why: 'A lockout would freeze baseball news' },
     { when: 'Tue Dec 1', what: 'PSA backlog update', why: 'Shows how much graded supply is coming' },
     { when: 'Sun Dec 6', what: 'Goldin 100 and REA Fall Catalog close', why: 'Top-end price check for vintage' },

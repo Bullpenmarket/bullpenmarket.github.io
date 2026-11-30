@@ -14,6 +14,9 @@
     search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
     tri_up: '<path d="M12 5l8 13H4z" fill="currentColor" stroke="none"/>',
     tri_down: '<path d="M12 19L4 6h16z" fill="currentColor" stroke="none"/>',
+    bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    alert: '<path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>',
+    star: '<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>',
   };
   const icon = (n) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
 
@@ -67,14 +70,14 @@
   // ---------- Layout ----------
   const NAV = [
     ['index.html', 'Today'],
-    ['board.html', 'The Board'],
-    ['auctions.html', 'Live Auctions'],
-    ['drops.html', 'Drops'],
+    ['Market', [['board.html', 'The Board', 'Top 25 vintage + 25 modern movers'], ['auctions.html', 'Live Auctions', 'Closing soon at every house'], ['archive.html', 'Archive', 'Past editions']]],
+    ['News', [['news.html', 'Player & Team News', 'In-depth stories and your teams'], ['week.html', 'Card & Player of the Week', 'Our weekly pick']]],
+    ['Product Drops', [['drops.html', 'New & Upcoming', 'Chase cards, checklists, odds'], ['wax.html', 'Sealed Wax', 'Box prices vs. MSRP']]],
     ['community.html', 'Community'],
     ['contest.html', 'Bullpen 10'],
-    ['archive.html', 'Archive'],
     ['about.html', 'About'],
   ];
+  const NAV_FLAT = NAV.flatMap(([h, l]) => Array.isArray(l) ? l.map(([a, b]) => [a, b]) : [[h, l]]);
   function header() {
     const page = document.body.dataset.page;
     const tapeItems = CARDS.map((c) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc(c.year.slice(0, 4))}</span><span class="${dir(signal(c))}">${dir(signal(c)) === 'up' ? '▲' : dir(signal(c)) === 'down' ? '▼' : '■'} ${pct(signal(c))}</span></a>`).join('');
@@ -85,7 +88,9 @@
       <header class="site-header">
         <div class="wrap header-row">
           <a class="brand" href="index.html" aria-label="Bullpen Market home"><img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54"></a>
-          <nav class="nav" id="nav" aria-label="Main">${NAV.map(([h, l]) => `<a href="${h}" ${h.startsWith(page) ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
+          <nav class="nav" id="nav" aria-label="Main">${NAV.map(([h, l], i) => Array.isArray(l)
+            ? `<div class="nav-group"><button type="button" class="nav-top ${l.some(([a]) => a.startsWith(page)) ? 'current' : ''}" aria-expanded="false" aria-controls="nav-sub-${i}">${h}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav-sub" id="nav-sub-${i}">${l.map(([a, b, c]) => `<a href="${a}" ${a.startsWith(page) ? 'aria-current="page"' : ''}><b>${b}</b><span>${c}</span></a>`).join('')}</div></div>`
+            : `<a href="${h}" ${h.startsWith(page) ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
           <a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a>
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
@@ -97,6 +102,11 @@
       const open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open);
     });
+    const tops = document.querySelectorAll('.nav-top');
+    const closeAll = (except) => tops.forEach((t) => { if (t !== except) t.setAttribute('aria-expanded', 'false'); });
+    tops.forEach((t) => t.addEventListener('click', (e) => { e.stopPropagation(); const o = t.getAttribute('aria-expanded') === 'true'; closeAll(t); t.setAttribute('aria-expanded', String(!o)); }));
+    document.addEventListener('click', (e) => { if (!e.target.closest('.nav-group')) closeAll(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const t = document.querySelector('.nav-top[aria-expanded="true"]'); closeAll(); if (t) t.focus(); } });
   }
   function footer() {
     const el = document.getElementById('site-footer');
@@ -109,7 +119,7 @@
               <img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54">
               <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: the day’s top 25 vintage and top 25 modern movers, the news that moves them, and the auctions worth watching. A new edition every morning.</p>
             </div>
-            <div><h4>Read</h4><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
+            <div><h4>Read</h4><ul>${NAV_FLAT.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
             <div><h4>Members</h4><ul>
               <li><a href="account.html">Sign in / Join</a></li>
               <li><a href="portfolio.html">My Portfolio</a></li>

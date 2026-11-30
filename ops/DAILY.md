@@ -1,0 +1,95 @@
+# Bullpen Market: daily morning update runbook
+
+This is the checklist the daily automation follows. A person can follow it by hand too.
+Goal: a member can read the whole site in 10–15 minutes with their morning coffee. Today's
+page stays short. News goes deeper. Product Drops and Sealed Wax stay current.
+
+Repo: `github.com/Bullpenmarket/bullpenmarket.github.io` (branch `main`, served at bullpenmarket.com).
+Clone it, edit only the data files below, check them, then commit and push.
+
+## Hard rules
+
+- Every fact needs a source URL from a page you actually read today. Never make up prices,
+  odds, print runs or stats. If you can't find a number, leave it out.
+- Label every price with its type: MSRP, Pre-order, eBay ask, Market, or Sold.
+- Never promise an update time on the site ("every morning at 4am", etc.).
+- Use the exact names Card Ladder uses: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
+- Soccer and the European market count as much as US sports: Premier League, La Liga,
+  Serie A, Bundesliga, Ligue 1, Champions League, plus MLS and NWSL.
+- "Card angle" text is analysis. Keep it short and hedged, and don't give financial advice.
+- Plain, friendly writing. Short sentences. No emojis.
+
+## Order of work (overnight window = yesterday's games + news up to now)
+
+1. **Player & team news** → `js/data-news.js`
+   - Collect results and news from last night: NFL, NBA, MLB (offseason: signings and trades),
+     NHL, college, WNBA in season, and soccer (England, Spain, Italy, Germany, France,
+     Champions League, MLS).
+   - Good sources: AP, Reuters, ESPN, NBA.com, MLB.com, NHL.com/Hockey.com, BBC Sport, UEFA.com.
+   - Card market news: CardWire (cardwire.com/wire), SI Collectibles, The Hobby Wire, PreGrade,
+     plus auction results from Goldin, Fanatics Collect, Heritage, PWCC/Fanatics Premier,
+     Pristine and REA.
+   - Write 12–20 items. Replace yesterday's items (don't stack them).
+   - Each item: `{id, date, league, teams[], players[], headline, dek, body[], cardAngle, watch[{card,q}], sources[{name,url}]}`.
+     - `league` must be one of: NFL, NBA, MLB, NHL, College, Soccer, Market (WNBA goes under NBA, or add a new league to `js/news.js`).
+     - `teams` must be keys from `js/data-teams.js` (for example `nfl-las-vegas-raiders`, `soc-barcelona`).
+       Add a club to `data-teams.js` if it's missing; keys look like `soc-<slug>`.
+     - `watch.q` is an eBay search phrase. The page builds the eBay sold link from it.
+   - Set `updated` (YYYY-MM-DD) and `window` (for example "Nov 29 games & news").
+
+2. **Today's edition (short blog)** → `js/data-edition.js` (`window.BPM_EDITION`)
+   - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
+     3 `why` items, about 7 `news` items, a few `sales` and 4 `watch` items. Update `indexes`,
+     `composite` and `volume` if new numbers are out.
+   - Card Ladder Ladder and Index % moves are the best signal for what's hot. Use them when
+     you can reach Card Ladder (members-only; it rate-limits with HTTP 429, so slow down and
+     don't retry in a tight loop).
+   - Before overwriting, move yesterday's edition into `BPM_ARCHIVE` (same file).
+   - Don't leave "tonight" items about games that have already been played.
+
+3. **Product drops** → `js/data-drops.js` (`window.BPM_DROPS.products[]`)
+   - Check for new product announcements, checklists, odds and date changes from Topps,
+     Panini, Upper Deck, Leaf, Bowman, the soccer lines (Topps UCC/Merlin/Premier League/
+     Bundesliga/MLS, Panini World Cup/NWSL), and TCGs (Pokémon, One Piece, Magic).
+   - Good sources: topps.com, launches.topps.com, paniniamerica.net, upperdeck.com,
+     Cardsmiths Breaks, Checklist Insider, Beckett, The Collector Nation, Cardboard Connection.
+   - Product shape: `{id, name, company, group (Topps|Panini|Upper Deck|TCG), category, date (YYYY-MM-DD), dateNote, summary,
+     formats[{name, price, contents, s}], chase[{card, q, detail, s}], odds[{item, odds, s}], names[], checklist, oddsUrl, sources[{name,url}]}`.
+     `s` is the index into `sources` for that fact.
+   - Keep products out up to about 45 days, plus everything upcoming. Drop older ones.
+   - Set `updated`.
+
+4. **Sealed wax prices** → `js/data-wax.js` (`window.BPM_WAX.watch[]`)
+   - For each hot sealed product, record a release price (MSRP, presale or suggested) and a
+     current market price (eBay sold average or lowest ask, WaxStat, TickerMint, CardWire).
+   - Item: `{product, drop (product id or ""), base, baseLabel, now, nowLabel, asOf, src{name,url}}`.
+   - Also refresh box `price` strings in `data-drops.js` when there's a newer eBay ask.
+
+5. **Card & Player of the Week** → `js/data-week.js` (Mondays only)
+   - Move the old picks into `past[]`. Pick one card and one player. Rotate sports, and use a
+     soccer pick often.
+   - Each pick: `{type, title, player, team, teamName, league, why[3], risk, stats[[label,value]x3], links[], sources[]}`.
+
+## Check before you push
+
+```bash
+for f in js/data-*.js; do node --check "$f" || exit 1; done
+node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const bad=window.BPM_NEWS.items.flatMap(i=>i.teams.filter(t=>!K.has(t)));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}console.log('ok')"
+```
+
+Then:
+
+```bash
+git add -A && git commit -m "Daily update YYYY-MM-DD" -m "Co-authored-by: Perplexity <noreply@perplexity.ai>"
+git pull --rebase && git push
+```
+
+Confirm the GitHub Pages build finished:
+`gh api repos/Bullpenmarket/bullpenmarket.github.io/pages/builds/latest --jq '.status+" "+.commit'`.
+Then load bullpenmarket.com/news.html and drops.html to check them.
+
+## Limits
+
+- Card Ladder has no public API and rate-limits heavy use. eBay sold data comes from
+  search pages, not a feed, so treat it as a sample.
+- If a source is down, skip it and note the gap. Don't publish placeholder numbers.

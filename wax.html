@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sealed Wax — Bullpen Market</title>
+  <meta name="description" content="Sealed box prices for new card products: MSRP and presale vs. current market for Topps, Panini, Upper Deck, Pokémon and more.">
+  <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
+  <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute read every morning.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="wax">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-head"><div class="wrap">
+      <p class="kicker">Product Drops</p>
+      <h1>Sealed Wax</h1>
+      <p class="lede">For collectors who buy sealed boxes and keep them: how box prices compare with release price, plus every box price we track for new products.</p>
+      <p class="note mono" id="wax-updated" style="margin-top:10px"></p>
+    </div></section>
+    <section class="section tight" style="border-top:0;padding-top:0" aria-labelledby="ww-h"><div class="wrap">
+      <div class="panel" style="padding:20px">
+        <div class="panel-head"><h2 id="ww-h" style="font-size:var(--text-lg)">Wax Watch: release price vs. now</h2><span class="chip">Biggest gain first</span></div>
+        <ul class="wax-list" id="wax-watch" role="list"></ul>
+      </div>
+    </div></section>
+    <section class="section" aria-labelledby="wt-h"><div class="wrap">
+      <div class="section-head"><div><p class="kicker">Every box we track</p><h2 id="wt-h">Box Price Board</h2></div><span class="muted mono" id="wax-count" style="font-size:var(--text-sm)"></span></div>
+      <div class="drop-filters"><div class="seg seg-scroll" id="wax-cats" role="group" aria-label="Category"></div></div>
+      <div class="table-scroll panel"><table class="drop-table wax-table"><thead><tr><th scope="col">Product</th><th scope="col">Format</th><th scope="col">Release</th><th scope="col">Price</th><th scope="col">Type</th><th scope="col">eBay</th></tr></thead><tbody id="wax-table"></tbody></table></div>
+      <p class="note" style="margin-top:18px">Every price is labeled with its type. MSRP and pre-order prices come from the maker or retailer. "eBay ask" is the lowest listing we found, not a sale. Use the Sold links to see what boxes actually sold for. Sealed boxes can lose value, especially when a print run is large.</p>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data-cards.js"></script>
+  <script src="js/data-edition.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/data-drops.js"></script>
+  <script src="js/data-wax.js"></script>
+  <script src="js/wax.js"></script>
+</body>
+</html>

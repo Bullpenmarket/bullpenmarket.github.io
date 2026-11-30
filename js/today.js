@@ -126,3 +126,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }).join('');
   }
 });
+
+/* Your teams + weekly picks (Today page) */
+document.addEventListener('DOMContentLoaded', () => {
+  const { esc } = window.BPM;
+  const N = window.BPM_NEWS, W = window.BPM_WEEK, TP = window.BPM_TEAMPICK;
+  const box = document.getElementById('home-teams');
+  if (box && N && TP) {
+    const paint = (mine) => {
+      const set = new Set(mine);
+      const hits = N.items.filter((n) => n.teams.some((t) => set.has(t)));
+      if (!mine.length) {
+        box.innerHTML = `<div class="panel-head" style="margin:0"><h3>Your teams</h3><button class="btn" type="button" data-pick>Pick your teams</button></div><p class="muted" style="font-size:var(--text-sm)">Pick your NFL, NBA, MLB, NHL, college and soccer teams (Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and more). Their news will show up here first.</p>`;
+      } else {
+        box.innerHTML = `<div class="panel-head" style="margin:0"><h3>Your teams</h3><button class="btn" type="button" data-pick>Edit teams</button></div>${hits.length ? `<ul role="list">${hits.slice(0, 4).map((n) => `<li><a href="news.html#${n.id}"><b>${esc(n.headline)}</b><span>${esc(n.league)} · ${esc(n.teams.filter((t) => set.has(t)).map((t) => TP.NAME[t]).join(', '))}</span></a></li>`).join('')}</ul><a class="note" href="news.html#mine">All of your teams' news →</a>` : '<p class="muted" style="font-size:var(--text-sm)">No news on your teams from last night. The full rundown is on <a href="news.html">Player &amp; Team News</a>.</p>'}`;
+      }
+    };
+    box.addEventListener('click', (e) => { if (e.target.closest('[data-pick]')) TP.open(paint); });
+    paint([]);
+    TP.whenReady(async () => paint(await TP.get()));
+  }
+  const wk = document.getElementById('home-week');
+  if (wk && W) wk.innerHTML = W.picks.map((p) => `<a class="panel" href="week.html"><span class="chip gold" style="justify-self:start">${esc(p.type)}</span><b>${esc(p.title)}</b><span class="muted" style="font-size:var(--text-sm)">${esc(p.why[0])}</span></a>`).join('');
+});

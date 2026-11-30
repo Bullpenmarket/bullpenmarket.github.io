@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const isOut = (p) => daysTo(p.date) <= 0;
   const enc = encodeURIComponent;
   const state = { group: 'All', status: 'all', q: '' };
-  const GROUPS = ['All', 'Topps', 'Panini', 'Upper Deck', 'TCG'];
+  const GROUPS = ['All', 'Topps', 'Panini', 'Upper Deck', 'TCG', 'Soccer'];
 
   $('#drops-updated').textContent = `Research updated ${fmt(D.updated)}`;
 
@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function render() {
-    const list = D.products.filter((p) => (state.group === 'All' || p.group === state.group)
+    const list = D.products.filter((p) => (state.group === 'All' || p.group === state.group || (state.group === 'Soccer' && p.category === 'Soccer'))
       && (state.status === 'all' || (state.status === 'out' ? isOut(p) : !isOut(p)))
       && (!state.q || [p.name, p.company, p.category, ...p.names, ...p.chase.map((c) => c.card)].join(' ').toLowerCase().includes(state.q)))
       .sort((a, b) => (isOut(a) - isOut(b)) || (isOut(a) ? day(b.date) - day(a.date) : day(a.date) - day(b.date)));
