@@ -94,7 +94,7 @@
           <a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a>
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
-      </header>${window.BPM_CARDS && window.BPM_CARDS.sample ? '<div class="preview-bar" role="note"><div class="wrap"><b>Preview:</b> card prices, charts and % moves on this site are sample numbers while we connect a licensed price feed. News, auction and release items are real and link to their sources.</div></div>' : ''}
+      </header>${window.BPM_CARDS && window.BPM_CARDS.sample ? '<div class="preview-bar" role="note"><div class="wrap"><b>Preview:</b> card prices, charts and % moves on this site are sample numbers while we load live Card Ladder values. News, auction and release items are real and link to their sources.</div></div>' : ''}
       `;
     const btn = document.querySelector('.menu-btn');
     btn.addEventListener('click', () => {
@@ -194,7 +194,7 @@
       <div class="drawer-body">
         <div>
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
-          ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview, not a real sale or market price.</p>' : ''}
+          ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this as it comes in.</p>' : ''}
         </div>
         <div class="save-row"><button class="btn primary" data-save="${c.id}" data-status="watching">Add to watchlist</button><button class="btn" data-save="${c.id}" data-status="own">I own this</button><span class="note save-msg" role="status"></span></div>
         <div class="chart-wrap">${bigChart(c)}</div>

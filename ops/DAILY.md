@@ -18,7 +18,7 @@ Clone it, edit only the data files below, check them, then commit and push.
   price there (no Mendoza rookie prices, no chase-card values, no PSA comps). Chase cards
   list only the card name, rarity, print run and odds. Single-card prices belong on The Board,
   the daily edition, News and Card of the Week.
-- Use official product names: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
+- Use the exact names Card Ladder uses: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
 - Soccer and the European market count as much as US sports: Premier League, La Liga,
   Serie A, Bundesliga, Ligue 1, Champions League, plus MLS and NWSL.
 - "Card angle" text is analysis. Keep it short and hedged, and don't give financial advice.
@@ -46,10 +46,9 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
      3 `why` items, about 7 `news` items, a few `sales` and 4 `watch` items. Update `indexes`,
      `composite` and `volume` if new numbers are out.
-   - Use only published, public articles and reports for market moves (news outlets, hobby
-     trackers' public posts, auction houses' public results pages), each with its link.
-   - Do NOT log in to Card Ladder or Market Movers, and do not copy their values, ladders or
-     indexes. Their terms allow personal, non-commercial use only.
+   - Card Ladder Ladder and Index % moves are the best signal for what's hot. Log in with the
+     saved "Card Ladder login" credential (members-only; it rate-limits with HTTP 429, so go
+     slowly and don't retry in a tight loop). Credit Card Ladder wherever its numbers appear.
    - Before overwriting, move yesterday's edition into `BPM_ARCHIVE` (same file).
    - Don't leave "tonight" items about games that have already been played.
 
@@ -73,7 +72,14 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Item: `{product, drop (product id or ""), base, baseLabel, now, nowLabel, asOf, src{name,url}}`.
    - Also refresh box `price` strings in `data-drops.js` when a public source publishes a newer price.
 
-5. **Card & Player of the Week** → `js/data-week.js` (Mondays only)
+5. **Bullpen 50 values** → `js/data-cards.js` (`window.BPM_CARDS`)
+   - Pick today's top 25 vintage and top 25 modern cards from Card Ladder (don't reuse the same
+     50 every day). For each, record the Card Ladder value, 1/7/30/90-day % change and recent
+     price history for that exact card and grade.
+   - Set `asOf` to today and `sample: false` (top level and on each card you filled in). Cards
+     you couldn't reach on Card Ladder keep `sample: true` or get dropped. Never invent a value.
+
+6. **Card & Player of the Week** → `js/data-week.js` (Mondays only)
    - Move the old picks into `past[]`. Pick one card and one player. Rotate sports, and use a
      soccer pick often.
    - Each pick: `{type, title, player, team, teamName, league, why[3], risk, stats[[label,value]x3], links[], sources[]}`.
@@ -99,7 +105,9 @@ Then load bullpenmarket.com/news.html and drops.html to check them.
 ## Limits
 
 - No automated browsing of eBay (its User Agreement bans bots, including AI agents) and no
-  Card Ladder or Market Movers data. Plain eBay search links for readers to click are fine.
-- Card prices on the Board stay labeled Sample until a licensed price feed is connected.
-  Never invent a sale, venue or date.
+  Market Movers data. Plain eBay search links for readers to click are fine.
+- Card Ladder has no public API and rate-limits heavy use. Its terms limit use to personal,
+  non-commercial use unless they approve it in writing; the owner has accepted that risk while
+  a partnership request is pending. Stop using it right away if Card Ladder objects.
+- Never invent a sale, venue or date.
 - If a source is down, skip it and note the gap. Don't publish placeholder numbers.
