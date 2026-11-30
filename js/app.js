@@ -69,6 +69,7 @@
     ['index.html', 'Today'],
     ['board.html', 'The Board'],
     ['auctions.html', 'Live Auctions'],
+    ['drops.html', 'Drops'],
     ['community.html', 'Community'],
     ['contest.html', 'Bullpen 10'],
     ['archive.html', 'Archive'],

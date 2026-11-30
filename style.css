@@ -605,3 +605,62 @@ dialog.drawer[open] { animation: slidein 260ms cubic-bezier(.2,.8,.2,1); }
   .tabs .tab-link { padding: 10px 8px; }
 }
 .pf-list .num .muted { font-family: var(--font-body); }
+
+/* ---------- Product Drops ---------- */
+.cal-panel { padding: 18px 20px; }
+.cal-panel .panel-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.drop-cal { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.cal-item { display: grid; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--ink); text-decoration: none; color: var(--chalk); }
+.cal-item:hover { border-color: var(--gold); color: var(--chalk); }
+.cal-date { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.cal-name { font-weight: 700; font-size: var(--text-sm); line-height: 1.3; }
+.cal-sub { font-size: var(--text-xs); }
+.drop-filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 20px; }
+.drop-filters .seg { flex-wrap: wrap; }
+.drop-filters .input { flex: 1 1 220px; max-width: 340px; min-height: 44px; }
+.drop-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.drop { padding: 22px; display: grid; gap: 14px; scroll-margin-top: 90px; min-width: 0; }
+.drop-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.drop h3 { font-size: var(--text-xl); line-height: 1.15; }
+.drop-date { font-size: 12.5px; margin-top: 6px; color: var(--chalk); }
+.drop-date .muted { font-family: var(--font-body); }
+.drop-sum { color: var(--chalk-2); font-size: var(--text-sm); }
+.drop-block h4 { font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+.chase-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.chase-list li { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.ch-main { display: grid; gap: 2px; min-width: 0; }
+.ch-main b { font-size: var(--text-sm); }
+.ch-main .muted { font-size: var(--text-xs); }
+.ch-links { display: flex; gap: 4px; flex: none; }
+.ch-links a { font-family: var(--font-mono); font-size: 11px; font-weight: 600; padding: 6px 8px; border: 1px solid var(--line-2); border-radius: var(--radius-sm); text-decoration: none; color: var(--chalk-2); white-space: nowrap; }
+.ch-links a:hover { border-color: var(--gold); color: var(--gold); }
+.name-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.name-chips .chip { text-decoration: none; text-transform: none; letter-spacing: 0; font-size: 12px; }
+.name-chips .chip:hover { border-color: var(--gold); color: var(--gold); }
+.drop-more { border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--ink); }
+.drop-more summary { cursor: pointer; padding: 12px 14px; font-weight: 700; font-size: var(--text-sm); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.drop-more summary::-webkit-details-marker { display: none; }
+.drop-more summary::after { content: "+"; font-family: var(--font-mono); color: var(--gold); font-size: 18px; }
+.drop-more[open] summary::after { content: "−"; }
+.drop-more > .drop-block { padding: 0 14px 14px; }
+.drop-table { width: 100%; border-collapse: collapse; font-size: var(--text-xs); }
+.drop-table th { text-align: left; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--chalk-2); padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line-2); }
+.drop-table td { padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.drop-table td.mono { white-space: nowrap; }
+.odds-list { display: grid; }
+.odds-list li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: var(--text-xs); }
+.odds-list li .mono { text-align: right; }
+.src-ref { display: inline-block; margin-left: 4px; font-family: var(--font-mono); font-size: 9.5px; line-height: 1; padding: 2px 4px; border-radius: 3px; background: var(--ink-3); color: var(--chalk-2); text-decoration: none; vertical-align: 1px; }
+.src-ref:hover { background: var(--gold); color: var(--ink); }
+.drop-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.drop-src { font-size: 11.5px; color: var(--chalk-2); line-height: 1.7; }
+.drop-src a { color: var(--chalk-2); margin-right: 8px; white-space: nowrap; }
+.drop-src a:hover { color: var(--gold); }
+@media (max-width: 900px) { .drop-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .drop { padding: 16px; }
+  .chase-list li { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .drop-filters .input { max-width: none; }
+  .drop-table td.mono { white-space: normal; }
+  .drop-actions .btn { flex: 1 1 auto; justify-content: center; }
+}
