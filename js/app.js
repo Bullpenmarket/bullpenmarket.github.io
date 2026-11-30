@@ -70,6 +70,7 @@
     ['board.html', 'The Board'],
     ['auctions.html', 'Live Auctions'],
     ['community.html', 'Community'],
+    ['contest.html', 'Bullpen 10'],
     ['archive.html', 'Archive'],
     ['about.html', 'About'],
   ];
@@ -111,6 +112,8 @@
             <div><h4>Members</h4><ul>
               <li><a href="account.html">Sign in / Join</a></li>
               <li><a href="portfolio.html">My Portfolio</a></li>
+              <li><a href="vault.html">The Vault</a></li>
+              <li><a href="contest.html">Bullpen 10 contest</a></li>
               <li><a href="pro.html">Bullpen Pro</a></li>
               <li><a href="rules.html">Community Rules</a></li>
               <li><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></li>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Portfolio — Bullpen Market</title>
-  <meta name="description" content="Your saved cards and players on Bullpen Market.">
+  <meta name="description" content="Your saved cards, live values and collections on Bullpen Market.">
   <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
   <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute read every morning.">
   <meta property="og:image" content="assets/og.png">
@@ -23,36 +23,47 @@
     <section class="page-head"><div class="wrap">
       <p class="kicker">Members</p>
       <h1>My Portfolio</h1>
-      <p class="lede">Cards you own, cards you’re buying and the players you’re watching. Cards on today’s board show their latest value.</p>
+      <p class="lede">Cards you own, cards you’re chasing and the players you watch, with the latest Card Ladder value, recent sale and % change. Group cards into collections in your Card Vault.</p>
     </div></section>
     <section class="section tight" style="border-top:0;padding-top:0"><div class="wrap">
       <div class="panel soon" id="soon" hidden><p class="kicker" style="justify-content:center">Members</p><h2>Accounts open soon</h2><p class="muted">Sign-ups, portfolios and the members community are being switched on. Check back shortly.</p></div>
-      <div class="panel soon" id="need-login" hidden><h2>Sign in to see your portfolio</h2><p class="muted" style="margin-bottom:16px">Free accounts can save up to 25 cards and players.</p><a class="btn primary" href="account.html?next=portfolio.html">Sign in or join free</a></div>
+      <div class="panel soon" id="need-login" hidden><h2>Sign in to see your portfolio</h2><p class="muted" style="margin-bottom:16px">Free accounts can save up to 15 cards and players.</p><a class="btn primary" href="account.html?next=portfolio.html">Sign in or join free</a></div>
       <div id="pf-ui" hidden>
-        <div class="pf-summary" id="pf-summary"></div>
-        <div class="section-head" style="margin-bottom:12px"><div class="seg" role="group" aria-label="Filter" id="pf-filter"><button aria-pressed="true" data-v="all">All</button><button aria-pressed="false" data-v="own">Own</button><button aria-pressed="false" data-v="buying">Buying</button><button aria-pressed="false" data-v="watching">Watching</button><button aria-pressed="false" data-v="player">Players</button></div><button class="btn primary" id="pf-add-btn">Add a card or player</button></div>
-        <div class="panel form-panel" id="pf-add" hidden style="max-width:none;margin-bottom:16px">
-          <form class="form" id="f-add">
-            <div class="row2">
-              <label>Type<select class="select input" name="kind"><option value="card">Card</option><option value="player">Player</option></select></label>
-              <label>Status<select class="select input" name="status"><option value="watching">Watching</option><option value="buying">Buying</option><option value="own">Own</option></select></label>
-            </div>
-            <label><span data-kind-label>Card</span> <span class="hint" data-kind-hint>Year, set, number and player, e.g. 2024 Topps Chrome Update Paul Skenes #USC88</span><input class="input" name="title" required maxlength="140"></label>
-            <div class="row2" data-card-only>
-              <label>Grade<input class="input" name="grade" maxlength="30" placeholder="PSA 10"></label>
-              <label>Quantity<input class="input" name="qty" type="number" min="1" max="999" value="1"></label>
-            </div>
-            <div class="row2" data-card-only>
-              <label>What you paid (each)<input class="input" name="cost" type="number" min="0" step="0.01" placeholder="$"></label>
-              <label>Target buy price<input class="input" name="target_price" type="number" min="0" step="0.01" placeholder="$"></label>
-            </div>
-            <label>Notes<textarea class="input" name="notes" maxlength="500" style="min-height:80px"></textarea></label>
-            <p class="form-msg" role="status"></p>
-            <div style="display:flex;gap:10px"><button class="btn primary" type="submit">Save</button><button class="btn" type="button" id="pf-cancel">Cancel</button></div>
-          </form>
+        <div class="tabs" role="tablist" id="pf-tabs">
+          <button role="tab" aria-selected="true" data-tab="cards">My cards</button>
+          <button role="tab" aria-selected="false" data-tab="collections">Collections</button>
+          <a class="tab-link" href="vault.html">The Vault <span class="chip gold" style="font-size:9px;padding:1px 5px">Pro</span></a>
         </div>
-        <div class="panel"><ul class="pf-list" id="pf-list" role="list"></ul></div>
-        <p class="note" style="margin-top:12px" id="pf-note"></p>
+        <div id="pf-cards">
+          <div class="pf-summary" id="pf-summary"></div>
+          <div class="section-head" style="margin-bottom:12px"><div class="seg" role="group" aria-label="Filter" id="pf-filter"><button aria-pressed="true" data-v="all">All</button><button aria-pressed="false" data-v="own">Own</button><button aria-pressed="false" data-v="buying">Buying</button><button aria-pressed="false" data-v="watching">Watching</button><button aria-pressed="false" data-v="player">Players</button></div><button class="btn primary" id="pf-add-btn">Add a card or player</button></div>
+          <div class="panel form-panel" id="pf-add" hidden style="max-width:none;margin-bottom:16px">
+            <form class="form" id="f-add" autocomplete="off">
+              <div class="row2">
+                <label>Type<select class="select input" name="kind"><option value="card">Card</option><option value="player">Player</option></select></label>
+                <label>Status<select class="select input" name="status"><option value="watching">Watching</option><option value="buying">Buying</option><option value="own">Own</option></select></label>
+              </div>
+              <label><span data-kind-label>Card</span> <span class="hint" data-kind-hint>Start typing to pick a tracked card for live prices, e.g. Skenes Topps Chrome Update</span><input class="input" name="title" required maxlength="140"></label>
+              <ul class="pick-list" id="add-suggest" hidden></ul>
+              <p class="note" id="add-picked"></p>
+              <div class="row2" data-card-only>
+                <label>Grade<input class="input" name="grade" maxlength="30" placeholder="PSA 10"></label>
+                <label>Quantity<input class="input" name="qty" type="number" min="1" max="999" value="1"></label>
+              </div>
+              <div class="row2" data-card-only>
+                <label>What you paid (each)<input class="input" name="cost" type="number" min="0" step="0.01" placeholder="$"></label>
+                <label>Target buy price<input class="input" name="target_price" type="number" min="0" step="0.01" placeholder="$"></label>
+              </div>
+              <label>Notes <span class="hint">Private to you.</span><textarea class="input" name="notes" maxlength="500" style="min-height:80px"></textarea></label>
+              <p class="form-msg" role="status"></p>
+              <div style="display:flex;gap:10px"><button class="btn primary" type="submit">Save</button><button class="btn" type="button" id="pf-cancel">Cancel</button></div>
+            </form>
+          </div>
+          <div class="panel"><ul class="pf-list" id="pf-list" role="list"></ul></div>
+          <p class="note" id="pf-note" style="margin-top:10px"></p>
+        </div>
+        <div id="pf-cols" hidden></div>
+        <input type="file" id="pf-photo" accept="image/jpeg,image/png,image/webp" hidden>
       </div>
     </div></section>
   </main>

@@ -77,6 +77,30 @@
     return { error };
   }
 
+  // Card Ladder prices (card_prices table, refreshed daily)
+  async function prices(refs) {
+    const list = [...new Set((refs || []).filter(Boolean))];
+    if (!client || !list.length) return {};
+    const { data } = await client.from('card_prices').select('*').in('card_ref', list);
+    return Object.fromEntries((data || []).map((r) => [r.card_ref, r]));
+  }
+  async function searchCards(q, minValue = 0) {
+    if (!client) return [];
+    const words = String(q || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/\s+/).filter((w) => w.length > 1).slice(0, 6);
+    let qb = client.from('card_prices').select('*').gte('value', minValue).order('value', { ascending: false }).limit(300);
+    const key = words.find((w) => !/^(psa|bgs|sgc|cgc|\d+)$/.test(w));
+    if (key) qb = qb.ilike('title', `%${key.replace(/[%_]/g, '')}%`);
+    const { data } = await qb;
+    const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    return (data || []).filter((r) => { const t = norm(r.title + ' ' + (r.grade || '')); return words.every((w) => t.includes(w)); }).slice(0, 12);
+  }
+  async function photoUrls(paths) {
+    const list = (paths || []).filter(Boolean);
+    if (!client || !list.length) return {};
+    const { data } = await client.storage.from('card-photos').createSignedUrls(list, 3600);
+    return Object.fromEntries((data || []).filter((d) => d.signedUrl).map((d) => [d.path, d.signedUrl]));
+  }
+
   const api = {
     enabled,
     get client() { return client; },
@@ -87,6 +111,9 @@
     reloadProfile: async () => { await loadProfile(); paintHeader(); return profile; },
     onReady(f) { ready ? f(api) : waiters.push(f); },
     saveCard,
+    prices,
+    searchCards,
+    photoUrls,
     paintHeader,
   };
   window.BPM_AUTH = api;

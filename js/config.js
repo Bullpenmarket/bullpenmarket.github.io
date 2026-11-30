@@ -8,5 +8,5 @@ window.BPM_CONFIG = {
   proYearlyLink: '',
   proMonthlyPrice: '$5.99',
   proYearlyPrice: '$49',
-  freeWatchLimit: 25,
+  freeWatchLimit: 15,
 };

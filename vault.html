@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Vault — Bullpen Market</title>
+  <meta name="description" content="Bullpen Pro members share their card collections in the Vault.">
+  <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
+  <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute read every morning.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="vault">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-head"><div class="wrap">
+      <p class="kicker">Pro members</p>
+      <h1>The Vault</h1>
+      <p class="lede">Collections shared by Bullpen Pro members, with today’s values. What members paid and their private notes are never shown.</p>
+    </div></section>
+    <section class="section tight" style="border-top:0;padding-top:0"><div class="wrap">
+      <div class="panel soon" id="soon" hidden><p class="kicker" style="justify-content:center">Members</p><h2>Accounts open soon</h2><p class="muted">Sign-ups, portfolios and the members community are being switched on. Check back shortly.</p></div>
+      <div class="panel soon" id="need-login" hidden><h2>Sign in to open the Vault</h2><p class="muted" style="margin-bottom:16px">The Vault is where Pro members show off their collections.</p><a class="btn primary" href="account.html?next=vault.html">Sign in or join free</a></div>
+      <div class="panel soon" id="need-pro" hidden><h2>The Vault is a Pro room</h2><p class="muted" style="margin-bottom:16px">Go Pro to browse members’ collections and share your own. Free members can still build up to 3 private collections.</p><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn primary" href="pro.html">See Bullpen Pro</a><a class="btn" href="portfolio.html">My collections</a></div></div>
+      <div id="vault-ui" hidden></div>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data-cards.js"></script>
+  <script src="js/data-edition.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/vault.js"></script>
+</body>
+</html>
