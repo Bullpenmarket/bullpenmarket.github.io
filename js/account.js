@@ -88,6 +88,7 @@
     $('#acct-title').textContent = 'Your account';
     if (!p) { $('#acct-meta').textContent = A.user.email; return; }
     $('#acct-meta').innerHTML = `<b>@${esc(p.username)}</b> · ${esc(A.user.email)} · member since ${new Date(p.created_at).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}`;
+    if (p.role === 'admin') $('#acct-admin').hidden = false;
     const f = $('#f-profile');
     f.display_name.value = p.display_name || '';
     f.bio.value = p.bio || '';

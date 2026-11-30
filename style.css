@@ -781,3 +781,23 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
 .preview-bar { background: rgba(232,178,58,.12); border-bottom: 1px solid rgba(232,178,58,.35); color: var(--text, #E6EDF3); font-size: 13px; line-height: 1.45; padding: 8px 0; }
 .preview-bar .wrap { display: block; }
 .preview-bar b { color: var(--gold); margin-right: 4px; }
+
+/* Admin page */
+.adm-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.adm-stat { padding: 14px 16px; display: grid; gap: 4px; }
+.adm-stat .lbl { font-family: var(--font-mono); font-size: 11px; color: var(--slate); text-transform: uppercase; letter-spacing: .1em; }
+.adm-stat b { font-size: 1.6rem; }
+.adm-list { display: grid; gap: 12px; }
+.adm-report, .adm-contest { padding: 16px 18px; display: grid; gap: 10px; }
+.adm-report.done { opacity: .7; }
+.adm-report-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.adm-quote { margin: 0; padding: 10px 14px; border-left: 3px solid var(--gold); background: var(--ink); border-radius: var(--radius-sm); color: var(--chalk-2); white-space: pre-wrap; overflow-wrap: anywhere; }
+.adm-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.adm-table { min-width: 760px; }
+.adm-table tbody tr { cursor: default; }
+.adm-table .sub { display: block; }
+.adm-sel { min-height: 38px; padding: 6px 10px; max-width: 130px; }
+.adm-sm { min-height: 36px; padding: 6px 12px; }
+.adm-contest-fields { display: grid; grid-template-columns: 2fr 2fr 1fr; gap: 12px; }
+.adm-contest-fields label { display: grid; gap: 6px; font-size: var(--text-sm); font-weight: 600; }
+@media (max-width: 720px) { .adm-contest-fields { grid-template-columns: 1fr; } }

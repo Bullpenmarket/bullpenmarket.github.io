@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Bullpen Market</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Bullpen Market admin.">
+  <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
+  <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute morning read.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-head"><div class="wrap">
+      <p class="kicker">Account</p>
+      <h1>Admin</h1>
+    </div></section>
+    <section class="section tight" style="border-top:0;padding-top:0"><div class="wrap">
+      <div class="panel" id="adm-gate" style="padding:32px 18px;text-align:center" hidden><p style="margin:0 auto"><b>This page isn’t available.</b></p><p class="note" style="margin:8px auto 14px">You may need to sign in.</p><a class="btn" href="account.html?next=admin.html">Go to your account</a></div>
+      <div id="adm-ui" hidden>
+        <div class="adm-stats" id="adm-stats"></div>
+        <p class="form-msg" id="adm-msg" role="status" aria-live="polite"></p>
+        <div class="tabs" role="tablist" style="margin-top:22px">
+          <button role="tab" aria-selected="true" data-atab="reports">Reports<span id="tab-reports-n"></span></button>
+          <button role="tab" aria-selected="false" data-atab="members">Members</button>
+          <button role="tab" aria-selected="false" data-atab="contests">Contests</button>
+        </div>
+        <div data-apanel="reports">
+          <label style="display:inline-flex;gap:8px;align-items:center;margin-bottom:14px;font-size:var(--text-sm)"><input type="checkbox" id="rep-all"><span>Show resolved reports too</span></label>
+          <div id="rep-list" class="adm-list"></div>
+        </div>
+        <div data-apanel="members" hidden>
+          <input class="input" id="mem-q" placeholder="Search username or email" style="max-width:360px;margin-bottom:14px">
+          <div class="panel board-table-wrap"><table class="board-table adm-table"><thead><tr><th scope="col">Member</th><th scope="col">Joined</th><th scope="col">Role</th><th scope="col">Pro</th><th scope="col">Strikes</th><th scope="col">Ban</th></tr></thead><tbody id="mem-rows"></tbody></table></div>
+          <p class="note" style="margin-top:12px">Pro given here has no end date and no billing. Member emails are private: only admins can see them.</p>
+        </div>
+        <div data-apanel="contests" hidden>
+          <p class="note" style="margin-bottom:14px">Each month’s Bullpen 10 is created automatically, and its dates follow the official rules. You can change the title, prize and minimum card value. Keep the prize at $1,000 or less, per the official rules.</p>
+          <div id="con-list" class="adm-list"></div>
+        </div>
+      </div>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data-cards.js"></script>
+  <script src="js/data-edition.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
