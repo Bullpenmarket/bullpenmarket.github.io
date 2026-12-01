@@ -3,7 +3,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const G = window.BPM_TEAMS || [];
   const NAME = Object.fromEntries(G.flatMap((g) => g.teams.map((t) => [t.key, t.name])));
-  const SPORTS = ['NFL', 'NBA', 'MLB', 'NHL', 'Soccer', 'College', 'WNBA'];
+  const SPORTS = ['NFL', 'NBA', 'MLB', 'NHL', 'Soccer', 'College', 'WNBA', 'Golf'];
   let dlg = null, sel = new Set(), cb = null, sport = 'NFL', q = '';
 
   function build() {

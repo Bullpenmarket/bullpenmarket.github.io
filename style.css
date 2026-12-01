@@ -864,3 +864,16 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
 /* Weekly Movers (player rows: rank, name, % pill) */
 .row.pl, .fallers .row.pl { grid-template-columns: 26px minmax(0, 1fr) auto; }
 .row.pl .pill { justify-self: end; }
+/* Happening Now */
+.live-strip { border-bottom: 1px solid var(--line); padding: 14px 0 16px; }
+.live-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.live-head h2 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; margin: 0; display: flex; align-items: center; gap: 8px; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #d64545; box-shadow: 0 0 0 3px rgba(214,69,69,.18); }
+.live-list { list-style: none; margin: 0; padding: 0 0 4px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 1fr); gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.live-item { scroll-snap-align: start; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; background: var(--panel, transparent); }
+.live-meta { display: flex; gap: 6px; align-items: center; font-size: 12px; flex-wrap: wrap; }
+.live-title { font-weight: 600; line-height: 1.35; color: inherit; text-decoration: none; }
+.live-title:hover { text-decoration: underline; }
+.live-angle { margin: 0; font-size: 13px; line-height: 1.4; color: var(--muted, #666); }
+.live-src { margin-top: auto; font-size: 12px; color: var(--muted, #666); }
+@media (max-width: 640px) { .live-list { grid-auto-columns: 82%; } }

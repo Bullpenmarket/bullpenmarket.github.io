@@ -28,19 +28,31 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 1. **Player & team news** → `js/data-news.js`
    - Collect results and news from last night: NFL, NBA, MLB (offseason: signings and trades),
-     NHL, college, WNBA in season, and soccer (England, Spain, Italy, Germany, France,
-     Champions League, MLS).
-   - Good sources: AP, Reuters, ESPN, NBA.com, MLB.com, NHL.com/Hockey.com, BBC Sport, UEFA.com.
+     NHL, college, WNBA in season, soccer (England, Spain, Italy, Germany, France,
+     Champions League, MLS), and pro golf when there is a big story (majors, Ryder Cup, a Tiger
+     Woods start, a Scheffler/McIlroy win, LIV-PGA Tour news, LPGA majors).
+   - Good sources: AP, Reuters, ESPN, NBA.com, MLB.com, NHL.com/Hockey.com, BBC Sport, UEFA.com;
+     golf: PGATour.com, Golf Channel, GOLF.com, Golf Digest, LIVGolf.com, LPGA.com.
    - Card market news: CardWire (cardwire.com/wire), SI Collectibles, The Hobby Wire, PreGrade,
      plus auction results from Goldin, Fanatics Collect, Heritage, PWCC/Fanatics Premier,
      Pristine and REA.
    - Write 12–20 items. Replace yesterday's items (don't stack them).
    - Each item: `{id, date, league, teams[], players[], headline, dek, body[], cardAngle, watch[{card,q}], sources[{name,url}]}`.
-     - `league` must be one of: NFL, NBA, MLB, NHL, College, Soccer, Market (WNBA goes under NBA, or add a new league to `js/news.js`).
+     - `league` must be one of: NFL, NBA, MLB, NHL, College, Soccer, Golf, Market (WNBA goes under NBA, or add a new league to `js/news.js`).
      - `teams` must be keys from `js/data-teams.js` (for example `nfl-las-vegas-raiders`, `soc-barcelona`).
-       Add a club to `data-teams.js` if it's missing; keys look like `soc-<slug>`.
+       Add a club to `data-teams.js` if it's missing; keys look like `soc-<slug>`. Golf uses tours,
+       majors and star players as "teams" (`golf-pga-tour`, `golf-the-masters`, `golf-tiger-woods`).
      - `watch.q` is an eBay search phrase. The page builds the eBay sold link from it.
    - Set `updated` (YYYY-MM-DD) and `window` (for example "Nov 29 games & news").
+
+1b. **Happening Now** → `js/data-live.js` (`window.BPM_LIVE`). The strip at the top of the home page.
+   - Morning run: replace it with the 4–8 biggest stories of the last 12 hours (any sport, golf
+     included). The intraday update refreshes it during the day; nothing else on the site changes then.
+   - Each item: `{when, sport, title, teams[], source, url, cardAngle}`. `when` is the date or time the
+     source shows ("Dec 1", "2:15 PM ET"). Never invent a time. `url` is the exact article.
+   - Only big news: deaths, major injuries, trades and signings, firings, labor news, record games,
+     tournament starts and wins. Newest first. Set `updated` to the real current Eastern time.
+   - `cardAngle` is one plain sentence or "". No card prices, % moves or "cards are up" claims here.
 
 2. **Today's edition (short blog)** → `js/data-edition.js` (`window.BPM_EDITION`)
    - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
@@ -129,7 +141,7 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 ```bash
 for f in js/data-*.js; do node --check "$f" || exit 1; done
-node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>(c.value!=null&&c.mode!=='players')||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.filter(c=>c.clUrl).length+'/'+C.length,'cards link to an exact Card Ladder page')"
+node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition','data-live'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const LV=(window.BPM_LIVE||{}).items||[];const badL=LV.filter(x=>!x.title||!x.source||!/^https:[/][/]/.test(x.url||'')||/[$][0-9]/.test(x.title+(x.cardAngle||'')));if(badL.length){console.error('Happening Now items need title, source, https url and no dollar prices',badL.map(x=>x.title));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).concat(LV.flatMap(x=>x.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>(c.value!=null&&c.mode!=='players')||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.length,'Weekly Movers entries,',LV.length,'Happening Now items')"
 ```
 
 Then:

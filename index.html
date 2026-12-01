@@ -20,6 +20,12 @@
 <body data-page="index">
   <div id="site-header"></div>
   <main id="main">
+    <section class="live-strip" aria-labelledby="live-h" id="live-sec" hidden>
+      <div class="wrap">
+        <div class="live-head"><h2 id="live-h"><span class="live-dot" aria-hidden="true"></span>Happening Now</h2><span class="note" id="live-upd"></span></div>
+        <ol class="live-list" id="live" role="list"></ol>
+      </div>
+    </section>
     <section class="masthead">
       <div class="wrap">
         <div class="edition-line" id="edition-line"></div>
@@ -153,6 +159,7 @@
   <script src="js/data-teams.js"></script>
   <script src="js/teams.js"></script>
   <script src="js/data-news.js"></script>
+  <script src="js/data-live.js"></script>
   <script src="js/data-week.js"></script>
   <script src="js/today.js"></script>
 </body>

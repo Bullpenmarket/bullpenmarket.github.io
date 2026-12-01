@@ -189,3 +189,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const wk = document.getElementById('home-week');
   if (wk && W) wk.innerHTML = W.picks.map((p) => `<a class="panel" href="week.html"><span class="chip gold" style="justify-self:start">${esc(p.type)}</span><b>${esc(p.title)}</b><span class="muted" style="font-size:var(--text-sm)">${esc(p.why[0])}</span></a>`).join('');
 });
+
+/* Happening Now strip (js/data-live.js, refreshed during the day) */
+(function () {
+  const L = window.BPM_LIVE; const sec = document.getElementById('live-sec');
+  if (!L || !L.items || !L.items.length || !sec) return;
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let mine = new Set(); try { mine = new Set(JSON.parse(localStorage.getItem('bpm_fav_teams') || '[]')); } catch (e) {}
+  const items = L.items.map((x, i) => ({ ...x, i, m: (x.teams || []).some((t) => mine.has(t)) })).sort((a, b) => (b.m - a.m) || (a.i - b.i));
+  const u = new Date(L.updated);
+  document.getElementById('live-upd').textContent = isNaN(u) ? '' : 'Updated ' + u.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET';
+  document.getElementById('live').innerHTML = items.map((x) => `<li class="live-item"><div class="live-meta"><span class="chip gold">${esc(x.sport)}</span>${x.m ? '<span class="chip outline-gold">Your team</span>' : ''}<span class="muted">${esc(x.when)}</span></div><a class="live-title" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>${x.cardAngle ? `<p class="live-angle">${esc(x.cardAngle)}</p>` : ''}<span class="live-src">${esc(x.source)}</span></li>`).join('');
+  sec.hidden = false;
+})();
