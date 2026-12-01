@@ -439,6 +439,7 @@ dialog.drawer[open] { animation: slidein 260ms cubic-bezier(.2,.8,.2,1); }
 .mine-box { border: 1px solid var(--border, rgba(243,240,232,.12)); border-radius: 10px; padding: 12px 14px; display: grid; gap: 12px; }
 .mine-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .mine-form { gap: 10px; }
+.comp-helper { margin-top: 12px; padding: 12px; border: 1px dashed var(--border, rgba(243,240,232,.16)); border-radius: 10px; display: grid; gap: 8px; }
 .form-panel { padding: clamp(20px, 3vw, 32px); max-width: 520px; }
 .form { display: grid; gap: 14px; }
 .form label { display: grid; gap: 6px; font-weight: 600; font-size: var(--text-sm); }

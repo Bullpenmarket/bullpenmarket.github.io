@@ -75,6 +75,10 @@
               <div data-manual-only>
                 <label>Your value (each) <span class="hint">We don’t track this card yet, so enter what you think it’s worth. Check recent sales first:</span><input class="input" name="my_value" type="number" min="0" step="0.01" placeholder="$"></label>
                 <p class="note" id="edit-checks" style="margin-top:6px"></p>
+                <div class="comp-helper">
+                  <label>Recent sold prices <span class="hint">Type the last 3 to 5 sold prices you found, separated by spaces or new lines, e.g. 2400 2550 2600</span><textarea class="input" name="comps" rows="2" maxlength="400" placeholder="2400 2550 2600" style="min-height:64px"></textarea></label>
+                  <div class="comp-out" id="comp-out" aria-live="polite"></div>
+                </div>
               </div>
               <label>Notes <span class="hint">Private to you.</span><textarea class="input" name="notes" maxlength="500" style="min-height:80px"></textarea></label>
               <p class="form-msg" role="status"></p>

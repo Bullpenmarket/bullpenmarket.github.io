@@ -342,6 +342,7 @@
       ef.querySelector('[data-manual-only]').hidden = !manual;
       ef.my_value.value = it.my_value != null ? it.my_value : '';
       $('#edit-checks').innerHTML = manual ? checkLinks(it) : '';
+      ef.comps.value = ''; $('#comp-out').innerHTML = '';
       $('#edit-title').textContent = it.title;
       ef.status.value = it.status; ef.qty.value = it.qty || 1;
       ef.cost.value = it.cost != null ? it.cost : ''; ef.target_price.value = it.target_price != null ? it.target_price : '';
@@ -352,6 +353,31 @@
       $('#pf-edit').scrollIntoView({ behavior: 'smooth', block: 'start' });
       (card ? ef.cost : ef.notes).focus({ preventScroll: true });
     }
+    // Sold-price helper: member types prices they saw, we suggest the middle one
+    function parseComps(txt) {
+      const m = String(txt || '').match(/\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g) || [];
+      return m.map((x) => Number(x.replace(/,/g, ''))).filter((v) => v > 0 && v < 1e9).slice(0, 25);
+    }
+    function median(a) {
+      const s = [...a].sort((x, y) => x - y), h = Math.floor(s.length / 2);
+      return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2;
+    }
+    function paintComps() {
+      const out = $('#comp-out'), v = parseComps(ef.comps.value);
+      if (!v.length) { out.innerHTML = ''; return; }
+      const mid = Math.round(median(v) * 100) / 100;
+      const avg = Math.round((v.reduce((a, b) => a + b, 0) / v.length) * 100) / 100;
+      out.innerHTML = `<p class="note" style="margin:0"><b>${v.length} sale${v.length === 1 ? '' : 's'}</b> · Middle ${moneyFull(mid)} · Average ${moneyFull(avg)} · Range ${moneyFull(Math.min(...v))} to ${moneyFull(Math.max(...v))}${v.length < 3 ? ' · Add a few more sales for a steadier number.' : ''}</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" type="button" data-use-comp="${mid}" style="min-height:36px;padding:6px 12px">Use middle price</button><button class="btn" type="button" data-use-comp="${avg}" style="min-height:36px;padding:6px 12px">Use average</button></div>`;
+    }
+    ef.comps.addEventListener('input', paintComps);
+    $('#comp-out').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-use-comp]'); if (!b) return;
+      ef.my_value.value = b.dataset.useComp;
+      ef.my_value.focus();
+      msg(ef.querySelector('.form-msg'), `Your value set to ${moneyFull(Number(b.dataset.useComp))}. Tap Save changes to keep it.`);
+    });
+
     const closeEdit = () => { editing = null; $('#pf-edit').hidden = true; ef.reset(); };
     $('#edit-cancel').addEventListener('click', closeEdit);
     ef.addEventListener('submit', async (e) => {
