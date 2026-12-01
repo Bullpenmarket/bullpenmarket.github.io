@@ -15,8 +15,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const ups = CARDS.filter((c) => signal(c) > 0.05).length;
     const total = CARDS.reduce((a, c) => a + c.value, 0);
     $('#board-summary').innerHTML = `
-      <div><div class="lbl">Vintage 25 · 30D avg</div><div class="v ${dir(avg(vin.map(signal)))}">${pct(avg(vin.map(signal)))}</div></div>
-      <div><div class="lbl">Modern 25 · 7D avg</div><div class="v ${dir(avg(mod.map(signal)))}">${pct(avg(mod.map(signal)))}</div></div>
+      <div><div class="lbl">Vintage 25 · 30-day avg</div><div class="v ${dir(avg(vin.map((c) => c.change.d30)))}">${pct(avg(vin.map((c) => c.change.d30)))}</div></div>
+      <div><div class="lbl">Modern 25 · 30-day avg</div><div class="v ${dir(avg(mod.map((c) => c.change.d30)))}">${pct(avg(mod.map((c) => c.change.d30)))}</div></div>
       <div><div class="lbl">Advancers / Decliners</div><div class="v"><span class="up">${ups}</span> <span class="muted">/</span> <span class="down">${50 - ups}</span></div></div>
       <div><div class="lbl">Board value <span class="chip" style="font-size:9px;padding:1px 5px">Sample</span></div><div class="v">${money(total)}</div></div>`;
   }
