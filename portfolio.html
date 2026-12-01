@@ -54,6 +54,7 @@
                 <label>What you paid (each)<input class="input" name="cost" type="number" min="0" step="0.01" placeholder="$"></label>
                 <label>Target buy price<input class="input" name="target_price" type="number" min="0" step="0.01" placeholder="$"></label>
               </div>
+              <label data-card-only data-manual-only>Your value (each) <span class="hint">For cards we don’t track yet. Check recent sold prices, then enter what you think it’s worth.</span><input class="input" name="my_value" type="number" min="0" step="0.01" placeholder="$"></label>
               <label>Notes <span class="hint">Private to you.</span><textarea class="input" name="notes" maxlength="500" style="min-height:80px"></textarea></label>
               <p class="form-msg" role="status"></p>
               <div style="display:flex;gap:10px"><button class="btn primary" type="submit">Save</button><button class="btn" type="button" id="pf-cancel">Cancel</button></div>
@@ -71,6 +72,10 @@
                 <label>Target buy price<input class="input" name="target_price" type="number" min="0" step="0.01" placeholder="$"></label>
               </div>
               <label data-card-only>Grade<input class="input" name="grade" maxlength="30" placeholder="PSA 10"></label>
+              <div data-manual-only>
+                <label>Your value (each) <span class="hint">We don’t track this card yet, so enter what you think it’s worth. Check recent sales first:</span><input class="input" name="my_value" type="number" min="0" step="0.01" placeholder="$"></label>
+                <p class="note" id="edit-checks" style="margin-top:6px"></p>
+              </div>
               <label>Notes <span class="hint">Private to you.</span><textarea class="input" name="notes" maxlength="500" style="min-height:80px"></textarea></label>
               <p class="form-msg" role="status"></p>
               <div style="display:flex;gap:10px"><button class="btn primary" type="submit">Save changes</button><button class="btn" type="button" id="edit-cancel">Cancel</button></div>

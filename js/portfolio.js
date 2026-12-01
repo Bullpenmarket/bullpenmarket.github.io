@@ -14,6 +14,20 @@
   const thumb = (i) => (i.photo_path && photos[i.photo_path] ? `<img src="${photos[i.photo_path]}" alt="">` : `<span>${esc((i.player || i.title || '?').trim().charAt(0))}</span>`);
   const msg = (el, text, cls = '') => { el.className = 'form-msg ' + cls; el.textContent = text; };
 
+  // Value: tracked market value first, otherwise the member's own value
+  const tracked = (i) => !!(P[i.card_ref] && P[i.card_ref].value != null);
+  const val = (i) => (tracked(i) ? P[i.card_ref].value : i.my_value != null ? Number(i.my_value) : null);
+  const checkLinks = (i) => {
+    const q = encodeURIComponent([i.title, i.grade && !String(i.title).includes(i.grade) ? i.grade : ''].join(' ').trim());
+    return [
+      ['eBay sold', `https://www.ebay.com/sch/i.html?_nkw=${q}&LH_Sold=1&LH_Complete=1`],
+      ['SportsCardsPro', `https://www.sportscardspro.com/search-products?q=${q}&type=prices`],
+      ['130point', 'https://130point.com/search?new=sold'],
+      ['PSA prices', 'https://www.psacard.com/auctionprices'],
+    ].map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${n}</a>`).join(' · ');
+  };
+  const youChip = ' <span class="chip" style="font-size:9px;padding:1px 5px">Your value</span>';
+
   function friendly(m) {
     if (/15 items/.test(m)) return `Free accounts can save ${LIMIT} items. Go Pro for unlimited.`;
     return m;
@@ -22,11 +36,12 @@
   // ---------- My cards ----------
   function renderCards() {
     const own = items.filter((i) => i.kind === 'card' && i.status === 'own');
-    const ownPriced = own.filter((i) => P[i.card_ref] && P[i.card_ref].value != null);
-    const value = ownPriced.reduce((s, i) => s + P[i.card_ref].value * i.qty, 0);
+    const ownPriced = own.filter((i) => val(i) != null);
+    const value = ownPriced.reduce((s, i) => s + val(i) * i.qty, 0);
     const costed = ownPriced.filter((i) => i.cost);
     const cost = costed.reduce((s, i) => s + Number(i.cost) * i.qty, 0);
-    const costVal = costed.reduce((s, i) => s + P[i.card_ref].value * i.qty, 0);
+    const costVal = costed.reduce((s, i) => s + val(i) * i.qty, 0);
+    const manualN = ownPriced.filter((i) => !tracked(i)).length;
     const gain = cost ? ((costVal - cost) / cost) * 100 : null;
     $('#pf-summary').innerHTML = `
       <div><div class="lbl">Saved</div><div class="v">${items.length}<span class="muted" style="font-size:.9rem"> / ${A.isPro() ? '∞' : LIMIT}</span></div></div>
@@ -36,7 +51,8 @@
     const anySample = Object.values(P).some((p) => p.source === 'sample');
     $('#pf-note').innerHTML = [
       'Values are Card Ladder values built from recent sales. “Since saved” compares today’s value to the value on the day you saved the card.',
-      ownPriced.length < own.length ? `Market value counts ${ownPriced.length} of ${own.length} owned cards; the rest aren’t tracked yet.` : '',
+      manualN ? `Market value includes ${manualN} card${manualN === 1 ? '' : 's'} at the value you entered (marked Your value).` : '',
+      ownPriced.length < own.length ? `Market value counts ${ownPriced.length} of ${own.length} owned cards. For cards we don’t track, tap Edit and enter your own value.` : '',
       anySample ? 'Cards marked Sample show preview numbers, not real sales, until live Card Ladder values are loaded.' : '',
       A.isPro() ? '' : `Free accounts can save ${LIMIT} items. <a href="pro.html">Go Pro</a> for unlimited.`,
     ].filter(Boolean).join(' ');
@@ -66,8 +82,13 @@
         chgCol = `<div class="chg-grid">
           <span>7D</span>${pctTxt(p.chg_7d)}<span>30D</span>${pctTxt(p.chg_30d)}
           <span>${vsPaid != null ? 'Paid' : 'Saved'}</span>${pctTxt(vsPaid != null ? vsPaid : since)}</div>`;
+      } else if (isCard && i.my_value != null) {
+        const vsPaid = i.cost ? pctv(Number(i.my_value), Number(i.cost)) : null;
+        priceCol = `<b class="mono">${moneyFull(Number(i.my_value))}</b>${youChip}
+          <span class="sub">${i.my_value_at ? 'Set ' + new Date(i.my_value_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ' · ' : ''}Check: ${checkLinks(i)}</span>`;
+        chgCol = vsPaid != null ? `<div class="chg-grid"><span>Paid</span>${pctTxt(vsPaid)}</div>` : '';
       } else if (isCard) {
-        priceCol = '<span class="muted" style="font-size:var(--text-sm)">Not tracked yet</span><span class="sub">Add it again from the tracked list for live prices</span>';
+        priceCol = `<span class="muted" style="font-size:var(--text-sm)">Not tracked yet · tap Edit to add your value</span><span class="sub">Check: ${checkLinks(i)}</span>`;
         chgCol = '';
       } else {
         priceCol = '<span class="muted" style="font-size:var(--text-sm)">Player</span>';
@@ -91,7 +112,7 @@
   // ---------- Collections ----------
   function colStats(c) {
     const its = colItems.filter((x) => x.collection_id === c.id).map((x) => items.find((i) => i.id === x.item_id)).filter(Boolean);
-    const value = its.reduce((s, i) => s + (P[i.card_ref] && P[i.card_ref].value ? P[i.card_ref].value * i.qty : 0), 0);
+    const value = its.reduce((s, i) => s + (val(i) != null ? val(i) * i.qty : 0), 0);
     return { its, value };
   }
 
@@ -146,7 +167,7 @@
       <p style="margin-bottom:12px"><a href="#cols">← All collections</a></p>
       <div class="section-head" style="margin-bottom:8px;align-items:flex-start">
         <div><h2 style="font-size:var(--text-xl)">${esc(c.name)}</h2>
-          <p class="muted" style="margin-top:4px">${its.length} card${its.length === 1 ? '' : 's'}${value ? ' · ' + moneyFull(value) + ' market value' : ''}${c.description ? ' · ' + esc(c.description) : ''}</p></div>
+          <p class="muted" style="margin-top:4px">${its.length} card${its.length === 1 ? '' : 's'}${value ? ' · ' + moneyFull(value) + ' value' : ''}${c.description ? ' · ' + esc(c.description) : ''}</p></div>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
           <label class="toggle"><input type="checkbox" id="col-share" ${c.shared ? 'checked' : ''} ${A.isPro() ? '' : 'disabled'}><span>Shared in Vault${A.isPro() ? '' : ' (Pro)'}</span></label>
           ${c.shared ? `<a class="btn" href="vault.html#c=${c.id}">View in Vault</a>` : ''}
@@ -157,7 +178,7 @@
       <div class="panel" style="margin-top:12px"><ul class="pf-list" role="list">${its.length ? its.map((i) => {
         const p = P[i.card_ref];
         return `<li class="slim"><div class="pf-thumb">${thumb(i)}</div><div class="t"><b>${esc(i.title)}</b><span>${i.qty > 1 ? '×' + i.qty + ' · ' : ''}${STATUS[i.status]}</span></div>
-          <div class="num price">${p && p.value != null ? `<b class="mono">${moneyFull(p.value)}</b>${sampleChip(p)}<span class="sub">30D ${pctTxt(p.chg_30d)}</span>` : '<span class="muted">Not tracked yet</span>'}</div>
+          <div class="num price">${p && p.value != null ? `<b class="mono">${moneyFull(p.value)}</b>${sampleChip(p)}<span class="sub">30D ${pctTxt(p.chg_30d)}</span>` : i.my_value != null ? `<b class="mono">${moneyFull(Number(i.my_value))}</b>${youChip}` : '<span class="muted">Not tracked yet</span>'}</div>
           <div class="acts"><button class="icon-btn" data-unlink="${i.id}" aria-label="Remove from collection" title="Remove from collection">${icon('x')}</button></div></li>`;
       }).join('') : '<li class="empty"><b>No cards in this collection yet.</b><p class="note" style="margin-top:6px">Add cards from your portfolio below.</p></li>'}</ul></div>
       <h3 style="font-size:1.2rem;margin:24px 0 10px">Add cards from your portfolio</h3>
@@ -244,11 +265,12 @@
     const setPicked = (r) => {
       picked = r;
       $('#add-picked').innerHTML = r ? `Tracked card: <b>${esc(r.title)} ${esc(r.grade || '')}</b> · ${moneyFull(r.value)} · live prices on. <button type="button" class="linkish" id="unpick">Clear</button>` : '';
-      if (r) { form.grade.value = r.grade || ''; sug.hidden = true; }
+      if (r) { form.grade.value = r.grade || ''; sug.hidden = true; form.my_value.value = ''; }
+      form.querySelector('[data-manual-only]').hidden = !!r || form.kind.value !== 'card';
     };
     const syncKind = () => {
       const card = form.kind.value === 'card';
-      form.querySelectorAll('[data-card-only]').forEach((r) => (r.hidden = !card));
+      form.querySelectorAll('[data-card-only]').forEach((r) => (r.hidden = !card || (r.hasAttribute('data-manual-only') && !!picked)));
       form.status.disabled = !card;
       $('[data-kind-label]').textContent = card ? 'Card' : 'Player';
       $('[data-kind-hint]').textContent = card ? 'Start typing to pick a tracked card for live prices, e.g. Skenes Topps Chrome Update' : 'Player name, e.g. Paul Skenes';
@@ -284,6 +306,7 @@
         card_ref: card && picked ? picked.card_ref : null,
         player: card ? (picked ? picked.player : null) : d.title.trim(), grade: card ? d.grade || null : null, qty: card ? Number(d.qty) || 1 : 1,
         cost: card && d.cost ? Number(d.cost) : null, target_price: card && d.target_price ? Number(d.target_price) : null, notes: d.notes || null,
+        my_value: card && !picked && d.my_value ? Number(d.my_value) : null,
       };
       const { error } = await A.client.from('watch_items').insert(row);
       const m = form.querySelector('.form-msg');
@@ -315,6 +338,10 @@
       editing = it;
       const card = it.kind === 'card';
       ef.querySelectorAll('[data-card-only]').forEach((r) => (r.hidden = !card));
+      const manual = card && !tracked(it);
+      ef.querySelector('[data-manual-only]').hidden = !manual;
+      ef.my_value.value = it.my_value != null ? it.my_value : '';
+      $('#edit-checks').innerHTML = manual ? checkLinks(it) : '';
       $('#edit-title').textContent = it.title;
       ef.status.value = it.status; ef.qty.value = it.qty || 1;
       ef.cost.value = it.cost != null ? it.cost : ''; ef.target_price.value = it.target_price != null ? it.target_price : '';
@@ -339,7 +366,10 @@
         if (!(qty >= 1 && qty <= 999)) return msg(m, 'Quantity must be between 1 and 999.', 'err');
         const cost = num(ef.cost.value), tp = num(ef.target_price.value);
         if ((cost != null && !(cost >= 0)) || (tp != null && !(tp >= 0))) return msg(m, 'Prices can’t be negative.', 'err');
+        const mv = num(ef.my_value.value);
+        if (mv != null && !(mv >= 0)) return msg(m, 'Prices can’t be negative.', 'err');
         Object.assign(patch, { status: ef.status.value, qty, cost, target_price: tp, grade: ef.grade.value.trim() || null });
+        if (!tracked(editing)) patch.my_value = mv;
       }
       const btn = ef.querySelector('[type=submit]'); btn.disabled = true;
       const { data, error } = await A.client.from('watch_items').update(patch).eq('id', editing.id).select().single();
