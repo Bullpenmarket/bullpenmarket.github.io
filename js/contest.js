@@ -5,6 +5,7 @@
   let A, C = null, entry = null, picks = [], P = {};
   const pctTxt = (v) => (v == null ? '—' : `<span class="${v > 0.005 ? 'up' : v < -0.005 ? 'down' : ''}">${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(2)}%</span>`);
   const when = (iso) => new Date(iso).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET';
+  const friendly = (e) => (/row-level security|violates/i.test(e.message) ? 'Entries are closed for this contest right now. Refresh the page for the latest status.' : e.message);
   const LABEL = { upcoming: 'Coming up', open: 'Entries open', live: 'Live', final: 'Final' };
   const sampleNote = () => (Object.values(P).some((p) => p.source === 'sample') ? '<p class="note" style="margin-top:8px">Prices marked Sample are preview numbers, not real sales, until live Card Ladder values are loaded.</p>' : '');
 
@@ -47,7 +48,7 @@
       $('#ct-join').addEventListener('click', async (e) => {
         e.target.disabled = true;
         const { data, error } = await A.client.from('contest_entries').insert({ contest_id: C.id }).select().single();
-        if (error) { e.target.disabled = false; const m = main.querySelector('.form-msg'); m.className = 'form-msg err'; m.textContent = error.message; return; }
+        if (error) { e.target.disabled = false; const m = main.querySelector('.form-msg'); m.className = 'form-msg err'; m.textContent = friendly(error); return; }
         entry = data; picker();
       });
       return;
@@ -83,7 +84,7 @@
       if (add) {
         add.disabled = true;
         const { error } = await A.client.from('contest_picks').insert({ entry_id: entry.id, card_ref: add.dataset.add });
-        if (error) { m.className = 'form-msg err'; m.textContent = error.message; add.disabled = false; return; }
+        if (error) { m.className = 'form-msg err'; m.textContent = friendly(error); add.disabled = false; return; }
       } else if (drop) {
         await A.client.from('contest_picks').delete().eq('entry_id', entry.id).eq('card_ref', drop.dataset.drop);
       } else if (e.target.id === 'ct-withdraw') {
