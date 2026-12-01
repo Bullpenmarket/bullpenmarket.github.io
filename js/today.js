@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="snap-row"><span class="muted">${esc(v.label)}</span><span><span class="mono">${esc(v.value)}</span> <span class="muted">· ${esc(v.sub)}</span></span></div>
     <p class="note">Source: <a href="${v.url}" ${ext}>${esc(v.source)}</a></p>`;
   const ups = CARDS.filter((x) => signal(x) > 0.05).length, downs = CARDS.filter((x) => signal(x) < -0.05).length;
-  $('#breadth').innerHTML = `<div class="snap-row" style="border:0;padding-bottom:0"><span class="muted">Bullpen 50 breadth <span class="chip" style="font-size:10px;padding:2px 6px">Sample</span></span><span class="mono"><span class="up">${ups} up</span> · <span class="down">${downs} down</span></span></div><div class="breadth-bar" aria-hidden="true"><span style="width:${(ups / 50) * 100}%"></span><span style="width:${(downs / 50) * 100}%"></span></div>`;
+  $('#breadth').innerHTML = `<div class="snap-row" style="border:0;padding-bottom:0"><span class="muted">Bullpen 50 breadth</span><span class="mono"><span class="up">${ups} up</span> · <span class="down">${downs} down</span></span></div><div class="breadth-bar" aria-hidden="true"><span style="width:${(ups / 50) * 100}%"></span><span style="width:${(downs / 50) * 100}%"></span></div>`;
 
   // Movers
   function renderMovers(f) {
@@ -35,10 +35,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   renderMovers('all');
   $('#show-more').addEventListener('click', () => $('#risers').classList.remove('collapsed'));
-  const avg = (arr) => arr.reduce((a, b) => a + b, 0) / (arr.length || 1);
+  const avg = (arr0) => { const arr = arr0.filter((v) => v != null); return arr.reduce((a, b) => a + b, 0) / (arr.length || 1); };
   const vin = CARDS.filter((x) => x.era === 'vintage'), mod = CARDS.filter((x) => x.era === 'modern');
-  const best = CARDS.slice().sort((a, b) => signal(b) - signal(a))[0];
-  $('#averages').innerHTML = `<div class="panel-head"><h3>Board Averages</h3><span class="chip">Sample</span></div>
+  const best = CARDS.filter((x) => signal(x) != null).sort((a, b) => signal(b) - signal(a))[0];
+  $('#averages').innerHTML = `<div class="panel-head"><h3>Board Averages</h3><span class="chip">Card Ladder</span></div>
     <div style="padding:4px 18px 10px">
       <div class="snap-row"><span>Vintage 25 <span class="muted">· 30-day avg</span></span>${pill(avg(vin.map(signal)))}</div>
       <div class="snap-row"><span>Modern 25 <span class="muted">· 7-day avg</span></span>${pill(avg(mod.map(signal)))}</div>
@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Why it moved
   const effLabel = { bullish: '▲ Likely up', bearish: '▼ Likely down', mixed: '● Mixed', watch: '● Watch' };
-  const chips = (ids) => ids.filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))}${x.sample ? '' : ` <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span>`}</button>`; }).join('');
+  const chips = (ids) => ids.filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))}${x.sample || signal(x) == null ? '' : ` <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span>`}</button>`; }).join('');
   $('#why').innerHTML = ED.why.map((w, i) => `
     <article class="panel why">
       <div style="display:grid;gap:14px;align-content:start">
@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     box.innerHTML = games.map((g) => {
       const live = g.t != null && g.t <= now;
-      const chips = (g.cards || []).filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))}${x.sample ? '' : ` <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span>`}</button>`; }).join('');
+      const chips = (g.cards || []).filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))}${x.sample || signal(x) == null ? '' : ` <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span>`}</button>`; }).join('');
       return `<article class="panel tg${g.mine ? ' tg-mine' : ''}">
         <div class="tg-top"><span class="chip">${esc(g.league)}</span>${g.mine ? '<span class="chip gold">Your team</span>' : ''}<span class="tg-time mono">${live ? 'Under way' : esc(g.time || '')}</span></div>
         <h3 class="tg-game">${esc(g.game)}</h3>

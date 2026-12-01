@@ -12,19 +12,21 @@ document.addEventListener('DOMContentLoaded', () => {
   function summary() {
     const avg = (a) => a.reduce((x, y) => x + y, 0) / (a.length || 1);
     const vin = CARDS.filter((c) => c.era === 'vintage'), mod = CARDS.filter((c) => c.era === 'modern');
-    const ups = CARDS.filter((c) => signal(c) > 0.05).length;
-    const total = CARDS.reduce((a, c) => a + c.value, 0);
+    const live = CARDS.filter((c) => c.value != null);
+    const ups = live.filter((c) => signal(c) > 0.05).length, downs = live.filter((c) => signal(c) < -0.05).length;
+    const total = live.reduce((a, c) => a + c.value, 0);
+    const nn = (a) => a.filter((v) => v != null);
     $('#board-summary').innerHTML = `
-      <div><div class="lbl">Vintage 25 · 30-day avg</div><div class="v ${dir(avg(vin.map((c) => c.change.d30)))}">${pct(avg(vin.map((c) => c.change.d30)))}</div></div>
-      <div><div class="lbl">Modern 25 · 30-day avg</div><div class="v ${dir(avg(mod.map((c) => c.change.d30)))}">${pct(avg(mod.map((c) => c.change.d30)))}</div></div>
-      <div><div class="lbl">Advancers / Decliners</div><div class="v"><span class="up">${ups}</span> <span class="muted">/</span> <span class="down">${50 - ups}</span></div></div>
-      <div><div class="lbl">Board value <span class="chip" style="font-size:9px;padding:1px 5px">Sample</span></div><div class="v">${money(total)}</div></div>`;
+      <div><div class="lbl">Vintage 25 · 30-day avg</div><div class="v ${dir(avg(nn(vin.map((c) => c.change.d30))))}">${pct(avg(nn(vin.map((c) => c.change.d30))))}</div></div>
+      <div><div class="lbl">Modern 25 · 30-day avg</div><div class="v ${dir(avg(nn(mod.map((c) => c.change.d30))))}">${pct(avg(nn(mod.map((c) => c.change.d30))))}</div></div>
+      <div><div class="lbl">Advancers / Decliners</div><div class="v"><span class="up">${ups}</span> <span class="muted">/</span> <span class="down">${downs}</span></div></div>
+      <div><div class="lbl">Board value <span class="muted" style="font-size:9px">(${live.length} cards)</span></div><div class="v">${money(total)}</div></div>`;
   }
   function list() {
     const q = st.q.toLowerCase();
     let r = CARDS.filter((c) => (st.era === 'all' || c.era === st.era) && (st.sport === 'all' || c.sport === st.sport) && (!q || `${c.player} ${c.title} ${c.team} ${c.grade}`.toLowerCase().includes(q)));
     const key = { player: (c) => c.player, sport: (c) => c.sport, value: (c) => c.value, d1: (c) => c.change.d1, d7: (c) => c.change.d7, d30: (c) => c.change.d30, win: mv }[st.sort];
-    r.sort((a, b) => { const x = key(a), y = key(b); const o = typeof x === 'string' ? x.localeCompare(y) : x - y; return st.desc ? -o : o; });
+    r.sort((a, b) => { const x = key(a), y = key(b); if (x == null || y == null) return x == null && y == null ? 0 : x == null ? 1 : -1; const o = typeof x === 'string' ? x.localeCompare(y) : x - y; return st.desc ? -o : o; });
     return r;
   }
   function render() {

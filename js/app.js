@@ -26,10 +26,10 @@
     if (n >= 1e6) return '$' + (n / 1e6).toFixed(n >= 1e7 ? 1 : 2).replace(/\.?0+$/, '') + 'M';
     return '$' + Math.round(n).toLocaleString('en-US');
   };
-  const moneyFull = (n) => '$' + Math.round(n).toLocaleString('en-US');
-  const dir = (v) => (v > 0.05 ? 'up' : v < -0.05 ? 'down' : 'flat');
-  const pct = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
-  const pill = (v) => `<span class="pill ${dir(v)}">${dir(v) === 'up' ? '▲' : dir(v) === 'down' ? '▼' : '■'} ${pct(v)}</span>`;
+  const moneyFull = (n) => (n == null ? '—' : '$' + Math.round(n).toLocaleString('en-US'));
+  const dir = (v) => (v == null ? 'flat' : v > 0.05 ? 'up' : v < -0.05 ? 'down' : 'flat');
+  const pct = (v) => (v == null ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%');
+  const pill = (v) => (v == null ? '<span class="pill flat">—</span>' : `<span class="pill ${dir(v)}">${dir(v) === 'up' ? '▲' : dir(v) === 'down' ? '▼' : '■'} ${pct(v)}</span>`);
   const chg = (v) => `<span class="chg ${dir(v)}">${pct(v)}</span>`;
   // Signal window: modern moves on 7 days, vintage on 30 days
   const signal = (c) => (c.era === 'modern' ? c.change.d7 : c.change.d30);
@@ -44,7 +44,8 @@
   };
 
   function spark(series, w = 84, h = 28, days = 30) {
-    const s = series.slice(-days);
+    const s = (series || []).slice(-days);
+    if (s.length < 2) return '<span class="muted" aria-hidden="true">—</span>';
     const min = Math.min(...s), max = Math.max(...s), r = max - min || 1;
     const pts = s.map((v, i) => [(i / (s.length - 1)) * w, h - 2 - ((v - min) / r) * (h - 4)]);
     const d = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
@@ -94,7 +95,7 @@
   const NAV_FLAT = NAV.flatMap(([h, l]) => Array.isArray(l) ? l.map(([a, b]) => [a, b]) : [[h, l]]);
   function header() {
     const page = document.body.dataset.page;
-    const tapeItems = CARDS.map((c) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc(c.year.slice(0, 4))}</span><span class="${dir(signal(c))}">${dir(signal(c)) === 'up' ? '▲' : dir(signal(c)) === 'down' ? '▼' : '■'} ${pct(signal(c))}</span></a>`).join('');
+    const tapeItems = CARDS.map((c) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc(c.year.slice(0, 4))}</span><span class="${dir(signal(c))}">${signal(c) == null ? '' : dir(signal(c)) === 'up' ? '▲' : dir(signal(c)) === 'down' ? '▼' : '■'} ${pct(signal(c))}</span></a>`).join('');
     const el = document.getElementById('site-header');
     el.outerHTML = `
       <a class="skip" href="#main">Skip to content</a>
@@ -150,7 +151,7 @@
             </ul></div>
           </div>
           <div class="disclaimer">
-            <p>Bullpen Market is for information and entertainment only and is not financial advice. Card prices shown during the preview are sample numbers, not real sales. Always check sold comps and the cert number before you buy.</p>
+            <p>Bullpen Market is for information and entertainment only and is not financial advice. Card values are Card Ladder values, built from recent sales, and can change quickly. Always check sold comps and the cert number before you buy.</p>
             <p>Bullpen Market is an independent publication. It is not affiliated with, endorsed by or sponsored by any league, team, player, card manufacturer, grading company, auction house, marketplace or price guide. Team names, player names and other trademarks belong to their owners and are used only to identify cards and news. Questions or copyright notices: <a href="mailto:info@bullpenmarket.com">info@bullpenmarket.com</a>.</p>
             <p>© 2026 Bullpen Market · bullpenmarket.com</p>
           </div>
@@ -171,7 +172,8 @@
     return dlg;
   }
   function bigChart(c, days = 90) {
-    const s = c.series.slice(-days);
+    const s = (c.series || []).slice(-days);
+    if (s.length < 2) return '<p class="note" style="padding:24px 0;text-align:center">No price history to chart yet.</p>';
     const W = 520, H = 180, pad = { l: 4, r: 56, t: 10, b: 20 };
     const min = Math.min(...s), max = Math.max(...s), r = max - min || 1;
     const x = (i) => pad.l + (i / (s.length - 1)) * (W - pad.l - pad.r);
@@ -182,7 +184,7 @@
     const col = up ? '#22B573' : '#E5484D';
     const ticks = [max, (max + min) / 2, min];
     const lbl = (v) => (v >= 10000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v).toLocaleString('en-US'));
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day price chart${c.sample ? ' (sample data)' : ''}">
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day chart of Card Ladder daily sale prices">
       <defs><linearGradient id="g-${c.id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
       ${ticks.map((t) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(243,240,232,.08)"/><text x="${W - pad.r + 8}" y="${y(t) + 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${lbl(t)}</text>`).join('')}
       <path d="${area}" fill="url(#g-${c.id})"/>
@@ -278,21 +280,22 @@
             <div><dt>Parallel</dt><dd>${esc(c.parallel || 'To be confirmed')}</dd></div>
             <div><dt>Card #</dt><dd>${c.number ? '#' + esc(c.number) : 'To be confirmed'}</dd></div>
             <div><dt>Grade</dt><dd>${esc(c.grade)}</dd></div>
-            <div><dt>Card Ladder</dt><dd>${c.clUrl ? `<a href="${esc(c.clUrl)}" target="_blank" rel="noopener">${esc(c.clName)}</a>` : '<span class="muted">Exact page being confirmed</span>'}</dd></div>
+            <div><dt>Card Ladder</dt><dd>${c.clUrl ? `<a href="${esc(c.clUrl)}" target="_blank" rel="noopener">${esc(c.clName)}</a>` : '<span class="muted">' + (c.noData ? 'Not on a public Card Ladder page' : 'Exact page being confirmed') + '</span>'}</dd></div>
           </dl>
         </div>
         <div>
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
-          ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this as it comes in.</p>' : ''}
+          ${c.noData ? '<p class="note" style="margin-top:6px">Value not loaded yet. This card’s Card Ladder page is not public, so we show no price rather than a guess. Check the eBay sold link below.</p>' : `<p class="note" style="margin-top:6px">Card Ladder value${c.cl ? ', read ' + esc(c.cl.read) : ''}. Source: <a href="${esc(c.clUrl)}" target="_blank" rel="noopener">Card Ladder</a>.</p>`}
         </div>
         ${c.cl && c.clUrl ? `<div class="cl-live" style="border:1px solid var(--color-border,#ddd);border-radius:8px;padding:10px 12px">
           <div class="lbl" style="font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.06em;opacity:.75">Card Ladder · real data, read ${esc(c.cl.read)}</div>
           <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:6px">
             <div><div class="lbl">Last sale</div><b class="mono">${moneyFull(c.cl.lastSold)}</b> <span class="muted" style="font-size:var(--text-xs)">${esc(c.cl.lastSoldDate || '')}</span></div>
-            <div><div class="lbl">3-month change</div><b class="mono ${c.cl.growth3m == null ? '' : dir(c.cl.growth3m)}">${c.cl.growth3m == null ? 'Too few sales' : pct(c.cl.growth3m)}</b></div>
-            ${c.cl.sales3m != null ? `<div><div class="lbl">Sales (3 mo.)</div><b class="mono">${c.cl.sales3m.toLocaleString()}</b></div>` : ''}
+            <div><div class="lbl">30-day avg sale</div><b class="mono">${c.cl.n30 ? moneyFull(c.cl.avg30) : 'No sales'}</b></div>
+            <div><div class="lbl">Sales (30 days)</div><b class="mono">${(c.cl.n30 || 0).toLocaleString()}</b></div>
+            <div><div class="lbl">1 year</div><b class="mono ${dir(c.cl.y1)}">${pct(c.cl.y1)}</b></div>
           </div>
-          <p class="note" style="margin-top:6px">Data: <a href="${esc(c.clUrl)}" target="_blank" rel="noopener">Card Ladder</a>, ${esc(c.cl.window)}.</p>
+          <p class="note" style="margin-top:6px">Data: <a href="${esc(c.clUrl)}" target="_blank" rel="noopener">Card Ladder</a>. Chart shows Card Ladder daily sale prices, held flat on days with no sale.</p>
         </div>` : ''}
         <div id="drawer-mine" data-ref="${c.id}">${saveRow(c)}</div>
         <div class="chart-wrap">${bigChart(c)}</div>
