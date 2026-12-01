@@ -178,6 +178,71 @@
       <text x="${W - pad.r}" y="${H - 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono" text-anchor="end">Today</text>
     </svg>`;
   }
+  // ---------- Your copy of this card (drawer) ----------
+  const STATUS_TXT = { own: 'Own', buying: 'Buying', watching: 'Watching' };
+  const saveRow = (c) => `<div class="save-row"><button class="btn primary" data-save="${c.id}" data-status="watching">Add to watchlist</button><button class="btn" data-save="${c.id}" data-status="own">I own this</button><span class="note save-msg" role="status"></span></div>`;
+  let mine = null;
+  async function loadMine(c) {
+    const A = window.BPM_AUTH, box = document.getElementById('drawer-mine');
+    if (!A || !A.client || !A.session || !box || box.dataset.ref !== c.id) return;
+    const { data } = await A.client.from('watch_items').select('*').eq('kind', 'card').eq('card_ref', c.id).order('created_at').limit(1);
+    if (box.dataset.ref !== c.id || !box.isConnected) return;
+    if (data && data[0]) paintMine(c, data[0], false);
+  }
+  function paintMine(c, it, editing) {
+    const box = document.getElementById('drawer-mine');
+    if (!box || box.dataset.ref !== c.id) return;
+    mine = it;
+    const n = (v) => (v == null ? '' : v);
+    const gain = it.cost && c.value ? ((c.value - Number(it.cost)) / Number(it.cost)) * 100 : null;
+    const facts = [
+      STATUS_TXT[it.status],
+      'Qty ' + it.qty,
+      it.cost ? 'Paid ' + moneyFull(Number(it.cost)) + ' each' : 'Paid: not entered',
+      it.target_price ? 'Target ' + moneyFull(Number(it.target_price)) : '',
+    ].filter(Boolean).join(' · ');
+    box.innerHTML = `<div class="mine-box">
+      <div class="mine-head"><div><div class="dd-title" style="margin:0">In your portfolio</div>
+        <p class="note" style="margin:4px 0 0">${esc(facts)}${gain != null ? ` · <span class="${dir(gain)}">${gain > 0 ? '+' : gain < 0 ? '−' : ''}${Math.abs(gain).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}% vs. paid</span>` : ''}${it.qty > 1 && c.value ? ' · Worth ' + money(c.value * it.qty) : ''}</p></div>
+        ${editing ? '' : '<button class="btn" type="button" data-mine-edit style="min-height:36px;padding:6px 12px">Edit</button>'}</div>
+      ${editing ? `<form class="form mine-form" data-mine-form autocomplete="off">
+        <div class="row2">
+          <label>What you paid (each)<input class="input" name="cost" type="number" min="0" step="0.01" placeholder="$" value="${n(it.cost)}"></label>
+          <label>Quantity<input class="input" name="qty" type="number" min="1" max="999" step="1" required value="${it.qty}"></label>
+        </div>
+        <div class="row2">
+          <label>Status<select class="select input" name="status">${['own', 'buying', 'watching'].map((s) => `<option value="${s}"${s === it.status ? ' selected' : ''}>${STATUS_TXT[s]}</option>`).join('')}</select></label>
+          <label>Target buy price<input class="input" name="target_price" type="number" min="0" step="0.01" placeholder="$" value="${n(it.target_price)}"></label>
+        </div>
+        <label>Notes <span class="hint">Private to you.</span><input class="input" name="notes" maxlength="500" value="${esc(it.notes || '')}"></label>
+        <p class="form-msg" role="status"></p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" type="submit">Save</button><button class="btn" type="button" data-mine-cancel>Cancel</button><a class="btn" href="portfolio.html" style="margin-left:auto">My portfolio</a></div>
+      </form>` : ''}
+    </div>`;
+    if (editing) box.querySelector('[name=cost]').focus({ preventScroll: true });
+  }
+  document.addEventListener('submit', async (e) => {
+    const f = e.target.closest('[data-mine-form]');
+    if (!f || !mine) return;
+    e.preventDefault();
+    const m = f.querySelector('.form-msg'), c = byId[document.getElementById('drawer-mine').dataset.ref];
+    const qty = Math.round(Number(f.qty.value));
+    const num = (v) => (v === '' ? null : Number(v));
+    const cost = num(f.cost.value), tp = num(f.target_price.value);
+    const bad = (t) => { m.className = 'form-msg err'; m.textContent = t; };
+    if (!(qty >= 1 && qty <= 999)) return bad('Quantity must be between 1 and 999.');
+    if ((cost != null && !(cost >= 0)) || (tp != null && !(tp >= 0))) return bad('Prices can’t be negative.');
+    const btn = f.querySelector('[type=submit]'); btn.disabled = true;
+    const { data, error } = await window.BPM_AUTH.client.from('watch_items')
+      .update({ cost, qty, status: f.status.value, target_price: tp, notes: f.notes.value.trim() || null })
+      .eq('id', mine.id).select().single();
+    btn.disabled = false;
+    if (error) return bad(error.message);
+    paintMine(c, data, false);
+    document.dispatchEvent(new CustomEvent('bpm:item-saved', { detail: data }));
+    const note = document.querySelector('#drawer-mine .note'); if (note) note.insertAdjacentHTML('beforeend', ' · <b>Saved</b>');
+  });
+
   function openCard(id) {
     const c = byId[id];
     if (!c) return;
@@ -197,7 +262,7 @@
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
           ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this as it comes in.</p>' : ''}
         </div>
-        <div class="save-row"><button class="btn primary" data-save="${c.id}" data-status="watching">Add to watchlist</button><button class="btn" data-save="${c.id}" data-status="own">I own this</button><span class="note save-msg" role="status"></span></div>
+        <div id="drawer-mine" data-ref="${c.id}">${saveRow(c)}</div>
         <div class="chart-wrap">${bigChart(c)}</div>
         <div class="stat-grid">
           <div><div class="lbl">1 day</div><div class="v ${dir(c.change.d1)}">${pct(c.change.d1)}</div></div>
@@ -212,6 +277,7 @@
         </div>
       </div>`;
     d.querySelector('.close-btn').addEventListener('click', () => d.close());
+    if (window.BPM_AUTH) window.BPM_AUTH.onReady(() => loadMine(c));
     if (!d.open) d.showModal();
     d.scrollTop = 0;
     history.replaceState(null, '', '#' + id);
@@ -226,9 +292,13 @@
       const r = await window.BPM_AUTH.saveCard(byId[sv.dataset.save], sv.dataset.status);
       sv.disabled = false;
       if (r.redirect) return;
-      msg.innerHTML = r.error ? esc(r.error.message) : 'Saved. <a href="portfolio.html">View portfolio</a>';
+      if (r.error) { msg.innerHTML = esc(r.error.message); return; }
+      if (r.data) { document.dispatchEvent(new CustomEvent('bpm:item-saved', { detail: r.data })); paintMine(byId[sv.dataset.save], r.data, r.data.status === 'own'); return; }
+      msg.innerHTML = 'Saved. <a href="portfolio.html">View portfolio</a>';
       return;
     }
+    const me = e.target.closest('[data-mine-edit]'), mc = e.target.closest('[data-mine-cancel]');
+    if ((me || mc) && mine) { paintMine(byId[document.getElementById('drawer-mine').dataset.ref], mine, !!me); return; }
     const t = e.target.closest('[data-card]');
     if (!t) return;
     if (t.classList.contains('tape-item') && document.body.dataset.page !== 'board') return; // follow link to board

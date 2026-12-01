@@ -124,10 +124,10 @@
   async function saveCard(card, status = 'watching') {
     if (!enabled) return { error: { message: 'Accounts are opening soon.' } };
     if (!session) { location.href = 'account.html?next=' + encodeURIComponent(location.pathname.split('/').pop() + location.hash); return { redirect: true }; }
-    const { error } = await client.from('watch_items').insert({
+    const { data, error } = await client.from('watch_items').insert({
       kind: 'card', status, card_ref: card.id, title: card.title + ' ' + card.grade, player: card.player, grade: card.grade,
-    });
-    return { error };
+    }).select().single();
+    return { error, data };
   }
 
   // Card Ladder prices (card_prices table, refreshed daily)

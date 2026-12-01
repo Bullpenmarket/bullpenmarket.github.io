@@ -207,6 +207,7 @@
     if (!A.session) { $('#need-login').hidden = false; return; }
     $('#pf-ui').hidden = false;
     await load();
+    document.addEventListener('bpm:item-saved', () => load());
     window.addEventListener('hashchange', () => { if (/^#(col|cards|$)/.test(location.hash) || !location.hash) route(); });
     $('#pf-tabs').addEventListener('click', (e) => {
       const b = e.target.closest('[data-tab]'); if (!b) return;
