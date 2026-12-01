@@ -36,9 +36,14 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Card market news: CardWire (cardwire.com/wire), SI Collectibles, The Hobby Wire, PreGrade,
      plus auction results from Goldin, Fanatics Collect, Heritage, PWCC/Fanatics Premier,
      Pristine and REA.
-   - Write 12–20 items. Replace yesterday's items (don't stack them).
+   - Write 16–24 items. Replace yesterday's items (don't stack them).
+   - **Cover all 7 core sports every day: NFL, NBA, MLB, NHL, Soccer, Golf and WNBA.** At least one
+     item each (two or more when there's real news), even in the offseason: signings, trades, coaching
+     moves, injuries, labor news, awards, previews of the next big event. College and Market items are
+     extra, on top of the 7. Never invent news to fill a slot; if a sport truly has nothing new,
+     write a short preview of its next game or event from a cited source.
    - Each item: `{id, date, league, teams[], players[], headline, dek, body[], cardAngle, watch[{card,q}], sources[{name,url}]}`.
-     - `league` must be one of: NFL, NBA, MLB, NHL, College, Soccer, Golf, Market (WNBA goes under NBA, or add a new league to `js/news.js`).
+     - `league` must be one of: NFL, NBA, MLB, NHL, Soccer, Golf, WNBA, College, Market.
      - `teams` must be keys from `js/data-teams.js` (for example `nfl-las-vegas-raiders`, `soc-barcelona`).
        Add a club to `data-teams.js` if it's missing; keys look like `soc-<slug>`. Golf uses tours,
        majors and star players as "teams" (`golf-pga-tour`, `golf-the-masters`, `golf-tiger-woods`).
@@ -56,7 +61,8 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 2. **Today's edition (short blog)** → `js/data-edition.js` (`window.BPM_EDITION`)
    - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
-     3 `why` items, about 7 `news` items, a few `sales` and 4 `watch` items. Update `indexes`,
+     3 `why` items, 9–12 `news` items (at least one each for Football, Basketball, Baseball,
+     Hockey, Soccer, Golf and WNBA; use those exact `sport` labels), a few `sales` and 4 `watch` items. Update `indexes`,
      `composite` and `volume` if new numbers are out.
    - Card Ladder Ladder and Index % moves are the best signal for what's hot. Log in with the
      saved "Card Ladder login" credential (members-only; it rate-limits with HTTP 429, so go

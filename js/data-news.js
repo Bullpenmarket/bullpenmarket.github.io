@@ -496,6 +496,226 @@ window.BPM_NEWS = {
    "date": "2026-12-01"
   },
   {
+   "id": "n-tiger-1201",
+   "league": "Golf",
+   "teams": [
+    "golf-tiger-woods",
+    "golf-pga-tour",
+    "golf-scottie-scheffler"
+   ],
+   "players": [
+    "Tiger Woods",
+    "Scottie Scheffler"
+   ],
+   "headline": "Tiger Woods says this week is a “huge stepping stone” and wants a fuller 2027 schedule",
+   "dek": "Woods spoke to reporters for the first time since his March arrest, two days before his first start since the 2024 Open.",
+   "body": [
+    "Woods met the media Tuesday at Albany in the Bahamas ahead of the 20-player Hero World Challenge, Dec. 3-6. It is his first 72-hole event since the summer of 2024.",
+    "He said he would like to play both the PGA Tour and PGA Tour Champions in 2027 and is exempt into at least three of the four majors. He also said he will not play the PNC Championship with his son Charlie.",
+    "On his recovery, Woods said, “I’m on a good side right now and I’m trying to continue getting better.” He tees off Thursday at 11:57 a.m. ET with Justin Thomas.",
+    "World No. 1 Scottie Scheffler, a two-time Hero winner, is making his first start since August and is the betting favorite."
+   ],
+   "cardAngle": "Tiger is one of the few golfers whose cards trade like a superstar in any sport. Comeback weeks bring attention; how his body holds up over four rounds is the real test. Scheffler cards tend to respond to wins, and he has won here twice.",
+   "watch": [
+    {
+     "card": "2001 Upper Deck Tiger Woods RC",
+     "q": "2001 Upper Deck Tiger Woods Rookie PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PGA Tour",
+     "url": "https://www.pgatour.com/article/news/latest/2026/12/01/tiger-woods-returns-to-competitive-golf-at-hero-world-challenge-albany-bahamas"
+    },
+    {
+     "name": "The Fried Egg",
+     "url": "https://www.thefriedegg.com/articles/tiger-woods-2026-hero-world-challenge-pga-tour"
+    },
+    {
+     "name": "GOLF.com",
+     "url": "https://golf.com/news/2026-hero-world-challenge-odds-tiger-woods-return/"
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "n-golf-week-1201",
+   "league": "Golf",
+   "teams": [
+    "golf-rory-mcilroy",
+    "golf-bryson-dechambeau",
+    "golf-dp-world-tour"
+   ],
+   "players": [
+    "Rory McIlroy",
+    "Bryson DeChambeau"
+   ],
+   "headline": "McIlroy plays the Australian Open and DeChambeau the Nedbank this week",
+   "dek": "Four of the biggest names in men’s golf are all teeing it up in the same week on three continents.",
+   "body": [
+    "While Woods and Scheffler are in the Bahamas, Rory McIlroy is in Australia for the Australian Open and Bryson DeChambeau is in South Africa for the Nedbank Golf Challenge.",
+    "GOLF.com noted McIlroy last played at the DP World Tour Championship earlier this month."
+   ],
+   "cardAngle": "Golf cards are a smaller market than the four major U.S. sports, so a win by a star can move prices more than you might expect. McIlroy and DeChambeau are the two non-Tiger names collectors chase most.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "GOLF.com",
+     "url": "https://golf.com/news/13-questions-tiger-bryson-scheffler/"
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "n-wnba-white-1201",
+   "league": "WNBA",
+   "teams": [
+    "wnba-indiana-fever",
+    "wnba-new-york-liberty"
+   ],
+   "players": [
+    "Caitlin Clark",
+    "Kelsey Mitchell"
+   ],
+   "headline": "Fever coach Stephanie White interviews for the Liberty job",
+   "dek": "Indiana gave permission even though White has a season left on her deal. UCLA’s Cori Close is also a serious candidate.",
+   "body": [
+    "The Liberty fired their coach on Nov. 3 and have three stars under contract for next season: Breanna Stewart, Jonquel Jones and Sabrina Ionescu.",
+    "The Athletic reported that White’s relationship with Caitlin Clark was a factor in her looking around. Clark has publicly backed White.",
+    "Fever leading scorer Kelsey Mitchell, first-team All-WNBA with Clark in 2026, is a pending free agent. Free agency reportedly opens Jan. 30, with signings allowed Feb. 16."
+   ],
+   "cardAngle": "Clark is the biggest name in women’s basketball cards, and offseason drama keeps her in the headlines. A coaching change or losing Mitchell could change the outlook for her 2027 season.",
+   "watch": [
+    {
+     "card": "2024 Panini Prizm WNBA Caitlin Clark RC",
+     "q": "2024 Panini Prizm WNBA Caitlin Clark Rookie PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/sports/wnba/2026/12/01/new-york-liberty-stephanie-white-cori-close-wnba-coach/93033462007/"
+    },
+    {
+     "name": "IndyStar",
+     "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/01/caitlin-clark-indiana-fever-coach-stephanie-white-new-york-liberty-wnba-news/93031602007/"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/wnba/news/2026-27-wnba-offseason-schedule-key-dates-free-agency-draft-and-everything-you-need-to-know"
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "n-wnba-comm-1201",
+   "league": "WNBA",
+   "teams": [],
+   "players": [],
+   "headline": "WNBA commissioner search: NFL executive Renie Anderson declines to interview",
+   "dek": "Cathy Engelbert steps down Dec. 31. If no one is hired by then, Mark Tatum could step in as interim.",
+   "body": [
+    "The NFL’s chief revenue officer “politely declined” to interview, The Athletic reported. Celtics executive Allison Feaster has interviewed for the role.",
+    "The next commissioner takes over a league with a new labor deal, a 50-game season and much higher player salaries."
+   ],
+   "cardAngle": "League leadership does not move card prices day to day, but growth in the WNBA’s audience is what supports the women’s basketball card market long term.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/sports-business/articles/nfl-chief-revenue-officer-politely-030421574.html"
+    },
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/wnba/"
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "n-liga-1201",
+   "league": "Soccer",
+   "teams": [
+    "soc-barcelona",
+    "soc-atl-tico-madrid",
+    "soc-real-madrid",
+    "soc-real-sociedad"
+   ],
+   "players": [
+    "Lamine Yamal",
+    "Jude Bellingham",
+    "Raphinha"
+   ],
+   "headline": "Bellingham ban stands; Barcelona host Atlético with a five-point lead",
+   "dek": "Madrid’s appeal of Bellingham’s second yellow card was rejected. Yamal won Marca’s Di Stéfano and Zarra awards.",
+   "body": [
+    "Spain’s disciplinary committee upheld Bellingham’s one-match ban for diving against Alavés, so he misses Wednesday’s game at Real Sociedad (1 p.m. ET). Madrid have taken the case to the Appeals Committee.",
+    "Barcelona lead La Liga on 39 points, five ahead of Atlético Madrid, and host them Wednesday at Camp Nou. Yamal has 11 goals and 11 assists in 14 league games, the most goal contributions in Europe’s big five leagues.",
+    "Yamal also collected Marca’s Di Stéfano award for La Liga’s best player and the Zarra Trophy as the top Spanish scorer."
+   ],
+   "cardAngle": "Yamal is the hottest name in European soccer cards and collectors there watch every big match. A strong night against Atlético keeps his Topps Chrome rookies in demand. Bellingham headlines on suspensions rarely move his cards much.",
+   "watch": [
+    {
+     "card": "2023-24 Topps Chrome UEFA Club Competitions Lamine Yamal RC",
+     "q": "2023-24 Topps Chrome UEFA Club Competitions Lamine Yamal PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AS",
+     "url": "https://en.as.com/soccer/will-jude-bellingham-play-against-real-sociedad-latest-on-real-madrids-appeal-and-his-suspension-f202612-n/"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://ca.sports.yahoo.com/news/barcelona-superstar-lamine-yamal-leads-084000746.html"
+    },
+    {
+     "name": "FOX Sports",
+     "url": "http://www.foxsports.com/stories/soccer/premier-league-la-liga-champions-league-mls-december"
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "n-mlb-fa-1201",
+   "league": "MLB",
+   "teams": [
+    "mlb-new-york-mets",
+    "mlb-san-diego-padres",
+    "mlb-new-york-yankees",
+    "mlb-los-angeles-dodgers"
+   ],
+   "players": [
+    "Tarik Skubal",
+    "Seiya Suzuki",
+    "Luis Arraez"
+   ],
+   "headline": "The pre-lockout signing rush: Skubal to the Mets, a Padres spree and Arraez to the Yankees",
+   "dek": "Teams have committed more than $2 billion to free agents, and seven players got nine-figure deals.",
+   "body": [
+    "Tarik Skubal’s nine-year, $450 million deal with the Mets is the richest ever for a pitcher. The Padres then agreed with five free agents in about an hour Sunday, led by Seiya Suzuki and Michael King.",
+    "The Yankees signed Luis Arraez for three years and the Dodgers added Clay Holmes to replace Skubal in the rotation.",
+    "All signings stop if owners lock out the players after 11:59 p.m. ET tonight."
+   ],
+   "cardAngle": "A move to a big market like New York can bring new buyers for a player’s cards. Skubal’s Mets debut will not come until there is a new labor deal, so any bump may be short-lived.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "MLB.com",
+     "url": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026"
+    },
+    {
+     "name": "FOX Sports",
+     "url": "https://www.foxsports.com/stories/mlb/mlb-free-agency-skubal-mets-signings-padres-cubs-dodgers"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcnews.com/sports/mlb/mlb-free-agent-tracker-2026-27-top-players-available-latest-signings-and-contract-information-ncna1455004"
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
    "id": "n-cl-billion-1201",
    "league": "Market",
    "teams": [],

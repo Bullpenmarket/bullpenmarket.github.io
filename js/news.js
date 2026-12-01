@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const N = window.BPM_NEWS, TP = window.BPM_TEAMPICK;
   const $ = (s) => document.querySelector(s);
   const enc = encodeURIComponent;
-  const LEAGUES = ['All', 'My Teams', 'NFL', 'NBA', 'MLB', 'NHL', 'Soccer', 'Golf', 'College', 'Market'];
+  const LEAGUES = ['All', 'My Teams', 'NFL', 'NBA', 'MLB', 'NHL', 'Soccer', 'Golf', 'WNBA', 'College', 'Market'];
   const state = { league: 'All', mine: [] };
   const fmt = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
   $('#news-updated').textContent = `${fmt(N.updated)} · ${N.window}`;

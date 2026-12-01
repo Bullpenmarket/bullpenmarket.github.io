@@ -381,6 +381,26 @@ window.BPM_EDITION = {
    ]
   },
   {
+   "sport": "Baseball",
+   "type": "Free agency",
+   "time": "Before tonight’s freeze",
+   "title": "Teams rush to sign players before the lockout",
+   "what": "Tarik Skubal’s nine-year deal with the Mets started the run. The Padres added Michael King, Seiya Suzuki and three more in about an hour on Sunday.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "New-team news can lift a player’s cards with a new fan base. Once the freeze starts, the news stops.",
+   "links": [
+    {
+     "label": "MLB.com",
+     "url": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026"
+    },
+    {
+     "label": "FOX Sports",
+     "url": "https://www.foxsports.com/stories/mlb/mlb-free-agency-skubal-mets-signings-padres-cubs-dodgers"
+    }
+   ]
+  },
+  {
    "sport": "Football",
    "type": "Injury",
    "time": "Monday",
@@ -483,6 +503,72 @@ window.BPM_EDITION = {
     {
      "label": "ESPN preview",
      "url": "https://www.espn.in/nhl/preview/_/gameId/401892835"
+    }
+   ]
+  },
+  {
+   "sport": "Golf",
+   "type": "Comeback",
+   "time": "Thursday 11:57 AM ET",
+   "title": "Tiger Woods tees it up Thursday for the first time since 2024",
+   "what": "Woods called the Hero World Challenge a “huge stepping stone” and said he wants to play both the PGA Tour and PGA Tour Champions in 2027.",
+   "cards": [
+    "p-tiger"
+   ],
+   "effect": "bullish",
+   "effectText": "Tiger cards tend to move on every comeback headline. Four healthy rounds would add fuel.",
+   "links": [
+    {
+     "label": "PGA Tour",
+     "url": "https://www.pgatour.com/article/news/latest/2026/12/01/tiger-woods-returns-to-competitive-golf-at-hero-world-challenge-albany-bahamas"
+    },
+    {
+     "label": "The Fried Egg",
+     "url": "https://www.thefriedegg.com/articles/tiger-woods-2026-hero-world-challenge-pga-tour"
+    }
+   ]
+  },
+  {
+   "sport": "Soccer",
+   "type": "Suspension",
+   "time": "Wednesday 1 PM ET",
+   "title": "Bellingham ban stands for Real Sociedad as Barcelona host Atlético",
+   "what": "Spain’s disciplinary committee rejected Madrid’s appeal of Bellingham’s second yellow. Barcelona lead La Liga by five points going into Wednesday’s match with Atlético.",
+   "cards": [
+    "yamal-24tcucl"
+   ],
+   "effect": "neutral",
+   "effectText": "Yamal leads Europe’s big five leagues in goals plus assists; a big night at Camp Nou keeps his cards in the spotlight.",
+   "links": [
+    {
+     "label": "AS",
+     "url": "https://en.as.com/soccer/will-jude-bellingham-play-against-real-sociedad-latest-on-real-madrids-appeal-and-his-suspension-f202612-n/"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://ca.sports.yahoo.com/news/barcelona-superstar-lamine-yamal-leads-084000746.html"
+    }
+   ]
+  },
+  {
+   "sport": "WNBA",
+   "type": "Coaching",
+   "time": "Monday night",
+   "title": "Fever let Stephanie White interview with the Liberty",
+   "what": "Reports point to tension between White and Caitlin Clark this season. Fever leading scorer Kelsey Mitchell is also a pending free agent.",
+   "cards": [
+    "clark-24p"
+   ],
+   "effect": "neutral",
+   "effectText": "Offseason noise around Clark keeps her name in the news. Watch whether Indiana keeps its backcourt together.",
+   "links": [
+    {
+     "label": "USA Today",
+     "url": "https://www.usatoday.com/story/sports/wnba/2026/12/01/new-york-liberty-stephanie-white-cori-close-wnba-coach/93033462007/"
+    },
+    {
+     "label": "IndyStar",
+     "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/01/caitlin-clark-indiana-fever-coach-stephanie-white-new-york-liberty-wnba-news/93031602007/"
     }
    ]
   }

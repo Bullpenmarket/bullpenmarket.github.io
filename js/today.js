@@ -4,6 +4,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const $ = (s) => document.querySelector(s);
   document.querySelectorAll('[data-icon]').forEach((h) => h.insertAdjacentHTML('afterbegin', icon(h.dataset.icon)));
 
+  // First-visit intro banner (hidden for good once dismissed)
+  const intro = $('#intro');
+  if (intro) {
+    let closed = false; try { closed = localStorage.getItem('bpm_intro_closed') === '1'; } catch (e) {}
+    if (!closed) intro.hidden = false;
+    intro.addEventListener('click', (e) => {
+      if (e.target.closest('[data-intro-close]')) { intro.hidden = true; try { localStorage.setItem('bpm_intro_closed', '1'); } catch (er) {} }
+      if (e.target.closest('[data-intro-pick]')) { const b = document.querySelector('#home-teams [data-pick]'); if (b) b.click(); else if (window.BPM_TEAMPICK) window.BPM_TEAMPICK.open(() => location.reload()); }
+    });
+  }
+
   // Masthead
   $('#edition-line').innerHTML = `<span class="chip gold">Edition No. ${String(ED.number).padStart(3, '0')}</span><span>${esc(ED.dateLabel)}</span><span class="dot"></span><span>${ED.readMinutes} min read</span><span class="dot"></span><span>Morning edition</span>`;
   $('#headline').textContent = ED.headline;
@@ -177,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const set = new Set(mine);
       const hits = N.items.filter((n) => n.teams.some((t) => set.has(t)));
       if (!mine.length) {
-        box.innerHTML = `<div class="panel-head" style="margin:0"><h3>Your teams</h3><button class="btn" type="button" data-pick>Pick your teams</button></div><p class="muted" style="font-size:var(--text-sm)">Pick your NFL, NBA, MLB, NHL, college and soccer teams (Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and more). Their news will show up here first.</p>`;
+        box.innerHTML = `<div class="panel-head" style="margin:0"><h3>Your teams</h3><button class="btn" type="button" data-pick>Pick your teams</button></div><p class="muted" style="font-size:var(--text-sm)">Pick your NFL, NBA, MLB, NHL, WNBA, college and soccer teams and your favorite golfers (soccer covers the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and more). Their news will show up here first.</p>`;
       } else {
         box.innerHTML = `<div class="panel-head" style="margin:0"><h3>Your teams</h3><button class="btn" type="button" data-pick>Edit teams</button></div>${hits.length ? `<ul role="list">${hits.slice(0, 4).map((n) => `<li><a href="news.html#${n.id}"><b>${esc(n.headline)}</b><span>${esc(n.league)} · ${esc(n.teams.filter((t) => set.has(t)).map((t) => TP.NAME[t]).join(', '))}</span></a></li>`).join('')}</ul><a class="note" href="news.html#mine">All of your teams' news →</a>` : '<p class="muted" style="font-size:var(--text-sm)">No news on your teams from last night. The full rundown is on <a href="news.html">Player &amp; Team News</a>.</p>'}`;
       }
