@@ -1,6 +1,6 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "watch": [
   {
    "product": "Pokémon Delta Reign Booster Box",
@@ -42,17 +42,31 @@ window.BPM_WAX = {
    }
   },
   {
+   "product": "Pokémon Delta Reign Booster Bundle",
+   "drop": "pokemon-delta-reign",
+   "base": 26.94,
+   "baseLabel": "MSRP",
+   "now": 40.1,
+   "nowLabel": "Market",
+   "asOf": "2026-11-29",
+   "src": {
+    "name": "TickerMint",
+    "url": "https://tickermint.cards/releases/delta-reign"
+   }
+  },
+  {
    "product": "2026 Topps Chrome Football Hobby",
    "drop": "topps-chrome-fb-26",
    "base": 650,
    "baseLabel": "Presale (approx.)",
-   "now": 479.95,
-   "nowLabel": "eBay ask",
+   "now": 531.62,
+   "nowLabel": "Avg market",
    "asOf": "2026-11-30",
    "src": {
-    "name": "SlabDigest / Cardsmiths",
-    "url": "https://slabdigest.com/guides/2026-topps-chrome-football/"
-   }
+    "name": "WaxStat",
+    "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"
+   },
+   "note": "Down $85.85 over 30 days."
   },
   {
    "product": "2026 Panini GTA VI Hobby",
@@ -104,6 +118,19 @@ window.BPM_WAX = {
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-panini-prizm-black-nwsl-soccer-hobby-box"
+   }
+  },
+  {
+   "product": "2026 Bowman U Signature Football Hobby",
+   "drop": "bowman-u-sig-fb-26",
+   "base": 379.99,
+   "baseLabel": "Pre-order",
+   "now": 389.99,
+   "nowLabel": "Topps price",
+   "asOf": "2026-12-01",
+   "src": {
+    "name": "Breaking Analytics",
+    "url": "https://www.breakinganalytics.com/release-calendar/"
    }
   }
  ]

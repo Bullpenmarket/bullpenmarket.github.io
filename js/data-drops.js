@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -260,12 +260,12 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Football",
    "date": "2026-12-04",
-   "dateNote": "Scheduled. Release dates can move.",
+   "dateNote": "Dec 4 at 12 PM ET. Release dates can move.",
    "summary": "An autograph-focused college football product: six autographs in every Hobby box, with Arch Manning, CJ Carr and legends like Tom Brady and Barry Sanders on the checklist.",
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$379.99 (Topps presale price)",
+     "price": "$389.99 (Topps price; pre-order was $379.99)",
      "contents": "6 packs of 5 cards; 6 autographs per box. Hobby-exclusive.",
      "s": 0
     },
@@ -353,6 +353,10 @@ window.BPM_DROPS = {
    "checklist": "https://www.rookiedesk.com/blog/2026-bowman-u-signature-football-checklist",
    "oddsUrl": "https://www.rookiedesk.com/blog/2026-bowman-u-signature-football-checklist",
    "sources": [
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/"
+    },
     {
      "name": "Collector Nation",
      "url": "https://app.thecollectornation.com/releases/2026-bowman-u-signature-football"
@@ -954,125 +958,6 @@ window.BPM_DROPS = {
    ]
   },
   {
-   "id": "panini-prizm-wnba-26",
-   "name": "2026 Panini Prizm WNBA Basketball",
-   "company": "Panini",
-   "group": "Panini",
-   "category": "WNBA",
-   "date": "2026-09-30",
-   "dateNote": "Out now.",
-   "summary": "Panini's chromium flagship for the WNBA's 30th season. Top Selections autos with Caitlin Clark, Paige Bueckers and Azzi Fudd are the headline chase.",
-   "formats": [
-    {
-     "name": "Hobby Box",
-     "price": "$349.95 (listed box price)",
-     "contents": "12 cards per pack; 12 packs per box; 144 cards per box; 12 boxes per case.",
-     "s": 0
-    },
-    {
-     "name": "First Off The Line (FOTL) Box",
-     "price": "$1,200 (Dutch Auction opening price)",
-     "contents": "12 cards per pack; 12 packs per box; 144 cards per box; 12 boxes per case.",
-     "s": 0
-    },
-    {
-     "name": "Mega Box",
-     "price": "$50 (listed box price)",
-     "contents": "10 cards per pack; 6 packs per box; 60 cards per box; 20 boxes per case.",
-     "s": 0
-    },
-    {
-     "name": "Blaster Box",
-     "price": "$30 (listed box price)",
-     "contents": "5 cards per pack; 6 packs per box; 30 cards per box; 20 boxes per case.",
-     "s": 0
-    }
-   ],
-   "chase": [
-    {
-     "card": "Azzi Fudd / Paige Bueckers / Caitlin Clark Top Selections Triple Auto",
-     "q": "2026 Panini Prizm WNBA Top Selections triple autograph Fudd Bueckers Clark",
-     "detail": "Base /5; Gold /3; Black Finite and Gold Vinyl versions 1/1.",
-     "s": 1
-    },
-    {
-     "card": "Caitlin Clark, Paige Bueckers, or Azzi Fudd Top Selections Auto",
-     "q": "2026 Panini Prizm WNBA Top Selections autograph Clark Bueckers Fudd",
-     "detail": "Base /15; listed parallels include /10, /3, and 1/1 versions.",
-     "s": 1
-    },
-    {
-     "card": "Color Blast",
-     "q": "2026 Panini Prizm WNBA Color Blast",
-     "detail": "Case hit; 20-card insert set.",
-     "s": 0
-    },
-    {
-     "card": "Dual Color Blast",
-     "q": "2026 Panini Prizm WNBA Dual Color Blast",
-     "detail": "Case hit; 10-card insert set.",
-     "s": 0
-    },
-    {
-     "card": "Azzi Fudd Prizm Autograph",
-     "q": "2026 Panini Prizm WNBA Azzi Fudd rookie autograph",
-     "detail": "Rookie card; print run not stated.",
-     "s": 1
-    }
-   ],
-   "odds": [
-    {
-     "item": "Hobby autographs",
-     "odds": "2 per box, on average.",
-     "s": 0
-    },
-    {
-     "item": "Hobby parallels and inserts",
-     "odds": "24 Prizm parallels and 10 inserts per box, on average.",
-     "s": 0
-    },
-    {
-     "item": "FOTL parallels",
-     "odds": "3 FOTL Prizms numbered /20 or less and 21 more Prizm parallels per box, on average.",
-     "s": 0
-    },
-    {
-     "item": "Mega exclusives",
-     "odds": "12 Green Seismic parallels per box, on average.",
-     "s": 0
-    },
-    {
-     "item": "Blaster exclusives",
-     "odds": "6 Green Ice and 3 Velocity parallels per box, on average.",
-     "s": 0
-    },
-    {
-     "item": "Color Blast / Dual Color Blast",
-     "odds": "Each identified as a case hit; pack-level odds not stated.",
-     "s": 0
-    }
-   ],
-   "names": [
-    "Azzi Fudd",
-    "Olivia Miles",
-    "Awa Fam",
-    "Lauren Betts",
-    "Flau'jae Johnson"
-   ],
-   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-wnba/",
-   "oddsUrl": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-wnba/",
-   "sources": [
-    {
-     "name": "CollectionCount",
-     "url": "https://www.collectioncount.com/checklists/2026-panini-prizm-wnba/"
-    },
-    {
-     "name": "Cardsmiths Breaks",
-     "url": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-wnba/"
-    }
-   ]
-  },
-  {
    "id": "ud-black-diamond-2627",
    "name": "2026-27 Upper Deck Black Diamond Hockey",
    "company": "Upper Deck",
@@ -1295,132 +1180,6 @@ window.BPM_DROPS = {
     {
      "name": "Cardsmiths Breaks",
      "url": "https://cardsmithsbreaks.com/full-checklist/2025-26-upper-deck-tableau-hockey/"
-    }
-   ]
-  },
-  {
-   "id": "ud-series1-2627",
-   "name": "2026-27 Upper Deck Series 1 Hockey",
-   "company": "Upper Deck",
-   "group": "Upper Deck",
-   "category": "Hockey",
-   "date": "2026-10-07",
-   "dateNote": "Out now.",
-   "summary": "The flagship home of Young Guns rookies. Young Guns fall about 1 in 2 Hobby packs, and this year's class is led by Porter Martone, James Hagens and Anton Frondell.",
-   "formats": [
-    {
-     "name": "Hobby box",
-     "price": "",
-     "contents": "12 cards per pack; 12 packs per box; 12 boxes per case. Average box break: 6 Young Guns; 8 Debut Dates, Here We Go!, Sizzle Reel and/or UD Portraits; 8 Fan Faves, Repping and/or Vibe Check; 4 UD Canvas and/or UD Canvas Young Guns; 4 Stencils; 2 Insert Speckle parallels; 1 Base Set Outburst Silver; 1 Blue Dazzlers; 1 Base Set Clear Cut, UD Canvas Black & White and/or Base Set Variation; and 1 numbered card, non-numbered short-print card and/or Printing Plate.",
-     "s": 0
-    },
-    {
-     "name": "Blaster",
-     "price": "",
-     "contents": "",
-     "s": 1
-    },
-    {
-     "name": "Tin",
-     "price": "",
-     "contents": "",
-     "s": 1
-    },
-    {
-     "name": "Hanger",
-     "price": "",
-     "contents": "",
-     "s": 1
-    }
-   ],
-   "chase": [
-    {
-     "card": "Porter Martone Young Guns",
-     "q": "2026-27 Upper Deck Series 1 Hockey Porter Martone Young Guns",
-     "detail": "Young Guns rookie; Young Guns fall 1:2 Hobby packs.",
-     "s": 0
-    },
-    {
-     "card": "James Hagens Young Guns",
-     "q": "2026-27 Upper Deck Series 1 Hockey James Hagens Young Guns",
-     "detail": "Young Guns rookie; Young Guns fall 1:2 Hobby packs.",
-     "s": 0
-    },
-    {
-     "card": "Anton Frondell Young Guns",
-     "q": "2026-27 Upper Deck Series 1 Hockey Anton Frondell Young Guns",
-     "detail": "Young Guns rookie; Young Guns fall 1:2 Hobby packs.",
-     "s": 0
-    },
-    {
-     "card": "Cole Hutson Young Guns",
-     "q": "2026-27 Upper Deck Series 1 Hockey Cole Hutson Young Guns",
-     "detail": "Young Guns rookie; one of the top chases.",
-     "s": 0
-    },
-    {
-     "card": "Young Guns High Gloss",
-     "q": "2026-27 Upper Deck Series 1 Hockey Young Guns High Gloss",
-     "detail": "Numbered to 10.",
-     "s": 0
-    }
-   ],
-   "odds": [
-    {
-     "item": "Hobby box Young Guns",
-     "odds": "6 per box, average",
-     "s": 0
-    },
-    {
-     "item": "Young Guns",
-     "odds": "1:2 Hobby packs",
-     "s": 0
-    },
-    {
-     "item": "Young Guns Outburst Silver",
-     "odds": "1:60 Hobby packs",
-     "s": 1
-    },
-    {
-     "item": "Young Guns Clear Cut",
-     "odds": "1:144 Hobby packs",
-     "s": 1
-    },
-    {
-     "item": "UD Canvas Young Guns",
-     "odds": "1:24 Hobby and ePack packs",
-     "s": 2
-    },
-    {
-     "item": "Young Guns Green Foil",
-     "odds": "1:12 Hanger and Advent packs",
-     "s": 1
-    }
-   ],
-   "names": [
-    "Porter Martone",
-    "James Hagens",
-    "Anton Frondell",
-    "Cole Hutson",
-    "Ilya Protas",
-    "Konsta Helenius",
-    "Carter Yakemchuk",
-    "Victor Eklund"
-   ],
-   "checklist": "https://hockeychecklists.com/checklist_overview/2026-27-upper-deck-series-one-hockey-checklist",
-   "oddsUrl": "https://www.breakninja.com/hockey/26-27-Upper-Deck-Series-1-Hockey-Checklist-Odds.php",
-   "sources": [
-    {
-     "name": "Hockey Checklists",
-     "url": "https://hockeychecklists.com/checklist_overview/2026-27-upper-deck-series-one-hockey-checklist"
-    },
-    {
-     "name": "Hammy Puller",
-     "url": "https://hammypuller.com/guides/2026-27-upper-deck-series-1-hockey"
-    },
-    {
-     "name": "Break Ninja",
-     "url": "https://www.breakninja.com/hockey/26-27-Upper-Deck-Series-1-Hockey-Checklist-Odds.php"
     }
    ]
   },
@@ -1737,8 +1496,8 @@ window.BPM_DROPS = {
    "company": "Topps",
    "group": "Topps",
    "category": "Soccer",
-   "date": "2026-12-10",
-   "dateNote": "Pre-order now; Topps lists Dec 10.",
+   "date": "2026-12-03",
+   "dateNote": "CardWire’s Topps calendar now lists Dec 3 (Hobby, Breaker’s Delight and Value boxes). It was listed for Dec 10.",
    "summary": "Merlin's Champions League chrome returns with Hobby-only Match Ball Signatures and a deep autograph class led by Estêvão, Rio Ngumoha, Franco Mastantuono and Lennart Karl, plus Yamal, Salah and Doué.",
    "formats": [
     {
@@ -1822,6 +1581,10 @@ window.BPM_DROPS = {
    "oddsUrl": "",
    "sources": [
     {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/sports/topps"
+    },
+    {
      "name": "Topps",
      "url": "https://www.topps.com/products/topps-merlin-uefa-club-competitions-2025-26-hobby-box"
     },
@@ -1837,14 +1600,14 @@ window.BPM_DROPS = {
    "company": "Topps",
    "group": "Topps",
    "category": "Soccer",
-   "date": "2026-12-03",
-   "dateNote": "Pre-orders Dec 1 on Topps EQL; Dec 3 listed. A European shop lists Dec 31.",
+   "date": "2026-12-01",
+   "dateNote": "Topps relisted it Nov 30 for Dec 1 at 11 AM ET on EQL, per Breaking Analytics. CardWire lists Dec 2.",
    "summary": "An all-hits Bundesliga box: 7 autographs and relics in one pack. Rookie chases are Lennart Karl, Saïd El Mala and Yan Diomande, with Kane, Musiala and Olise up top.",
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$663.00 (EU retailer pre-order)",
-     "contents": "1 pack × 7 cards; autographs and relics only.",
+     "price": "$379.99 (Topps price)",
+     "contents": "1 pack of 7 cards; 5 autographs and 2 autograph relic or relic cards per box.",
      "s": 1
     }
    ],
@@ -1893,12 +1656,16 @@ window.BPM_DROPS = {
    "oddsUrl": "",
    "sources": [
     {
-     "name": "RipHeadz",
-     "url": "https://ripheadz.com/checklists/2025-26-topps-true-football-bundesliga-checklist/"
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/"
     },
     {
-     "name": "Tier Kards",
-     "url": "https://tierkards.com/en/products/topps-true-bundesliga-25-26-hobby-box-pre-order-31-12-26-tier-kards"
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/sports/topps"
+    },
+    {
+     "name": "RipHeadz",
+     "url": "https://ripheadz.com/checklists/2025-26-topps-true-football-bundesliga-checklist/"
     }
    ]
   },
@@ -2137,6 +1904,138 @@ window.BPM_DROPS = {
     {
      "name": "CardWire",
      "url": "https://cardwire.com/wire/2026-11-24-gta-vi-trading-cards-hit-hobby-shelves-dec-18-as-panini-s-fortnite-chase-sells-for-10-000"
+    }
+   ]
+  },
+  {
+   "id": "topps-museum-26",
+   "name": "2026 Topps Museum Collection Baseball",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Baseball",
+   "date": "2026-12-07",
+   "dateNote": "Dec 7 at 1 PM ET on Topps EQL. Moved from Nov 11.",
+   "summary": "Topps’ high-end baseball box: one pack with an on-card autograph, an autograph relic and a relic in every box.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "$419.99 (Topps price)",
+     "contents": "1 pack of 8 cards; 1 on-card autograph, 1 autograph relic and 1 relic per box.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/sports/topps"
+    }
+   ]
+  },
+  {
+   "id": "topps-t205-26",
+   "name": "2026 Topps T205 Baseball",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Baseball",
+   "date": "2026-12-07",
+   "dateNote": "Dec 7 at 2 PM ET on Topps EQL. Moved from Nov 13.",
+   "summary": "A tribute to the 1911 T205 tobacco cards, sold as four-box cartons.",
+   "formats": [
+    {
+     "name": "Four-Box Carton",
+     "price": "$219.99 (Topps price)",
+     "contents": "4 boxes of 4 packs, 10 cards per pack; 1 autograph per carton.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/sports/topps"
+    }
+   ]
+  },
+  {
+   "id": "topps-hoops-2627",
+   "name": "2026-27 Topps Hoops Basketball",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Basketball",
+   "date": "2026-12-10",
+   "dateNote": "Listed for Dec 10. Mega boxes ($60) listed for Dec 17.",
+   "summary": "The return of Hoops under Topps, an affordable basketball set for building rookie runs.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "$30 (CardWire listing)",
+     "contents": "Configuration not published yet. Value and hanger boxes also listed.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/sports/topps"
+    }
+   ]
+  },
+  {
+   "id": "topps-star-wars-masterwork-26",
+   "name": "2026 Topps Star Wars Masterwork",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Entertainment",
+   "date": "2026-12-01",
+   "dateNote": "Topps relisted it Nov 30 for Dec 1 at 12 PM ET on EQL, per Breaking Analytics. CardWire lists Dec 2.",
+   "summary": "Premium Star Wars set in mini boxes, with two autographs per master box.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "$499.99 (Topps price)",
+     "contents": "4 mini boxes of 5 cards; 2 autographs per master box.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/sports/topps"
     }
    ]
   }

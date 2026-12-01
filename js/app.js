@@ -285,6 +285,15 @@
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
           ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this as it comes in.</p>' : ''}
         </div>
+        ${c.cl && c.clUrl ? `<div class="cl-live" style="border:1px solid var(--color-border,#ddd);border-radius:8px;padding:10px 12px">
+          <div class="lbl" style="font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.06em;opacity:.75">Card Ladder · real data, read ${esc(c.cl.read)}</div>
+          <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:6px">
+            <div><div class="lbl">Last sale</div><b class="mono">${moneyFull(c.cl.lastSold)}</b> <span class="muted" style="font-size:var(--text-xs)">${esc(c.cl.lastSoldDate || '')}</span></div>
+            <div><div class="lbl">3-month change</div><b class="mono ${c.cl.growth3m == null ? '' : dir(c.cl.growth3m)}">${c.cl.growth3m == null ? 'Too few sales' : pct(c.cl.growth3m)}</b></div>
+            ${c.cl.sales3m != null ? `<div><div class="lbl">Sales (3 mo.)</div><b class="mono">${c.cl.sales3m.toLocaleString()}</b></div>` : ''}
+          </div>
+          <p class="note" style="margin-top:6px">Data: <a href="${esc(c.clUrl)}" target="_blank" rel="noopener">Card Ladder</a>, ${esc(c.cl.window)}.</p>
+        </div>` : ''}
         <div id="drawer-mine" data-ref="${c.id}">${saveRow(c)}</div>
         <div class="chart-wrap">${bigChart(c)}</div>
         <div class="stat-grid">
