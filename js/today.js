@@ -127,6 +127,45 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 
+/* Today & tonight's games (Today page) */
+document.addEventListener('DOMContentLoaded', () => {
+  const { ED, byId, esc, ext, icon, short, dir, pct, signal } = window.BPM;
+  const T = ED.tonight, sec = document.getElementById('tonight-sec'), box = document.getElementById('tonight');
+  if (!sec || !T || !Array.isArray(T.games) || !T.games.length) return;
+  const TP = window.BPM_TEAMPICK;
+  const LIVE_MS = 4 * 36e5; // keep a game up for about 4 hours after it starts
+  let mine = new Set();
+  function paint() {
+    const now = Date.now();
+    const games = T.games.map((g, i) => ({ ...g, i, t: g.start ? new Date(g.start).getTime() : null }))
+      .filter((g) => g.t == null || g.t + LIVE_MS > now)
+      .map((g) => ({ ...g, mine: (g.teams || []).some((k) => mine.has(k)) }))
+      .sort((a, b) => (b.mine - a.mine) || ((a.t || 0) - (b.t || 0)) || (a.i - b.i));
+    sec.hidden = false;
+    if (T.label) document.getElementById('tonight-kicker').textContent = T.label;
+    if (!games.length) {
+      box.innerHTML = '<p class="muted">Today’s games are done. Results and card moves will be in the next edition.</p>';
+      return;
+    }
+    box.innerHTML = games.map((g) => {
+      const live = g.t != null && g.t <= now;
+      const chips = (g.cards || []).filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))} <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span></button>`; }).join('');
+      return `<article class="panel tg${g.mine ? ' tg-mine' : ''}">
+        <div class="tg-top"><span class="chip">${esc(g.league)}</span>${g.mine ? '<span class="chip gold">Your team</span>' : ''}<span class="tg-time mono">${live ? 'Under way' : esc(g.time || '')}</span></div>
+        <h3 class="tg-game">${esc(g.game)}</h3>
+        ${g.tv || g.stakes ? `<p class="tg-meta">${esc([g.tv, g.stakes].filter(Boolean).join(' · '))}</p>` : ''}
+        ${g.players && g.players.length ? `<p class="tg-players"><span class="muted">Watch:</span> ${esc(g.players.join(', '))}</p>` : ''}
+        <p class="tg-angle">${esc(g.angle || '')}</p>
+        ${chips ? `<div class="card-chips">${chips}</div>` : ''}
+        ${(g.links || []).length ? `<div class="linkrow">${g.links.map((l) => `<a href="${l.url}" ${ext}>${esc(l.label)}${icon('out')}</a>`).join('')}</div>` : ''}
+      </article>`;
+    }).join('');
+  }
+  paint();
+  setInterval(paint, 5 * 60000);
+  if (TP) TP.whenReady(async () => { mine = new Set(await TP.get()); paint(); });
+});
+
 /* Your teams + weekly picks (Today page) */
 document.addEventListener('DOMContentLoaded', () => {
   const { esc } = window.BPM;

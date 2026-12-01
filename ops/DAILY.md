@@ -50,7 +50,31 @@ Clone it, edit only the data files below, check them, then commit and push.
      saved "Card Ladder login" credential (members-only; it rate-limits with HTTP 429, so go
      slowly and don't retry in a tight loop). Credit Card Ladder wherever its numbers appear.
    - Before overwriting, move yesterday's edition into `BPM_ARCHIVE` (same file).
-   - Don't leave "tonight" items about games that have already been played.
+   - Don't leave "tonight" items about games that have already been played. Replace `tonight` every day.
+
+2b. **Today & tonight: Games That Move Cards** → `js/data-edition.js` (`BPM_EDITION.tonight`)
+   - This sits at the top of the Today page, so it matters most. Find the games being played
+     today and tonight (Eastern time) that are most likely to move card prices: national-TV and
+     prime-time games, rookies and young stars playing, milestone chases, injury returns,
+     rivalries, playoff or cup stakes, debuts, and big soccer fixtures (Champions League,
+     Europa League, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, MLS/NWSL playoffs).
+   - Check every game against an official schedule page you read today (NFL.com, NBA.com,
+     MLB.com, NHL.com, ESPN schedule pages, the league or UEFA site). Never guess a start time.
+     If a game is postponed or the time can't be confirmed, leave it out.
+   - Pick 6–10 games. Mix sports, and include at least one soccer fixture whenever one is on.
+   - Shape:
+     `tonight: { label: 'Tuesday, Dec 1 · Today & tonight', games: [{ league, game, start, time, tv, stakes, teams[], players[], angle, cards[], links[{label,url}] }] }`
+     - `league`: NFL, NBA, MLB, NHL, College, Soccer or WNBA.
+     - `start`: ISO time with the Eastern offset, e.g. `2026-12-01T19:30:00-05:00`. The page hides
+       a game about 4 hours after it starts, and marks it "Under way" once it starts.
+     - `time`: the same time for display, e.g. `7:30 PM ET`. For European soccer, give the ET time.
+     - `teams`: keys from `js/data-teams.js`, so members' favorite teams show first.
+     - `players`: 1–3 names whose cards are most in play.
+     - `angle`: one or two short, hedged sentences on why the game could move cards. No advice.
+     - `cards`: Bullpen 50 card ids that apply (optional).
+     - `links`: the schedule or preview page you used.
+   - Also make the headline, `quick` items and `watch` list lead with what matters today and tonight,
+     not only last night. Don't leave items about games that have already been played.
 
 3. **Product drops** → `js/data-drops.js` (`window.BPM_DROPS.products[]`)
    - Check for new product announcements, checklists, odds and date changes from Topps,
@@ -88,7 +112,7 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 ```bash
 for f in js/data-*.js; do node --check "$f" || exit 1; done
-node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const bad=window.BPM_NEWS.items.flatMap(i=>i.teams.filter(t=>!K.has(t)));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}console.log('ok')"
+node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}console.log('ok')"
 ```
 
 Then:

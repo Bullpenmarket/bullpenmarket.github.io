@@ -676,6 +676,19 @@ dialog.drawer[open] { animation: slidein 260ms cubic-bezier(.2,.8,.2,1); }
 @media (max-width: 1040px) { .home-drops { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .home-drops { grid-template-columns: 1fr; } }
 
+/* ---------- Today & tonight's games ---------- */
+.tonight-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 1040px) { .tonight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .tonight-grid { grid-template-columns: 1fr; } }
+.tg { display: grid; gap: 8px; align-content: start; padding: 16px; }
+.tg-mine { border-color: oklch(from #E8B23A l c h / 0.55); }
+.tg-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tg-time { margin-left: auto; font-size: 12px; color: var(--gold); font-weight: 700; }
+.tg-game { font-size: 1.15rem; line-height: 1.25; margin: 0; }
+.tg-meta, .tg-players { font-size: var(--text-sm); color: var(--slate); margin: 0; }
+.tg-players { color: var(--chalk); }
+.tg-angle { font-size: var(--text-sm); margin: 0; }
+
 /* ---------- Nav dropdowns ---------- */
 .nav { align-items: center; }
 .nav-group { position: relative; }
