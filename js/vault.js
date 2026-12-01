@@ -17,7 +17,7 @@
       <div class="col-grid">${data.length ? data.map((c) => `
         <a class="panel col-tile" href="#c=${c.id}">
           <div class="cover">${c.cover_path && ph[c.cover_path] ? `<img src="${ph[c.cover_path]}" alt="">` : `<span>${esc(c.name.charAt(0))}</span>`}</div>
-          <div class="body"><b>${esc(c.name)}</b><span class="note">@${esc(c.username)}${c.is_mine ? ' (you)' : ''} · ${c.item_count} card${c.item_count == 1 ? '' : 's'}${c.total_value ? ' · ' + money(c.total_value) : ''}</span>
+          <div class="body"><b>${esc(c.name)}</b><span class="note">@${esc(c.username)}${c.is_mine ? ' (you)' : ''} · ${c.item_count} card${c.item_count == 1 ? '' : 's'}${c.total_value && !A.pricesPaused ? ' · ' + money(c.total_value) : ''}</span>
           ${c.description ? `<span class="note clamp2">${esc(c.description)}</span>` : ''}</div>
         </a>`).join('') : '<div class="panel soon" style="grid-column:1/-1"><b>The Vault is empty so far.</b><p class="note" style="margin-top:6px">Be the first: open a collection in your portfolio and switch on “Shared in Vault.”</p></div>'}</div>`;
   }
@@ -27,6 +27,7 @@
     ui.innerHTML = '<p class="note">Loading…</p>';
     const { data: c, error } = await A.client.rpc('vault_collection', { cid: id });
     if (error) { ui.innerHTML = `<p style="margin-bottom:12px"><a href="#">← Back to the Vault</a></p><p class="form-msg err">${esc(error.message)}</p>`; return; }
+    if (A.pricesPaused) c.items.forEach((i) => { i.value = null; i.chg_30d = null; i.last_sale = null; });
     const ph = await A.photoUrls(c.items.map((i) => i.photo_path));
     const total = c.items.reduce((s, i) => s + (i.value ? i.value * i.qty : 0), 0);
     ui.innerHTML = `

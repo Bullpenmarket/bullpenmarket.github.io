@@ -71,6 +71,7 @@
       <p class="form-msg" role="status" id="ct-msg" style="margin-top:12px"></p>${sampleNote()}`;
     const q = $('#ct-q'); let t;
     const search = async () => {
+      if (A.pricesPaused) { q.disabled = true; $('#ct-results').innerHTML = '<li class="note" style="padding:10px 18px">Card prices are paused while we set up an accurate price source, so picks and scoring for the Bullpen 10 are on hold. Nothing you entered is lost.</li>'; return; }
       const rows = await A.searchCards(q.value, Number(C.min_value));
       const have = new Set(picks.map((p) => p.card_ref));
       $('#ct-results').innerHTML = rows.length ? rows.map((r) => `<li><button type="button" data-add="${esc(r.card_ref)}" ${have.has(r.card_ref) || n >= 10 ? 'disabled' : ''}><span>${esc(r.title)} <span class="muted">${esc(r.grade || '')}</span></span><span class="mono">${moneyFull(r.value)} ${pctTxt(r.chg_30d)}</span><span class="add">${have.has(r.card_ref) ? 'Picked' : 'Add'}</span></button></li>`).join('')

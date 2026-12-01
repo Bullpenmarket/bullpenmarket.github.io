@@ -130,15 +130,18 @@
     return { error, data };
   }
 
-  // Card Ladder prices (card_prices table, refreshed daily)
+  // Card prices are PAUSED: the card_prices table still holds preview numbers, so the site shows no
+  // database prices until an accurate data source is in place. Set to false to turn them back on.
+  const PRICES_PAUSED = true;
   async function prices(refs) {
+    if (PRICES_PAUSED) return {};
     const list = [...new Set((refs || []).filter(Boolean))];
     if (!client || !list.length) return {};
     const { data } = await client.from('card_prices').select('*').in('card_ref', list);
     return Object.fromEntries((data || []).map((r) => [r.card_ref, r]));
   }
   async function searchCards(q, minValue = 0) {
-    if (!client) return [];
+    if (!client || PRICES_PAUSED) return [];
     const words = String(q || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/\s+/).filter((w) => w.length > 1).slice(0, 6);
     let qb = client.from('card_prices').select('*').gte('value', minValue).order('value', { ascending: false }).limit(300);
     const key = words.find((w) => !/^(psa|bgs|sgc|cgc|\d+)$/.test(w));
@@ -197,6 +200,7 @@
     saveCard,
     prices,
     searchCards,
+    pricesPaused: PRICES_PAUSED,
     photoUrls,
     paintHeader,
     signOut,
