@@ -85,7 +85,7 @@
   // ---------- Layout ----------
   const NAV = [
     ['index.html', 'Today'],
-    ['Market', [['board.html', 'The Board', 'Top 25 vintage + 25 modern movers'], ['auctions.html', 'Live Auctions', 'Closing soon at every house'], ['archive.html', 'Archive', 'Past editions']]],
+    ['Market', [['board.html', 'The Board', 'Weekly movers, Card Ladder values'], ['auctions.html', 'Live Auctions', 'Closing soon at every house'], ['archive.html', 'Archive', 'Past editions']]],
     ['News', [['news.html', 'Player & Team News', 'In-depth stories and your teams'], ['week.html', 'Card & Player of the Week', 'Our weekly pick']]],
     ['Product Drops', [['drops.html', 'New & Upcoming', 'Chase cards, checklists, odds'], ['wax.html', 'Sealed Wax', 'Box prices vs. MSRP']]],
     ['community.html', 'Community'],
@@ -99,7 +99,7 @@
     const el = document.getElementById('site-header');
     el.outerHTML = `
       <a class="skip" href="#main">Skip to content</a>
-      <div class="tape" role="region" aria-label="Bullpen 50 ticker"><span class="tape-label">BULLPEN 50${window.BPM_CARDS && window.BPM_CARDS.sample ? ' · SAMPLE' : ''}</span><div class="tape-track">${tapeItems}${tapeItems}</div></div>
+      <div class="tape" role="region" aria-label="Weekly Movers ticker"><span class="tape-label">WEEKLY MOVERS${window.BPM_CARDS && window.BPM_CARDS.sample ? ' · SAMPLE' : ''}</span><div class="tape-track">${tapeItems}${tapeItems}</div></div>
       <header class="site-header">
         <div class="wrap header-row">
           <a class="brand" href="index.html" aria-label="Bullpen Market home"><img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54"></a>
@@ -133,7 +133,7 @@
           <div class="foot-grid">
             <div>
               <img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54">
-              <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: the day’s top 25 vintage and top 25 modern movers, the news that moves them, and the auctions worth watching. A new edition most mornings.</p>
+              <p class="muted" style="font-size:var(--text-sm);max-width:44ch">The daily sports card market report: the news that moves cards, your teams, the auctions worth watching, and a weekly board of risers and fallers. A new edition most mornings.</p>
             </div>
             <div><h4>Read</h4><ul>${NAV_FLAT.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>
             <div><h4>Members</h4><ul>

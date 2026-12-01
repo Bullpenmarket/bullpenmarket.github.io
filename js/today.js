@@ -20,12 +20,12 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="snap-row"><span class="muted">${esc(v.label)}</span><span><span class="mono">${esc(v.value)}</span> <span class="muted">· ${esc(v.sub)}</span></span></div>
     <p class="note">Source: <a href="${v.url}" ${ext}>${esc(v.source)}</a></p>`;
   const ups = CARDS.filter((x) => signal(x) > 0.05).length, downs = CARDS.filter((x) => signal(x) < -0.05).length;
-  $('#breadth').innerHTML = `<div class="snap-row" style="border:0;padding-bottom:0"><span class="muted">Bullpen 50 breadth</span><span class="mono"><span class="up">${ups} up</span> · <span class="down">${downs} down</span></span></div><div class="breadth-bar" aria-hidden="true"><span style="width:${(ups / 50) * 100}%"></span><span style="width:${(downs / 50) * 100}%"></span></div>`;
+  $('#breadth').innerHTML = `<div class="snap-row" style="border:0;padding-bottom:0"><span class="muted">Weekly breadth</span><span class="mono"><span class="up">${ups} up</span> · <span class="down">${downs} down</span></span></div><div class="breadth-bar" aria-hidden="true"><span style="width:${(ups / CARDS.length) * 100}%"></span><span style="width:${(downs / CARDS.length) * 100}%"></span></div>`;
 
   // Movers
   function renderMovers(f) {
     const pool = CARDS.filter((x) => f === 'all' || x.era === f);
-    const risers = pool.filter((x) => signal(x) > 0.05).sort((a, b) => signal(b) - signal(a)).slice(0, f === 'all' ? 20 : 12);
+    const risers = pool.filter((x) => signal(x) > 0.05).sort((a, b) => signal(b) - signal(a)).slice(0, 12);
     const fallers = pool.filter((x) => signal(x) < -0.05).sort((a, b) => signal(a) - signal(b)).slice(0, 5);
     const row = (x, i) => `<li><button class="row" data-card="${x.id}" aria-label="${esc(x.player)} ${esc(x.title)} details"><span class="rank">${String(i + 1).padStart(2, '0')}</span><span class="who"><b>${esc(x.player)}</b><span><span class="era-tag">${x.era === 'vintage' ? 'VIN' : 'MOD'}</span>${esc(x.title)} · ${esc(x.grade)}</span></span>${spark(x.series, 84, 28, x.era === 'modern' ? 8 : 31)}<span class="val">${money(x.value)}</span>${pill(signal(x))}</button></li>`;
     $('#risers').innerHTML = risers.length ? risers.map(row).join('') : '<li class="empty">No risers in this group today. That happens in a cold tape.</li>';
@@ -40,8 +40,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const best = CARDS.filter((x) => signal(x) != null).sort((a, b) => signal(b) - signal(a))[0];
   $('#averages').innerHTML = `<div class="panel-head"><h3>Board Averages</h3><span class="chip">Card Ladder</span></div>
     <div style="padding:4px 18px 10px">
-      <div class="snap-row"><span>Vintage 25 <span class="muted">· 30-day avg</span></span>${pill(avg(vin.map(signal)))}</div>
-      <div class="snap-row"><span>Modern 25 <span class="muted">· 7-day avg</span></span>${pill(avg(mod.map(signal)))}</div>
+      <div class="snap-row"><span>Vintage <span class="muted">· 30-day avg</span></span>${pill(avg(vin.map(signal)))}</div>
+      <div class="snap-row"><span>Modern <span class="muted">· 7-day avg</span></span>${pill(avg(mod.map(signal)))}</div>
       <div class="snap-row"><span>Hottest card</span><button class="card-chip" data-card="${best.id}">${esc(best.player)} <span class="mono up">${pct(signal(best))}</span></button></div>
     </div>`;
   $('#mover-seg').addEventListener('click', (e) => {

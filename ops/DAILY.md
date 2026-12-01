@@ -71,7 +71,7 @@ Clone it, edit only the data files below, check them, then commit and push.
      - `teams`: keys from `js/data-teams.js`, so members' favorite teams show first.
      - `players`: 1–3 names whose cards are most in play.
      - `angle`: one or two short, hedged sentences on why the game could move cards. No advice.
-     - `cards`: Bullpen 50 card ids that apply (optional).
+     - `cards`: Weekly Movers card ids (only ids that exist in js/data-cards.js) that apply (optional).
      - `links`: the schedule or preview page you used.
    - Also make the headline, `quick` items and `watch` list lead with what matters today and tonight,
      not only last night. Don't leave items about games that have already been played.
@@ -96,21 +96,28 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Item: `{product, drop (product id or ""), base, baseLabel, now, nowLabel, asOf, src{name,url}}`.
    - Also refresh box `price` strings in `data-drops.js` when a public source publishes a newer price.
 
-5. **Bullpen 50 values** → `js/data-cards.js` (`window.BPM_CARDS`)
-   - Pick today's top 25 vintage and top 25 modern cards from Card Ladder (don't reuse the same
-     50 every day). For each, record the Card Ladder value, 1/7/30/90-day % change and recent
-     price history for that exact card and grade.
-   - Set `asOf` to today and `sample: false` (top level and on each card you filled in). Cards
-     you couldn't reach on Card Ladder keep `sample: true` or get dropped. Never invent a value.
-   - Exact card identity on every card (this drives the eBay and Card Ladder links and the slab tile):
-     `parallel` ("Base", "Silver", "Refractor", "Young Guns", "Rookie Stars"...), `number` (e.g. "136",
-     "US1"), `grade`, `clName` (Card Ladder's exact full name, e.g. "2023 Prizm Victor Wembanyama Base
-     #136 PSA 10"), `clUrl` (that card's page, `https://www.cardladder.com/ladder/card/<slug>`) and
-     `idVerified: true`. Copy them from the Card Ladder card page you used for the value.
-     Rebuild `title` = year + set + parallel + #number, and `query` = year + set + player + parallel
-     (leave out "Base") + #number + grade.
-     If you can't open the exact page, leave `clUrl` empty and `idVerified: false`. Never guess a slug
-     or a card number.
+5. **Weekly Movers card values** → `js/data-cards.js` (`window.BPM_CARDS`). MONDAYS ONLY.
+   - Do NOT touch card values on any other day. The daily update is news, the morning edition,
+     drops, wax and team following. Card prices must be exact, so they are refreshed once a week.
+   - Never write a card price, % move or "up/down" claim about a specific card in the edition,
+     news or social copy unless it comes from that card's Card Ladder page read this week, or from a
+     linked sold result (auction house, eBay sold). Never use remembered or estimated prices.
+   - Monday refresh, in order:
+     a. For each card in `js/data-cards.js`, get its `clUrl` page as raw HTML (fetch with raw HTML on
+        and cache off; go slowly, about 5 at a time) and save it to `/tmp/clh/card-<id>.html`.
+        The page holds `window.__NUXT__` with the card's `stats` and `dailySales`.
+     b. Run `node tools/cl-refresh.js /tmp/clh <today YYYY-MM-DD>`. It writes the Card Ladder
+        value, 1/7/30/90-day change, 30-day average sale and sales count, last sale and a 90-day chart
+        of real daily sale prices. Any card whose page can't be read, or whose Card Ladder label no
+        longer matches `clName`, is removed automatically. Read the printed report.
+     c. Update the "week of" date in `index.html` and `board.html` (search "week of").
+   - Adding a card: only with an exact Card Ladder page you opened, whose `window.__NUXT__` card
+     `label` matches the card and grade. Copy `clName` (= label), `clUrl`, `number`, `parallel`,
+     `grade`, `year`, `set` from that page; then run step b. Many modern cards (for example
+     Skenes 2024 Topps Chrome Update #USC27, Elly De La Cruz 2024 Topps Chrome #44, Roman Anthony
+     2026 Topps Chrome #225, Travis Hunter 2025 Prizm #301, Fernando Mendoza 2026 Topps Chrome #351,
+     Mahomes 2017 Prizm base #269) have no public Card Ladder page, so they stay off the board until
+     an accurate data partner is in place. Never guess a slug, number or value.
    - Images: never copy, download or hotlink card photos from eBay, Card Ladder, auction houses or PSA.
      The site draws its own slab-label tile. Only fill `img` + `imgCredit` with the owner's own photo
      or a licensed image source.

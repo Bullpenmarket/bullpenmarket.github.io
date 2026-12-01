@@ -17,8 +17,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const total = live.reduce((a, c) => a + c.value, 0);
     const nn = (a) => a.filter((v) => v != null);
     $('#board-summary').innerHTML = `
-      <div><div class="lbl">Vintage 25 · 30-day avg</div><div class="v ${dir(avg(nn(vin.map((c) => c.change.d30))))}">${pct(avg(nn(vin.map((c) => c.change.d30))))}</div></div>
-      <div><div class="lbl">Modern 25 · 30-day avg</div><div class="v ${dir(avg(nn(mod.map((c) => c.change.d30))))}">${pct(avg(nn(mod.map((c) => c.change.d30))))}</div></div>
+      <div><div class="lbl">Vintage · 30-day avg</div><div class="v ${dir(avg(nn(vin.map((c) => c.change.d30))))}">${pct(avg(nn(vin.map((c) => c.change.d30))))}</div></div>
+      <div><div class="lbl">Modern · 30-day avg</div><div class="v ${dir(avg(nn(mod.map((c) => c.change.d30))))}">${pct(avg(nn(mod.map((c) => c.change.d30))))}</div></div>
       <div><div class="lbl">Advancers / Decliners</div><div class="v"><span class="up">${ups}</span> <span class="muted">/</span> <span class="down">${downs}</span></div></div>
       <div><div class="lbl">Board value <span class="muted" style="font-size:9px">(${live.length} cards)</span></div><div class="v">${money(total)}</div></div>`;
   }
