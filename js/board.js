@@ -1,6 +1,7 @@
 /* The Board */
 document.addEventListener('DOMContentLoaded', () => {
   const { CARDS, esc, money, dir, pct, pill, chg, signal, spark } = window.BPM;
+  const B = window.BPM;
   const $ = (s) => document.querySelector(s);
   const st = { q: '', era: 'all', sport: 'all', win: 'sig', sort: 'win', desc: true };
   const sports = [...new Set(CARDS.map((c) => c.sport))];
@@ -31,14 +32,14 @@ document.addEventListener('DOMContentLoaded', () => {
     $('#board-empty').hidden = r.length > 0;
     document.querySelector('[data-sort="win"]').textContent = winLabel() + (st.sort === 'win' ? (st.desc ? ' ▼' : ' ▲') : '');
     $('#board-body').innerHTML = r.map((c) => `<tr data-card="${c.id}" tabindex="0" aria-label="${esc(c.player)} ${esc(c.title)} details">
-      <td><b>${esc(c.player)}</b><span class="sub">${esc(c.title)} · ${esc(c.grade)}</span></td>
+      <td><div class="bp-id">${B.slab(c, 'xs')}<div><b>${esc(c.player)}</b><span class="sub">${esc(c.title)} · ${esc(c.grade)}</span></div></div></td>
       <td><span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${c.era === 'vintage' ? 'Vintage' : 'Modern'}</span></td>
       <td class="muted">${esc(c.sport)}</td>
       <td class="r mono">${money(c.value)}</td>
       <td class="r">${chg(c.change.d1)}</td><td class="r">${chg(c.change.d7)}</td><td class="r">${chg(c.change.d30)}</td>
       <td class="r">${pill(mv(c))}</td>
       <td class="r">${spark(c.series, 96, 28, 30)}</td></tr>`).join('');
-    $('#board-cards').innerHTML = r.map((c) => `<li><button class="panel bcard" data-card="${c.id}"><span><b>${esc(c.player)}</b><br><span class="sub">${c.era === 'vintage' ? 'VIN' : 'MOD'} · ${esc(c.title)} · ${esc(c.grade)}</span></span><span class="r"><span class="mono" style="display:block;font-weight:700">${money(c.value)}</span>${chg(mv(c))}</span></button></li>`).join('');
+    $('#board-cards').innerHTML = r.map((c) => `<li><button class="panel bcard" data-card="${c.id}">${B.slab(c, 'xs')}<span><b>${esc(c.player)}</b><br><span class="sub">${c.era === 'vintage' ? 'VIN' : 'MOD'} · ${esc(c.title)} · ${esc(c.grade)}</span></span><span class="r"><span class="mono" style="display:block;font-weight:700">${money(c.value)}</span>${chg(mv(c))}</span></button></li>`).join('');
   }
   document.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('click', () => {
     const k = b.dataset.sort;

@@ -299,7 +299,7 @@ h3 { font-size: var(--text-xl); line-height: 1.05; font-weight: 800; }
 @media (max-width: 760px) {
   .board-table-wrap { display: none; }
   .board-cards { display: grid; gap: 8px; }
-  .bcard { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 14px; width: 100%; text-align: left; }
+  .bcard { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; padding: 14px; width: 100%; text-align: left; }
   .bcard b { font-weight: 700; }
   .bcard .sub { color: var(--slate); font-size: var(--text-xs); }
   .bcard .r { text-align: right; }
@@ -829,3 +829,35 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
 .acct-menu a:hover, .acct-menu button:hover, .acct-menu a:focus-visible, .acct-menu button:focus-visible { background: var(--ink-3); color: var(--chalk); }
 .acct-menu button { border-top: 1px solid var(--line); margin-top: 4px; border-radius: 0 0 var(--radius-md) var(--radius-md); }
 .acct-menu button b { color: var(--gold); }
+
+/* ---------- Slab label tile (designed, not a photo) ---------- */
+.slab { --acc: var(--gold); width: 132px; aspect-ratio: 5 / 8; flex: none; border-radius: 10px; padding: 7px; background: linear-gradient(160deg, oklch(from #F3F0E8 l c h / 0.16), oklch(from #F3F0E8 l c h / 0.04)); border: 1px solid var(--line-2); box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 6px; }
+.slab.mod { --acc: var(--up); }
+.slab-lbl { background: var(--chalk); color: var(--ink); border-radius: 5px; padding: 5px 6px; display: flex; justify-content: space-between; gap: 4px; border-top: 3px solid var(--acc); }
+.slab-meta { display: flex; flex-direction: column; min-width: 0; font-size: 8.5px; line-height: 1.2; }
+.slab-meta b { font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
+.slab-meta span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.slab-par { color: #6A5310; font-weight: 600; }
+.slab.mod .slab-par { color: #146B45; }
+.slab-grade { font-family: var(--font-mono); font-weight: 700; font-size: 17px; line-height: 1; text-align: center; display: flex; flex-direction: column; justify-content: center; }
+.slab-grade small { font-size: 7.5px; letter-spacing: .08em; }
+.slab-win { flex: 1; border-radius: 5px; background: radial-gradient(120% 80% at 30% 20%, var(--ink-4), var(--ink)); border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; padding: 8px; overflow: hidden; position: relative; }
+.slab-win::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, transparent 0 10px, oklch(from #F3F0E8 l c h / 0.025) 10px 11px); }
+.slab-sport { font-size: 9px; text-transform: uppercase; letter-spacing: .14em; color: var(--acc); }
+.slab-name { font-family: var(--font-display); font-weight: 800; font-size: 26px; line-height: .9; text-transform: uppercase; white-space: nowrap; }
+.slab-yr { font-family: var(--font-mono); font-size: 11px; color: var(--slate); align-self: flex-end; }
+.slab.xs { width: 34px; padding: 2px; border-radius: 4px; gap: 2px; box-shadow: none; }
+.slab.xs .slab-lbl { padding: 2px; border-top-width: 2px; border-radius: 2px; min-height: 8px; }
+.slab.xs .slab-meta, .slab.xs .slab-grade small, .slab.xs .slab-sport, .slab.xs .slab-name, .slab.xs .slab-yr { display: none; }
+.slab.xs .slab-grade { font-size: 7px; margin: 0 auto; }
+.slab.xs .slab-win { padding: 0; border-radius: 2px; }
+.slab-photo { width: 132px; margin: 0; flex: none; }
+.slab-photo img { width: 100%; border-radius: 8px; display: block; }
+.slab-photo figcaption { font-size: 10px; color: var(--slate); margin-top: 4px; }
+.slab-photo.xs { width: 34px; } .slab-photo.xs figcaption { display: none; }
+.drawer-id { display: flex; gap: 18px; align-items: flex-start; }
+.id-list { display: grid; gap: 8px; margin: 0; min-width: 0; font-size: var(--text-sm); }
+.id-list dt { color: var(--slate); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .08em; }
+.id-list dd { margin: 0; overflow-wrap: anywhere; }
+.id-list a { color: var(--gold); }
+.bp-id { display: flex; gap: 10px; align-items: center; }

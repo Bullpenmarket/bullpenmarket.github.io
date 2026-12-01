@@ -57,7 +57,9 @@
     const full = encodeURIComponent(c.query);
     const short = encodeURIComponent(`${c.player.split('/')[0].trim()} ${c.year.slice(0, 4)} ${c.set.replace(/\(.*\)/, '').trim()}`.trim());
     return [
-      { name: 'Card Ladder', sub: 'Price history & sales', url: 'https://app.cardladder.com/' },
+      c.clUrl
+        ? { name: 'Card Ladder', sub: 'This exact card and grade', url: c.clUrl }
+        : { name: 'Card Ladder', sub: 'Search (exact page being confirmed)', url: 'https://app.cardladder.com/' },
       { name: 'eBay sold', sub: 'Recent sold listings', url: `https://www.ebay.com/sch/i.html?_nkw=${full}&LH_Sold=1&LH_Complete=1` },
       { name: 'eBay live auctions', sub: 'Ending soonest', url: `https://www.ebay.com/sch/i.html?_nkw=${full}&LH_Auction=1&_sop=1` },
       { name: 'Goldin', sub: 'Search live lots', url: `https://goldin.co/buy?search=${short}` },
@@ -65,6 +67,18 @@
       { name: 'Heritage', sub: 'Search lots & archives', url: `https://sports.ha.com/c/search-results.zx?N=0&Ntt=${short}` },
       { name: 'Pristine', sub: 'Trading card auctions', url: 'https://www.pristineauction.com/auction/category/trading-cards' },
     ];
+  }
+
+  // ---------- Slab label tile ----------
+  // A designed label, not a photo. Real images render only from a licensed source or our own photos (c.img + c.imgCredit).
+  function slab(c, size = '') {
+    const g = String(c.grade || '').split(' ');
+    const grader = g[0] || '', num = g.slice(1).join(' ');
+    if (c.img) return `<figure class="slab-photo ${size}"><img src="${esc(c.img)}" alt="${esc(c.player + ' ' + c.title + ' ' + c.grade)}" loading="lazy">${c.imgCredit ? `<figcaption>${esc(c.imgCredit)}</figcaption>` : ''}</figure>`;
+    return `<div class="slab ${size} ${c.era === 'vintage' ? 'vin' : 'mod'}" role="img" aria-label="${esc(c.player + ', ' + c.title + ', ' + c.grade)}">
+      <div class="slab-lbl"><span class="slab-meta"><b>${esc(c.year)} ${esc(c.set)}</b><span>${esc(c.player)}</span><span class="slab-par">${esc(c.parallel || 'Parallel pending')}${c.number ? ' &middot; #' + esc(c.number) : ''}</span></span><span class="slab-grade"><small>${esc(grader)}</small>${esc(num)}</span></div>
+      <div class="slab-win"><span class="slab-sport">${esc(c.sport)}</span>${(() => { const n = c.player.split('/')[0].trim().split(' ').filter((w) => !/^(Jr\.?|Sr\.?|II|III)$/.test(w)).slice(-1)[0] || ''; const fs = Math.max(13, Math.min(26, Math.floor(200 / Math.max(n.length, 1)))); return `<span class="slab-name" style="font-size:${fs}px">${esc(n)}</span>`; })()}<span class="slab-yr">${esc(String(c.year).slice(0, 4))}</span></div>
+    </div>`;
   }
 
   // ---------- Layout ----------
@@ -258,6 +272,15 @@
         <button class="close-btn" aria-label="Close card details">${icon('x')}</button>
       </div>
       <div class="drawer-body">
+        <div class="drawer-id">
+          ${slab(c)}
+          <dl class="id-list">
+            <div><dt>Parallel</dt><dd>${esc(c.parallel || 'To be confirmed')}</dd></div>
+            <div><dt>Card #</dt><dd>${c.number ? '#' + esc(c.number) : 'To be confirmed'}</dd></div>
+            <div><dt>Grade</dt><dd>${esc(c.grade)}</dd></div>
+            <div><dt>Card Ladder</dt><dd>${c.clUrl ? `<a href="${esc(c.clUrl)}" target="_blank" rel="noopener">${esc(c.clName)}</a>` : '<span class="muted">Exact page being confirmed</span>'}</dd></div>
+          </dl>
+        </div>
         <div>
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
           ${c.sample ? '<p class="note" style="margin-top:6px">Sample value for the preview. Live Card Ladder data replaces this as it comes in.</p>' : ''}
@@ -314,7 +337,7 @@
     return d > 0 ? `${d}d ${h}h ${String(m).padStart(2, '0')}m` : `${h}h ${String(m).padStart(2, '0')}m`;
   }
 
-  window.BPM = { CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, openCard, countdown, ext };
+  window.BPM = { CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, slab, openCard, countdown, ext };
 
   document.addEventListener('DOMContentLoaded', () => {
     header();

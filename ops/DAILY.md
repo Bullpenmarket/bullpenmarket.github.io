@@ -102,6 +102,18 @@ Clone it, edit only the data files below, check them, then commit and push.
      price history for that exact card and grade.
    - Set `asOf` to today and `sample: false` (top level and on each card you filled in). Cards
      you couldn't reach on Card Ladder keep `sample: true` or get dropped. Never invent a value.
+   - Exact card identity on every card (this drives the eBay and Card Ladder links and the slab tile):
+     `parallel` ("Base", "Silver", "Refractor", "Young Guns", "Rookie Stars"...), `number` (e.g. "136",
+     "US1"), `grade`, `clName` (Card Ladder's exact full name, e.g. "2023 Prizm Victor Wembanyama Base
+     #136 PSA 10"), `clUrl` (that card's page, `https://www.cardladder.com/ladder/card/<slug>`) and
+     `idVerified: true`. Copy them from the Card Ladder card page you used for the value.
+     Rebuild `title` = year + set + parallel + #number, and `query` = year + set + player + parallel
+     (leave out "Base") + #number + grade.
+     If you can't open the exact page, leave `clUrl` empty and `idVerified: false`. Never guess a slug
+     or a card number.
+   - Images: never copy, download or hotlink card photos from eBay, Card Ladder, auction houses or PSA.
+     The site draws its own slab-label tile. Only fill `img` + `imgCredit` with the owner's own photo
+     or a licensed image source.
 
 6. **Card & Player of the Week** → `js/data-week.js` (Mondays only)
    - Move the old picks into `past[]`. Pick one card and one player. Rotate sports, and use a
@@ -112,7 +124,7 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 ```bash
 for f in js/data-*.js; do node --check "$f" || exit 1; done
-node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}console.log('ok')"
+node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>c.parallel===undefined||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.filter(c=>c.clUrl).length+'/'+C.length,'cards link to an exact Card Ladder page')"
 ```
 
 Then:
