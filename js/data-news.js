@@ -4,6 +4,51 @@ window.BPM_NEWS = {
  "window": "Nov 29 games & news",
  "items": [
   {
+   "id": "n-tonight-1130",
+   "league": "NBA",
+   "teams": [
+    "nba-san-antonio-spurs",
+    "nhl-chicago-blackhawks"
+   ],
+   "players": [
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "Connor Bedard"
+   ],
+   "headline": "Tonight: Wembanyama and Harper sit in Milwaukee; Bedard out until about late March",
+   "dek": "The Spurs rest their two young stars on a back-to-back. The Blackhawks keep winning without Bedard.",
+   "body": [
+    "San Antonio ruled out Victor Wembanyama (lower back management) and Dylan Harper (left hip) for tonight's game at Milwaukee, the second night of a back-to-back after Wemby's 40-point game against Boston.",
+    "In hockey, Connor Bedard is listed out with an estimated return around March 23 after shoulder surgery. Chicago has won five straight without him."
+   ],
+   "cardAngle": "One rest night rarely moves prices, but repeat back issues for Wemby would be worth watching. A four-month absence is a bigger test for Bedard's cards.",
+   "watch": [
+    {
+     "card": "2023-24 Prizm Victor Wembanyama RC",
+     "q": "2023 Prizm Wembanyama 136 PSA 10"
+    },
+    {
+     "card": "2023-24 Upper Deck Young Guns Connor Bedard",
+     "q": "2023 Young Guns Bedard 201 PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://www.ksat.com/sports/2026/11/30/victor-wembanyama-dylan-harper-wont-play-against-bucks/"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892829"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/jets/news/gameday-blackhawks-at-jets-x6545"
+    }
+   ],
+   "date": "2026-11-30"
+  },
+  {
    "id": "n-mendoza-first-win",
    "league": "NFL",
    "teams": [

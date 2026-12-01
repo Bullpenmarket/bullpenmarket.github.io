@@ -8,10 +8,47 @@ window.BPM_EDITION = {
   headline: 'Lockout clock hits midnight while trophy cards keep clearing seven figures',
   dek: 'Baseball’s labor deal expires tonight, modern prices cooled through November, and the very top of the market still found $1M buyers.',
 
+  // Games That Move Cards: today and tonight. Replaced every morning.
+  tonight: {
+    label: 'Monday, Nov 30 · Tonight',
+    games: [
+      { league: 'NFL', game: 'Panthers at Buccaneers', start: '2026-11-30T20:15:00-05:00', time: '8:15 PM ET', tv: 'ESPN',
+        stakes: 'Monday Night Football. Carolina (5-5) leads the NFC South; Tampa Bay (3-7) won the first meeting 43-13.',
+        teams: ['nfl-carolina-panthers', 'nfl-tampa-bay-buccaneers'], players: ['Bryce Young', 'Tetairoa McMillan', 'Baker Mayfield'],
+        angle: 'Both quarterbacks practiced fully and carry no game status. Tampa Bay is without three defensive backs, so a big night from Young or McMillan in prime time could bring buyers to their cards.',
+        cards: [], links: [{ label: 'USA Today', url: 'https://www.usatoday.com/story/sports/football/nfl/2026/11/30/nfl-games-today-monday-night-football-nov-30-2026-schedule/93015068007/' }, { label: 'Panthers.com', url: 'https://www.panthers.com/news/5-things-to-watch-as-the-panthers-head-to-tampa-for-a-prime-time-showdown' }] },
+      { league: 'NBA', game: 'Lakers at Rockets', start: '2026-11-30T19:30:00-05:00', time: '7:30 PM ET', tv: 'NBCSN',
+        stakes: 'National TV. Two of the West’s top teams: Lakers 16-4, Rockets 15-5.',
+        teams: ['nba-los-angeles-lakers', 'nba-houston-rockets'], players: ['Luka Dončić', 'Austin Reaves'],
+        angle: 'Dončić is off the injury report on the second night of a back-to-back after scoring 38 on Sunday. He leads the league in scoring, and big national-TV games tend to keep his rookie cards in demand.',
+        cards: ['luka-18p'], links: [{ label: 'Fox Sports 990', url: 'https://foxsports990.iheart.com/content/2026-11-30-lakers-vs-rockets-injury-report-nov-30/' }, { label: 'Yahoo Sports', url: 'https://sports.yahoo.com/nba/articles/lakers-significant-injury-news-big-215433617.html' }] },
+      { league: 'NBA', game: 'Celtics at Mavericks', start: '2026-11-30T20:00:00-05:00', time: '8:00 PM ET', tv: 'NBC Sports Boston, KFAA',
+        stakes: 'Dallas goes for a sixth straight win. Boston beat the Mavs by a wide margin on Nov. 15.',
+        teams: ['nba-boston-celtics', 'nba-dallas-mavericks'], players: ['Cooper Flagg', 'Jayson Tatum'],
+        angle: 'Flagg averages 24.8 points and 6.8 assists. His rookie cards cooled in November, so a strong win streak is the kind of run that can slow that slide.',
+        cards: ['flagg-25tc'], links: [{ label: 'AP', url: 'https://apnews.com/article/boston-celtics-jayson-tatum-kyrie-irving-dallas-mavericks-0b0f7769c6ee491e956ccfe8539fc03d' }, { label: 'Reuters', url: 'https://www.reuters.com/sports/basketball/cooper-flagg-mavericks-ride-hot-hand-into-clash-vs-slumping-celtics--flm-2026-11-30/' }] },
+      { league: 'NBA', game: 'Spurs at Bucks', start: '2026-11-30T20:00:00-05:00', time: '8:00 PM ET', tv: 'Local (MyMi, DAZN SAS)',
+        stakes: 'San Antonio (17-4) is first in the West. Milwaukee is 3-18.',
+        teams: ['nba-san-antonio-spurs', 'nba-milwaukee-bucks'], players: ['Victor Wembanyama', 'Dylan Harper'],
+        angle: 'Wembanyama (lower back management) and Harper (hip) are both out on the second night of a back-to-back. A rest night alone rarely moves prices, but watch for any update on Wemby’s back.',
+        cards: ['wemby-23p', 'harper-25tc'], links: [{ label: 'KSAT', url: 'https://www.ksat.com/sports/2026/11/30/victor-wembanyama-dylan-harper-wont-play-against-bucks/' }, { label: 'AP', url: 'https://apnews.com/article/victor-wembanyama-san-antonio-spurs-milwaukee-bucks-boston-celtics-8fb645c6592641ea9687002d743a748f' }] },
+      { league: 'NBA', game: 'Thunder at Nets', start: '2026-11-30T19:30:00-05:00', time: '7:30 PM ET', tv: 'Local (YES on DAZN, KSBI)',
+        stakes: 'Oklahoma City (10-10) tries to end a four-game skid with seven players out, including Holmgren and Jalen Williams.',
+        teams: ['nba-oklahoma-city-thunder', 'nba-brooklyn-nets'], players: ['Shai Gilgeous-Alexander'],
+        angle: 'SGA has scored 30 or more in eight straight games. Individual streaks can support his cards even while the team struggles.',
+        cards: ['sga-18p'], links: [{ label: 'Reuters', url: 'https://www.reuters.com/sports/basketball/hobbled-thunder-look-snap-4-game-skid-vs-nets--flm-2026-11-30/' }, { label: 'NetsDaily', url: 'https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle' }] },
+      { league: 'NHL', game: 'Blackhawks at Jets', start: '2026-11-30T19:30:00-05:00', time: '7:30 PM ET', tv: 'ESPN+, CHSN',
+        stakes: 'Chicago has won five straight, all without Connor Bedard.',
+        teams: ['nhl-chicago-blackhawks', 'nhl-winnipeg-jets'], players: ['Frank Nazar', 'Connor Bedard'],
+        angle: 'Bedard had shoulder surgery and is listed out until about late March. Long absences can soften a young star’s card prices, while teammates like Nazar get more attention.',
+        cards: ['bedard-23yg'], links: [{ label: 'NHL.com', url: 'https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-november-30-2026' }, { label: 'ESPN', url: 'https://www.espn.com/nhl/game/_/gameId/401892829' }] },
+    ],
+  },
+
   // "The 60-second version" — three things to know
   quick: [
     { tag: 'Baseball', text: 'MLB’s labor deal expires at 11:59 p.m. ET tonight and a lockout is widely expected. Modern baseball rookies (Skenes, Anthony, De La Cruz) are the cards most exposed to an offseason with no headlines.', links: [{ label: 'AP', url: 'https://apnews.com/article/mlb-lockout-what-to-know-7a793856c4d78cc0e698d72c3008cb73' }] },
-    { tag: 'Market', text: 'November was a cooling month for modern: Collector Nation’s modern index fell 4.7% while vintage slipped only 0.6%. Fanatics Premier’s monthly total dropped to $39.3M, and 13 of 17 repeat sales sold for less.', links: [{ label: 'Collector Nation', url: 'https://thecollectornation.com/hobby-index/sports' }, { label: 'PreGrade', url: 'https://pregradecards.com/blog/this-week-in-the-hobby-november-27-2026' }] },
+    { tag: 'Tonight', text: 'Wembanyama and Dylan Harper sit tonight in Milwaukee (back and hip management). Dončić plays in Houston on national TV, Flagg goes for a sixth straight win, and the Panthers visit Tampa on Monday Night Football.', links: [{ label: 'KSAT', url: 'https://www.ksat.com/sports/2026/11/30/victor-wembanyama-dylan-harper-wont-play-against-bucks/' }, { label: 'Fox Sports 990', url: 'https://foxsports990.iheart.com/content/2026-11-30-lakers-vs-rockets-injury-report-nov-30/' }, { label: 'USA Today', url: 'https://www.usatoday.com/story/sports/football/nfl/2026/11/30/nfl-games-today-monday-night-football-nov-30-2026-schedule/93015068007/' }] },
     { tag: 'Football', text: 'Fernando Mendoza won his first NFL start Sunday night, 16-13 at Cleveland, with 174 yards and a touchdown. His cards had already sold about 9,500 copies (roughly $240K) in 30 days. He is our Card of the Week.', links: [{ label: 'AP', url: 'https://apnews.com/article/raiders-browns-score-mendoza-watson-6c3e1c09033a75f6331f454fb3912f6e' }, { label: 'Collector Nation', url: 'https://thecollectornation.com/' }, { label: 'Card of the Week', url: 'week.html' }] },
   ],
 
@@ -134,7 +171,7 @@ window.BPM_EDITION = {
 
   // What to watch today and this week
   watch: [
-    { when: 'This week', what: 'Mendoza card prices after his first win', why: 'Rookie QB prices react to national-TV games' },
+    { when: 'Tonight 8:15 PM ET', what: 'Panthers at Buccaneers on MNF', why: 'Prime-time games move young QB and WR cards' },
     { when: 'Tonight 11:59 PM ET', what: 'MLB labor deal expires', why: 'A lockout would freeze baseball news' },
     { when: 'Tue Dec 1', what: 'PSA backlog update', why: 'Shows how much graded supply is coming' },
     { when: 'Sun Dec 6', what: 'Goldin 100 and REA Fall Catalog close', why: 'Top-end price check for vintage' },

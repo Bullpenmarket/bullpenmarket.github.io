@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Why it moved
   const effLabel = { bullish: '▲ Likely up', bearish: '▼ Likely down', mixed: '● Mixed', watch: '● Watch' };
-  const chips = (ids) => ids.filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))} <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span></button>`; }).join('');
+  const chips = (ids) => ids.filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))}${x.sample ? '' : ` <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span>`}</button>`; }).join('');
   $('#why').innerHTML = ED.why.map((w, i) => `
     <article class="panel why">
       <div style="display:grid;gap:14px;align-content:start">
@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     box.innerHTML = games.map((g) => {
       const live = g.t != null && g.t <= now;
-      const chips = (g.cards || []).filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))} <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span></button>`; }).join('');
+      const chips = (g.cards || []).filter((id) => byId[id]).map((id) => { const x = byId[id]; return `<button class="card-chip" data-card="${id}">${esc(short(x))}${x.sample ? '' : ` <span class="mono ${dir(signal(x))}">${pct(signal(x))}</span>`}</button>`; }).join('');
       return `<article class="panel tg${g.mine ? ' tg-mine' : ''}">
         <div class="tg-top"><span class="chip">${esc(g.league)}</span>${g.mine ? '<span class="chip gold">Your team</span>' : ''}<span class="tg-time mono">${live ? 'Under way' : esc(g.time || '')}</span></div>
         <h3 class="tg-game">${esc(g.game)}</h3>
