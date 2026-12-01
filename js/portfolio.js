@@ -8,7 +8,7 @@
 
   const STATUS = { own: 'Own', buying: 'Buying', watching: 'Watching' };
   const pctv = (a, b) => (a != null && b ? ((a - b) / b) * 100 : null);
-  const pctTxt = (v) => (v == null ? '—' : `<span class="${v > 0.05 ? 'up' : v < -0.05 ? 'down' : ''}">${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1)}%</span>`);
+  const pctTxt = (v) => (v == null ? '—' : `<span class="${v > 0.05 ? 'up' : v < -0.05 ? 'down' : ''}">${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%</span>`);
   const day = (d) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '');
   const sampleChip = (p) => (p && p.source === 'sample' ? ' <span class="chip" style="font-size:9px;padding:1px 5px">Sample</span>' : '');
   const thumb = (i) => (i.photo_path && photos[i.photo_path] ? `<img src="${photos[i.photo_path]}" alt="">` : `<span>${esc((i.player || i.title || '?').trim().charAt(0))}</span>`);
@@ -81,6 +81,7 @@
         <div class="acts">
           ${isCard ? `<button class="icon-btn" data-photo="${i.id}" aria-label="${i.photo_path ? 'Replace' : 'Add'} photo" title="${i.photo_path ? 'Replace' : 'Add'} photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg></button>` : ''}
           ${i.card_ref && window.BPM.byId[i.card_ref] ? `<button class="btn" data-card="${i.card_ref}" style="min-height:36px;padding:6px 10px">Details</button>` : ''}
+          <button class="btn" data-edit="${i.id}" aria-label="Edit ${esc(i.title)}" style="min-height:36px;padding:6px 10px">Edit</button>
           <button class="icon-btn" data-del="${i.id}" aria-label="Remove ${esc(i.title)}" title="Remove">${icon('x')}</button>
         </div>
       </li>`;
@@ -292,6 +293,8 @@
 
     // Remove + photos
     $('#pf-list').addEventListener('click', async (e) => {
+      const ed = e.target.closest('[data-edit]');
+      if (ed) { openEdit(items.find((i) => String(i.id) === ed.dataset.edit)); return; }
       const ph = e.target.closest('[data-photo]');
       if (ph) { photoFor = Number(ph.dataset.photo); $('#pf-photo').click(); return; }
       const b = e.target.closest('[data-del]'); if (!b) return;
@@ -303,6 +306,50 @@
       colItems = colItems.filter((x) => x.item_id !== it.id);
       renderCards();
     });
+    // Edit
+    const ef = $('#f-edit');
+    let editing = null;
+    function openEdit(it) {
+      if (!it) return;
+      editing = it;
+      const card = it.kind === 'card';
+      ef.querySelectorAll('[data-card-only]').forEach((r) => (r.hidden = !card));
+      $('#edit-title').textContent = it.title;
+      ef.status.value = it.status; ef.qty.value = it.qty || 1;
+      ef.cost.value = it.cost != null ? it.cost : ''; ef.target_price.value = it.target_price != null ? it.target_price : '';
+      ef.grade.value = it.grade || ''; ef.notes.value = it.notes || '';
+      msg(ef.querySelector('.form-msg'), '');
+      $('#pf-add').hidden = true;
+      $('#pf-edit').hidden = false;
+      $('#pf-edit').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      (card ? ef.cost : ef.notes).focus({ preventScroll: true });
+    }
+    const closeEdit = () => { editing = null; $('#pf-edit').hidden = true; ef.reset(); };
+    $('#edit-cancel').addEventListener('click', closeEdit);
+    ef.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!editing) return;
+      const m = ef.querySelector('.form-msg');
+      const card = editing.kind === 'card';
+      const num = (v) => (v === '' ? null : Number(v));
+      const patch = { notes: ef.notes.value.trim() || null };
+      if (card) {
+        const qty = Math.round(Number(ef.qty.value));
+        if (!(qty >= 1 && qty <= 999)) return msg(m, 'Quantity must be between 1 and 999.', 'err');
+        const cost = num(ef.cost.value), tp = num(ef.target_price.value);
+        if ((cost != null && !(cost >= 0)) || (tp != null && !(tp >= 0))) return msg(m, 'Prices can’t be negative.', 'err');
+        Object.assign(patch, { status: ef.status.value, qty, cost, target_price: tp, grade: ef.grade.value.trim() || null });
+      }
+      const btn = ef.querySelector('[type=submit]'); btn.disabled = true;
+      const { data, error } = await A.client.from('watch_items').update(patch).eq('id', editing.id).select().single();
+      btn.disabled = false;
+      if (error) return msg(m, error.message, 'err');
+      Object.assign(editing, data);
+      const row = editing.id;
+      closeEdit(); renderCards();
+      const li = $(`[data-edit="${row}"]`); if (li) li.closest('li').scrollIntoView({ block: 'center' });
+    });
+
     $('#pf-photo').addEventListener('change', async (e) => {
       const file = e.target.files[0]; e.target.value = '';
       const it = items.find((i) => i.id === photoFor);
