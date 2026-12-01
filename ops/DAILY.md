@@ -122,6 +122,9 @@ Clone it, edit only the data files below, check them, then commit and push.
      The site draws its own slab-label tile. Only fill `img` + `imgCredit` with the owner's own photo
      or a licensed image source.
 
+   - Portfolio, Vault and Bullpen 10 prices are PAUSED (`PRICES_PAUSED` in `js/auth.js`). Do not
+     change that flag or write to the `card_prices` table without the owner's approval.
+
 6. **Card & Player of the Week** → `js/data-week.js` (Mondays only)
    - Move the old picks into `past[]`. Pick one card and one player. Rotate sports, and use a
      soccer pick often.
