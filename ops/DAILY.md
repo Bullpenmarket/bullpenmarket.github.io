@@ -58,6 +58,21 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Only big news: deaths, major injuries, trades and signings, firings, labor news, record games,
      tournament starts and wins. Newest first. Set `updated` to the real current Eastern time.
    - `cardAngle` is one plain sentence or "". No card prices, % moves or "cards are up" claims here.
+   - **Golf leaderboard row** (`BPM_LIVE.golf`, shown above the Happening Now cards). Tournament weeks
+     only: PGA Tour, DP World Tour, LIV and LPGA events with a star in the field, plus every major,
+     The Players and the Ryder/Presidents/Solheim Cup. The page shows an event from 2 days before
+     `start` through the day after `end`; remove finished events after that.
+     - Before round 1: `status: "upcoming"`, 2-5 short `notes` (start day, key tee times, defending
+       champion), `leaders: []`.
+     - During play: `status: "live"`, `round` ("Round 2"), `asOf` = the time of the report you read,
+       top 5-10 `leaders` `{pos, name, toPar, thru}` (thru = hole number or "F").
+     - After the final round: `status: "final"` with the final top 5-10.
+     - Scores must come from a news article read this run (AP, Golf Channel, GOLF.com, Golf Digest,
+       ESPN or Reuters articles, the tour's own news articles). Do NOT read PGATour.com leaderboard or
+       scoring pages, and do not use any scoring API: the PGA Tour terms ban automated collection and
+       commercial use of its real-time scoring. `url` = that article. `board` = the official
+       leaderboard page, as a plain link for readers only.
+     - Use full player names spelled as the source spells them. Never guess a score or a hole.
 
 2. **Today's edition (short blog)** → `js/data-edition.js` (`window.BPM_EDITION`)
    - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
@@ -147,7 +162,7 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 ```bash
 for f in js/data-*.js; do node --check "$f" || exit 1; done
-node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition','data-live'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));if(!window.BPM_AUCTIONS||!window.BPM_ARCHIVE){console.error('data-edition.js lost BPM_AUCTIONS or BPM_ARCHIVE');process.exit(1)}const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const LV=(window.BPM_LIVE||{}).items||[];const badL=LV.filter(x=>!x.title||!x.source||!/^https:[/][/]/.test(x.url||'')||/[$][0-9]/.test(x.title+(x.cardAngle||'')));if(badL.length){console.error('Happening Now items need title, source, https url and no dollar prices',badL.map(x=>x.title));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).concat(LV.flatMap(x=>x.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>(c.value!=null&&c.mode!=='players')||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.length,'Weekly Movers entries,',LV.length,'Happening Now items')"
+node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition','data-live'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));if(!window.BPM_AUCTIONS||!window.BPM_ARCHIVE){console.error('data-edition.js lost BPM_AUCTIONS or BPM_ARCHIVE');process.exit(1)}const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const LV=(window.BPM_LIVE||{}).items||[];const badL=LV.filter(x=>!x.title||!x.source||!/^https:[/][/]/.test(x.url||'')||/[$][0-9]/.test(x.title+(x.cardAngle||'')));if(badL.length){console.error('Happening Now items need title, source, https url and no dollar prices',badL.map(x=>x.title));process.exit(1)}const GF=(window.BPM_LIVE||{}).golf||[];const badG=GF.filter(e=>!e.event||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(e.start||'')||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(e.end||'')||!['upcoming','live','final'].includes(e.status)||!e.source||!/^https:[/][/]/.test(e.url||'')||/leaderboard|scoring/i.test(e.url)||(e.leaders||[]).length>10||(e.status!=='upcoming'&&!(e.leaders||[]).length)||/[$][0-9]/.test(JSON.stringify(e)));if(badG.length){console.error('golf leaderboard entries need event, dates, status, a news-article url (not a scoring page), 1-10 leaders once started, no dollar amounts',badG.map(e=>e.event));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).concat(LV.flatMap(x=>x.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>(c.value!=null&&c.mode!=='players')||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.length,'Weekly Movers entries,',LV.length,'Happening Now items,',GF.length,'golf events')"
 ```
 
 Then:

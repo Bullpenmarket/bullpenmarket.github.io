@@ -887,3 +887,26 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
 .intro-x { width: 44px; height: 44px; border: 0; background: transparent; color: var(--chalk-2); font-size: 24px; line-height: 1; cursor: pointer; border-radius: var(--radius-sm); }
 .intro-x:hover { color: var(--chalk); background: var(--ink-3); }
 @media (max-width: 760px) { .intro-inner { flex-direction: column; align-items: stretch; } .intro-act { flex-wrap: wrap; } .intro-act .btn { flex: 1; justify-content: center; } .intro-x { position: absolute; right: 8px; top: 8px; } .intro-bar { position: relative; } .intro-inner p { padding-right: 36px; } }
+
+/* Golf leaderboard row (tournament weeks) */
+.golf-tape { display: flex; align-items: stretch; height: 38px; margin-bottom: 12px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #07101A; font-family: var(--font-mono); font-size: 12.5px; }
+.golf-tape[hidden] { display: none; }
+.golf-tape .tape-label { border-radius: 0; }
+.gt-view { flex: 1; overflow: hidden; display: flex; align-items: center; }
+.gt-track { display: flex; white-space: nowrap; animation: tape 90s linear infinite; }
+.golf-tape:hover .gt-track, .golf-tape:focus-within .gt-track { animation-play-state: paused; }
+.gt-run { display: inline-flex; align-items: center; gap: 22px; padding: 0 22px; }
+.gt-ev { display: inline-flex; align-items: center; gap: 10px; }
+.gt-ev a { color: var(--gold); text-decoration: none; }
+.gt-ev a:hover { text-decoration: underline; }
+.gt-st { color: var(--chalk-2); font-size: 11.5px; }
+.gt-p { display: inline-flex; align-items: baseline; gap: 7px; color: var(--chalk); }
+.gt-p i { font-style: normal; color: var(--chalk-2); min-width: 2ch; text-align: right; }
+.gt-p b { font-weight: 700; }
+.gt-p em { font-style: normal; color: var(--chalk-2); font-size: 11.5px; }
+.gt-mine { background: oklch(from #E8B23A l c h / 0.16); border-radius: 4px; padding: 2px 6px; }
+.gt-note { color: var(--chalk); }
+.gt-note + .gt-note::before { content: "·"; color: var(--chalk-2); margin-right: 22px; margin-left: -12px; }
+.gt-src { color: var(--chalk-2); font-size: 11.5px; text-decoration: underline; text-underline-offset: 2px; }
+.gt-sep { width: 1px; height: 18px; background: var(--line-2); }
+@media (prefers-reduced-motion: reduce) { .gt-view { overflow-x: auto; } .gt-track { animation: none; } .gt-run[aria-hidden] { display: none; } }

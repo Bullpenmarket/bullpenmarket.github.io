@@ -204,12 +204,44 @@ document.addEventListener('DOMContentLoaded', () => {
 /* Happening Now strip (js/data-live.js, refreshed during the day) */
 (function () {
   const L = window.BPM_LIVE; const sec = document.getElementById('live-sec');
-  if (!L || !L.items || !L.items.length || !sec) return;
+  if (!L || !sec) return;
+  const hasItems = !!(L.items && L.items.length);
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   let mine = new Set(); try { mine = new Set(JSON.parse(localStorage.getItem('bpm_fav_teams') || '[]')); } catch (e) {}
-  const items = L.items.map((x, i) => ({ ...x, i, m: (x.teams || []).some((t) => mine.has(t)) })).sort((a, b) => (b.m - a.m) || (a.i - b.i));
+  const items = (L.items || []).map((x, i) => ({ ...x, i, m: (x.teams || []).some((t) => mine.has(t)) })).sort((a, b) => (b.m - a.m) || (a.i - b.i));
   const u = new Date(L.updated);
   document.getElementById('live-upd').textContent = isNaN(u) ? '' : 'Updated ' + u.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET';
+  if (!hasItems) document.getElementById('live').hidden = true;
   document.getElementById('live').innerHTML = items.map((x) => `<li class="live-item"><div class="live-meta"><span class="chip gold">${esc(x.sport)}</span>${x.m ? '<span class="chip outline-gold">Your team</span>' : ''}<span class="muted">${esc(x.when)}</span></div><a class="live-title" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>${x.cardAngle ? `<p class="live-angle">${esc(x.cardAngle)}</p>` : ''}<span class="live-src">${esc(x.source)}</span></li>`).join('');
-  sec.hidden = false;
+  const golfShown = renderGolf(L.golf, mine, esc);
+  if (hasItems || golfShown) sec.hidden = false;
 })();
+
+/* Golf leaderboard row for tournament weeks (BPM_LIVE.golf). A snapshot from news coverage, not live scoring. */
+function renderGolf(G, mine, esc) {
+  const box = document.getElementById('golf-tape');
+  if (!box || !Array.isArray(G) || !G.length) return false;
+  const etDay = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  const shift = (d, n) => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+  const slug = (n) => 'golf-' + String(n).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const evs = G.filter((e) => e.start && e.end && etDay >= shift(e.start, -2) && etDay <= shift(e.end, 1))
+    .map((e, i) => ({ ...e, i, m: (e.teams || []).some((t) => mine.has(t)) || (e.leaders || []).some((p) => mine.has(slug(p.name))) }))
+    .sort((a, b) => (b.m - a.m) || (a.i - b.i));
+  if (!evs.length) return false;
+  const cls = (v) => { const s = String(v).trim(); return /^-/.test(s) ? 'up' : /^\+/.test(s) ? 'down' : ''; };
+  const asOf = (s) => { const d = new Date(s); return isNaN(d) ? '' : d.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET'; };
+  const ext = 'target="_blank" rel="noopener noreferrer"';
+  const group = (e) => {
+    const st = e.status === 'final' ? 'Final' : e.status === 'live' ? [e.round, 'as of ' + asOf(e.asOf)].filter(Boolean).join(' · ') : 'Preview';
+    const body = (e.status === 'upcoming' || !(e.leaders || []).length)
+      ? (e.notes || []).map((n) => `<span class="gt-note">${esc(n)}</span>`).join('')
+      : e.leaders.slice(0, 10).map((p) => `<span class="gt-p${mine.has(slug(p.name)) ? ' gt-mine' : ''}"><i>${esc(p.pos)}</i>${esc(p.name)}<b class="${cls(p.toPar)}">${esc(p.toPar)}</b>${p.thru ? `<em>${esc(p.thru)}</em>` : ''}</span>`).join('');
+    return `<span class="gt-ev"><a href="${esc(e.board || e.url)}" ${ext}><b>${esc(e.event.toUpperCase())}</b></a><span class="gt-st">${esc(e.tour)} · ${esc(st)}</span></span>${body}<a class="gt-src" href="${esc(e.url)}" ${ext}>via ${esc(e.source)}</a>`;
+  };
+  const html = evs.map(group).join('<span class="gt-sep" aria-hidden="true"></span>');
+  const len = html.replace(/<[^>]+>/g, '').length;
+  box.innerHTML = `<span class="tape-label">GOLF</span><div class="gt-view"><div class="gt-track" style="animation-duration:${Math.max(40, Math.round(len * 0.22))}s"><div class="gt-run">${html}</div><div class="gt-run" aria-hidden="true">${html}</div></div></div>`;
+  box.querySelectorAll('.gt-run[aria-hidden] a').forEach((a) => a.setAttribute('tabindex', '-1'));
+  box.hidden = false;
+  return true;
+}
