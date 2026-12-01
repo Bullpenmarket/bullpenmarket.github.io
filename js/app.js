@@ -32,8 +32,11 @@
   const pill = (v) => (v == null ? '<span class="pill flat">—</span>' : `<span class="pill ${dir(v)}">${dir(v) === 'up' ? '▲' : dir(v) === 'down' ? '▼' : '■'} ${pct(v)}</span>`);
   const chg = (v) => `<span class="chg ${dir(v)}">${pct(v)}</span>`;
   // Signal window: modern moves on 7 days, vintage on 30 days
-  const signal = (c) => (c.era === 'modern' ? c.change.d7 : c.change.d30);
-  const signalLabel = (c) => (c.era === 'modern' ? '7D' : '30D');
+  const PLAYERS = !!(window.BPM_CARDS && window.BPM_CARDS.mode === 'players');
+  const signal = (c) => (PLAYERS || c.era === 'modern' ? c.change.d7 : c.change.d30);
+  const signalLabel = (c) => (PLAYERS || c.era === 'modern' ? '7D' : '30D');
+  const eraName = (c) => (c.era === 'vintage' ? 'Vintage' : c.era === 'tcg' ? 'TCG · ' + c.sport : 'Modern');
+  const eraTag = (c) => (c.era === 'vintage' ? 'VIN' : c.era === 'tcg' ? 'TCG' : 'MOD');
   const ext = 'target="_blank" rel="noopener noreferrer"';
   const short = (c) => {
     const p = c.player;
@@ -55,6 +58,18 @@
 
   // ---------- Deep-dive links ----------
   function links(c) {
+    if (PLAYERS) {
+      const q = encodeURIComponent(c.player.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+      return [
+        { name: 'Card Ladder', sub: 'Player index and top cards', url: c.idx.url },
+        { name: 'eBay sold', sub: 'Recent sold listings', url: `https://www.ebay.com/sch/i.html?_nkw=${q}+card&LH_Sold=1&LH_Complete=1` },
+        { name: 'eBay live auctions', sub: 'Ending soonest', url: `https://www.ebay.com/sch/i.html?_nkw=${q}+card&LH_Auction=1&_sop=1` },
+        { name: 'Goldin', sub: 'Search live lots', url: `https://goldin.co/buy?search=${q}` },
+        { name: 'Fanatics Collect', sub: 'Weekly auction search', url: `https://www.fanaticscollect.com/weekly-auction?q=${q}&type=WEEKLY` },
+        { name: 'Heritage', sub: 'Search lots & archives', url: `https://sports.ha.com/c/search-results.zx?N=0&Ntt=${q}` },
+        { name: 'PSA Auction Prices', sub: 'Graded sale history', url: 'https://www.psacard.com/auctionprices' },
+      ];
+    }
     const full = encodeURIComponent(c.query);
     const short = encodeURIComponent(`${c.player.split('/')[0].trim()} ${c.year.slice(0, 4)} ${c.set.replace(/\(.*\)/, '').trim()}`.trim());
     return [
@@ -85,7 +100,7 @@
   // ---------- Layout ----------
   const NAV = [
     ['index.html', 'Today'],
-    ['Market', [['board.html', 'The Board', 'Weekly movers, Card Ladder values'], ['auctions.html', 'Live Auctions', 'Closing soon at every house'], ['archive.html', 'Archive', 'Past editions']]],
+    ['Market', [['board.html', 'Weekly Movers', 'Player risers and fallers'], ['auctions.html', 'Live Auctions', 'Closing soon at every house'], ['archive.html', 'Archive', 'Past editions']]],
     ['News', [['news.html', 'Player & Team News', 'In-depth stories and your teams'], ['week.html', 'Card & Player of the Week', 'Our weekly pick']]],
     ['Product Drops', [['drops.html', 'New & Upcoming', 'Chase cards, checklists, odds'], ['wax.html', 'Sealed Wax', 'Box prices vs. MSRP']]],
     ['community.html', 'Community'],
@@ -95,7 +110,7 @@
   const NAV_FLAT = NAV.flatMap(([h, l]) => Array.isArray(l) ? l.map(([a, b]) => [a, b]) : [[h, l]]);
   function header() {
     const page = document.body.dataset.page;
-    const tapeItems = CARDS.map((c) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc(c.year.slice(0, 4))}</span><span class="${dir(signal(c))}">${signal(c) == null ? '' : dir(signal(c)) === 'up' ? '▲' : dir(signal(c)) === 'down' ? '▼' : '■'} ${pct(signal(c))}</span></a>`).join('');
+    const tapeItems = CARDS.map((c) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc((c.year || '').slice(0, 4))}</span><span class="${dir(signal(c))}">${signal(c) == null ? '' : dir(signal(c)) === 'up' ? '▲' : dir(signal(c)) === 'down' ? '▼' : '■'} ${pct(signal(c))}</span></a>`).join('');
     const el = document.getElementById('site-header');
     el.outerHTML = `
       <a class="skip" href="#main">Skip to content</a>
@@ -151,7 +166,7 @@
             </ul></div>
           </div>
           <div class="disclaimer">
-            <p>Bullpen Market is for information and entertainment only and is not financial advice. Card values are Card Ladder values, built from recent sales, and can change quickly. Always check sold comps and the cert number before you buy.</p>
+            <p>Bullpen Market is for information and entertainment only and is not financial advice. Weekly Movers shows % changes in Card Ladder player indexes, not single-card prices. Always check sold comps and the cert number before you buy.</p>
             <p>Bullpen Market is an independent publication. It is not affiliated with, endorsed by or sponsored by any league, team, player, card manufacturer, grading company, auction house, marketplace or price guide. Team names, player names and other trademarks belong to their owners and are used only to identify cards and news. Questions or copyright notices: <a href="mailto:info@bullpenmarket.com">info@bullpenmarket.com</a>.</p>
             <p>© 2026 Bullpen Market · bullpenmarket.com</p>
           </div>
@@ -264,10 +279,41 @@
     if (!c) return;
     const d = ensureDrawer();
     const news = (ED.news || []).filter((n) => (n.cards || []).includes(id)).concat((ED.why || []).filter((w) => (w.cards || []).includes(id)));
+    if (PLAYERS) {
+      d.innerHTML = `
+      <div class="drawer-head">
+        <div>
+          <span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${eraName(c)}${c.era === 'tcg' ? '' : ' · ' + esc(c.sport)}</span>
+          <h2 id="drawer-title" style="margin-top:10px">${esc(c.player)}</h2>
+          <p class="sub">${c.era === 'tcg' ? 'Card Ladder character index' : esc(c.team)}</p>
+        </div>
+        <button class="close-btn" aria-label="Close player details">${icon('x')}</button>
+      </div>
+      <div class="drawer-body">
+        <div class="price-line">${pill(c.change.d7)}<span class="muted" style="font-size:var(--text-sm)">this week</span></div>
+        <div class="stat-grid">
+          <div><div class="lbl">7 days</div><div class="v ${dir(c.change.d7)}">${pct(c.change.d7)}</div></div>
+          <div><div class="lbl">30 days</div><div class="v ${dir(c.change.d30)}">${pct(c.change.d30)}</div></div>
+          <div><div class="lbl">90 days</div><div class="v ${dir(c.change.d90)}">${pct(c.change.d90)}</div></div>
+          <div><div class="lbl">1 year</div><div class="v ${dir(c.y1)}">${pct(c.y1)}</div></div>
+        </div>
+        <p class="note">These are % changes in ${esc(c.player)}’s <a href="${esc(c.idx.url)}" target="_blank" rel="noopener">Card Ladder ${c.era === 'tcg' ? 'index' : 'player index'}</a>, which tracks ${c.idx.cards.toLocaleString()} key cards. Read ${esc(c.idx.read)}. We don’t list a single card price here. Use the links below to check real sales for the exact card you want.</p>
+        ${news.length ? `<div><div class="dd-title">In today’s report</div><ul class="drawer-news">${news.map((n) => `<li><b>${esc(n.title)}</b><span class="muted">${esc(n.effectText || '')}</span></li>`).join('')}</ul></div>` : ''}
+        <div>
+          <div class="dd-title">Check prices and live auctions</div>
+          <div class="dd-links">${links(c).map((l) => `<a href="${l.url}" ${ext}><div>${esc(l.name)}<span>${esc(l.sub)}</span></div>${icon('out')}</a>`).join('')}</div>
+        </div>
+      </div>`;
+      d.querySelector('.close-btn').addEventListener('click', () => d.close());
+      if (!d.open) d.showModal();
+      d.scrollTop = 0;
+      history.replaceState(null, '', '#' + id);
+      return;
+    }
     d.innerHTML = `
       <div class="drawer-head">
         <div>
-          <span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${c.era === 'vintage' ? 'Vintage' : 'Modern'} · ${esc(c.sport)}</span>
+          <span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${eraName(c)}${c.era === 'tcg' ? '' : ' · ' + esc(c.sport)}</span>
           <h2 id="drawer-title" style="margin-top:10px">${esc(c.player)}</h2>
           <p class="sub">${esc(c.title)} · ${esc(c.grade)}${c.team ? ' · ' + esc(c.team) : ''}</p>
         </div>
@@ -349,7 +395,7 @@
     return d > 0 ? `${d}d ${h}h ${String(m).padStart(2, '0')}m` : `${h}h ${String(m).padStart(2, '0')}m`;
   }
 
-  window.BPM = { CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, slab, openCard, countdown, ext };
+  window.BPM = { eraName, eraTag, PLAYERS, CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, slab, openCard, countdown, ext };
 
   document.addEventListener('DOMContentLoaded', () => {
     header();

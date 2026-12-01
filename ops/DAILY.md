@@ -96,32 +96,27 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Item: `{product, drop (product id or ""), base, baseLabel, now, nowLabel, asOf, src{name,url}}`.
    - Also refresh box `price` strings in `data-drops.js` when a public source publishes a newer price.
 
-5. **Weekly Movers card values** → `js/data-cards.js` (`window.BPM_CARDS`). MONDAYS ONLY.
-   - Do NOT touch card values on any other day. The daily update is news, the morning edition,
-     drops, wax and team following. Card prices must be exact, so they are refreshed once a week.
-   - Never write a card price, % move or "up/down" claim about a specific card in the edition,
-     news or social copy unless it comes from that card's Card Ladder page read this week, or from a
-     linked sold result (auction house, eBay sold). Never use remembered or estimated prices.
-   - Monday refresh, in order:
-     a. For each card in `js/data-cards.js`, get its `clUrl` page as raw HTML (fetch with raw HTML on
-        and cache off; go slowly, about 5 at a time) and save it to `/tmp/clh/card-<id>.html`.
-        The page holds `window.__NUXT__` with the card's `stats` and `dailySales`.
-     b. Run `node tools/cl-refresh.js /tmp/clh <today YYYY-MM-DD>`. It writes the Card Ladder
-        value, 1/7/30/90-day change, 30-day average sale and sales count, last sale and a 90-day chart
-        of real daily sale prices. Any card whose page can't be read, or whose Card Ladder label no
-        longer matches `clName`, is removed automatically. Read the printed report.
+5. **Weekly Movers** → `js/data-cards.js` (`window.BPM_CARDS`, `mode: "players"`). MONDAYS ONLY.
+   - Weekly Movers lists PLAYERS and TCG characters (Pokémon, Yu-Gi-Oh!, Magic, One Piece, Dragon Ball)
+     with the % change of their Card Ladder index, plus Card Ladder category indexes (CL50, Football,
+     Golf, Pokémon...). It shows NO dollar values and no single-card prices. Do not add any.
+   - Do NOT touch it on other days. The daily update is news, the morning edition, Happening Now,
+     drops, wax and team following.
+   - Never write a card price, % move or "up/down" claim about a specific card in the edition, news
+     or social copy unless it comes from a linked sold result (auction house, eBay sold). Player %
+     moves may be quoted only from this week's Weekly Movers data, credited to Card Ladder.
+   - Monday refresh:
+     a. For each entry, get `https://www.cardladder.com/players/<encodeURIComponent(clPlayer)>` as raw
+        HTML (raw HTML on, cache off, about 5 at a time) and save it to `/tmp/clw/<id>.html`. Also save
+        `https://www.cardladder.com/indexes` to `/tmp/clw/indexes.html`.
+     b. Run `node tools/cl-players.js /tmp/clw <today YYYY-MM-DD>`. Entries whose page doesn't hold
+        that exact index are removed automatically. Read the printed report.
      c. Update the "week of" date in `index.html` and `board.html` (search "week of").
-   - Adding a card: only with an exact Card Ladder page you opened, whose `window.__NUXT__` card
-     `label` matches the card and grade. Copy `clName` (= label), `clUrl`, `number`, `parallel`,
-     `grade`, `year`, `set` from that page; then run step b. Many modern cards (for example
-     Skenes 2024 Topps Chrome Update #USC27, Elly De La Cruz 2024 Topps Chrome #44, Roman Anthony
-     2026 Topps Chrome #225, Travis Hunter 2025 Prizm #301, Fernando Mendoza 2026 Topps Chrome #351,
-     Mahomes 2017 Prizm base #269) have no public Card Ladder page, so they stay off the board until
-     an accurate data partner is in place. Never guess a slug, number or value.
+   - Adding a player: only if `cardladder.com/players/<Name>` returns that exact player in its
+     `window.__NUXT__` data (`data[0].player.player`). Set `clPlayer` to Card Ladder's exact spelling
+     (e.g. "Patrick Mahomes II", "Ronald Acuna Jr."). Card Ladder has no index for some players
+     (Kareem Abdul-Jabbar, Elly De La Cruz, Travis Hunter, Fernando Mendoza, Scottie Scheffler); leave them off.
    - Images: never copy, download or hotlink card photos from eBay, Card Ladder, auction houses or PSA.
-     The site draws its own slab-label tile. Only fill `img` + `imgCredit` with the owner's own photo
-     or a licensed image source.
-
    - Portfolio, Vault and Bullpen 10 prices are PAUSED (`PRICES_PAUSED` in `js/auth.js`). Do not
      change that flag or write to the `card_prices` table without the owner's approval.
 
@@ -134,7 +129,7 @@ Clone it, edit only the data files below, check them, then commit and push.
 
 ```bash
 for f in js/data-*.js; do node --check "$f" || exit 1; done
-node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>c.parallel===undefined||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.filter(c=>c.clUrl).length+'/'+C.length,'cards link to an exact Card Ladder page')"
+node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>(c.value!=null&&c.mode!=='players')||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.filter(c=>c.clUrl).length+'/'+C.length,'cards link to an exact Card Ladder page')"
 ```
 
 Then:

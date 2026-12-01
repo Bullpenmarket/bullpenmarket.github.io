@@ -1,31 +1,32 @@
 /* The Board */
 document.addEventListener('DOMContentLoaded', () => {
-  const { CARDS, esc, money, dir, pct, pill, chg, signal, spark } = window.BPM;
+  const { eraTag, eraName, CARDS, esc, money, dir, pct, pill, chg, signal, spark } = window.BPM;
   const B = window.BPM;
   const $ = (s) => document.querySelector(s);
   const st = { q: '', era: 'all', sport: 'all', win: 'sig', sort: 'win', desc: true };
   const sports = [...new Set(CARDS.map((c) => c.sport))];
   $('#sport').insertAdjacentHTML('beforeend', sports.map((s) => `<option value="${s}">${s}</option>`).join(''));
   const mv = (c) => (st.win === 'sig' ? signal(c) : c.change[st.win]);
-  const winLabel = () => ({ sig: 'Move', d1: '1D', d7: '7D', d30: '30D', d90: '90D' }[st.win]);
+  const winLabel = () => ({ sig: 'This week', d1: '1D', d7: '7D', d30: '30D', d90: '90D' }[st.win]);
 
   function summary() {
     const avg = (a) => a.reduce((x, y) => x + y, 0) / (a.length || 1);
     const vin = CARDS.filter((c) => c.era === 'vintage'), mod = CARDS.filter((c) => c.era === 'modern');
-    const live = CARDS.filter((c) => c.value != null);
-    const ups = live.filter((c) => signal(c) > 0.05).length, downs = live.filter((c) => signal(c) < -0.05).length;
-    const total = live.reduce((a, c) => a + c.value, 0);
     const nn = (a) => a.filter((v) => v != null);
+    const ups = CARDS.filter((c) => signal(c) > 0.05).length, downs = CARDS.filter((c) => signal(c) < -0.05).length;
+    const IX = window.BPM_CARDS.indexes || [];
+    const ix = document.getElementById('cat-idx');
+    if (ix) ix.innerHTML = IX.map((i) => `<a class="idx" href="${i.url}" target="_blank" rel="noopener noreferrer"><div class="idx-name">${esc(i.label)}</div><div class="idx-val ${dir(i.d7)}">${pct(i.d7)}</div><div class="idx-sub">7 days · 30D ${pct(i.d30)}</div></a>`).join('');
     $('#board-summary').innerHTML = `
-      <div><div class="lbl">Vintage · 30-day avg</div><div class="v ${dir(avg(nn(vin.map((c) => c.change.d30))))}">${pct(avg(nn(vin.map((c) => c.change.d30))))}</div></div>
-      <div><div class="lbl">Modern · 30-day avg</div><div class="v ${dir(avg(nn(mod.map((c) => c.change.d30))))}">${pct(avg(nn(mod.map((c) => c.change.d30))))}</div></div>
-      <div><div class="lbl">Advancers / Decliners</div><div class="v"><span class="up">${ups}</span> <span class="muted">/</span> <span class="down">${downs}</span></div></div>
-      <div><div class="lbl">Board value <span class="muted" style="font-size:9px">(${live.length} cards)</span></div><div class="v">${money(total)}</div></div>`;
+      <div><div class="lbl">Vintage · 7-day avg</div><div class="v ${dir(avg(nn(vin.map(signal))))}">${pct(avg(nn(vin.map(signal))))}</div></div>
+      <div><div class="lbl">Modern · 7-day avg</div><div class="v ${dir(avg(nn(mod.map(signal))))}">${pct(avg(nn(mod.map(signal))))}</div></div>
+      <div><div class="lbl">TCG · 7-day avg</div><div class="v ${dir(avg(nn(CARDS.filter((c) => c.era === 'tcg').map(signal))))}">${pct(avg(nn(CARDS.filter((c) => c.era === 'tcg').map(signal))))}</div></div>
+      <div><div class="lbl">Risers / Fallers</div><div class="v"><span class="up">${ups}</span> <span class="muted">/</span> <span class="down">${downs}</span></div></div>`;
   }
   function list() {
     const q = st.q.toLowerCase();
     let r = CARDS.filter((c) => (st.era === 'all' || c.era === st.era) && (st.sport === 'all' || c.sport === st.sport) && (!q || `${c.player} ${c.title} ${c.team} ${c.grade}`.toLowerCase().includes(q)));
-    const key = { player: (c) => c.player, sport: (c) => c.sport, value: (c) => c.value, d1: (c) => c.change.d1, d7: (c) => c.change.d7, d30: (c) => c.change.d30, win: mv }[st.sort];
+    const key = { player: (c) => c.player, sport: (c) => c.sport, d30: (c) => c.change.d30, d90: (c) => c.change.d90, win: mv }[st.sort];
     r.sort((a, b) => { const x = key(a), y = key(b); if (x == null || y == null) return x == null && y == null ? 0 : x == null ? 1 : -1; const o = typeof x === 'string' ? x.localeCompare(y) : x - y; return st.desc ? -o : o; });
     return r;
   }
@@ -34,14 +35,12 @@ document.addEventListener('DOMContentLoaded', () => {
     $('#board-empty').hidden = r.length > 0;
     document.querySelector('[data-sort="win"]').textContent = winLabel() + (st.sort === 'win' ? (st.desc ? ' ▼' : ' ▲') : '');
     $('#board-body').innerHTML = r.map((c) => `<tr data-card="${c.id}" tabindex="0" aria-label="${esc(c.player)} ${esc(c.title)} details">
-      <td><div class="bp-id">${B.slab(c, 'xs')}<div><b>${esc(c.player)}</b><span class="sub">${esc(c.title)} · ${esc(c.grade)}</span></div></div></td>
-      <td><span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${c.era === 'vintage' ? 'Vintage' : 'Modern'}</span></td>
+      <td><div class="bp-id"><div><b>${esc(c.player)}</b><span class="sub">${esc(c.team)}</span></div></div></td>
+      <td><span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${c.era === 'vintage' ? 'Vintage' : c.era === 'tcg' ? 'TCG' : 'Modern'}</span></td>
       <td class="muted">${esc(c.sport)}</td>
-      <td class="r mono">${money(c.value)}</td>
-      <td class="r">${chg(c.change.d1)}</td><td class="r">${chg(c.change.d7)}</td><td class="r">${chg(c.change.d30)}</td>
-      <td class="r">${pill(mv(c))}</td>
-      <td class="r">${spark(c.series, 96, 28, 30)}</td></tr>`).join('');
-    $('#board-cards').innerHTML = r.map((c) => `<li><button class="panel bcard" data-card="${c.id}">${B.slab(c, 'xs')}<span><b>${esc(c.player)}</b><br><span class="sub">${c.era === 'vintage' ? 'VIN' : 'MOD'} · ${esc(c.title)} · ${esc(c.grade)}</span></span><span class="r"><span class="mono" style="display:block;font-weight:700">${money(c.value)}</span>${chg(mv(c))}</span></button></li>`).join('');
+      <td class="r">${chg(c.change.d30)}</td><td class="r">${chg(c.change.d90)}</td>
+      <td class="r">${pill(mv(c))}</td></tr>`).join('');
+    $('#board-cards').innerHTML = r.map((c) => `<li><button class="panel bcard" data-card="${c.id}"><span><b>${esc(c.player)}</b><br><span class="sub">${eraTag(c)} · ${esc(c.title)}</span></span><span class="r">${pill(mv(c))}</span></button></li>`).join('');
   }
   document.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('click', () => {
     const k = b.dataset.sort;

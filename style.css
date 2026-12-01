@@ -861,3 +861,6 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
 .id-list dd { margin: 0; overflow-wrap: anywhere; }
 .id-list a { color: var(--gold); }
 .bp-id { display: flex; gap: 10px; align-items: center; }
+/* Weekly Movers (player rows: rank, name, % pill) */
+.row.pl, .fallers .row.pl { grid-template-columns: 26px minmax(0, 1fr) auto; }
+.row.pl .pill { justify-self: end; }
