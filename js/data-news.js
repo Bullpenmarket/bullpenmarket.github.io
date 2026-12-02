@@ -14,7 +14,9 @@ window.BPM_NEWS = {
     "PSA reopened Bulk, formerly Value Bulk, to active Collectors Club members on Dec. 1. It costs $31.99 a card, up from $24.99 before the pause, with a $500 maximum insured value per card.",
     "The minimum submission drops from 20 cards to 15. New this time: each member can send no more than 50 Bulk cards a month, and the limit resets on the 1st.",
     "PSA estimates 90-110 business days, about four to five months and 50 business days shorter than before the pause. Bulk is the last of the four Value tiers PSA paused in June, when its backlog reached about 10 million cards.",
-    "PSA says new grading facilities in Plano, Texas, and Frankfurt, Germany, are part of a $200 million investment to add capacity, and it will keep reviewing the monthly limits. Collectors Club membership starts at $149 a year."
+    "PSA says new grading facilities in Plano, Texas, and Frankfurt, Germany, are part of a $200 million investment to add capacity, and it will keep reviewing the monthly limits. Collectors Club membership starts at $149 a year.",
+    "The good for the market: Bulk is $8 a card cheaper than Value, the wait is shorter than before the pause, and the lower 15-card minimum lets smaller collectors submit. Raw modern cards that were stuck during the pause have an affordable path to a slab again.",
+    "The bad for the market: the price is up 28%, a Collectors Club membership is required, and the 50-card monthly cap limits dealers and big submitters. A higher fee means a card has to be worth more as a graded copy to justify sending it in."
    ],
    "cardAngle": "Cheaper grading tends to bring more raw modern cards into slabs, which over time can add PSA 10 supply for popular rookies and soften those prices. The 50-card monthly cap and the four-to-five-month wait mean any effect should be gradual. Scarce vintage and low-population cards are less exposed.",
    "watch": [],
@@ -26,6 +28,10 @@ window.BPM_NEWS = {
     {
      "name": "The Athletic",
      "url": "https://www.nytimes.com/athletic/7827772/2026/12/01/psa-grading-service-tiers-backlog/"
+    },
+    {
+     "name": "Baseball America",
+     "url": "https://www.baseballamerica.com/stories/psa-ends-card-grading-shutdown-opens-bulk-value-tier/"
     },
     {
      "name": "Yahoo Sports",

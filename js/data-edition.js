@@ -217,7 +217,7 @@ window.BPM_EDITION = {
   {
    "tag": "Baseball",
    "text": "Commissioner Rob Manfred says owners will lock out players early Wednesday, baseball’s 10th work stoppage. Signings and trades freeze, which tends to cool modern baseball rookie cards.",
-  "links": [
+   "links": [
     {
      "label": "AP",
      "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371"
@@ -287,25 +287,42 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Why cheaper grading matters for modern card prices",
-   "body": "PSA paused its lowest-priced tiers in June when its backlog hit about 10 million cards. Bulk was the last of the four to come back. At $31.99 it is $8 a card cheaper than Value, so collectors who were holding raw modern cards now have a cheaper path to a PSA slab, limited to 50 cards a month per member.",
+   "title": "The good: PSA Bulk is cheaper, faster and open to smaller collectors",
+   "body": "Bulk costs $8 a card less than Value ($31.99 vs. $39.99), and PSA puts the wait at 90-110 business days, 50 business days shorter than before the pause. The minimum drops from 20 cards to 15, so a collector with a small stack can submit. Raw modern cards that sat in boxes during the six-month pause have a cheaper path to a slab again, and PSA says new grading sites in Plano, Texas, and Frankfurt, Germany, are part of a $200 million push to add capacity.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "More graded supply can soften prices for common PSA 10 modern cards over time; scarce vintage and low-population cards are less affected. Results take 4-5 months, so any effect is gradual.",
+   "effect": "bullish",
+   "effectText": "Raw modern cards with a real shot at a PSA 10 may draw more buyers now that grading is cheaper and faster than Value. The Frankfurt site matters for European soccer collectors over time.",
    "links": [
     {
      "label": "PSA",
      "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
     },
     {
-     "label": "Yahoo Sports",
-     "url": "https://www.yahoo.com/collectibles/article/psa-restores-paused-grading-service-tier-with-submission-limits-increased-pricing-162645791.html"
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7827772/2026/12/01/psa-grading-service-tiers-backlog/"
+    }
+   ]
+  },
+  {
+   "title": "The bad: higher fees, a membership and a 50-card cap",
+   "body": "The Bulk price is up 28%, from $24.99 to $31.99, and it now requires a Collectors Club membership, which starts at $149 a year. For the first time, each member can send only 50 Bulk cards a month, which limits high-volume sellers. Insurance tops out at $500 a card, and results still take four to five months.",
+   "cards": [],
+   "effect": "bearish",
+   "effectText": "More slabs over the coming months can add PSA 10 supply for popular modern rookies and soften those prices. Higher fees also raise the bar: a card has to be worth more graded to justify sending it in. Scarce vintage and low-population cards are less exposed.",
+   "links": [
+    {
+     "label": "PSA",
+     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+    },
+    {
+     "label": "Baseball America",
+     "url": "https://www.baseballamerica.com/stories/psa-ends-card-grading-shutdown-opens-bulk-value-tier/"
     }
    ]
   },
   {
    "title": "Why baseball rookies could stall this winter",
-   "body": "Baseball’s labor deal ends at 11:59 p.m. ET tonight, and both sides left Monday’s talks without progress. MLB wants a $258.2M cap and $180.2M floor from 2028; players want a $300M tax threshold in 2027. A lockout stops all transactions, so there would be no signings or trades to create news.",
+   "body": "Baseball’s labor deal ends at 11:59 p.m. ET tonight, and Commissioner Rob Manfred says owners will lock out the players early Wednesday. MLB wants a $258.2M cap and $180.2M floor from 2028; players want a $300M tax threshold in 2027. A lockout stops all transactions, so there will be no signings or trades to create news.",
    "cards": [
     "skenes-24tcu",
     "anthony-25tc",
@@ -324,30 +341,6 @@ window.BPM_EDITION = {
      "url": "https://www.sportico.com/law/analysis/2026/mlb-lockout-legal-implications-1234959655/"
     }
    ]
-  },
-  {
-   "title": "Why injuries matter more than one bad night",
-   "body": "Watson is out for the season, ESPN lists Anthony Edwards and Nathan MacKinnon out tonight, and Luka Dončić shot 9-of-26 in Houston. Buyers usually shrug off a cold shooting night. Long absences for stars are what move prices.",
-   "cards": [
-    "ant-20p",
-    "luka-18p"
-   ],
-   "effect": "mixed",
-   "effectText": "Watch for injury timelines on Edwards and MacKinnon over the next day or two.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/browns-watson-sanders-a476c2c302c30e9bab2ce5542ec54b27"
-    },
-    {
-     "label": "ESPN preview",
-     "url": "https://www.espn.com/nba/preview/_/gameId/401910074"
-    },
-    {
-     "label": "ESPN NHL preview",
-     "url": "https://www.espn.in/nhl/preview/_/gameId/401892835"
-    }
-   ]
   }
  ],
  "news": [
@@ -359,7 +352,7 @@ window.BPM_EDITION = {
    "what": "Collectors Club members can submit again at $31.99 a card, up from $24.99, with a 15-card minimum, a 50-card monthly limit and a 90-110 business day estimate.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "More affordable grading usually means more graded copies of modern cards over the next few months. The monthly cap slows that flood.",
+   "effectText": "Mixed. Cheaper and faster than Value helps collectors with raw cards; higher fees, a membership and the 50-card cap work the other way. See the good and the bad below.",
    "links": [
     {
      "label": "PSA",
