@@ -1,18 +1,31 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "watch": [
+  {
+   "product": "2025-26 Topps Five Star Basketball Hobby",
+   "drop": "",
+   "base": 2000,
+   "baseLabel": "Topps raffle",
+   "now": 3095,
+   "nowLabel": "Lowest eBay ask",
+   "asOf": "2026-11-30",
+   "src": {
+    "name": "CardWire",
+    "url": "https://cardwire.com/wire/2026-12-01-five-star-basketball-boxes-start-at-3-095-after-a-2-000-topps-raffle"
+   }
+  },
   {
    "product": "Pokémon Delta Reign Booster Box",
    "drop": "pokemon-delta-reign",
    "base": 161.64,
    "baseLabel": "MSRP",
-   "now": 195.11,
-   "nowLabel": "Market",
-   "asOf": "2026-11-29",
+   "now": 196.47,
+   "nowLabel": "TCGplayer market",
+   "asOf": "2026-12-01",
    "src": {
-    "name": "TickerMint",
-    "url": "https://tickermint.cards/releases/delta-reign"
+    "name": "The Lab TCG",
+    "url": "https://thelabtcg.com/card/712094:Normal"
    }
   },
   {
@@ -59,14 +72,13 @@ window.BPM_WAX = {
    "drop": "topps-chrome-fb-26",
    "base": 650,
    "baseLabel": "Presale (approx.)",
-   "now": 531.62,
-   "nowLabel": "Avg market",
-   "asOf": "2026-11-30",
+   "now": 525,
+   "nowLabel": "eBay listings",
+   "asOf": "2026-12-01",
    "src": {
-    "name": "WaxStat",
-    "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"
-   },
-   "note": "Down $85.85 over 30 days."
+    "name": "HobbyMonitor",
+    "url": "https://www.hobbymonitor.com/breaks/2026-topps-chrome-football-checklist-hobby-box"
+   }
   },
   {
    "product": "2026 Panini GTA VI Hobby",
@@ -123,14 +135,14 @@ window.BPM_WAX = {
   {
    "product": "2026 Bowman U Signature Football Hobby",
    "drop": "bowman-u-sig-fb-26",
-   "base": 379.99,
-   "baseLabel": "Pre-order",
-   "now": 389.99,
-   "nowLabel": "Topps price",
+   "base": 380,
+   "baseLabel": "Topps presale",
+   "now": 500,
+   "nowLabel": "Typical eBay ask",
    "asOf": "2026-12-01",
    "src": {
-    "name": "Breaking Analytics",
-    "url": "https://www.breakinganalytics.com/release-calendar/"
+    "name": "CardWire",
+    "url": "https://cardwire.com/wire/2026-12-01-bowman-u-signature-boxes-ask-500-before-they-ship-friday"
    }
   }
  ]

@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -14,9 +14,9 @@ window.BPM_DROPS = {
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$479.95 (eBay ask; listing date not stated)",
+     "price": "$525 (eBay listings, Dec 1)",
      "contents": "20 packs of 4 cards; 80 cards total; 1 autograph guaranteed. The page also estimates about 3 numbered cards, 4 Prism Refractors, and 2 Refractors per box.",
-     "s": 0
+     "s": 4
     },
     {
      "name": "Jumbo Box",
@@ -129,6 +129,10 @@ window.BPM_DROPS = {
     {
      "name": "SlabDigest",
      "url": "https://slabdigest.com/guides/2026-topps-chrome-football/"
+    },
+    {
+     "name": "HobbyMonitor",
+     "url": "https://www.hobbymonitor.com/breaks/2026-topps-chrome-football-checklist-hobby-box"
     }
    ]
   },
@@ -265,9 +269,9 @@ window.BPM_DROPS = {
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$389.99 (Topps price; pre-order was $379.99)",
+     "price": "$380 Topps presale; eBay asks $450-$600 (Dec 1)",
      "contents": "6 packs of 5 cards; 6 autographs per box. Hobby-exclusive.",
-     "s": 0
+     "s": 5
     },
     {
      "name": "Mega Box",
@@ -372,6 +376,10 @@ window.BPM_DROPS = {
     {
      "name": "Cardsmiths Breaks",
      "url": "https://cardsmithsbreaks.com/full-checklist/2026-bowman-u-signature-football-mega-box/"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/wire/2026-12-01-bowman-u-signature-boxes-ask-500-before-they-ship-friday"
     }
    ]
   },
@@ -738,7 +746,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "WNBA",
    "date": "2026-12-02",
-   "dateNote": "Scheduled. Release dates can move.",
+   "dateNote": "Releases today, Dec 2. Release dates can move.",
    "summary": "Crown Royale comes to the WNBA in one-pack boxes with two autographs and a relic per Hobby box. The full checklist and odds are not published yet.",
    "formats": [
     {
@@ -1496,27 +1504,27 @@ window.BPM_DROPS = {
    "company": "Topps",
    "group": "Topps",
    "category": "Soccer",
-   "date": "2026-12-03",
-   "dateNote": "CardWire’s Topps calendar now lists Dec 3 (Hobby, Breaker’s Delight and Value boxes). It was listed for Dec 10.",
+   "date": "2026-12-10",
+   "dateNote": "Topps.com lists Dec 10. Some calendars showed Dec 3; we follow Topps.",
    "summary": "Merlin's Champions League chrome returns with Hobby-only Match Ball Signatures and a deep autograph class led by Estêvão, Rio Ngumoha, Franco Mastantuono and Lennart Karl, plus Yamal, Salah and Doué.",
    "formats": [
     {
      "name": "Hobby Box",
      "price": "$319.99 (lowest eBay ask)",
      "contents": "18 packs × 4 cards; 1 autograph, 4+ numbered parallels, 2 Speckle Refractors, 1 Vintage Merlin Refractor, 6 inserts.",
-     "s": 1
+     "s": 2
     },
     {
      "name": "Delight Box",
      "price": "n.a.",
      "contents": "1 pack × 12 cards; 2 autographs guaranteed.",
-     "s": 1
+     "s": 2
     },
     {
      "name": "Value Box",
      "price": "n.a.",
      "contents": "7 packs × 4 cards; no autograph guarantee.",
-     "s": 1
+     "s": 2
     }
    ],
    "chase": [
@@ -1524,48 +1532,48 @@ window.BPM_DROPS = {
      "card": "The Grail: Zlatan Ibrahimović",
      "q": "2025-26 Topps Merlin UCC The Grail Ibrahimovic",
      "detail": "One-card Hobby-only set.",
-     "s": 1
+     "s": 2
     },
     {
      "card": "Merlin's Match Ball Signatures",
      "q": "2025-26 Topps Merlin Match Ball Signatures",
      "detail": "44-card Hobby-only auto set; Gold /50, Orange /25, Black /10, Red /5, SuperFractor 1/1.",
-     "s": 1
+     "s": 2
     },
     {
      "card": "Lamine Yamal Renaissance Stained Glass",
      "q": "2025-26 Topps Merlin Renaissance Stained Glass Yamal",
      "detail": "Stained Glass set is 1/1.",
-     "s": 1
+     "s": 2
     },
     {
      "card": "Eye of the Dragon",
      "q": "2025-26 Topps Merlin Eye of the Dragon",
      "detail": "Red Refractor /5 and SuperFractor 1/1; Yamal, Salah, Haaland, Mbappé.",
-     "s": 1
+     "s": 2
     },
     {
      "card": "Estêvão Willian Rookie Autograph",
      "q": "2025-26 Topps Merlin Estevao auto",
      "detail": "Rookie autograph chase; parallels run /199 down to 1/1.",
-     "s": 1
+     "s": 2
     }
    ],
    "odds": [
     {
      "item": "Pack odds",
      "odds": "Not published yet.",
-     "s": 1
+     "s": 2
     },
     {
      "item": "Hobby autograph",
      "odds": "1 per box.",
-     "s": 0
+     "s": 1
     },
     {
      "item": "Delight autographs",
      "odds": "2 per box.",
-     "s": 1
+     "s": 2
     }
    ],
    "names": [
@@ -1580,6 +1588,10 @@ window.BPM_DROPS = {
    "checklist": "https://cardsmithsbreaks.com/full-checklist/2025-26-topps-merlin-uefa-club-competitions-soccer/",
    "oddsUrl": "",
    "sources": [
+    {
+     "name": "Topps.com",
+     "url": "https://www.topps.com/products/topps-merlin-uefa-club-competitions-2025-26-valuebox"
+    },
     {
      "name": "CardWire",
      "url": "https://cardwire.com/calendar/sports/topps"
