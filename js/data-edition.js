@@ -219,8 +219,8 @@ window.BPM_EDITION = {
    "text": "Commissioner Rob Manfred says owners will lock out players early Wednesday, baseball’s 10th work stoppage. Signings and trades freeze, which tends to cool modern baseball rookie cards.",
   "links": [
     {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mlb/articles/where-mlb-owners-players-stand-160055608.html"
+     "label": "AP",
+     "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371"
     }
    ]
   },
