@@ -8,18 +8,8 @@
    Scores come from news coverage (AP, Golf Channel, GOLF.com, ESPN articles), never from
    PGATour.com scoring pages or any scoring API. Not live: it is a snapshot with its "as of" time. */
 window.BPM_LIVE = {
- "updated": "2026-12-02T12:10:00-05:00",
+ "updated": "2026-12-02T16:15:00-05:00",
  "items": [
-  {
-   "when": "Dec 1",
-   "sport": "Market",
-   "fee": true,
-   "title": "PSA reopens Bulk grading at $31.99 a card, up from $24.99, for Collectors Club members, with a 15-card minimum and a 50-card monthly limit",
-   "teams": [],
-   "source": "PSA",
-   "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns",
-   "cardAngle": "At $31.99, Bulk is $8 a card cheaper than Value ($39.99), so more raw modern cards may get slabbed. Over time that can add PSA 10 supply, though the 50-card cap and 90-110 business day wait slow it."
-  },
   {
    "when": "Dec 2",
    "sport": "MLB",
@@ -28,6 +18,39 @@ window.BPM_LIVE = {
    "source": "AP",
    "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371",
    "cardAngle": "Signings and trades are frozen during the lockout, so team-change storylines for baseball collectors may go on hold."
+  },
+  {
+   "when": "Dec 2",
+   "sport": "Golf",
+   "title": "Rory McIlroy is playing the Australian Open opening round at Kingston Heath alongside Ryan Fox and Min Woo Lee",
+   "teams": [
+    "golf-rory-mcilroy",
+    "golf-dp-world-tour"
+   ],
+   "source": "Fox Sports Australia",
+   "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-golf-2026-first-round-leaderboard-live-blog-scores-how-to-watch-tee-times-rory-mcilroy-dedicated-channel/w1rlur91f1ed1iziv1ba8ozsu",
+   "cardAngle": "McIlroy is one of golf's most collected modern names."
+  },
+  {
+   "when": "Dec 1",
+   "sport": "College",
+   "title": "Colorado State fires football coach Jim Mora for cause, citing a pattern of intimidating and demeaning conduct",
+   "teams": [],
+   "source": "AP",
+   "url": "https://apnews.com/article/jim-mora-fired-colorado-state-coach-f4824bbdbe64947f37c1fc5efb20e0ce",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 1",
+   "sport": "NHL",
+   "title": "Kraken sign Red Wings defenseman Simon Edvinsson to a two-year offer sheet; Detroit has seven days to match",
+   "teams": [
+    "nhl-seattle-kraken",
+    "nhl-detroit-red-wings"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/kraken-simon-edvinsson-offer-sheet-ff223d61f1ccee6c45a1ee93e59fc921",
+   "cardAngle": "Where a young defenseman ends up can shape interest in his cards, though the outcome is not settled."
   },
   {
    "when": "Dec 1",
@@ -53,18 +76,6 @@ window.BPM_LIVE = {
    "cardAngle": ""
   },
   {
-   "when": "Today",
-   "sport": "Golf",
-   "title": "Rory McIlroy plays the Australian Open opening round at Kingston Heath, with the first tee time at 2:45 p.m. ET and his group at 3:05",
-   "teams": [
-    "golf-rory-mcilroy",
-    "golf-dp-world-tour"
-   ],
-   "source": "Golf Channel",
-   "url": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
-   "cardAngle": "McIlroy is one of golf's most collected modern names."
-  },
-  {
    "when": "Dec 1",
    "sport": "Golf",
    "title": "Tiger Woods returns Thursday at the Hero World Challenge, teeing off at 11:57 a.m. ET with Justin Thomas, just ahead of Scottie Scheffler",
@@ -76,6 +87,16 @@ window.BPM_LIVE = {
    "source": "Golf Channel",
    "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-round-1-tee-times-pairings-and-how-to-watch",
    "cardAngle": "Tiger is one of the biggest names in golf collecting, so his return may draw extra attention."
+  },
+  {
+   "when": "Dec 1",
+   "sport": "Market",
+   "fee": true,
+   "title": "PSA reopens Bulk grading at $31.99 a card, up from $24.99, for Collectors Club members, with a 15-card minimum and a 50-card monthly limit",
+   "teams": [],
+   "source": "PSA",
+   "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns",
+   "cardAngle": "At $31.99, Bulk is $8 a card cheaper than Value ($39.99), so more raw modern cards may get slabbed. Over time that can add PSA 10 supply, though the 50-card cap and 90-110 business day wait slow it."
   }
  ],
  "golf": [
@@ -87,7 +108,7 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T12:10:00-05:00",
+   "asOf": "2026-12-02T16:15:00-05:00",
    "notes": [
     "Round 1 Thu, Dec 3",
     "20-player field",
@@ -114,7 +135,7 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T12:10:00-05:00",
+   "asOf": "2026-12-02T16:15:00-05:00",
    "notes": [
     "Round 1 starts 2:45 PM ET Wednesday",
     "Rory McIlroy tees off 3:05 PM ET with Ryan Fox and Min Woo Lee"
@@ -136,7 +157,7 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T12:10:00-05:00",
+   "asOf": "2026-12-02T16:15:00-05:00",
    "notes": [
     "Starts Thu, Dec 3",
     "Bryson DeChambeau tees off 4:12 AM ET Thursday",
