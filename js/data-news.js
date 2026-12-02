@@ -4,6 +4,37 @@ window.BPM_NEWS = {
  "window": "Nov 30 games & news",
  "items": [
   {
+   "id": "n-psa-bulk-1201",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "PSA reopens Bulk grading: $31.99 a card, 15-card minimum, 50 cards a month",
+   "dek": "The cheapest PSA tier is back for Collectors Club members after a six-month pause, with a higher price, a lower minimum and a new monthly cap.",
+   "body": [
+    "PSA reopened Bulk, formerly Value Bulk, to active Collectors Club members on Dec. 1. It costs $31.99 a card, up from $24.99 before the pause, with a $500 maximum insured value per card.",
+    "The minimum submission drops from 20 cards to 15. New this time: each member can send no more than 50 Bulk cards a month, and the limit resets on the 1st.",
+    "PSA estimates 90-110 business days, about four to five months and 50 business days shorter than before the pause. Bulk is the last of the four Value tiers PSA paused in June, when its backlog reached about 10 million cards.",
+    "PSA says new grading facilities in Plano, Texas, and Frankfurt, Germany, are part of a $200 million investment to add capacity, and it will keep reviewing the monthly limits. Collectors Club membership starts at $149 a year."
+   ],
+   "cardAngle": "Cheaper grading tends to bring more raw modern cards into slabs, which over time can add PSA 10 supply for popular rookies and soften those prices. The 50-card monthly cap and the four-to-five-month wait mean any effect should be gradual. Scarce vintage and low-population cards are less exposed.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "PSA",
+     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+    },
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7827772/2026/12/01/psa-grading-service-tiers-backlog/"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://www.yahoo.com/collectibles/article/psa-restores-paused-grading-service-tier-with-submission-limits-increased-pricing-162645791.html"
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
    "id": "n-mlb-cba-1201",
    "league": "MLB",
    "teams": [],

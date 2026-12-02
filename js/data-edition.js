@@ -4,8 +4,8 @@ window.BPM_EDITION = {
  "date": "2026-12-01",
  "dateLabel": "Tuesday, December 1, 2026",
  "readMinutes": 8,
- "headline": "Lockout night for baseball as Watson’s season ends and Card Ladder logs a $1B month",
- "dek": "Baseball’s labor deal runs out at 11:59 p.m. ET tonight, the Browns lose their quarterback, and online card sales hit a record in October.",
+ "headline": "PSA reopens Bulk grading after a six-month pause",
+ "dek": "Bulk is back for Collectors Club members at $31.99 a card, with a 50-card monthly limit. Also tonight: owners say they will lock out MLB players early Wednesday.",
  "tonight": {
   "label": "Tuesday, Dec 1 · Today & tonight",
   "games": [
@@ -205,9 +205,19 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Baseball",
-   "text": "MLB’s labor deal expires at 11:59 p.m. ET tonight (not last night, as we said yesterday). A lockout would stop all signings and trades, which tends to cool modern baseball rookie cards.",
+   "tag": "Grading",
+   "text": "PSA Bulk grading is open again for Collectors Club members: $31.99 a card (up from $24.99), 15-card minimum, 50 cards a month, 90-110 business days.",
    "links": [
+    {
+     "label": "PSA",
+     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+    }
+   ]
+  },
+  {
+   "tag": "Baseball",
+   "text": "Commissioner Rob Manfred says owners will lock out players early Wednesday, baseball’s 10th work stoppage. Signings and trades freeze, which tends to cool modern baseball rookie cards.",
+  "links": [
     {
      "label": "Yahoo Sports",
      "url": "https://sports.yahoo.com/mlb/articles/where-mlb-owners-players-stand-160055608.html"
@@ -225,20 +235,6 @@ window.BPM_EDITION = {
     {
      "label": "ProFootballTalk",
      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20"
-    }
-   ]
-  },
-  {
-   "tag": "Market",
-   "text": "Card Ladder recorded more than $1B in online card sales in October, its first billion-dollar month. Goldin sold a sealed 1st Edition Pokémon box for a record $1,171,200.",
-   "links": [
-    {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7825549/2026/11/30/sports-cards-pokemon-sales-psa-ebay/"
-    },
-    {
-     "label": "ICv2",
-     "url": "https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers"
     }
    ]
   }
@@ -291,6 +287,23 @@ window.BPM_EDITION = {
  },
  "why": [
   {
+   "title": "Why cheaper grading matters for modern card prices",
+   "body": "PSA paused its lowest-priced tiers in June when its backlog hit about 10 million cards. Bulk was the last of the four to come back. At $31.99 it is $8 a card cheaper than Value, so collectors who were holding raw modern cards now have a cheaper path to a PSA slab, limited to 50 cards a month per member.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "More graded supply can soften prices for common PSA 10 modern cards over time; scarce vintage and low-population cards are less affected. Results take 4-5 months, so any effect is gradual.",
+   "links": [
+    {
+     "label": "PSA",
+     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://www.yahoo.com/collectibles/article/psa-restores-paused-grading-service-tier-with-submission-limits-increased-pricing-162645791.html"
+    }
+   ]
+  },
+  {
    "title": "Why baseball rookies could stall this winter",
    "body": "Baseball’s labor deal ends at 11:59 p.m. ET tonight, and both sides left Monday’s talks without progress. MLB wants a $258.2M cap and $180.2M floor from 2028; players want a $300M tax threshold in 2027. A lockout stops all transactions, so there would be no signings or trades to create news.",
    "cards": [
@@ -335,29 +348,29 @@ window.BPM_EDITION = {
      "url": "https://www.espn.in/nhl/preview/_/gameId/401892835"
     }
    ]
-  },
-  {
-   "title": "Why record volume and softer prices can both be true",
-   "body": "Card Ladder logged more than $1B in October online sales, and Goldin’s Pokémon auction had five lots above $1M. At the same time, many modern sports cards came in lower through November. More cards are changing hands while buyers get pickier about price.",
-   "cards": [
-    "mantle-52t",
-    "jordan-86f"
-   ],
-   "effect": "mixed",
-   "effectText": "Blue-chip vintage and true rarities are holding up. Mid-tier modern cards are where prices are resetting.",
-   "links": [
-    {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7825549/2026/11/30/sports-cards-pokemon-sales-psa-ebay/"
-    },
-    {
-     "label": "ICv2",
-     "url": "https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers"
-    }
-   ]
   }
  ],
  "news": [
+  {
+   "sport": "Market",
+   "type": "Grading",
+   "time": "Today",
+   "title": "PSA Bulk grading is back after a six-month pause",
+   "what": "Collectors Club members can submit again at $31.99 a card, up from $24.99, with a 15-card minimum, a 50-card monthly limit and a 90-110 business day estimate.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "More affordable grading usually means more graded copies of modern cards over the next few months. The monthly cap slows that flood.",
+   "links": [
+    {
+     "label": "PSA",
+     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+    },
+    {
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7827772/2026/12/01/psa-grading-service-tiers-backlog/"
+    }
+   ]
+  },
   {
    "sport": "Baseball",
    "type": "Labor",
