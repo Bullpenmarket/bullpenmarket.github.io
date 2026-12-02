@@ -333,6 +333,10 @@ window.BPM_EDITION = {
    "effectText": "Modern baseball usually drifts when there is no news. Vintage baseball trades on scarcity and is less affected.",
    "links": [
     {
+     "label": "AP",
+     "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371"
+    },
+    {
      "label": "Yahoo Sports",
      "url": "https://sports.yahoo.com/mlb/articles/where-mlb-owners-players-stand-160055608.html"
     },
