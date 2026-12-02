@@ -121,6 +121,7 @@
           <nav class="nav" id="nav" aria-label="Main">${NAV.map(([h, l], i) => Array.isArray(l)
             ? `<div class="nav-group"><button type="button" class="nav-top ${l.some(([a]) => a.startsWith(page)) ? 'current' : ''}" aria-expanded="false" aria-controls="nav-sub-${i}">${h}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav-sub" id="nav-sub-${i}">${l.map(([a, b, c]) => `<a href="${a}" ${a.startsWith(page) ? 'aria-current="page"' : ''}><b>${b}</b><span>${c}</span></a>`).join('')}</div></div>`
             : `<a href="${h}" ${h.startsWith(page) ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
+          <a class="ig-link" href="https://www.instagram.com/bullpenmarket/" target="_blank" rel="noopener" aria-label="Bullpen Market on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
           <div class="acct-wrap"><a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a><div class="acct-menu" id="acct-menu" role="menu" hidden></div></div>
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
@@ -162,7 +163,8 @@
               <li><a href="#" data-cookie-settings>Cookie settings</a></li>
             </ul></div>
             <div><h4>Follow</h4><ul>
-              <li class="muted">YouTube, Instagram, X, TikTok and Facebook channels are coming soon.</li>
+              <li><a class="foot-ig" href="https://www.instagram.com/bullpenmarket/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> Instagram @bullpenmarket</a></li>
+              <li class="muted">YouTube, X, TikTok and Facebook are coming soon.</li>
               <li><a href="mailto:info@bullpenmarket.com">info@bullpenmarket.com</a></li>
             </ul></div>
           </div>
