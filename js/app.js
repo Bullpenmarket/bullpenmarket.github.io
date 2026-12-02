@@ -159,6 +159,7 @@
               <li><a href="pro.html">Bullpen Pro</a></li>
               <li><a href="rules.html">Community Rules</a></li>
               <li><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></li>
+              <li><a href="#" data-cookie-settings>Cookie settings</a></li>
             </ul></div>
             <div><h4>Follow</h4><ul>
               <li class="muted">YouTube, Instagram, X, TikTok and Facebook channels are coming soon.</li>
@@ -395,11 +396,59 @@
     return d > 0 ? `${d}d ${h}h ${String(m).padStart(2, '0')}m` : `${h}h ${String(m).padStart(2, '0')}m`;
   }
 
+
+  /* Cookie consent + Google Analytics 4. Nothing from Google loads until the visitor clicks Accept.
+     The choice is stored on the device for 12 months; "Cookie settings" in the footer reopens the banner. */
+  function consent() {
+    const id = ((window.BPM_CONFIG || {}).gaId || '').trim();
+    const KEY = 'bpm_consent', YEAR = 365 * 864e5;
+    const read = () => { try { const c = JSON.parse(localStorage.getItem(KEY) || 'null'); return c && Date.now() - c.t < YEAR ? c.v : null; } catch (e) { return null; } };
+    const save = (v) => { try { localStorage.setItem(KEY, JSON.stringify({ v, t: Date.now() })); } catch (e) {} };
+    let loaded = false;
+    const load = () => {
+      if (loaded || !/^G-[A-Z0-9]+$/.test(id)) return; loaded = true;
+      window['ga-disable-' + id] = false;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+      gtag('js', new Date());
+      gtag('config', id, { allow_google_signals: false, allow_ad_personalization_signals: false });
+      const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+      document.head.appendChild(s);
+    };
+    const wipe = () => {
+      window['ga-disable-' + id] = true;
+      const host = location.hostname.replace(/^www\./, '');
+      document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => /^_ga/.test(n)).forEach((n) => {
+        ['', ';domain=' + host, ';domain=.' + host].forEach((d) => { document.cookie = n + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + d; });
+      });
+    };
+    let bar = null;
+    const show = () => {
+      if (bar) { bar.hidden = false; return; }
+      bar = document.createElement('div');
+      bar.className = 'consent'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Cookie choice');
+      bar.innerHTML = `<p>We’d like to use Google Analytics cookies to count visits and see which stories people read and for how long. No advertising cookies. You can change this any time under Cookie settings. <a href="privacy.html#cookies">Privacy Policy</a></p>
+        <div class="consent-btns"><button type="button" class="btn" data-c="denied">Decline</button><button type="button" class="btn" data-c="granted">Accept</button></div>`;
+      bar.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-c]'); if (!b) return;
+        const v = b.dataset.c; save(v); bar.hidden = true;
+        if (v === 'granted') load(); else wipe();
+      });
+      document.body.appendChild(bar);
+    };
+    document.addEventListener('click', (e) => { if (e.target.closest('[data-cookie-settings]')) { e.preventDefault(); if (id) show(); } });
+    if (!id) { document.querySelectorAll('[data-cookie-settings]').forEach((a) => a.closest('li').remove()); return; }
+    const v = read();
+    if (v === 'granted') load(); else if (v === null) show();
+  }
+
   window.BPM = { eraName, eraTag, PLAYERS, CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, slab, openCard, countdown, ext };
 
   document.addEventListener('DOMContentLoaded', () => {
     header();
     footer();
+    consent();
     const h = location.hash.slice(1);
     if (h && byId[h]) setTimeout(() => openCard(h), 50);
   });

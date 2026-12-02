@@ -9,4 +9,6 @@ window.BPM_CONFIG = {
   proMonthlyPrice: '$5.99',
   proYearlyPrice: '$49',
   freeWatchLimit: 15,
+  // Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX). Analytics loads only after a visitor accepts cookies.
+  gaId: '',
 };
