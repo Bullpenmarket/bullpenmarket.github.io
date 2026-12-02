@@ -8,10 +8,10 @@
    Scores come from news coverage (AP, Golf Channel, GOLF.com, ESPN articles), never from
    PGATour.com scoring pages or any scoring API. Not live: it is a snapshot with its "as of" time. */
 window.BPM_LIVE = {
- "updated": "2026-12-02T05:15:00-05:00",
+ "updated": "2026-12-02T12:10:00-05:00",
  "items": [
   {
-   "when": "Since Dec 1",
+   "when": "Dec 1",
    "sport": "Market",
    "fee": true,
    "title": "PSA reopens Bulk grading at $31.99 a card, up from $24.99, for Collectors Club members, with a 15-card minimum and a 50-card monthly limit",
@@ -21,71 +21,61 @@ window.BPM_LIVE = {
    "cardAngle": "At $31.99, Bulk is $8 a card cheaper than Value ($39.99), so more raw modern cards may get slabbed. Over time that can add PSA 10 supply, though the 50-card cap and 90-110 business day wait slow it."
   },
   {
-   "when": "12:01 AM ET",
+   "when": "Dec 2",
    "sport": "MLB",
-   "title": "The MLB lockout began at 12:01 a.m. ET Wednesday; free-agent deals and trades are frozen and no new talks are scheduled",
+   "title": "MLB locks out players early Wednesday, the sport's 10th work stoppage, as the salary cap fight stalls talks and threatens 2027",
    "teams": [],
-   "source": "MLB.com",
-   "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
-   "cardAngle": "With no signings or trades, team-change storylines for baseball collectors are on hold."
+   "source": "AP",
+   "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371",
+   "cardAngle": "Signings and trades are frozen during the lockout, so team-change storylines for baseball collectors may go on hold."
+  },
+  {
+   "when": "Dec 1",
+   "sport": "MLB",
+   "title": "Padres acquire outfielder Jarren Duran from the Red Sox for three prospects hours before the lockout freeze",
+   "teams": [
+    "mlb-san-diego-padres",
+    "mlb-boston-red-sox"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/jarren-duran-padres-red-sox-41a2e7c996988d0e1db3b4b14bde9dd8",
+   "cardAngle": "A new uniform can bring fresh attention to a player's cards, though how much is hard to say."
   },
   {
    "when": "Dec 1",
    "sport": "NFL",
-   "title": "Haloti Ngata, five-time Pro Bowler and Ravens Super Bowl champion, has died at 42",
+   "title": "Haloti Ngata, two-time All-Pro defensive tackle and Ravens Super Bowl champion, has died at 42",
    "teams": [
     "nfl-baltimore-ravens"
    ],
    "source": "AP",
    "url": "https://apnews.com/article/haloti-ngata-dead-baltimore-ravens-12d395b0a0ba11eda9eb3c219cee77e8",
-   "cardAngle": "Not a market story. Our thoughts are with his family."
-  },
-  {
-   "when": "Dec 1",
-   "sport": "NFL",
-   "title": "Brock Purdy's ankle sprain is a one-to-three-week injury and he could play Sunday, per NFL Network",
-   "teams": [
-    "nfl-san-francisco-49ers"
-   ],
-   "source": "Sacramento Bee",
-   "url": "https://www.sacbee.com/sports/article318346258.html",
-   "cardAngle": "Starter availability tends to drive short-term quarterback card interest."
-  },
-  {
-   "when": "Dec 1",
-   "sport": "NHL",
-   "title": "Capitals rookie Cole Hutson's nine goals in 25 games are tied for the second-most by a rookie defenseman in the modern era",
-   "teams": [
-    "nhl-washington-capitals"
-   ],
-   "source": "NHL.com",
-   "url": "https://media.nhl.com/public/news/20238",
-   "cardAngle": "Calder talk can lift rookie-card interest, though it's early in the season."
-  },
-  {
-   "when": "Today",
-   "sport": "Soccer",
-   "title": "Leaders Barcelona host Atlético at 3:30 p.m. ET after Real Madrid visit Real Sociedad at 1 p.m.",
-   "teams": [
-    "soc-barcelona",
-    "soc-atl-tico-madrid",
-    "soc-real-madrid"
-   ],
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/barcelona-vs-atl-tico-madrid-040000488.html",
-   "cardAngle": "Big La Liga nights put stars like Lamine Yamal in front of collectors."
+   "cardAngle": ""
   },
   {
    "when": "Today",
    "sport": "Golf",
-   "title": "Rory McIlroy tees off in the Australian Open first round at 3:05 p.m. ET",
+   "title": "Rory McIlroy plays the Australian Open opening round at Kingston Heath, with the first tee time at 2:45 p.m. ET and his group at 3:05",
    "teams": [
     "golf-rory-mcilroy",
     "golf-dp-world-tour"
    ],
-   "source": "Golf Monthly",
-   "url": "https://www.golfmonthly.com/news/australian-open-2026-tee-times-rounds-one-and-two",
+   "source": "Golf Channel",
+   "url": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
    "cardAngle": "McIlroy is one of golf's most collected modern names."
+  },
+  {
+   "when": "Dec 1",
+   "sport": "Golf",
+   "title": "Tiger Woods returns Thursday at the Hero World Challenge, teeing off at 11:57 a.m. ET with Justin Thomas, just ahead of Scottie Scheffler",
+   "teams": [
+    "golf-tiger-woods",
+    "golf-pga-tour",
+    "golf-scottie-scheffler"
+   ],
+   "source": "Golf Channel",
+   "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-round-1-tee-times-pairings-and-how-to-watch",
+   "cardAngle": "Tiger is one of the biggest names in golf collecting, so his return may draw extra attention."
   }
  ],
  "golf": [
@@ -97,17 +87,17 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T05:15:00-05:00",
+   "asOf": "2026-12-02T12:10:00-05:00",
    "notes": [
-    "Pro-am Wednesday; Round 1 Thu, Dec 3",
+    "Round 1 Thu, Dec 3",
     "20-player field",
-    "Tiger Woods tees off 11:57 AM ET Thursday with Justin Thomas",
-    "Scottie Scheffler's first start since the Presidents Cup",
+    "Tiger Woods tees off 11:57 AM ET with Justin Thomas",
+    "Scottie Scheffler follows at 12:08 PM ET with Tom Kim",
     "Hideki Matsuyama is the defending champion"
    ],
    "leaders": [],
-   "source": "GOLF.com",
-   "url": "https://golf.com/news/tiger-woods-speaks-live-updates-hero-press-conference/",
+   "source": "Golf Channel",
+   "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-round-1-tee-times-pairings-and-how-to-watch",
    "board": "https://www.pgatour.com/leaderboard",
    "teams": [
     "golf-pga-tour",
@@ -124,15 +114,14 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T05:15:00-05:00",
+   "asOf": "2026-12-02T12:10:00-05:00",
    "notes": [
     "Round 1 starts 2:45 PM ET Wednesday",
-    "Rory McIlroy and Min Woo Lee tee off 3:05 PM ET",
-    "Rasmus Neergaard-Petersen is the defending champion"
+    "Rory McIlroy tees off 3:05 PM ET with Ryan Fox and Min Woo Lee"
    ],
    "leaders": [],
-   "source": "Golf Monthly",
-   "url": "https://www.golfmonthly.com/news/australian-open-2026-tee-times-rounds-one-and-two",
+   "source": "Golf Channel",
+   "url": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
    "board": "https://golf.com.au/australian-open-event-information",
    "teams": [
     "golf-dp-world-tour",
@@ -147,7 +136,7 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T05:15:00-05:00",
+   "asOf": "2026-12-02T12:10:00-05:00",
    "notes": [
     "Starts Thu, Dec 3",
     "Bryson DeChambeau tees off 4:12 AM ET Thursday",
