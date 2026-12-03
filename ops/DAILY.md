@@ -74,7 +74,7 @@ Clone it, edit only the data files below, check them, then commit and push.
        leaderboard page, as a plain link for readers only.
      - Use full player names spelled as the source spells them. Never guess a score or a hole.
    - **Today's Scores** (`BPM_LIVE.scores`, shown with tonight's games; from 3 PM ET the whole
-     section moves up under Happening Now). Afternoon (4 PM) and evening (8 PM) runs:
+     section moves up under Happening Now). Noon, 4 PM and 8 PM runs:
      - `{date: today (YYYY-MM-DD ET), asOf: real current ET time, items: [...]}`. Each item:
        `{league, away, awayScore, home, homeScore, status, teams[], note, source, url}`.
      - Finals only from today's games that matter to collectors: the games on tonight's list plus
@@ -84,7 +84,15 @@ Clone it, edit only the data files below, check them, then commit and push.
        scoring API, never post a game that is still in progress, never guess.
      - `note` = one or two sentences on the player angle (big games, injuries, milestones). No card
        prices or % moves.
-     - The morning run deletes `scores` (yesterday's results go into the edition instead).
+     - Key games in every sport in season. NBA is a priority in winter: every NBA final goes in
+       (stars, rookies and big markets as `items` with notes, the rest in `more`). Also NHL, NFL,
+       college football and basketball, and the European soccer leagues.
+     - `more` = extra finals for the scrolling ticker only: `{league, away, awayScore, home,
+       homeScore, status, url}`, same two-outlet rule. The ticker shows `items` + `more`.
+     - Noon run: if no finals yet today, leave yesterday's `scores` alone.
+     - The morning run keeps yesterday's `scores` (date stays yesterday), adds late finals the 8 PM
+       run missed (West Coast NBA/NHL), and deletes `tonight`. The ticker reads "LAST NIGHT" until
+       3 PM ET or until today's first finals replace it.
    - **Tonight's games refresh** (`BPM_LIVE.tonight`, optional, 4 PM run): if games were added,
      moved or postponed since the morning, put the corrected list here as `{date, label, games}` in
      the `BPM_EDITION.tonight` schema. It replaces the morning list on that date only.

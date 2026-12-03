@@ -11,6 +11,10 @@
    {date (YYYY-MM-DD, ET; hidden on other days), asOf (ISO ET), items[{league, away, awayScore, home, homeScore,
     status ("Final", "Final/OT", "Final/SO"), teams[], note (one or two sentences: the card-relevant player angle), source, url}]}.
    Finals only, each confirmed by two outlets, linked to a news recap or box score from a named outlet.
+   "scores.more" (optional): extra finals for the scrolling scores ticker only, no note needed:
+   [{league, away, awayScore, home, homeScore, status, url}]. The ticker shows items + more.
+   The morning run keeps yesterday's scores (date = yesterday) and adds late finals, so the ticker reads
+   "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
  "updated": "2026-12-02T20:20:00-05:00",

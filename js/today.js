@@ -274,3 +274,31 @@ function renderGolf(G, mine, esc) {
   box.hidden = false;
   return true;
 }
+
+/* Final scores ticker (BPM_LIVE.scores items + more). Today's finals; before 3 PM ET, last night's. Snapshot, not live. */
+(function () {
+  const L = window.BPM_LIVE, box = document.getElementById('scores-tape');
+  if (!L || !box || !L.scores) return;
+  const S = L.scores, now = new Date();
+  const etDay = (d) => d.toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  const hr = Number(now.toLocaleString('en-US', { hour: 'numeric', hourCycle: 'h23', timeZone: 'America/New_York' }));
+  const today = etDay(now), yest = etDay(new Date(now.getTime() - 864e5));
+  const label = S.date === today ? 'FINALS' : (S.date === yest && hr < 15 ? 'LAST NIGHT' : null);
+  const rows = [...(S.items || []), ...(S.more || [])].filter((r) => r && r.away && r.home && r.awayScore != null && r.homeScore != null);
+  if (!label || !rows.length) return;
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const leagues = []; const by = {};
+  rows.forEach((r) => { const k = r.league || 'Other'; if (!by[k]) { by[k] = []; leagues.push(k); } by[k].push(r); });
+  const one = (r) => {
+    const a = Number(r.awayScore), h = Number(r.homeScore);
+    const inner = `<span class="${a > h ? 'st-w' : ''}">${esc(r.away)} ${esc(r.awayScore)}</span><span class="st-at">${S.atSep || ','}</span><span class="${h > a ? 'st-w' : ''}">${esc(r.home)} ${esc(r.homeScore)}</span><em>${esc(r.status || 'Final')}</em>`;
+    return r.url ? `<a class="st-g" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${inner}</a>` : `<span class="st-g">${inner}</span>`;
+  };
+  const html = leagues.map((k) => `<span class="st-lg">${esc(k)}</span>${by[k].map(one).join('<span class="st-dot" aria-hidden="true">·</span>')}`).join('<span class="gt-sep" aria-hidden="true"></span>');
+  const len = rows.length * 40 + leagues.length * 12;
+  const asOf = new Date(S.asOf);
+  const when = isNaN(asOf) ? '' : `<span class="st-asof">as of ${asOf.toLocaleString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' })} ET</span>`;
+  box.innerHTML = `<span class="tape-label">${label}</span><div class="gt-view"><div class="gt-track" style="animation-duration:${Math.max(60, Math.round(len * 0.45))}s"><div class="gt-run">${when}${html}</div><div class="gt-run" aria-hidden="true">${when}${html}</div></div></div>`;
+  box.querySelectorAll('.gt-run[aria-hidden] a').forEach((a) => a.setAttribute('tabindex', '-1'));
+  box.hidden = false;
+})();

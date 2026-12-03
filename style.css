@@ -946,3 +946,18 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
   .scores-list { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
   .score { scroll-snap-align: start; }
 }
+
+/* ---------- Final scores ticker (BPM_LIVE.scores) ---------- */
+.scores-tape { display: flex; align-items: stretch; height: 34px; background: #0E1B27; border-bottom: 1px solid var(--line); overflow: hidden; font-family: var(--font-mono); font-size: 12.5px; }
+.scores-tape[hidden] { display: none; }
+.scores-tape .tape-label { background: var(--chalk); color: var(--ink); }
+.scores-tape:hover .gt-track, .scores-tape:focus-within .gt-track { animation-play-state: paused; }
+.st-lg { color: var(--gold); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: 11px; }
+.st-g { display: inline-flex; align-items: baseline; gap: 6px; color: var(--chalk-2); text-decoration: none; }
+a.st-g:hover { color: var(--chalk); text-decoration: underline; text-underline-offset: 2px; }
+.st-g .st-w { color: var(--chalk); font-weight: 700; }
+.st-g em { font-style: normal; font-size: 10.5px; color: var(--chalk-2); opacity: .8; text-transform: uppercase; }
+.st-at { color: var(--chalk-2); margin-left: -4px; }
+.st-dot { color: var(--chalk-2); }
+.st-asof { color: var(--chalk-2); font-size: 11px; }
+@media (prefers-reduced-motion: reduce) { .scores-tape .gt-view { overflow-x: auto; } }
