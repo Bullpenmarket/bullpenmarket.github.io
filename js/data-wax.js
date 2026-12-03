@@ -1,6 +1,6 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "watch": [
   {
    "product": "2025-26 Topps Five Star Basketball Hobby",

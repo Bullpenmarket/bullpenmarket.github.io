@@ -1,272 +1,210 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 3,
- "date": "2026-12-02",
- "dateLabel": "Wednesday, December 2, 2026",
+ "number": 4,
+ "date": "2026-12-03",
+ "dateLabel": "Thursday, December 3, 2026",
  "readMinutes": 8,
- "headline": "PSA Bulk is back: what the $31.99 tier means for the market",
- "dek": "Day two of PSA's cheapest grading tier, and its president says he hopes for strong demand. Baseball's lockout began at 12:01 a.m. ET. Today: Real Madrid and Barcelona play, and McIlroy tees off in Melbourne.",
+ "headline": "Tiger returns, Mahomes in prime time, and Doncic drops 45",
+ "dek": "Tiger Woods plays his first round in about 30 months this afternoon, and the Chiefs visit the Rams tonight. Last night: Doncic's first triple-double of the season, Kentucky stunned No. 2 Virginia, and Yamal has tests today.",
  "tonight": {
-  "label": "Wednesday, Dec 2 · Today & tonight",
+  "label": "Thursday, Dec 3 · Today & tonight",
   "games": [
    {
     "league": "Soccer",
-    "game": "Real Sociedad vs Real Madrid",
-    "start": "2026-12-02T13:00:00-05:00",
-    "time": "1:00 PM ET",
-    "tv": "ESPN2",
-    "stakes": "La Liga, rescheduled Matchday 23. Bellingham is suspended.",
-    "teams": [
-     "soc-real-sociedad",
-     "soc-real-madrid"
-    ],
-    "players": [],
-    "angle": "Madrid are one of the biggest clubs in European card collecting; a result either way shapes the title race.",
-    "cards": [],
-    "links": [
-     {
-      "label": "ESPN",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-sociedad"
-     },
-     {
-      "label": "AP sports on TV",
-      "url": "https://apnews.com/article/gary-player-heath-gc-9c6b4803e043d157e03508dfa728b29a"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Liverpool vs Sunderland",
-    "start": "2026-12-02T14:30:00-05:00",
-    "time": "2:30 PM ET",
+    "game": "Tottenham Hotspur vs Fulham",
+    "start": "2026-12-03T15:00:00-05:00",
+    "time": "3:00 PM ET",
     "tv": "USA Network",
-    "stakes": "Premier League Matchday 13. Liverpool without Gakpo and Gravenberch.",
+    "stakes": "Premier League, last match of the midweek round.",
     "teams": [
-     "soc-liverpool",
-     "soc-sunderland"
+     "soc-tottenham-hotspur",
+     "soc-fulham"
     ],
     "players": [],
-    "angle": "Liverpool have one of the largest followings among U.S. soccer collectors.",
+    "angle": "A London derby with Premier League collectors watching; one result rarely moves cards by itself.",
     "cards": [],
     "links": [
      {
-      "label": "Liverpool FC",
-      "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+      "label": "Yahoo Sports preview",
+      "url": "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-vs-fulham-premier-120000061.html"
      },
      {
-      "label": "AP sports on TV",
-      "url": "https://apnews.com/article/gary-player-heath-gc-9c6b4803e043d157e03508dfa728b29a"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Brentford vs Arsenal",
-    "start": "2026-12-02T15:15:00-05:00",
-    "time": "3:15 PM ET",
-    "tv": "",
-    "stakes": "Leaders Arsenal (29 points) visit in-form Brentford.",
-    "teams": [
-     "soc-brentford",
-     "soc-arsenal"
-    ],
-    "players": [],
-    "angle": "A slip by the leaders would tighten the title race and the storylines around it.",
-    "cards": [],
-    "links": [
-     {
-      "label": "The Athletic schedule",
-      "url": "https://www.nytimes.com/athletic/football/premier-league/schedule/2026-12-02/?eafs_enabled=false"
-     },
-     {
-      "label": "The Independent",
-      "url": "https://www.independent.co.uk/sport/football/brentford-arsenal-prediction-betting-tips-odds-lineups-preview-b3093989.html"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Barcelona vs Atlético Madrid",
-    "start": "2026-12-02T15:30:00-05:00",
-    "time": "3:30 PM ET",
-    "tv": "ESPN2",
-    "stakes": "First (39 points) vs second (34) at Camp Nou.",
-    "teams": [
-     "soc-barcelona",
-     "soc-atl-tico-madrid"
-    ],
-    "players": [
-     "Lamine Yamal",
-     "Raphinha"
-    ],
-    "angle": "Yamal is one of soccer's most chased card names, and this is the biggest stage of the week in Spain.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/soccer/articles/barcelona-vs-atl-tico-madrid-040000488.html"
-     },
-     {
-      "label": "AP sports on TV",
-      "url": "https://apnews.com/article/gary-player-heath-gc-9c6b4803e043d157e03508dfa728b29a"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Philadelphia Union at New England Revolution",
-    "start": "2026-12-02T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "Apple TV",
-    "stakes": "MLS Cup Playoffs Round One, Game 3. Series tied 1-1.",
-    "teams": [
-     "soc-philadelphia-union"
-    ],
-    "players": [],
-    "angle": "Win or go home; the winner faces Columbus Saturday.",
-    "cards": [],
-    "links": [
-     {
-      "label": "New England Revolution",
-      "url": "https://www.revolutionsoccer.net/news/matchday-guide-revs-vs-philadelphia-union-audi-2026-mls-cup-playoffs-round-one-match-3"
-     },
-     {
-      "label": "MLSsoccer.com",
-      "url": "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-semifinals"
+      "label": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/live/cmkgkq10klqlt"
      }
     ]
    },
    {
     "league": "College",
-    "game": "Kentucky at No. 2 Virginia",
-    "start": "2026-12-02T19:15:00-05:00",
-    "time": "7:15 PM ET",
-    "tv": "ESPN",
-    "stakes": "SEC/ACC Challenge.",
+    "game": "No. 1 South Carolina at No. 9 Duke (women)",
+    "start": "2026-12-03T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "",
+    "stakes": "Top-10 women's basketball matchup.",
     "teams": [
-     "college-kentucky"
+     "college-south-carolina",
+     "college-duke"
     ],
     "players": [],
-    "angle": "Kentucky's freshmen are always on prospect collectors' radar.",
+    "angle": "Women's college stars are a growing corner of the hobby; big games build name recognition before the WNBA draft.",
     "cards": [],
     "links": [
      {
-      "label": "AP sports on TV",
-      "url": "https://apnews.com/article/gary-player-heath-gc-9c6b4803e043d157e03508dfa728b29a"
-     },
-     {
-      "label": "The Athletic",
-      "url": "https://www.nytimes.com/athletic/7825591/2026/12/01/sec-acc-challenge-college-basketball-tv-duke-florida/"
+      "label": "AP Thursday sports schedule",
+      "url": "https://apnews.com/article/general-news-952db9aac79358417e1bad5480ce43dd"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Lightning at Canadiens",
-    "start": "2026-12-02T19:30:00-05:00",
-    "time": "7:30 PM ET",
-    "tv": "TNT / truTV",
-    "stakes": "Atlantic Division seeds 2-5 are within two points.",
+    "game": "Colorado Avalanche at Detroit Red Wings",
+    "start": "2026-12-03T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "",
+    "stakes": "Part of a 12-game NHL night.",
     "teams": [
-     "nhl-tampa-bay-lightning",
-     "nhl-montreal-canadiens"
+     "nhl-colorado-avalanche",
+     "nhl-detroit-red-wings"
     ],
     "players": [
-     "Lane Hutson"
+     "Nathan MacKinnon",
+     "Cale Makar"
     ],
-    "angle": "National TV for Montreal's young core, including Lane Hutson.",
+    "angle": "Colorado's stars are among hockey's most collected; Detroit is a big Original Six market.",
     "cards": [],
     "links": [
      {
-      "label": "AP sports on TV",
-      "url": "https://apnews.com/article/gary-player-heath-gc-9c6b4803e043d157e03508dfa728b29a"
-     },
+      "label": "AP Thursday sports schedule",
+      "url": "https://apnews.com/article/general-news-952db9aac79358417e1bad5480ce43dd"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Florida Panthers at Toronto Maple Leafs",
+    "start": "2026-12-03T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "",
+    "stakes": "Atlantic Division game in hockey's biggest card market.",
+    "teams": [
+     "nhl-florida-panthers",
+     "nhl-toronto-maple-leafs"
+    ],
+    "players": [
+     "Auston Matthews"
+    ],
+    "angle": "Toronto games draw the most attention from Canadian collectors.",
+    "cards": [],
+    "links": [
      {
-      "label": "NHL Morning Skate",
-      "url": "https://media.nhl.com/public/news/20238"
+      "label": "AP Thursday sports schedule",
+      "url": "https://apnews.com/article/general-news-952db9aac79358417e1bad5480ce43dd"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Lakers at Pelicans",
-    "start": "2026-12-02T20:00:00-05:00",
+    "game": "Cleveland Cavaliers at Chicago Bulls",
+    "start": "2026-12-03T20:00:00-05:00",
     "time": "8:00 PM ET",
-    "tv": "",
-    "stakes": "Lakers (16-5) close a road trip; Redick wants more freedom of movement for Dončić.",
+    "tv": "NBA TV",
+    "stakes": "Central Division game on national TV.",
     "teams": [
-     "nba-los-angeles-lakers",
-     "nba-new-orleans-pelicans"
+     "nba-cleveland-cavaliers",
+     "nba-chicago-bulls"
     ],
     "players": [
-     "Luka Dončić"
+     "Donovan Mitchell"
     ],
-    "angle": "Dončić is one of the hobby's top modern names.",
-    "cards": [
-     "luka-18p"
-    ],
+    "angle": "The national-TV NBA game of the night.",
+    "cards": [],
     "links": [
      {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/gametracker/preview/NBA_20261202_LAL@NO/"
+      "label": "NBA schedule",
+      "url": "https://www.nbaschedule.info/"
      },
      {
-      "label": "ESPN",
-      "url": "https://www.espn.com/nba/preview/_/gameId/401910081"
+      "label": "AP Thursday sports schedule",
+      "url": "https://apnews.com/article/general-news-952db9aac79358417e1bad5480ce43dd"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Washington Capitals at Edmonton Oilers",
+    "start": "2026-12-03T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "",
+    "stakes": "Cross-conference game.",
+    "teams": [
+     "nhl-washington-capitals",
+     "nhl-edmonton-oilers"
+    ],
+    "players": [
+     "Connor McDavid"
+    ],
+    "angle": "McDavid games are the steadiest driver of hockey card interest.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP Thursday sports schedule",
+      "url": "https://apnews.com/article/general-news-952db9aac79358417e1bad5480ce43dd"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Kansas City Chiefs at Los Angeles Rams",
+    "start": "2026-12-03T20:15:00-05:00",
+    "time": "8:15 PM ET",
+    "tv": "Prime Video",
+    "stakes": "Thursday Night Football, Week 13. Chiefs 8-3, Rams 7-4.",
+    "teams": [
+     "nfl-kansas-city-chiefs",
+     "nfl-los-angeles-rams"
+    ],
+    "players": [
+     "Patrick Mahomes",
+     "Kenneth Walker III"
+    ],
+    "angle": "Mahomes is a full go with no designation. Prime-time games are where football cards get the most attention.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Chiefs.com",
+      "url": "https://www.chiefs.com/news/five-things-to-watch-on-thursday-chiefs-vs-rams"
+     },
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/chiefs-vs-rams-three-must-know-storylines-for-thursday-s-week-13-prime-time-game"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Magic at Mavericks",
-    "start": "2026-12-02T20:00:00-05:00",
-    "time": "8:00 PM ET",
+    "game": "Utah Jazz at Portland Trail Blazers",
+    "start": "2026-12-03T22:00:00-05:00",
+    "time": "10:00 PM ET",
     "tv": "",
-    "stakes": "Dallas (12-8) after its five-game streak ended Monday.",
+    "stakes": "Two young rosters.",
     "teams": [
-     "nba-orlando-magic",
-     "nba-dallas-mavericks"
+     "nba-utah-jazz",
+     "nba-portland-trail-blazers"
     ],
     "players": [
-     "Cooper Flagg"
+     "Ace Bailey",
+     "Darryn Peterson"
     ],
-    "angle": "Flagg was held to 17 on Monday; a bounce-back night could draw eyes back to his rookie cards.",
-    "cards": [
-     "flagg-25tc"
-    ],
+    "angle": "Young players get the minutes here, and rookie and second-year cards react most to big nights.",
+    "cards": [],
     "links": [
      {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/magic-carry-momentum-into-visit-mavericks--flm-2026-12-02/"
+      "label": "NBA schedule",
+      "url": "https://www.nbaschedule.info/"
      },
      {
-      "label": "AP schedule",
-      "url": "https://apnews.com/article/general-news-45c64eedb6f415551ca729109fda1473"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Nets at Thunder",
-    "start": "2026-12-02T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "",
-    "stakes": "Oklahoma City is 11-10.",
-    "teams": [
-     "nba-brooklyn-nets",
-     "nba-oklahoma-city-thunder"
-    ],
-    "players": [
-     "Shai Gilgeous-Alexander"
-    ],
-    "angle": "A Thunder team below expectations keeps SGA's cards in the conversation.",
-    "cards": [
-     "sga-18p"
-    ],
-    "links": [
-     {
-      "label": "ESPN",
-      "url": "https://www.espn.com/nba/preview?gameId=401910082"
+      "label": "AP Thursday sports schedule",
+      "url": "https://apnews.com/article/general-news-952db9aac79358417e1bad5480ce43dd"
      }
     ]
    }
@@ -274,44 +212,32 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Grading",
-   "text": "PSA Bulk is open to Collectors Club members at $31.99 a card (up from $24.99), 15-card minimum, 50 cards a month, 90-110 business days. PSA's president says the cap can go higher or lower.",
+   "tag": "Golf",
+   "text": "Tiger Woods tees off at the Hero World Challenge at 11:57 AM ET with Justin Thomas, his first start in about 30 months. TV 1:30-4:30 PM ET.",
    "links": [
     {
-     "label": "PSA",
-     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
-    },
-    {
-     "label": "Baseball America",
-     "url": "https://www.baseballamerica.com/stories/psa-ends-card-grading-shutdown-opens-bulk-value-tier/"
+     "label": "GOLF.com",
+     "url": "https://golf.com/news/2026-hero-world-challenge-thursday-tee-times-round-1/"
     }
    ]
   },
   {
-   "tag": "Baseball",
-   "text": "The MLB lockout began at 12:01 a.m. ET, baseball's 10th work stoppage. Signings and trades are frozen and no new talks are scheduled.",
+   "tag": "NFL",
+   "text": "Chiefs at Rams, 8:15 PM ET on Prime Video. Mahomes practiced fully and has no injury designation.",
    "links": [
     {
-     "label": "MLB.com",
-     "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-    },
-    {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7828447/2026/12/02/mlb-lockout-news-start-2027-season"
+     "label": "Chiefs.com",
+     "url": "https://www.chiefs.com/news/five-things-to-watch-on-thursday-chiefs-vs-rams"
     }
    ]
   },
   {
-   "tag": "Today",
-   "text": "Real Madrid at Real Sociedad (1 p.m. ET) and Barcelona vs Atlético (3:30 p.m. ET), eight Premier League games, and Rory McIlroy's first round in Melbourne (3:05 p.m. ET).",
+   "tag": "Soccer",
+   "text": "Lamine Yamal and Jules Kounde have tests today after Barcelona's win over Atlético. Flick thinks Yamal is okay.",
    "links": [
     {
-     "label": "AP sports on TV",
-     "url": "https://apnews.com/article/gary-player-heath-gc-9c6b4803e043d157e03508dfa728b29a"
-    },
-    {
-     "label": "Golf Monthly",
-     "url": "https://www.golfmonthly.com/news/australian-open-2026-tee-times-rounds-one-and-two"
+     "label": "Sports Illustrated",
+     "url": "https://www.si.com/soccer/hansi-flick-encouraging-lamine-yamal-injury-update-major-scare"
     }
    ]
   }
@@ -364,317 +290,277 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "The good: PSA Bulk is cheaper, faster and open to smaller collectors",
-   "body": "Bulk costs $8 a card less than Value ($31.99 vs. $39.99), and PSA puts the wait at 90-110 business days, 50 business days shorter than before the pause. The minimum drops from 20 cards to 15, so a collector with a small stack can submit. PSA president Ryan Hoge told The Athletic the company has added capacity and controls, and said: “I'm actually hoping we see really strong demand. I think it'd be really good for the market and the industry in general.” New sites in Plano, Texas, and Frankfurt, Germany, are part of a $200 million push.",
+   "title": "Rookies and second-year players carried Wednesday's NBA slate",
+   "body": "Cooper Flagg had 28 points, 10 assists, 8 rebounds and 5 steals in a loss to Orlando. Dylan Harper scored 31 next to Wembanyama's 34 and 11. VJ Edgecombe scored 26 against Denver, and Nets rookie Mikel Brown Jr. set a career high with 24 in Oklahoma City. Friday's NBA Cup quarterfinal puts Flagg against Wembanyama and Harper on Prime Video.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Raw modern cards with a realistic shot at a high grade may draw more interest now that grading is cheaper and faster than Value. The Frankfurt site matters for European soccer collectors over time. How much it matters depends on how fast PSA actually returns cards.",
+   "effectText": "Young players with big nights tend to see more searches and listings. One game is a small sample; consistent play matters more.",
    "links": [
     {
-     "label": "PSA",
-     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_ORL@DAL/"
     },
     {
-     "label": "Baseball America (Athletic interview)",
-     "url": "https://www.baseballamerica.com/stories/psa-ends-card-grading-shutdown-opens-bulk-value-tier/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910088"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/nets-thunder-score-f09e870046685a3d85f184528ad91604"
     }
    ]
   },
   {
-   "title": "The bad: higher fees, a membership and a 50-card cap",
-   "body": "The Bulk price is up 28%, from $24.99 to $31.99, and it requires a Collectors Club membership, which starts at $149 a year. Each member can send only 50 Bulk cards a month, which limits high-volume sellers, and Hoge says the cap could go lower as well as higher depending on demand. Insurance tops out at $500 a card, and results still take four to five months.",
+   "title": "Tiger's return puts golf cards back in the spotlight",
+   "body": "Woods plays his 20-player Hero World Challenge in the Bahamas starting at 11:57 AM ET. Scheffler, Schauffele and defending champion Matsuyama are in the field. In Melbourne, McIlroy opened with an even-par 71 at the Australian Open, five shots back. Bryson DeChambeau began his DP World Tour debut in South Africa this morning.",
    "cards": [],
-   "effect": "bearish",
-   "effectText": "More slabs over the coming months could add graded supply for popular modern rookies, which can weigh on those prices. Higher fees also raise the bar: a card has to be worth more graded to justify sending it in. Scarce vintage and low-population cards are less exposed.",
+   "effect": "neutral",
+   "effectText": "Golf is a smaller card market led by a few names. Attention rises during Tiger starts; how long it lasts depends on how he plays.",
    "links": [
     {
-     "label": "PSA",
-     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+     "label": "Golf Channel",
+     "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-round-1-tee-times-pairings-and-how-to-watch"
     },
     {
-     "label": "Baseball America",
-     "url": "https://www.baseballamerica.com/stories/psa-ends-card-grading-shutdown-opens-bulk-value-tier/"
-    },
-    {
-     "label": "SI Collectibles",
-     "url": "https://www.si.com/collectibles/psa-submission-update-full-lineup-of-grading-services-restored"
+     "label": "BBC Sport",
+     "url": "https://www.bbc.com/sport/golf/articles/cqj3kve14k05o"
     }
    ]
   },
   {
-   "title": "Why baseball rookies could stall this winter",
-   "body": "The lockout began at 12:01 a.m. ET. Free-agent deals and trades are frozen, clubs and players can't talk, and player images have come down from league-run sites. MLB wants a $258.2M cap and $180.2M floor from 2028; the union rejects any cap. The Athletic says February and March are the crucial window, and a stoppage reaching the regular season is a real possibility.",
-   "cards": [
-    "skenes-24tcu",
-    "anthony-25tc",
-    "edlc-23tcu",
-    "soto-18tcu"
-   ],
-   "effect": "bearish",
-   "effectText": "Modern baseball has historically drifted when there is no news to trade on. Products keep shipping: Topps still lists Chrome Update for Dec. 9, and 2022 Series 1 shipped during the last lockout. Vintage baseball trades on scarcity and is less affected.",
+   "title": "Pokémon and other TCGs now drive most PSA grading",
+   "body": "GemRate figures cited by The Athletic show PSA has graded about 17.6 million TCG and non-sport cards and 7.5 million sports cards so far in 2026. Two years ago sports were the majority. Bulk grading reopened Dec. 1 at $31.99 a card with a 50-card monthly cap for Collectors Club members.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "For sports collectors, TCG volume shapes grading wait times. It also shows where much of the hobby's new money has gone.",
    "links": [
-    {
-     "label": "MLB.com",
-     "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-    },
     {
      "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7828447/2026/12/02/mlb-lockout-news-start-2027-season"
+     "url": "https://www.nytimes.com/athletic/7827772/2026/12/01/psa-grading-service-tiers-backlog/"
     },
     {
-     "label": "Card Atlas",
-     "url": "https://cardatlas.app/blog/mlb-lockout-2026-baseball-cards/"
+     "label": "PSA",
+     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "Market",
-   "type": "Grading",
-   "time": "Since Dec 1",
-   "title": "PSA Bulk grading is open again",
-   "what": "Collectors Club members can submit at $31.99 a card, up from $24.99, with a 15-card minimum, a 50-card monthly limit and a 90-110 business day estimate. PSA's president says he hopes demand is strong.",
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Doncic: 45 points, 12 rebounds, 11 assists in New Orleans",
+   "what": "His first triple-double of the season in a 129-123 Lakers win.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Mixed. Cheaper and faster than Value helps collectors with raw cards; higher fees, a membership and the 50-card cap work the other way. See the good and the bad above.",
+   "effect": "bullish",
+   "effectText": "Big lines from established stars bring buyers back for a few days.",
    "links": [
     {
-     "label": "PSA",
-     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910081"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Flagg fills the stat sheet; Magic rally from 17 down",
+   "what": "Flagg had 28, 10 assists, 8 rebounds and 5 steals. Dallas hosts San Antonio in the NBA Cup quarterfinal Friday.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Losses rarely hurt a top rookie's cards; Friday is a bigger stage.",
+   "links": [
+    {
+     "label": "Newsday (AP)",
+     "url": "https://www.newsday.com/sports/basketball/magic-mavericks-score-wagner-flagg-p67413"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Wembanyama 34 and 11, Harper 31 in a Spurs win",
+   "what": "Spurs 120, Raptors 109.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Harper playing well next to Wembanyama helps both stories.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910088"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Preview",
+   "time": "Tonight",
+   "title": "Chiefs at Rams on Thursday Night Football",
+   "what": "Mahomes is a full go. Kenneth Walker III returns. 8:15 PM ET, Prime Video.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Prime-time games get the most attention from football collectors.",
+   "links": [
+    {
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/chiefs-vs-rams-three-must-know-storylines-for-thursday-s-week-13-prime-time-game"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Roster",
+   "time": "Dec 2",
+   "title": "Giants claim Von Miller; Shough out, Rattler starts for the Saints",
+   "what": "Purdy was limited in practice. NFL Network says Rodgers has no suitors.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Mostly roster noise for the card market.",
+   "links": [
+    {
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
     },
     {
-     "label": "Baseball America",
-     "url": "https://www.baseballamerica.com/stories/psa-ends-card-grading-shutdown-opens-bulk-value-tier/"
+     "label": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/sports/nfl/giants-claim-von-miller-cowboys/4185110/"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "Labor",
-   "time": "Since 12:01 AM ET",
-   "title": "The MLB lockout has begun",
-   "what": "No signings, trades or club-player contact until a new deal. MLB will offer dates to resume talks; none are set.",
-   "cards": [
-    "skenes-24tcu",
-    "anthony-25tc"
-   ],
+   "time": "Day 2",
+   "title": "Lockout continues; MLB pulls player images from its sites",
+   "what": "Manfred is hopeful about 2027 but sees a wide gap on a salary cap.",
+   "cards": [],
    "effect": "bearish",
-   "effectText": "Fewer storylines for modern baseball rookies this winter. Topps still lists Chrome Update for Dec. 9.",
+   "effectText": "A long stoppage could cool interest in current players; prospects and new releases carry baseball for now.",
    "links": [
-    {
-     "label": "MLB.com",
-     "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Sunday",
-   "title": "Purdy's ankle is a one-to-three-week sprain",
-   "what": "Brock Purdy could play Sunday against the Giants, though nothing is guaranteed.",
-   "cards": [
-    "purdy-22p"
-   ],
-   "effect": "neutral",
-   "effectText": "A quick return would put Purdy back in the spotlight.",
-   "links": [
-    {
-     "label": "Sacramento Bee",
-     "url": "https://www.sacbee.com/sports/article318346258.html"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Obituary",
-   "time": "Monday",
-   "title": "Haloti Ngata dies at 42",
-   "what": "The five-time Pro Bowl defensive tackle won Super Bowl XLVII with the Ravens.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Not a market story. Our thoughts are with his family.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/haloti-ngata-dead-baltimore-ravens-12d395b0a0ba11eda9eb3c219cee77e8"
-    },
-    {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/haloti-ngata-five-time-pro-bowl-dt-and-super-bowl-xlvii-champion-with-ravens-dies-at-42"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Game result",
-   "time": "Tuesday night",
-   "title": "Ace Bailey and Darryn Peterson lead a 21-point Jazz comeback",
-   "what": "Bailey scored a season-high 26 in a 114-110 win at Golden State. The Bulls also came back from 17 down to beat the Knicks.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Young players posting season highs tend to draw attention to their rookie cards.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910075/jazz-warriors"
-    },
-    {
-     "label": "ESPN (Bulls)",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910071"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Tonight",
-   "time": "Tonight 8 PM ET",
-   "title": "Dončić at New Orleans, Flagg vs Orlando",
-   "what": "Eleven NBA games tonight. Redick says Dončić is being officiated under “football rules.”",
-   "cards": [
-    "luka-18p",
-    "flagg-25tc"
-   ],
-   "effect": "neutral",
-   "effectText": "Flagg was held to 17 on Monday; a bounce-back night could draw eyes back to his cards.",
-   "links": [
-    {
-     "label": "AP schedule",
-     "url": "https://apnews.com/article/general-news-45c64eedb6f415551ca729109fda1473"
-    },
     {
      "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/gametracker/preview/NBA_20261202_LAL@NO/"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Milestone",
-   "time": "Tuesday night",
-   "title": "Cole Hutson's nine goals in 25 games is near a modern rookie record",
-   "what": "Only Barry Beck scored more as a rookie defenseman through 25 games since 1943-44.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Calder talk can lift rookie-card interest, though it's early.",
-   "links": [
+     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
+    },
     {
-     "label": "NHL Morning Skate",
-     "url": "https://media.nhl.com/public/news/20238"
+     "label": "ESPN",
+     "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap"
     }
    ]
   },
   {
    "sport": "Hockey",
-   "type": "Game result",
-   "time": "Tuesday night",
-   "title": "Makar scores twice on Bergeron's night in Boston",
-   "what": "Colorado won 6-3 and is 6-1 without MacKinnon. The Bruins retired Bergeron's No. 37.",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Ben Kindel wins it for Pittsburgh in St. Louis",
+   "what": "Penguins 3, Blues 2. Malkin had a goal and an assist, Crosby an assist.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Ceremonies tend to bring renewed interest in a legend's classic cards.",
+   "effectText": "A young player to watch; one goal is a small sample.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/bruins/news/colorado-avalanche-boston-bruins-game-recap-december-1-2026-x8854"
-    },
-    {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7829272/2026/12/01/boston-bruins-patrice-bergeron-jersey-retirement/"
+     "url": "https://www.nhl.com/news/pittsburgh-penguins-st-louis-blues-game-recap-december-2-2026"
     }
    ]
   },
   {
    "sport": "Soccer",
-   "type": "Big match",
-   "time": "Today 1 PM & 3:30 PM ET",
-   "title": "Real Madrid at Real Sociedad, then Barcelona vs Atlético",
-   "what": "Madrid play without the suspended Bellingham. Barça (39 points) can go eight clear of Atlético (34).",
+   "type": "Injury",
+   "time": "Today",
+   "title": "Yamal tests after hamstring discomfort",
+   "what": "Barcelona beat Atlético 2-1. Celta this weekend, then Manchester City in the Champions League Tuesday.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Lamine Yamal is one of soccer's hottest card names; a big night against Atlético would put him front and center.",
+   "effectText": "A clean scan would likely calm nerves around soccer's most collected young star.",
    "links": [
     {
      "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-vs-atl-tico-madrid-040000488.html"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-sociedad"
+     "url": "https://ca.sports.yahoo.com/news/barcelona-schedule-medical-tests-key-080000875.html"
     }
    ]
   },
   {
    "sport": "Soccer",
-   "type": "Matchday",
-   "time": "Today 2:30 & 3:15 PM ET",
-   "title": "Eight Premier League games, with leaders Arsenal at Brentford",
-   "what": "Liverpool host Sunderland without Gakpo and Gravenberch. Coventry beat Ipswich 2-0 on Tuesday.",
+   "type": "Playoffs",
+   "time": "Last night",
+   "title": "Gil's late free kick ends Cavan Sullivan's season",
+   "what": "Revolution 2, Union 1. San Jose and St. Louis CITY also advanced.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "A slip by the leaders tends to shift attention to rival clubs' stars.",
+   "effectText": "Sullivan's long-term prospect story is unchanged.",
    "links": [
     {
-     "label": "The Athletic schedule",
-     "url": "https://www.nytimes.com/athletic/football/premier-league/schedule/2026-12-02/?eafs_enabled=false"
-    },
-    {
-     "label": "Liverpool FC",
-     "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+     "label": "MLSsoccer.com",
+     "url": "https://www.mlssoccer.com/playoffs/2026/news/carles-gil-golazo-sends-new-england-revolution-to-conference-semifinals"
     }
    ]
   },
   {
    "sport": "Golf",
-   "type": "First round",
-   "time": "Today 3:05 PM ET",
-   "title": "McIlroy tees off at the Australian Open",
-   "what": "Round 1 at Kingston Heath starts at 2:45 p.m. ET. Tiger Woods and Scottie Scheffler start the Hero World Challenge Thursday.",
-   "cards": [
-    "p-tiger"
-   ],
+   "type": "Tournament",
+   "time": "Today",
+   "title": "Tiger returns; McIlroy opens with 71 in Melbourne",
+   "what": "Five share the Australian Open lead at 5 under, including Niemann and Leishman.",
+   "cards": [],
    "effect": "neutral",
-   "effectText": "McIlroy and Tiger are two of golf's most collected names.",
+   "effectText": "Tiger starts lift attention on golf cards; results decide whether it lasts.",
    "links": [
     {
-     "label": "Golf Monthly",
-     "url": "https://www.golfmonthly.com/news/australian-open-2026-tee-times-rounds-one-and-two"
+     "label": "GOLF.com",
+     "url": "https://golf.com/news/2026-hero-world-challenge-thursday-tee-times-round-1/"
     },
     {
-     "label": "PGA Tour",
-     "url": "https://www.pgatour.com/article/news/betting-dfs/2026/12/01/odds-outlook-hero-world-challenge-albany-golf-course-tiger-woods-scottie-scheffler-odds-betting-fantasy-picks-advice"
+     "label": "BBC Sport",
+     "url": "https://www.bbc.com/sport/golf/articles/cqj3kve14k05o"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "Coaching",
-   "time": "This week",
-   "title": "Liberty and Stephanie White show mutual interest",
-   "what": "The Fever coach is a candidate for New York's opening; UCLA's Cori Close is also in the mix. Crown Royale WNBA releases today.",
-   "cards": [
-    "clark-24p"
-   ],
+   "time": "Dec 2",
+   "title": "Liberty eye Fever coach Stephanie White",
+   "what": "Indiana granted permission to interview. New York aims to hire early next week.",
+   "cards": [],
    "effect": "neutral",
-   "effectText": "Any move involving Caitlin Clark's coach keeps the Fever in the headlines.",
+   "effectText": "A new Fever coach would be a fresh storyline around Caitlin Clark.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/wnba/story/_/id/50656592/sources-liberty-eye-fever-coach-white-head-coaching-job"
-    },
+     "label": "AP",
+     "url": "https://apnews.com/article/liberty-coach-stephanie-white-8929e10d7a4902116ccf2cf8af43914d"
+    }
+   ]
+  },
+  {
+   "sport": "Market",
+   "type": "Grading",
+   "time": "This year",
+   "title": "TCG is now more than two-thirds of PSA grading",
+   "what": "About 17.6 million TCG and non-sport cards vs. 7.5 million sports cards so far in 2026, per GemRate.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "TCG volume shapes wait times for everyone.",
+   "links": [
     {
-     "label": "USA Today",
-     "url": "https://www.newarkadvocate.com/story/sports/wnba/2026/12/01/new-york-liberty-stephanie-white-cori-close-wnba-coach/93033462007/"
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7827772/2026/12/01/psa-grading-service-tiers-backlog/"
     }
    ]
   }
  ],
  "sales": [
+  {
+   "title": "Bryce Young Prizm Silver rookie",
+   "grade": "Raw",
+   "price": 218,
+   "venue": "eBay",
+   "date": "Reported Dec 2",
+   "note": "Per CardWire",
+   "url": "https://cardwire.com/wire/2026-12-02"
+  },
   {
    "title": "Pokémon Snap Best Photo Contest Squirtle",
    "grade": "CGC 9",
@@ -728,31 +614,27 @@ window.BPM_EDITION = {
  ],
  "watch": [
   {
-   "when": "Today 1 PM & 3:30 PM ET",
-   "what": "Real Madrid at Real Sociedad, then Barcelona vs Atlético",
-   "why": "La Liga's top three all play"
+   "when": "Today 11:57 AM ET",
+   "what": "Tiger Woods, Hero World Challenge Round 1",
+   "why": "First start in about 30 months"
   },
   {
-   "when": "Today 3:05 PM ET",
-   "what": "Rory McIlroy, Australian Open Round 1",
-   "why": "First look at McIlroy at Kingston Heath"
+   "when": "Today",
+   "what": "Yamal and Kounde test results",
+   "why": "Barcelona play Manchester City Tuesday"
   },
   {
-   "when": "Thu Dec 3",
-   "what": "Hero World Challenge Round 1 and Chiefs at Rams (8:15 PM ET)",
-   "why": "Tiger's return and Mahomes in prime time"
+   "when": "Tonight 8:15 PM ET",
+   "what": "Chiefs at Rams",
+   "why": "Mahomes in prime time"
   },
   {
-   "when": "Fri Dec 4, 12 PM ET",
-   "what": "Bowman U Signature Football release",
-   "why": "Pre-release eBay asks run well above Topps' presale price"
+   "when": "Fri Dec 4",
+   "what": "Bowman U Signature Football release, and Spurs at Mavericks in the NBA Cup (9:30 PM ET)",
+   "why": "College autos ahead of the Heisman; Flagg vs Wembanyama"
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-02",
-   "name": "Panini Crown Royale WNBA"
-  },
   {
    "date": "2026-12-04",
    "name": "Bowman U Signature Football"
@@ -796,7 +678,19 @@ window.BPM_EDITION = {
   "url": "https://cardwire.com/calendar/sports/topps"
  }
 };
+
 window.BPM_ARCHIVE = [
+ {
+  "number": 3,
+  "date": "2026-12-02",
+  "dateLabel": "Wed, Dec 2, 2026",
+  "headline": "PSA Bulk is back: what the $31.99 tier means for the market",
+  "tags": [
+   "PSA Bulk",
+   "MLB lockout",
+   "La Liga"
+  ]
+ },
  {
   "number": 2,
   "date": "2026-12-01",
@@ -820,6 +714,7 @@ window.BPM_ARCHIVE = [
   ]
  }
 ];
+
 window.BPM_AUCTIONS = {
  "events": [
   {

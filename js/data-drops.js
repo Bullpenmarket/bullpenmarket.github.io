@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -264,7 +264,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Football",
    "date": "2026-12-04",
-   "dateNote": "Dec 4 at 12 PM ET. Release dates can move.",
+   "dateNote": "Ships Friday, Dec 4. Release dates can move.",
    "summary": "An autograph-focused college football product: six autographs in every Hobby box, with Arch Manning, CJ Carr and legends like Tom Brady and Barry Sanders on the checklist.",
    "formats": [
     {
@@ -746,14 +746,14 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "WNBA",
    "date": "2026-12-02",
-   "dateNote": "Releases today, Dec 2. Release dates can move.",
+   "dateNote": "Released Dec 2.",
    "summary": "Crown Royale comes to the WNBA in one-pack boxes with two autographs and a relic per Hobby box. The full checklist and odds are not published yet.",
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "",
+     "price": "$200 (Panini price, Dec 2)",
      "contents": "1 pack of 8 cards; 2 guaranteed autographs and 1 guaranteed relic.",
-     "s": 0
+     "s": 3
     },
     {
      "name": "FOTL Box",
@@ -836,6 +836,10 @@ window.BPM_DROPS = {
     {
      "name": "Collector Nation",
      "url": "https://app.thecollectornation.com/releases/2026-panini-crown-royale-wnba-basketball"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/wire/2026-12-02"
     }
    ]
   },

@@ -17,11 +17,145 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-02T20:20:00-05:00",
+ "updated": "2026-12-03T08:21:00-05:00",
  "scores": {
   "date": "2026-12-02",
-  "asOf": "2026-12-02T20:20:00-05:00",
+  "asOf": "2026-12-03T08:21:00-05:00",
   "items": [
+   {
+    "league": "NBA",
+    "away": "Minnesota Timberwolves",
+    "awayScore": 124,
+    "home": "LA Clippers",
+    "homeScore": 122,
+    "status": "Final",
+    "teams": [
+     "nba-minnesota-timberwolves",
+     "nba-la-clippers"
+    ],
+    "note": "Bones Hyland scored 32, including the winner with 0.6 seconds left, as Minnesota came back from 23 down.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910084"
+   },
+   {
+    "league": "NBA",
+    "away": "Los Angeles Lakers",
+    "awayScore": 129,
+    "home": "New Orleans Pelicans",
+    "homeScore": 123,
+    "status": "Final",
+    "teams": [
+     "nba-los-angeles-lakers",
+     "nba-new-orleans-pelicans"
+    ],
+    "note": "Luka Doncic: 45 points, 12 rebounds, 11 assists, his first triple-double of the season.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910081"
+   },
+   {
+    "league": "College",
+    "away": "Kentucky",
+    "awayScore": 76,
+    "home": "Virginia",
+    "homeScore": 73,
+    "status": "Final",
+    "teams": [
+     "college-kentucky"
+    ],
+    "note": "Milan Momcilovic scored 26 as Kentucky came back from 15 down to beat No. 2 Virginia.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920430"
+   },
+   {
+    "league": "NBA",
+    "away": "Toronto Raptors",
+    "awayScore": 109,
+    "home": "San Antonio Spurs",
+    "homeScore": 120,
+    "status": "Final",
+    "teams": [
+     "nba-toronto-raptors",
+     "nba-san-antonio-spurs"
+    ],
+    "note": "Victor Wembanyama had 34 and 11; Dylan Harper scored 31.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910088"
+   },
+   {
+    "league": "NBA",
+    "away": "Orlando Magic",
+    "awayScore": 104,
+    "home": "Dallas Mavericks",
+    "homeScore": 96,
+    "status": "Final",
+    "teams": [
+     "nba-orlando-magic",
+     "nba-dallas-mavericks"
+    ],
+    "note": "Cooper Flagg had 28 points, 10 assists, 8 rebounds and 5 steals; Orlando rallied from 17 down behind Franz Wagner.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_ORL@DAL/"
+   },
+   {
+    "league": "NBA",
+    "away": "Brooklyn Nets",
+    "awayScore": 119,
+    "home": "Oklahoma City Thunder",
+    "homeScore": 111,
+    "status": "Final",
+    "teams": [
+     "nba-brooklyn-nets",
+     "nba-oklahoma-city-thunder"
+    ],
+    "note": "Michael Porter Jr. scored 35 and rookie Mikel Brown Jr. had a career-high 24.",
+    "source": "AP",
+    "url": "https://apnews.com/article/nets-thunder-score-f09e870046685a3d85f184528ad91604"
+   },
+   {
+    "league": "NBA",
+    "away": "Denver Nuggets",
+    "awayScore": 103,
+    "home": "Philadelphia 76ers",
+    "homeScore": 119,
+    "status": "Final",
+    "teams": [
+     "nba-denver-nuggets",
+     "nba-philadelphia-76ers"
+    ],
+    "note": "VJ Edgecombe and Tyrese Maxey scored 26 each; Jamal Murray had 39.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_DEN@PHI/"
+   },
+   {
+    "league": "NHL",
+    "away": "Pittsburgh Penguins",
+    "awayScore": 3,
+    "home": "St. Louis Blues",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "nhl-pittsburgh-penguins",
+     "nhl-st-louis-blues"
+    ],
+    "note": "Ben Kindel scored the winner; Malkin had a goal and an assist.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/pittsburgh-penguins-st-louis-blues-game-recap-december-2-2026"
+   },
+   {
+    "league": "MLS",
+    "away": "Philadelphia Union",
+    "awayScore": 1,
+    "home": "New England Revolution",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-philadelphia-union",
+     "soc-new-england-revolution"
+    ],
+    "note": "Carles Gil's 89th-minute free kick ended 17-year-old Cavan Sullivan's season.",
+    "source": "MLSsoccer.com",
+    "url": "https://www.mlssoccer.com/playoffs/2026/news/carles-gil-golazo-sends-new-england-revolution-to-conference-semifinals"
+   },
    {
     "league": "Premier League",
     "away": "Manchester United",
@@ -127,96 +261,172 @@ window.BPM_LIVE = {
     "source": "BBC Sport",
     "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt"
    }
+  ],
+  "more": [
+   {
+    "league": "NBA",
+    "away": "Sacramento Kings",
+    "awayScore": 101,
+    "home": "Phoenix Suns",
+    "homeScore": 116,
+    "status": "Final",
+    "url": "https://www.4basketball.com/scores/nba/2026-12-02/"
+   },
+   {
+    "league": "NBA",
+    "away": "New York Knicks",
+    "awayScore": 103,
+    "home": "Milwaukee Bucks",
+    "homeScore": 114,
+    "status": "Final",
+    "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_NY@MIL/"
+   },
+   {
+    "league": "NBA",
+    "away": "Memphis Grizzlies",
+    "awayScore": 89,
+    "home": "Detroit Pistons",
+    "homeScore": 97,
+    "status": "Final",
+    "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_MEM@DET/"
+   },
+   {
+    "league": "NBA",
+    "away": "Boston Celtics",
+    "awayScore": 105,
+    "home": "Charlotte Hornets",
+    "homeScore": 99,
+    "status": "Final",
+    "url": "https://fieldlevelmedia.com/nba/pistons-grind-out-win-over-grizzlies-keep-hot-stretch-going/"
+   },
+   {
+    "league": "NBA",
+    "away": "Indiana Pacers",
+    "awayScore": 127,
+    "home": "Atlanta Hawks",
+    "homeScore": 119,
+    "status": "Final",
+    "url": "https://www.foxsports.com/nba/indiana-pacers-vs-atlanta-hawks-dec-02-2026-game-boxscore-106852"
+   },
+   {
+    "league": "NHL",
+    "away": "Winnipeg Jets",
+    "awayScore": 5,
+    "home": "Utah Mammoth",
+    "homeScore": 6,
+    "status": "Final/SO",
+    "url": "https://www.nhl.com/video/wpg-at-uta-recap-6409196120112"
+   },
+   {
+    "league": "NHL",
+    "away": "Tampa Bay Lightning",
+    "awayScore": 2,
+    "home": "Montreal Canadiens",
+    "homeScore": 1,
+    "status": "Final",
+    "url": "https://www.espn.com/nhl/recap?gameId=401892840"
+   },
+   {
+    "league": "MLS",
+    "away": "Houston Dynamo",
+    "awayScore": 1,
+    "home": "San Jose Earthquakes",
+    "homeScore": 3,
+    "status": "Final",
+    "url": "https://www.mlssoccer.com/playoffs/2026/news/san-jose-earthquakes-power-past-houston-dynamo-in-decisive-game-3"
+   },
+   {
+    "league": "MLS",
+    "away": "LAFC",
+    "awayScore": 0,
+    "home": "St. Louis CITY SC",
+    "homeScore": 1,
+    "status": "Final",
+    "url": "https://www.mlssoccer.com/playoffs/2026/news/st-louis-city-sc-oust-lafc-with-game-3-triumph"
+   }
   ]
  },
  "items": [
   {
-   "when": "Dec 2",
-   "sport": "MLB",
-   "title": "MLB locks out players early Wednesday, the sport's 10th work stoppage, as the salary cap fight stalls talks and threatens 2027",
-   "teams": [],
-   "source": "AP",
-   "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371",
-   "cardAngle": "Signings and trades are frozen during the lockout, so team-change storylines for baseball collectors may go on hold."
+   "when": "Dec 3",
+   "sport": "Golf",
+   "title": "Tiger Woods returns at the Hero World Challenge today, teeing off at 11:57 AM ET with Justin Thomas",
+   "teams": [
+    "golf-tiger-woods",
+    "golf-pga-tour"
+   ],
+   "source": "GOLF.com",
+   "url": "https://golf.com/news/2026-hero-world-challenge-thursday-tee-times-round-1/",
+   "cardAngle": "His first start in about 30 months, the biggest golf card storyline of the week."
   },
   {
-   "when": "Dec 2",
+   "when": "Dec 3",
+   "sport": "Soccer",
+   "title": "Lamine Yamal and Jules Kounde have medical tests today after Barcelona's win over Atlético",
+   "teams": [
+    "soc-barcelona"
+   ],
+   "source": "Sports Illustrated",
+   "url": "https://www.si.com/soccer/hansi-flick-encouraging-lamine-yamal-injury-update-major-scare",
+   "cardAngle": "Flick thinks Yamal is okay; the result matters for one of soccer's most collected players."
+  },
+  {
+   "when": "Dec 3",
    "sport": "Golf",
-   "title": "Rory McIlroy is playing the Australian Open opening round at Kingston Heath alongside Ryan Fox and Min Woo Lee",
+   "title": "Australian Open: five share the lead at 5 under; McIlroy opens with an even-par 71",
    "teams": [
     "golf-rory-mcilroy",
     "golf-dp-world-tour"
    ],
-   "source": "Fox Sports Australia",
-   "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-golf-2026-first-round-leaderboard-live-blog-scores-how-to-watch-tee-times-rory-mcilroy-dedicated-channel/w1rlur91f1ed1iziv1ba8ozsu",
-   "cardAngle": "McIlroy is one of golf's most collected modern names."
+   "source": "BBC Sport",
+   "url": "https://www.bbc.com/sport/golf/articles/cqj3kve14k05o",
+   "cardAngle": ""
   },
   {
-   "when": "Dec 1",
+   "when": "Dec 2",
    "sport": "College",
-   "title": "Colorado State fires football coach Jim Mora for cause, citing a pattern of intimidating and demeaning conduct",
-   "teams": [],
-   "source": "AP",
-   "url": "https://apnews.com/article/jim-mora-fired-colorado-state-coach-f4824bbdbe64947f37c1fc5efb20e0ce",
+   "title": "Kentucky rallies from 15 down to beat No. 2 Virginia 76-73 behind Milan Momcilovic's 26",
+   "teams": [
+    "college-kentucky"
+   ],
+   "source": "ESPN (AP)",
+   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920430",
    "cardAngle": ""
   },
   {
-   "when": "Dec 1",
-   "sport": "NHL",
-   "title": "Kraken sign Red Wings defenseman Simon Edvinsson to a two-year offer sheet; Detroit has seven days to match",
+   "when": "Dec 2",
+   "sport": "NBA",
+   "title": "Luka Doncic scores 45 with 12 rebounds and 11 assists, his first triple-double of the season, as the Lakers win at New Orleans",
    "teams": [
-    "nhl-seattle-kraken",
-    "nhl-detroit-red-wings"
+    "nba-los-angeles-lakers"
    ],
-   "source": "AP",
-   "url": "https://apnews.com/article/kraken-simon-edvinsson-offer-sheet-ff223d61f1ccee6c45a1ee93e59fc921",
-   "cardAngle": "Where a young defenseman ends up can shape interest in his cards, though the outcome is not settled."
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910081",
+   "cardAngle": "Star stat lines like this tend to bring buyers back for a few days."
   },
   {
-   "when": "Dec 1",
-   "sport": "MLB",
-   "title": "Padres acquire outfielder Jarren Duran from the Red Sox for three prospects hours before the lockout freeze",
+   "when": "Dec 2",
+   "sport": "Soccer",
+   "title": "Carles Gil's late free kick sends New England past Philadelphia and ends Cavan Sullivan's season",
    "teams": [
-    "mlb-san-diego-padres",
-    "mlb-boston-red-sox"
+    "soc-new-england-revolution",
+    "soc-philadelphia-union"
    ],
-   "source": "AP",
-   "url": "https://apnews.com/article/jarren-duran-padres-red-sox-41a2e7c996988d0e1db3b4b14bde9dd8",
-   "cardAngle": "A new uniform can bring fresh attention to a player's cards, though how much is hard to say."
-  },
-  {
-   "when": "Dec 1",
-   "sport": "NFL",
-   "title": "Haloti Ngata, two-time All-Pro defensive tackle and Ravens Super Bowl champion, has died at 42",
-   "teams": [
-    "nfl-baltimore-ravens"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/haloti-ngata-dead-baltimore-ravens-12d395b0a0ba11eda9eb3c219cee77e8",
+   "source": "MLSsoccer.com",
+   "url": "https://www.mlssoccer.com/playoffs/2026/news/carles-gil-golazo-sends-new-england-revolution-to-conference-semifinals",
    "cardAngle": ""
   },
   {
-   "when": "Dec 1",
-   "sport": "Golf",
-   "title": "Tiger Woods returns Thursday at the Hero World Challenge, teeing off at 11:57 a.m. ET with Justin Thomas, just ahead of Scottie Scheffler",
+   "when": "Dec 2",
+   "sport": "WNBA",
+   "title": "Liberty eye Fever coach Stephanie White after Indiana grants permission to interview",
    "teams": [
-    "golf-tiger-woods",
-    "golf-pga-tour",
-    "golf-scottie-scheffler"
+    "wnba-new-york-liberty",
+    "wnba-indiana-fever"
    ],
-   "source": "Golf Channel",
-   "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-round-1-tee-times-pairings-and-how-to-watch",
-   "cardAngle": "Tiger is one of the biggest names in golf collecting, so his return may draw extra attention."
-  },
-  {
-   "when": "Dec 1",
-   "sport": "Market",
-   "fee": true,
-   "title": "PSA reopens Bulk grading at $31.99 a card, up from $24.99, for Collectors Club members, with a 15-card minimum and a 50-card monthly limit",
-   "teams": [],
-   "source": "PSA",
-   "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns",
-   "cardAngle": "At $31.99, Bulk is $8 a card cheaper than Value ($39.99), so more raw modern cards may get slabbed. Over time that can add PSA 10 supply, though the 50-card cap and 90-110 business day wait slow it."
+   "source": "AP",
+   "url": "https://apnews.com/article/liberty-coach-stephanie-white-8929e10d7a4902116ccf2cf8af43914d",
+   "cardAngle": "A Fever coaching change would be a new storyline around Caitlin Clark."
   }
  ],
  "golf": [
@@ -228,13 +438,13 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T16:15:00-05:00",
+   "asOf": "2026-12-03T08:21:00-05:00",
    "notes": [
-    "Round 1 Thu, Dec 3",
-    "20-player field",
+    "Round 1 today, Dec 3; 20-player field",
     "Tiger Woods tees off 11:57 AM ET with Justin Thomas",
-    "Scottie Scheffler follows at 12:08 PM ET with Tom Kim",
-    "Hideki Matsuyama is the defending champion"
+    "Scottie Scheffler and Tom Kim at 12:08 PM ET",
+    "Xander Schauffele and Matt Fitzpatrick at 12:19; defending champion Hideki Matsuyama at 12:30",
+    "TV 1:30-4:30 PM ET"
    ],
    "leaders": [],
    "source": "Golf Channel",
@@ -253,16 +463,68 @@ window.BPM_LIVE = {
    "where": "Kingston Heath, Melbourne",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "status": "upcoming",
-   "round": "",
-   "asOf": "2026-12-02T16:15:00-05:00",
-   "notes": [
-    "Round 1 starts 2:45 PM ET Wednesday",
-    "Rory McIlroy tees off 3:05 PM ET with Ryan Fox and Min Woo Lee"
+   "status": "live",
+   "round": "Round 1",
+   "asOf": "2026-12-03T05:00:00-05:00",
+   "notes": [],
+   "leaders": [
+    {
+     "pos": "T1",
+     "name": "Darius van Driel",
+     "toPar": "-5",
+     "thru": "F"
+    },
+    {
+     "pos": "T1",
+     "name": "Richard Mansell",
+     "toPar": "-5",
+     "thru": "F"
+    },
+    {
+     "pos": "T1",
+     "name": "Marc Leishman",
+     "toPar": "-5",
+     "thru": "F"
+    },
+    {
+     "pos": "T1",
+     "name": "Ross Steelman",
+     "toPar": "-5",
+     "thru": "F"
+    },
+    {
+     "pos": "T1",
+     "name": "Joaquin Niemann",
+     "toPar": "-5",
+     "thru": "F"
+    },
+    {
+     "pos": "T6",
+     "name": "James Marchesani",
+     "toPar": "-4",
+     "thru": "F"
+    },
+    {
+     "pos": "T6",
+     "name": "Anthony Quayle",
+     "toPar": "-4",
+     "thru": "F"
+    },
+    {
+     "pos": "T6",
+     "name": "Ryan Fox",
+     "toPar": "-4",
+     "thru": "F"
+    },
+    {
+     "pos": "T6",
+     "name": "Harry Takis (a)",
+     "toPar": "-4",
+     "thru": "F"
+    }
    ],
-   "leaders": [],
-   "source": "Golf Channel",
-   "url": "https://www.golfchannel.com/dp-world-tour/news/capital-com-australian-open-rory-mcilroy-headlines-dpwt-field-in-melbourne",
+   "source": "BBC Sport",
+   "url": "https://www.bbc.com/sport/golf/articles/cqj3kve14k05o",
    "board": "https://golf.com.au/australian-open-event-information",
    "teams": [
     "golf-dp-world-tour",
@@ -277,15 +539,16 @@ window.BPM_LIVE = {
    "end": "2026-12-06",
    "status": "upcoming",
    "round": "",
-   "asOf": "2026-12-02T16:15:00-05:00",
+   "asOf": "2026-12-03T08:21:00-05:00",
    "notes": [
-    "Starts Thu, Dec 3",
-    "Bryson DeChambeau tees off 4:12 AM ET Thursday",
-    "Wyndham Clark and Justin Rose also in the field"
+    "Round 1 under way Thursday at Gary Player Country Club",
+    "Bryson DeChambeau teed off 4:12 AM ET with Casey Jarvis and defending champion Kristoffer Reitan",
+    "Justin Rose and Wyndham Clark at 4:01 AM ET",
+    "Scores here after the round, from a news report"
    ],
    "leaders": [],
-   "source": "Golf Channel",
-   "url": "https://www.golfchannel.com/dp-world-tour/news/how-to-watch-bryson-dechambeau-wyndham-clark-in-nedbank-golf-challenge",
+   "source": "Golf Monthly",
+   "url": "https://www.golfmonthly.com/news/nedbank-golf-challenge-2026-tee-times-round-one",
    "board": "https://www.nedbankgolfchallenge.com/",
    "teams": [
     "golf-dp-world-tour",
