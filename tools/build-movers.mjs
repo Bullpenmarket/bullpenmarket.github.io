@@ -82,6 +82,28 @@ const playerEntry = ({ p, b, ix }) => ({
 const sportsRise = players.filter((x) => x.d7 > 0.05).sort((a, b) => b.d7 - a.d7).slice(0, TOP);
 const sportsFall = players.filter((x) => x.d7 < -0.05).sort((a, b) => a.d7 - b.d7).slice(0, TOP);
 
+// Daily sale prices (180 days, same request the card pages use), with outlier days removed: a day more
+// than 2x or under half the median of the days around it is skipped.
+const VERIFY = 25;
+const DAY = 864e5, NOW = Date.now();
+async function verified(card_id, grade) {
+  const r = await ch('prices-by-card', { card_id, grade, days: 180 });
+  const m = new Map();
+  for (const p of (r.body?.prices || [])) { const v = num(p.price); if (v != null && v > 0) m.set(String(p.closing_date).slice(0, 10), v); }
+  const pts = [...m.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+  const med = (a) => { const b = [...a].sort((x, y) => x - y), i = b.length >> 1; return b.length % 2 ? b[i] : (b[i - 1] + b[i]) / 2; };
+  const clean = pts.filter(([, v], i) => {
+    const near = pts.slice(Math.max(0, i - 5), i).concat(pts.slice(i + 1, i + 6)).map((x) => x[1]);
+    if (near.length < 3) return true;
+    const md = med(near); return v <= 2 * md && v >= 0.5 * md;
+  });
+  const at = (days) => { const cut = new Date(NOW - days * DAY).toISOString().slice(0, 10); const a = clean.filter((x) => x[0] <= cut).slice(-3); return a.length === 3 ? a.reduce((t, x) => t + x[1], 0) / 3 : null; };
+  if (!clean.length || NOW - new Date(clean[clean.length - 1][0] + 'T12:00:00Z').getTime() > 10 * DAY) return null;
+  const now = at(0), w = at(7), mo = at(30);
+  if (now == null || w == null) return null;
+  return { d7: (now / w - 1) * 100, d30: mo ? (now / mo - 1) * 100 : null };
+}
+
 // 3. TCG and Non-sport: single cards that trade, ranked by Card Hedge's 7-day price change.
 async function cardMovers(cats, group, minSales) {
   const all = [];
@@ -97,11 +119,23 @@ async function cardMovers(cats, group, minSales) {
   }
   // Same character + set moving both ways (different versions) is a mixed signal: keep it off both lists.
   const key = (x) => norm(String(x.c.player || '').replace(/\s+ex$/i, '')) + '|' + norm(x.c.set);
-  const up = new Set(all.filter((x) => x.g7 > 0).map(key)), mixed = new Set(all.filter((x) => x.g7 < 0).map(key).filter((k) => up.has(k)));
+  const mixed = new Set();  // filled from the verified numbers below
   const pick = (arr) => { const seen = new Set(mixed), out = []; for (const x of arr) { const k = key(x); if (seen.has(k)) continue; seen.add(k); out.push(x); if (out.length === TOP) break; } return out; };
-  const rise = pick(all.filter((x) => x.g7 > 0).sort((a, b) => b.g7 - a.g7));
-  const fall = pick(all.filter((x) => x.g7 < 0).sort((a, b) => a.g7 - b.g7));
-  console.log(group, 'cards ranked', all.length);
+  // Card Hedge's own weekly "gain" swings on single odd sales, so it only picks the candidates. The ranking
+  // uses our own number: average of the last 3 sale days now vs a week ago, with outlier days removed.
+  const cand = [...all.filter((x) => x.g7 > 0).sort((a, b) => b.g7 - a.g7).slice(0, VERIFY),
+    ...all.filter((x) => x.g7 < 0).sort((a, b) => a.g7 - b.g7).slice(0, VERIFY)];
+  const ok = [];
+  for (const x of cand) {
+    const v = await verified(x.c.card_id, x.grade);
+    if (!v || v.d7 == null || Math.abs(v.d7) < 3 || Math.abs(v.d7) > 300) continue;
+    ok.push({ ...x, g7: v.d7, g30: v.d30 });
+  }
+  const upV = new Set(ok.filter((x) => x.g7 > 0).map(key));
+  ok.filter((x) => x.g7 < 0).map(key).forEach((k) => { if (upV.has(k)) mixed.add(k); });
+  const rise = pick(ok.filter((x) => x.g7 > 0).sort((a, b) => b.g7 - a.g7));
+  const fall = pick(ok.filter((x) => x.g7 < 0).sort((a, b) => a.g7 - b.g7));
+  console.log(group, 'cards ranked', all.length, 'verified', ok.length, 'risers', rise.length, 'fallers', fall.length);
   return [...rise, ...fall].map(({ c, cat, grade, g7, g30 }) => ({
     id: 'k-' + slug(c.description + ' ' + (c.number || '') + ' ' + grade), era: group, kind: 'card', sport: LABEL[cat] || cat,
     player: c.player || c.description, team: LABEL[cat] || cat, title: [c.set, c.number ? '#' + c.number : '', c.variant && c.variant !== 'Base' ? c.variant : ''].filter(Boolean).join(' '),
