@@ -35,14 +35,15 @@
   const PLAYERS = !!(window.BPM_CARDS && window.BPM_CARDS.mode === 'players');
   const signal = (c) => (PLAYERS || c.era === 'modern' ? c.change.d7 : c.change.d30);
   const signalLabel = (c) => (PLAYERS || c.era === 'modern' ? '7D' : '30D');
-  const eraName = (c) => (c.era === 'vintage' ? 'Vintage' : c.era === 'tcg' ? 'TCG · ' + c.sport : 'Modern');
-  const eraTag = (c) => (c.era === 'vintage' ? 'VIN' : c.era === 'tcg' ? 'TCG' : 'MOD');
+  const eraName = (c) => (c.era === 'vintage' ? 'Vintage' : c.era === 'tcg' ? 'TCG · ' + c.sport : c.era === 'nonsport' ? 'Non-sport · ' + c.sport : c.era === 'sports' ? 'Sports' : 'Modern');
+  const eraTag = (c) => (c.era === 'vintage' ? 'VIN' : c.era === 'tcg' ? 'TCG' : c.era === 'nonsport' ? 'NON' : c.era === 'sports' ? c.sport.slice(0, 3).toUpperCase() : 'MOD');
   const ext = 'target="_blank" rel="noopener noreferrer"';
   const short = (c) => {
     const p = c.player;
     if (p.includes('/')) return 'Bird/Magic';
     if (p.includes('De La Cruz')) return 'De La Cruz';
-    const parts = p.replace(/ Jr\.?$/, '').split(' ');
+    if (c.kind === 'card') return p.length <= 16 ? p : p.split(/[\s-]+/)[0];
+    const parts = p.replace(/,?\s+(Jr\.?|Sr\.?|II|III|IV)$/, '').split(' ');
     return parts[parts.length - 1];
   };
 
@@ -59,16 +60,15 @@
   // ---------- Deep-dive links ----------
   function links(c) {
     if (PLAYERS) {
-      const q = encodeURIComponent(c.player.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+      const q = encodeURIComponent(String(c.kind === 'card' ? c.desc : c.player).normalize('NFD').replace(/[\u0300-\u036f]/g, '')) + (c.kind === 'card' ? '' : '+card');
       return [
-        { name: 'Card Ladder', sub: 'Player index and top cards', url: c.idx.url },
-        { name: 'eBay sold', sub: 'Recent sold listings', url: `https://www.ebay.com/sch/i.html?_nkw=${q}+card&LH_Sold=1&LH_Complete=1` },
-        { name: 'eBay live auctions', sub: 'Ending soonest', url: `https://www.ebay.com/sch/i.html?_nkw=${q}+card&LH_Auction=1&_sop=1` },
+        { name: 'eBay sold', sub: 'Recent sold listings', url: `https://www.ebay.com/sch/i.html?_nkw=${q}&LH_Sold=1&LH_Complete=1` },
+        { name: 'eBay live auctions', sub: 'Ending soonest', url: `https://www.ebay.com/sch/i.html?_nkw=${q}&LH_Auction=1&_sop=1` },
         { name: 'Goldin', sub: 'Search live lots', url: `https://goldin.co/buy?search=${q}` },
         { name: 'Fanatics Collect', sub: 'Weekly auction search', url: `https://www.fanaticscollect.com/weekly-auction?q=${q}&type=WEEKLY` },
         { name: 'Heritage', sub: 'Search lots & archives', url: `https://sports.ha.com/c/search-results.zx?N=0&Ntt=${q}` },
         { name: 'PSA Auction Prices', sub: 'Graded sale history', url: 'https://www.psacard.com/auctionprices' },
-      ];
+      ].filter((l) => c.kind !== 'card' || /eBay/.test(l.name));
     }
     const full = encodeURIComponent(c.query);
     const short = encodeURIComponent(`${c.player.split('/')[0].trim()} ${c.year.slice(0, 4)} ${c.set.replace(/\(.*\)/, '').trim()}`.trim());
@@ -125,7 +125,7 @@
           <div class="acct-wrap"><a class="btn primary acct-btn" id="acct-link" href="account.html">Sign in</a><div class="acct-menu" id="acct-menu" role="menu" hidden></div></div>
           <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
         </div>
-      </header>${window.BPM_CARDS && window.BPM_CARDS.sample ? '<div class="preview-bar" role="note"><div class="wrap"><b>Preview:</b> card prices, charts and % moves on this site are sample numbers while we load live Card Ladder values. News, auction and release items are real and link to their sources.</div></div>' : ''}
+      </header>${window.BPM_CARDS && window.BPM_CARDS.sample ? '<div class="preview-bar" role="note"><div class="wrap"><b>Preview:</b> card prices, charts and % moves on this site are sample numbers while we load live values. News, auction and release items are real and link to their sources.</div></div>' : ''}
       `;
     if (window.BPM_AUTH) window.BPM_AUTH.paintHeader();
     const btn = document.querySelector('.menu-btn');
@@ -169,7 +169,7 @@
             </ul></div>
           </div>
           <div class="disclaimer">
-            <p>Bullpen Market is for information and entertainment only and is not financial advice. Weekly Movers shows % changes in Card Ladder player indexes, not single-card prices. Always check sold comps and the cert number before you buy.</p>
+            <p>Bullpen Market is for information and entertainment only and is not financial advice. Weekly Movers shows weekly % changes in player indexes and card market prices; card prices are averages of recent recorded sales. Always check sold comps and the cert number before you buy.</p>
             <p>Bullpen Market is an independent publication. It is not affiliated with, endorsed by or sponsored by any league, team, player, card manufacturer, grading company, auction house, marketplace or price guide. Team names, player names and other trademarks belong to their owners and are used only to identify cards and news. Questions or copyright notices: <a href="mailto:info@bullpenmarket.com">info@bullpenmarket.com</a>.</p>
             <p>© 2026 Bullpen Market · bullpenmarket.com</p>
           </div>
@@ -315,8 +315,8 @@
     </div>`;
   }
   function paintTop(box, rec) {
-    if (!rec || !rec.cards || !rec.cards.length) { if (byId[box.dataset.id]) box.remove(); else box.innerHTML = '<p class="note">Card Hedge sales for this one are still loading onto the site. Use the links below for now.</p>'; return; }
-    box.innerHTML = `<div class="dd-title">Top cards</div>
+    if (!rec || !rec.cards || !rec.cards.length) { if (byId[box.dataset.id]) box.remove(); else box.innerHTML = '<p class="note">Sales for this one are still loading onto the site. Use the links below for now.</p>'; return; }
+    box.innerHTML = `<div class="dd-title">${rec.kind === 'card' ? 'The card' : 'Top cards'}</div>
       <ol class="tc-list" role="list">${rec.cards.map((k, i) => `<li class="tc-item">
         <button type="button" class="tc-row" data-tc="${i}" aria-expanded="false">
           ${k.image ? `<img class="tc-img" src="${esc(k.image)}" alt="${esc(k.name)}" loading="lazy" referrerpolicy="no-referrer">` : '<span class="tc-img tc-noimg">No photo</span>'}
@@ -325,7 +325,7 @@
         </button>
         <div class="tc-open" hidden></div>
       </li>`).join('')}</ol>
-      <p class="note">Cards and prices from <a href="https://www.cardhedger.com" target="_blank" rel="noopener">Card Hedge</a>: the key cards in ${esc(rec.chPlayer)}’s Card Hedge index, each at the grade it trades most. Price is the average of the last 3 recorded sales. Tap a card for its graph and sales. Updated ${esc(dayL(rec.asOf))}.</p>`;
+      <p class="note">${rec.kind === 'card' ? 'Price is the average of the last 3 recorded sales at this grade, with unusual outlier sales left out.' : `The key cards in ${esc(rec.chPlayer)}’s player index, each at the grade it trades most. Price is the average of the last 3 recorded sales, with unusual outlier sales left out.`} Tap a card for its graph and sales. Updated ${esc(dayL(rec.asOf))}.</p>`;
     box.onclick = (e) => {
       const rb = e.target.closest('[data-tc-range]');
       if (rb) { const li = rb.closest('.tc-item'), k = rec.cards[li.querySelector('[data-tc]').dataset.tc]; li.querySelector('.tc-open').innerHTML = tcDetail(k, Number(rb.dataset.tcRange)); return; }
@@ -339,7 +339,7 @@
     const box = document.getElementById('drawer-top'); if (!box) return;
     let rec = null;
     try { rec = TOP[c.id] || (TOP[c.id] = await fetch('data/topcards/' + encodeURIComponent(c.id) + '.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null))); } catch (e) {}
-    if (box.dataset.id === c.id && document.body.contains(box)) paintTop(box, rec);
+    if (box.dataset.id === c.id && document.body.contains(box)) { paintTop(box, rec); if (rec && rec.kind === 'card' && byId[c.id]) { const b = box.querySelector('[data-tc="0"]'); if (b) b.click(); } }
   }
 
   // ---------- One panel for every card, player and ticker on the site ----------
@@ -368,7 +368,7 @@
   async function openCH(id, label) {
     if (byId[id]) { openCard(id); return; }
     const d = ensureDrawer();
-    d.innerHTML = `<div class="drawer-head"><div><span class="chip">${id.startsWith('c-') ? 'Card' : 'Player'}</span><h2 id="drawer-title" style="margin-top:10px">${esc(label || '')}</h2><p class="sub">Card Hedge sales data</p></div><button class="close-btn" aria-label="Close">${icon('x')}</button></div>
+    d.innerHTML = `<div class="drawer-head"><div><span class="chip">${id.startsWith('c-') ? 'Card' : 'Player'}</span><h2 id="drawer-title" style="margin-top:10px">${esc(label || '')}</h2><p class="sub">Recent sales</p></div><button class="close-btn" aria-label="Close">${icon('x')}</button></div>
       <div class="drawer-body"><div id="drawer-top" data-id="${esc(id)}"><div class="dd-title">${id.startsWith('c-') ? 'The card' : 'Top cards'}</div><p class="note">Loading cards…</p></div></div>`;
     d.querySelector('.close-btn').addEventListener('click', () => d.close());
     if (!d.open) d.showModal();
@@ -395,9 +395,9 @@
       d.innerHTML = `
       <div class="drawer-head">
         <div>
-          <span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${eraName(c)}${c.era === 'tcg' ? '' : ' · ' + esc(c.sport)}</span>
+          <span class="chip ${c.era === 'vintage' ? 'outline-gold' : ''}">${eraName(c)}${c.era === 'tcg' || c.era === 'nonsport' ? '' : ' · ' + esc(c.sport)}</span>
           <h2 id="drawer-title" style="margin-top:10px">${esc(c.player)}</h2>
-          <p class="sub">${c.era === 'tcg' ? 'Card Ladder character index' : esc(c.team)}</p>
+          <p class="sub">${c.kind === 'card' ? esc(c.title) + ' · ' + esc(c.grade) : c.era === 'sports' ? esc(c.sport) + ' player index' : c.era === 'tcg' ? 'Character index' : esc(c.team)}</p>
         </div>
         <button class="close-btn" aria-label="Close player details">${icon('x')}</button>
       </div>
@@ -406,10 +406,11 @@
         <div class="stat-grid">
           <div><div class="lbl">7 days</div><div class="v ${dir(c.change.d7)}">${pct(c.change.d7)}</div></div>
           <div><div class="lbl">30 days</div><div class="v ${dir(c.change.d30)}">${pct(c.change.d30)}</div></div>
-          <div><div class="lbl">90 days</div><div class="v ${dir(c.change.d90)}">${pct(c.change.d90)}</div></div>
-          <div><div class="lbl">1 year</div><div class="v ${dir(c.y1)}">${pct(c.y1)}</div></div>
+          ${c.kind === 'card' ? `<div><div class="lbl">Sales, 7 days</div><div class="v">${c.sales7 != null ? c.sales7.toLocaleString() : '—'}</div></div>
+          <div><div class="lbl">Sales, 30 days</div><div class="v">${c.sales30 != null ? c.sales30.toLocaleString() : '—'}</div></div>` : `<div><div class="lbl">90 days</div><div class="v ${dir(c.change.d90)}">${pct(c.change.d90)}</div></div>
+          <div><div class="lbl">1 year</div><div class="v ${dir(c.y1)}">${pct(c.y1)}</div></div>`}
         </div>
-        <p class="note">These are % changes in ${esc(c.player)}’s <a href="${esc(c.idx.url)}" target="_blank" rel="noopener">Card Ladder ${c.era === 'tcg' ? 'index' : 'player index'}</a>, which tracks ${c.idx.cards.toLocaleString()} key cards. Read ${esc(c.idx.read)}.</p>
+        <p class="note">${c.kind === 'card' ? `% change in this card’s market price at ${esc(c.grade)}, the grade it trades most. Sales counts are all grades.` : c.idx && c.idx.url ? `These are % changes in ${esc(c.player)}’s <a href="${esc(c.idx.url)}" target="_blank" rel="noopener">player index</a>.` : `% changes in ${esc(c.player)}’s player index: a market-weighted average of their ${c.idx && c.idx.cards ? c.idx.cards : 10} most valuable cards${c.idx && c.idx.base ? ' (' + esc(c.idx.base) + ')' : ''}, with ${c.idx && c.idx.vol30 ? c.idx.vol30.toLocaleString() + ' sales' : 'their sales'} in the last 30 days.`} Updated ${esc(dayL((c.idx && c.idx.read) || (window.BPM_CARDS || {}).asOf))}.</p>
         <div id="drawer-top" data-id="${esc(c.id)}"><div class="dd-title">Top cards</div><p class="note">Loading cards…</p></div>
         ${news.length ? `<div><div class="dd-title">In today’s report</div><ul class="drawer-news">${news.map((n) => `<li><b>${esc(n.title)}</b><span class="muted">${esc(n.effectText || '')}</span></li>`).join('')}</ul></div>` : ''}
         <div>

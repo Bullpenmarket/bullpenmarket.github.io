@@ -36,25 +36,24 @@ document.addEventListener('DOMContentLoaded', () => {
   // Movers
   function renderMovers(f) {
     const pool = CARDS.filter((x) => f === 'all' || x.era === f);
-    const risers = pool.filter((x) => signal(x) > 0.05).sort((a, b) => signal(b) - signal(a)).slice(0, 12);
-    const fallers = pool.filter((x) => signal(x) < -0.05).sort((a, b) => signal(a) - signal(b)).slice(0, 5);
-    const row = (x, i) => `<li><button class="row${x.value == null ? ' pl' : ''}" data-card="${x.id}" aria-label="${esc(x.player)} ${esc(x.title)} details"><span class="rank">${String(i + 1).padStart(2, '0')}</span><span class="who"><b>${esc(x.player)}</b><span><span class="era-tag">${eraTag(x)}</span>${esc(x.title)}${x.grade ? ' · ' + esc(x.grade) : ''}</span></span>${pill(signal(x))}</button></li>`;
-    $('#risers').innerHTML = risers.length ? risers.map(row).join('') : '<li class="empty">No risers in this group today. That happens in a cold tape.</li>';
-    $('#fallers').innerHTML = fallers.length ? fallers.map(row).join('') : '<li class="empty">Nothing down in this group today.</li>';
-    $('#risers-count').textContent = `${risers.length} shown`;
+    const risers = pool.filter((x) => signal(x) > 0.05).sort((a, b) => signal(b) - signal(a)).slice(0, 10);
+    const fallers = pool.filter((x) => signal(x) < -0.05).sort((a, b) => signal(a) - signal(b)).slice(0, 10);
+    const row = (x, i) => `<li><button class="row${x.value == null ? ' pl' : ''}" data-card="${x.id}" aria-label="${esc(x.player)} ${esc(x.title)} details"><span class="rank">${String(i + 1).padStart(2, '0')}</span><span class="who"><b>${esc(x.player)}</b><span><span class="era-tag">${eraTag(x)}</span>${x.kind === 'card' ? esc(x.title) + ' · ' + esc(x.grade) : esc(x.sport)}</span></span>${pill(signal(x))}</button></li>`;
+    $('#risers').innerHTML = risers.length ? risers.map(row).join('') : '<li class="empty">No risers in this group this week.</li>';
+    $('#fallers').innerHTML = fallers.length ? fallers.map(row).join('') : '<li class="empty">Nothing down in this group this week.</li>';
+    $('#risers-count').textContent = `Top ${risers.length}`;
     $('#fallers-count').textContent = `Top ${fallers.length}`;
   }
   renderMovers('all');
   $('#show-more').addEventListener('click', () => $('#risers').classList.remove('collapsed'));
   const avg = (arr0) => { const arr = arr0.filter((v) => v != null); return arr.reduce((a, b) => a + b, 0) / (arr.length || 1); };
-  const vin = CARDS.filter((x) => x.era === 'vintage'), mod = CARDS.filter((x) => x.era === 'modern'), tcg = CARDS.filter((x) => x.era === 'tcg');
+  const grp = (k) => CARDS.filter((x) => x.era === k);
+  const mw = document.getElementById('movers-week'); if (mw && window.BPM_CARDS && window.BPM_CARDS.asOfLabel) mw.textContent = 'Week of ' + window.BPM_CARDS.asOfLabel;
   const best = CARDS.filter((x) => signal(x) != null).sort((a, b) => signal(b) - signal(a))[0];
-  $('#averages').innerHTML = `<div class="panel-head"><h3>Group Averages</h3><span class="chip">Card Ladder</span></div>
+  const topOf = (k) => grp(k).filter((x) => signal(x) != null).sort((a, b) => signal(b) - signal(a))[0];
+  $('#averages').innerHTML = `<div class="panel-head"><h3>Top Riser by Market</h3><span class="chip">7 days</span></div>
     <div style="padding:4px 18px 10px">
-      <div class="snap-row"><span>Vintage <span class="muted">· 7-day avg</span></span>${pill(avg(vin.map(signal)))}</div>
-      <div class="snap-row"><span>Modern <span class="muted">· 7-day avg</span></span>${pill(avg(mod.map(signal)))}</div>
-      ${tcg.length ? `<div class="snap-row"><span>TCG <span class="muted">· 7-day avg</span></span>${pill(avg(tcg.map(signal)))}</div>` : ''}
-      <div class="snap-row"><span>Hottest player</span><button class="card-chip" data-card="${best.id}">${esc(best.player)} <span class="mono up">${pct(signal(best))}</span></button></div>
+      ${[['sports', 'Sports'], ['tcg', 'TCG'], ['nonsport', 'Non-sport']].map(([k, l]) => { const t = topOf(k); return t ? `<div class="snap-row"><span>${l}</span><button class="card-chip" data-card="${t.id}">${esc(t.player)} <span class="mono ${dir(signal(t))}">${pct(signal(t))}</span></button></div>` : ''; }).join('')}
     </div>`;
   $('#mover-seg').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;

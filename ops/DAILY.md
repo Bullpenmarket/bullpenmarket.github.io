@@ -18,7 +18,11 @@ Clone it, edit only the data files below, check them, then commit and push.
   price there (no Mendoza rookie prices, no chase-card values, no PSA comps). Chase cards
   list only the card name, rarity, print run and odds. Single-card prices belong on The Board,
   the daily edition, News and Card of the Week.
-- Use the exact names Card Ladder uses: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
+- Use exact product names: "Skenes Topps Chrome Update", not "Skene's Chrome Update".
+- Card Ladder (owner decision Dec 3, 2026): do NOT use Card Ladder data anywhere on the site
+  (no % moves, values or indexes), and don't log in to it. A plain outside link for readers is fine
+  where it helps. All card data comes from Card Hedge (owner's Enterprise plan); no "Card Hedge"
+  credit line is needed on the site.
 - Soccer and the European market count as much as US sports: Premier League, La Liga,
   Serie A, Bundesliga, Ligue 1, Champions League, plus MLS and NWSL.
 - "Card angle" text is analysis. Keep it short and hedged, and don't give financial advice.
@@ -88,9 +92,8 @@ Clone it, edit only the data files below, check them, then commit and push.
      3 `why` items, 9–12 `news` items (at least one each for Football, Basketball, Baseball,
      Hockey, Soccer, Golf and WNBA; use those exact `sport` labels), a few `sales` and 4 `watch` items. Update `indexes`,
      `composite` and `volume` if new numbers are out.
-   - Card Ladder Ladder and Index % moves are the best signal for what's hot. Log in with the
-     saved "Card Ladder login" credential (members-only; it rate-limits with HTTP 429, so go
-     slowly and don't retry in a tight loop). Credit Card Ladder wherever its numbers appear.
+   - What's hot: use this week's Weekly Movers (`js/data-cards.js`, Card Hedge) and the Card Hedge
+     category indexes in it. Lead with the top trends in the card market and the sports world.
    - Before overwriting, move yesterday's edition into `BPM_ARCHIVE` (same file).
    - Don't leave "tonight" items about games that have already been played. Replace `tonight` every day.
 
@@ -138,42 +141,31 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Item: `{product, drop (product id or ""), base, baseLabel, now, nowLabel, asOf, src{name,url}}`.
    - Also refresh box `price` strings in `data-drops.js` when a public source publishes a newer price.
 
-5. **Weekly Movers** → `js/data-cards.js` (`window.BPM_CARDS`, `mode: "players"`). MONDAYS ONLY.
-   - Weekly Movers lists PLAYERS and TCG characters (Pokémon, Yu-Gi-Oh!, Magic, One Piece, Dragon Ball)
-     with the % change of their Card Ladder index, plus Card Ladder category indexes (CL50, Football,
-     Golf, Pokémon...). It shows NO dollar values and no single-card prices. Do not add any.
+5. **Weekly Movers** → `js/data-cards.js` (`window.BPM_CARDS`). MONDAYS ONLY, fully automatic.
+   - 10 risers + 10 fallers each for Sports, TCG and Non-sport (owner decision Dec 3, 2026), from Card Hedge:
+     Sports = players ranked by the 7-day % change in their Card Hedge player index; TCG (Pokemon,
+     One Piece, Magic, Yu-Gi-Oh, Lorcana, ...) and Non-sport (Disney, Marvel, Star Wars, Garbage Pail
+     Kids, movie/TV cards, ...) = single cards ranked by their 7-day market-price change at the grade
+     they trade most. Plus the 6 Card Hedge category indexes. Never edit this file by hand.
+   - Monday: from `site/` start `(set -m; nohup bash tools/topcards-weekly.sh --monday > /tmp/topcards.log 2>&1 &)`.
+     It builds the new board (about 15 min at the current 10 requests/min key limit), publishes it,
+     then builds top cards / recent sales for every board name, then for the rest of the site, and
+     publishes again. Don't wait for it; check /tmp/topcards.log on the next run. It refuses to
+     publish a board with fewer than 30 entries.
+   - Do NOT touch it on other days. The daily update is news, the morning edition, Happening Now,
+     drops, wax and team following.
    Happening Now exception: a grading company's own published service fee (PSA, CGC, Beckett, SGC)
    may show dollar amounts if the item has "fee": true, sport "Market" and links to the grader's
    announcement. Never card prices.
-   - Do NOT touch it on other days. The daily update is news, the morning edition, Happening Now,
-     drops, wax and team following.
    - Never write a card price, % move or "up/down" claim about a specific card in the edition, news
-     or social copy unless it comes from a linked sold result (auction house, eBay sold). Player %
-     moves may be quoted only from this week's Weekly Movers data, credited to Card Ladder.
-   - Monday refresh:
-     a. For each entry, get `https://www.cardladder.com/players/<encodeURIComponent(clPlayer)>` as raw
-        HTML (raw HTML on, cache off, about 5 at a time) and save it to `/tmp/clw/<id>.html`. Also save
-        `https://www.cardladder.com/indexes` to `/tmp/clw/indexes.html`.
-     b. Run `node tools/cl-players.js /tmp/clw <today YYYY-MM-DD>`. Entries whose page doesn't hold
-        that exact index are removed automatically. Read the printed report.
-     c. Update the "week of" date in `index.html` and `board.html` (search "week of").
-     d0. Every card, player and ticker on the site opens Card Hedge card data (owner decision Dec 3, 2026).
-        News `players[]` and `watch[].q`, tonight `players[]` and Card/Player of the Week all get
-        data files automatically. EVERY DAY after the edition is pushed, start from `site/`:
-        `(set -m; nohup bash tools/topcards-weekly.sh --new > /tmp/topcards-new.log 2>&1 &)`
-        (only names/cards with no file yet). Write `watch[].q` as a precise card description, e.g.
-        "2025 Topps Chrome Cooper Flagg rookie", so Card Hedge's card-match finds the exact card.
-     d. Top cards (owner decision Dec 3, 2026): from `site/` start
-        `(set -m; nohup bash tools/topcards-weekly.sh > /tmp/topcards.log 2>&1 &)` (about 3 hours; it paces itself under the Card Hedge rate
-        limit and resumes from /tmp/chcache). It writes `data/topcards/<id>.json`: the top 6 cards
-        in each name's Card Hedge index, with Card Hedge photo URL, grade, last 3 sales (avg) and a
-        180-day graph. These show when a visitor taps a name on Weekly Movers. For one new name only:
-        `node tools/build-topcards.mjs <id>`. Never type in or edit a card price by hand. The script commits and pushes
-        `data/topcards` itself when it finishes; check /tmp/topcards.log for NO INDEX / FAIL lines. Names with no Card Hedge index simply show no Top cards section.
-   - Adding a player: only if `cardladder.com/players/<Name>` returns that exact player in its
-     `window.__NUXT__` data (`data[0].player.player`). Set `clPlayer` to Card Ladder's exact spelling
-     (e.g. "Patrick Mahomes II", "Ronald Acuna Jr."). Card Ladder has no index for some players
-     (Kareem Abdul-Jabbar, Elly De La Cruz, Travis Hunter, Fernando Mendoza, Scottie Scheffler); leave them off.
+     or social copy unless it comes from a linked sold result or this week's Weekly Movers / top-cards data.
+   - Card data for every name on the site: News `players[]` and `watch[].q`, tonight `players[]`
+     and Card/Player of the Week all get data files automatically. EVERY DAY after the edition is
+     pushed, start from `site/`: `(set -m; nohup bash tools/topcards-weekly.sh --new > /tmp/topcards-new.log 2>&1 &)`
+     (only names/cards with no file yet). Write `watch[].q` as a precise card description, e.g.
+     "2025 Topps Chrome Cooper Flagg rookie", so Card Hedge's card-match finds the exact card.
+     One name only: `node tools/build-topcards.mjs <id>`. Never type in or edit a card price by hand.
+     Card prices = average of the last 3 recorded sales at that grade, outliers removed (IQR rule).
    - Images: never copy, download or hotlink card photos from eBay, Card Ladder, auction houses or PSA.
      The only card photos allowed are the Card Hedge image URLs written by tools/build-topcards.mjs
      and the members' Card Search (both from the owner's Card Hedge Enterprise plan).
@@ -208,8 +200,8 @@ Then load bullpenmarket.com/news.html and drops.html to check them.
 
 - No automated browsing of eBay (its User Agreement bans bots, including AI agents) and no
   Market Movers data. Plain eBay search links for readers to click are fine.
-- Card Ladder has no public API and rate-limits heavy use. Its terms limit use to personal,
-  non-commercial use unless they approve it in writing; the owner has accepted that risk while
-  a partnership request is pending. Stop using it right away if Card Ladder objects.
+- Card Ladder: not a data source any more (see top). Outside reference links only.
+- Card Hedge key limit is 10 requests/minute until Card Hedge moves the key to Enterprise limits;
+  then set CH_GAP_MS (tools/ch.mjs) lower and the refresh takes minutes.
 - Never invent a sale, venue or date.
 - If a source is down, skip it and note the gap. Don't publish placeholder numbers.

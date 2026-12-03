@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Board — Bullpen Market</title>
-  <meta name="description" content="Weekly sports card movers by player, vintage and modern, from Card Ladder player indexes, with links to real sales and live auctions.">
+  <meta name="description" content="Weekly risers and fallers across sports cards, TCG and non-sport cards, with recent sales, price graphs and links to live auctions.">
   <meta property="og:title" content="Bullpen Market — The Daily Sports Card Market Report">
   <meta property="og:description" content="What's hot, why the market moved, and what went down. A 5–10 minute morning read.">
   <meta property="og:image" content="assets/og.png">
@@ -21,33 +21,33 @@
   <div id="site-header"></div>
   <main id="main">
     <section class="page-head"><div class="wrap">
-      <p class="kicker">Card Ladder player indexes · week of Dec 1, 2026</p>
+      <p class="kicker" id="board-kicker">Updated Mondays</p>
       <h1>Weekly Movers</h1>
-      <p class="lede">The week’s risers and fallers by player, across baseball, football, basketball, hockey, soccer, golf and TCG (Pokémon, Yu-Gi-Oh!, Magic, One Piece, Dragon Ball). Each move is the % change in that player’s Card Ladder index, refreshed once a week. Tap a player for links to real sales and live auctions.</p>
+      <p class="lede">The week’s 10 biggest risers and 10 biggest fallers in three markets. Sports ranks players by the 7-day change in their player index. TCG (Pokémon, One Piece, Magic, Yu-Gi-Oh!, Lorcana and more) and Non-sport (Disney, Marvel, Star Wars, Garbage Pail Kids, movie and TV cards) rank single cards by their 7-day market-price change. Tap any name for its cards, recent sales and graphs.</p>
     </div></section>
     <section class="section tight" style="border-top:0;padding-top:0"><div class="wrap">
       <div class="board-summary" id="board-summary"></div>
-      <h2 class="kicker" style="margin:22px 0 10px">Category indexes this week</h2>
+      <h2 class="kicker" style="margin:22px 0 10px">Market indexes this week</h2>
       <div class="idx-grid" id="cat-idx" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))"></div>
       <div class="board-tools">
-        <label class="sr-only" for="q">Search players</label>
-        <input class="input" id="q" type="search" placeholder="Search player or team" autocomplete="off">
-        <div class="seg" role="group" aria-label="Era" id="era">
-          <button aria-pressed="true" data-v="all">All</button><button aria-pressed="false" data-v="vintage">Vintage</button><button aria-pressed="false" data-v="modern">Modern</button><button aria-pressed="false" data-v="tcg">TCG</button>
+        <label class="sr-only" for="q">Search the board</label>
+        <input class="input" id="q" type="search" placeholder="Search player, character or set" autocomplete="off">
+        <div class="seg" role="group" aria-label="Market" id="era">
+          <button aria-pressed="true" data-v="all">All</button><button aria-pressed="false" data-v="sports">Sports</button><button aria-pressed="false" data-v="tcg">TCG</button><button aria-pressed="false" data-v="nonsport">Non-sport</button>
         </div>
-        <label class="sr-only" for="sport">Sport</label>
-        <select class="select" id="sport"><option value="all">All sports</option></select>
+        <label class="sr-only" for="sport">Category</label>
+        <select class="select" id="sport"><option value="all">All categories</option></select>
         <label class="sr-only" for="win">Change window</label>
-        <select class="select" id="win"><option value="sig">This week (7 days)</option><option value="d30">30 days</option><option value="d90">90 days</option></select>
+        <select class="select" id="win"><option value="sig">This week (7 days)</option><option value="d30">30 days</option></select>
       </div>
       <div class="panel board-table-wrap">
         <table class="board-table">
           <thead><tr>
-            <th scope="col"><button data-sort="player">Player</button></th>
-            <th scope="col">Era</th>
-            <th scope="col"><button data-sort="sport">Sport</button></th>
+            <th scope="col"><button data-sort="player">Player / card</button></th>
+            <th scope="col">Market</th>
+            <th scope="col"><button data-sort="sport">Category</button></th>
             <th scope="col" class="r"><button data-sort="d30">30D</button></th>
-            <th scope="col" class="r"><button data-sort="d90">90D</button></th>
+            <th scope="col" class="r"><button data-sort="d90">90D / sales</button></th>
             <th scope="col" class="r"><button data-sort="win" data-active="true">This week ▼</button></th>
           </tr></thead>
           <tbody id="board-body"></tbody>
@@ -55,7 +55,7 @@
       </div>
       <ul class="board-cards" id="board-cards" role="list"></ul>
       <div class="empty panel" id="board-empty" hidden><p><b>No cards match that search.</b></p><p class="note" style="margin:8px auto 14px">Try a player's last name or clear the filters.</p><button class="btn" id="reset">Clear filters</button></div>
-      <p class="note" style="margin-top:14px">Moves are % changes in each player’s Card Ladder index, not the price of any single card. Data: <a href="https://www.cardladder.com/players" target="_blank" rel="noopener">Card Ladder</a>.</p>
+      <p class="note" style="margin-top:14px">Sports moves are % changes in each player’s index (a market-weighted average of their 10 most valuable cards). TCG and Non-sport moves are the 7-day change in that card’s market price at the grade it trades most; only cards with regular sales are ranked. Card prices in each panel are the average of the last 3 recorded sales. Information only, not financial advice.</p>
     </div></section>
   </main>
   <div id="site-footer"></div>

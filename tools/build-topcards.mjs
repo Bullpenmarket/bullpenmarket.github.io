@@ -8,17 +8,14 @@
 // last 3 sales (avg) and a 180-day daily price series per card. Run weekly with the board:
 //   (from site/) node tools/build-topcards.mjs        (all names)   node tools/build-topcards.mjs daniels-24p
 // Paces itself under the API rate limit and caches every response in /tmp/chcache, so it can resume.
-import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
-import crypto from 'node:crypto';
 import path from 'node:path';
+import { ch } from './ch.mjs';
 
-const HANDLE = process.env.CH_HANDLE || 'custom-cred:c1736a89-458a-47ee-b0ca-8f04b1eb8521@api.cardhedger.com';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'data/topcards');
-const CACHE = '/tmp/chcache';
-const PER_PLAYER = 6, GAP_MS = 6800, TTL_H = 20;
-fs.mkdirSync(OUT, { recursive: true }); fs.mkdirSync(CACHE, { recursive: true });
+const PER_PLAYER = 6;
+fs.mkdirSync(OUT, { recursive: true });
 
 global.window = {};
 await import(path.join(ROOT, 'js/data-cards.js'));
@@ -27,35 +24,13 @@ for (const f of ['data-news', 'data-edition', 'data-week']) await import(path.jo
 const slug = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
 const LEAGUE = { NBA: 'Basketball', WNBA: 'Basketball', NFL: 'Football', MLB: 'Baseball', NHL: 'Hockey', Soccer: 'Soccer', Golf: 'Golf' };
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-let last = 0;
-async function ch(p, body, method = 'POST') {
-  const key = crypto.createHash('md5').update(p + JSON.stringify(body)).digest('hex');
-  const f = path.join(CACHE, key + '.json');
-  if (fs.existsSync(f) && Date.now() - fs.statSync(f).mtimeMs < TTL_H * 3600e3) return JSON.parse(fs.readFileSync(f, 'utf8'));
-  for (let attempt = 0; attempt < 8; attempt++) {
-    const wait = last + GAP_MS - Date.now(); if (wait > 0) await sleep(wait);
-    last = Date.now();
-    const url = 'https://api.cardhedger.com/v1/cards/' + p + (method === 'GET' && body ? '?' + new URLSearchParams(body) : '');
-    const args = ['credentials', 'run', HANDLE, '--', 'curl', '-s', '-m', '40', '-w', '\n%{http_code}', '-X', method, url, '-H', 'Content-Type: application/json'];
-    if (method === 'POST') args.push('-d', JSON.stringify(body));
-    let out; try { out = execFileSync('pplx', args, { encoding: 'utf8', maxBuffer: 64e6 }); } catch (e) { out = '\n000'; }
-    const i = out.lastIndexOf('\n'); const code = out.slice(i + 1).trim(), txt = out.slice(0, i);
-    if (code === '429' || code === '000' || code.startsWith('5')) { await sleep(15000 * (attempt + 1)); continue; }
-    let j = null; try { j = JSON.parse(txt); } catch (e) {}
-    const res = { code: Number(code), body: j };
-    fs.writeFileSync(f, JSON.stringify(res));
-    return res;
-  }
-  throw new Error('Card Hedge kept refusing ' + p);
-}
-
 const CAT = { 'Pokémon': 'Pokemon', 'Yu-Gi-Oh!': 'Yu-Gi-Oh', 'Magic: The Gathering': 'Magic', 'Dragon Ball': 'Dragon Ball', 'One Piece': 'One Piece' };
 const plain = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const img = (u) => (typeof u === 'string' && u ? (u.startsWith('//') ? 'https:' + u : u) : null);
 const num = (v) => { const n = Number(v); return Number.isFinite(n) ? n : null; };
 
 async function findPlayer(b) {
+  if (b.chId) { const r = await ch('player-index', { player_id: b.chId, include_constituents: true }); if (r.code === 200 && r.body?.constituents?.length) return r.body; }
   const cat = b.sport ? (CAT[b.sport] || b.sport) : null;
   const tries = [b.player, plain(b.player), plain(b.player).replace(/\./g, '').replace(/\s+Jr$/, ' Jr.')];
   for (const name of [...new Set(tries)]) {
@@ -127,7 +102,17 @@ async function buildCard(t) {
   return rec;
 }
 
+async function buildBoardCard(b) {
+  const m = { description: b.desc, set: b.set, number: b.number, variant: b.variant, rookie: b.rookie, image: b.image, '30 Day Sales': b.sales30 };
+  const card = await cardRec(b.card_id, b.grade, m, b.sales30);
+  const rec = { id: b.id, kind: 'card', title: b.desc, player: b.player, asOf: new Date().toISOString().slice(0, 10), cards: [card] };
+  fs.writeFileSync(path.join(OUT, b.id + '.json'), JSON.stringify(rec));
+  console.log('OK', b.id, b.desc, card.grade, card.value);
+  return rec;
+}
+
 async function build(b) {
+  if (b.kind === 'card' && b.card_id) return buildBoardCard(b);
   if (b.kind === 'card') return buildCard(b);
   const pi = await findPlayer(b);
   if (!pi) { console.log('NO INDEX', b.id, b.player); return { id: b.id, missing: true }; }
@@ -148,7 +133,7 @@ async function build(b) {
 
 const norm = (x) => plain(String(x)).toLowerCase().replace(/[^a-z]/g, '');
 const onBoard = new Set(BOARD.flatMap((b) => [norm(b.player), norm(b.clPlayer || '')]));
-const T = BOARD.map((b) => ({ ...b, kind: 'player' }));
+const T = BOARD.map((b) => ({ ...b, kind: b.kind || 'player' }));
 const seen = new Set(T.map((t) => t.id));
 const addP = (name, league) => { const id = 'p-' + slug(name); if (!name || onBoard.has(norm(name)) || seen.has(id)) return; seen.add(id); T.push({ id, kind: 'player', player: name, sport: LEAGUE[league] || null }); };
 const addC = (q, league) => { const id = 'c-' + slug(q); if (!q || seen.has(id)) return; seen.add(id); T.push({ id, kind: 'card', query: q, category: LEAGUE[league] || null }); };
