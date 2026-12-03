@@ -58,8 +58,8 @@
       <div class="ct-pick">
         <div class="panel">
           <div class="panel-head"><h3>My 10 <span class="mono muted" style="font-size:1rem">${n}/10</span></h3>${n === 10 ? '<span class="chip gold">Entry complete</span>' : `<span class="note">${10 - n} to go</span>`}</div>
-          <ul class="pf-list" role="list">${n ? picks.map((p) => { const cp = P[p.card_ref] || {}; return `<li class="slim"><div class="t"><b>${esc(cp.title || p.card_ref)}</b><span>${esc(cp.grade || '')}${cp.source === 'sample' ? ' · Sample' : ''}</span></div><div class="num price"><b class="mono">${cp.value != null ? moneyFull(cp.value) : '—'}</b><span class="sub">30D ${pctTxt(cp.chg_30d)}</span></div><div class="acts"><button class="icon-btn" data-drop="${esc(p.card_ref)}" aria-label="Drop ${esc(cp.title || '')}" title="Drop">${window.BPM.icon('x')}</button></div></li>`; }).join('')
-            : '<li class="empty"><b>No picks yet.</b><p class="note" style="margin-top:6px">Search for cards on the right and tap Add.</p></li>'}</ul>
+          <ul class="pf-list" role="list">${n ? picks.map((p) => { const cp = P[p.card_ref] || {}; return `<li class="slim"><div class="t"><b>${esc(cp.title || p.card_ref)}</b><span>${esc(cp.grade || '')}${cp.source === 'sample' ? ' · Sample' : ''}</span></div><div class="num price"><b class="mono">${cp.value != null ? moneyFull(cp.value) : '—'}</b><span class="sub">${cp.last_sale_date ? 'Last sale ' + esc(cp.last_sale_date) : ''}</span></div><div class="acts"><button class="icon-btn" data-drop="${esc(p.card_ref)}" aria-label="Drop ${esc(cp.title || '')}" title="Drop">${window.BPM.icon('x')}</button></div></li>`; }).join('')
+            : '<li class="empty"><b>No picks yet.</b><p class="note" style="margin-top:6px">Search for a card on the right, choose its grade and tap Add.</p></li>'}</ul>
           <div style="padding:14px 18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><span class="note">Each pick gets $1,000 in Bullpen Bucks. You can change picks until they lock.</span><button class="btn" id="ct-withdraw" style="min-height:36px;padding:6px 12px">Withdraw entry</button></div>
         </div>
         <div class="panel">
@@ -69,19 +69,57 @@
         </div>
       </div>
       <p class="form-msg" role="status" id="ct-msg" style="margin-top:12px"></p>${sampleNote()}`;
-    const q = $('#ct-q'); let t;
+    const q = $('#ct-q'); let t, seq = 0;
+    const have = () => new Set(picks.map((p) => p.card_ref));
+    const res = () => $('#ct-results');
     const search = async () => {
-      if (A.pricesPaused) { q.disabled = true; $('#ct-results').innerHTML = '<li class="note" style="padding:10px 18px">Card prices are paused while we set up an accurate price source, so picks and scoring for the Bullpen 10 are on hold. Nothing you entered is lost.</li>'; return; }
-      const rows = await A.searchCards(q.value, Number(C.min_value));
-      const have = new Set(picks.map((p) => p.card_ref));
-      $('#ct-results').innerHTML = rows.length ? rows.map((r) => `<li><button type="button" data-add="${esc(r.card_ref)}" ${have.has(r.card_ref) || n >= 10 ? 'disabled' : ''}><span>${esc(r.title)} <span class="muted">${esc(r.grade || '')}</span></span><span class="mono">${moneyFull(r.value)} ${pctTxt(r.chg_30d)}</span><span class="add">${have.has(r.card_ref) ? 'Picked' : 'Add'}</span></button></li>`).join('')
-        : '<li class="note" style="padding:10px 18px">No tracked cards match.</li>';
+      const v = q.value.trim(), my = ++seq;
+      if (v.length < 3) { res().innerHTML = '<li class="note" style="padding:10px 18px">Type a player, set or year, for example “Flagg Topps Chrome” or “Charizard 1999”.</li>'; return; }
+      res().innerHTML = '<li class="note" style="padding:10px 18px">Searching…</li>';
+      const r = await A.cards('search', { q: v });
+      if (my !== seq) return;
+      if (r.error) { res().innerHTML = `<li class="note" style="padding:10px 18px">${esc(r.error)}</li>`; return; }
+      const list = (r.cards || []).slice(0, 12);
+      res().innerHTML = list.length ? list.map((c) => `<li><button type="button" data-pickcard="${esc(c.card_id)}"><span>${esc(c.description)}${c.number ? ' #' + esc(c.number) : ''} <span class="muted">${esc(c.category || '')}</span></span><span class="add">Choose grade</span></button></li>`).join('')
+        : '<li class="note" style="padding:10px 18px">No cards match. Try fewer words.</li>';
     };
-    q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(search, 250); });
+    // One card open at a time: pick a grade, see its price, then add it.
+    const showCard = (li, card, grades, price) => {
+      const mv = Number(C.min_value), h = have();
+      const why = !price || price.value == null ? 'No recent sales for this grade.'
+        : price.thin ? 'Too few recent sales for this grade to use in the contest.'
+        : price.value < mv ? `Picks must be worth at least $${mv.toLocaleString()}.`
+        : h.has(price.card_ref) ? 'Already in your 10.' : picks.length >= 10 ? 'You have 10 picks. Drop one to add another.' : '';
+      li.innerHTML = `<div class="ct-sel" style="padding:12px 18px;border-top:1px solid var(--line);display:grid;gap:8px">
+        <b>${esc(card.description)}${card.number ? ' #' + esc(card.number) : ''}</b>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+          <select class="input" data-grade="${esc(card.card_id)}" aria-label="Grade" style="width:auto;min-height:36px">${grades.map((g) => `<option${price && g === price.grade ? ' selected' : ''}>${esc(g)}</option>`).join('')}</select>
+          <span class="mono"><b>${price && price.value != null ? moneyFull(price.value) : '—'}</b></span>
+          <span class="note">${price && price.sales && price.sales.length ? `Avg of last ${price.sales.length} sales · latest ${esc(price.sales[0].date)}` : ''}</span>
+        </div>
+        ${why ? `<p class="note">${esc(why)}</p>` : `<button class="btn primary" type="button" data-add="${esc(price.card_ref)}" style="justify-self:start;min-height:36px;padding:6px 14px">Add to my 10</button>`}
+      </div>`;
+      li.dataset.grades = JSON.stringify(grades); li.dataset.card = JSON.stringify(card);
+    };
+    q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(search, 450); });
     search();
+    main.onchange = async (e) => {
+      const sel = e.target.closest('[data-grade]'); if (!sel) return;
+      const li = sel.closest('li'); sel.disabled = true;
+      const r = await A.cards('price', { card_id: sel.dataset.grade, grade: sel.value });
+      if (r.error) { sel.disabled = false; $('#ct-msg').className = 'form-msg err'; $('#ct-msg').textContent = r.error; return; }
+      showCard(li, JSON.parse(li.dataset.card), JSON.parse(li.dataset.grades), r.price);
+    };
     main.onclick = async (e) => {
-      const add = e.target.closest('[data-add]'), drop = e.target.closest('[data-drop]');
+      const add = e.target.closest('[data-add]'), drop = e.target.closest('[data-drop]'), pc = e.target.closest('[data-pickcard]');
       const m = $('#ct-msg');
+      if (pc) {
+        const li = pc.closest('li'); pc.disabled = true; pc.querySelector('.add').textContent = 'Loading…';
+        const r = await A.cards('card', { card_id: pc.dataset.pickcard });
+        if (r.error) { m.className = 'form-msg err'; m.textContent = r.error; pc.disabled = false; pc.querySelector('.add').textContent = 'Choose grade'; return; }
+        showCard(li, r.card, r.grades && r.grades.length ? r.grades : [r.grade], r.price);
+        return;
+      }
       if (add) {
         add.disabled = true;
         const { error } = await A.client.from('contest_picks').insert({ entry_id: entry.id, card_ref: add.dataset.add });
