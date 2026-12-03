@@ -3,6 +3,10 @@
   const CARDS = (window.BPM_CARDS && window.BPM_CARDS.cards) || [];
   const ED = window.BPM_EDITION || {};
   const byId = Object.fromEntries(CARDS.map((c) => [c.id, c]));
+  // Daily ticker: 1-day player-index moves (js/data-ticker.js). Ticker names that aren't on the weekly board
+  // still open their own panel; board names get today's 1-day move added to their panel.
+  const TICK = window.BPM_TICKER && (Date.now() - Date.parse(window.BPM_TICKER.asOf + 'T12:00:00')) / 864e5 <= 4 ? window.BPM_TICKER : null;
+  if (TICK) TICK.items.forEach((t) => { const c = byId[t.id]; if (c) { c.change = { ...c.change, d1: t.change.d1 }; c.d1Day = t.idx.read; } else byId[t.id] = { ...t, d1Day: t.idx.read, tickerOnly: true }; });
 
   const ICON = {
     out: '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
@@ -107,11 +111,13 @@
   const NAV_FLAT = NAV.flatMap(([h, l]) => Array.isArray(l) ? l.map(([a, b]) => [a, b]) : [[h, l]]);
   function header() {
     const page = document.body.dataset.page;
-    const tapeItems = CARDS.map((c) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc((c.year || '').slice(0, 4))}</span><span class="${dir(signal(c))}">${signal(c) == null ? '' : dir(signal(c)) === 'up' ? '▲' : dir(signal(c)) === 'down' ? '▼' : '■'} ${pct(signal(c))}</span></a>`).join('');
+    const tick = (c, v) => `<a class="tape-item" href="board.html#${c.id}" data-card="${c.id}"><b>${esc(short(c).toUpperCase())}</b><span>${esc((c.year || '').slice(0, 4))}</span><span class="${dir(v)}">${v == null ? '' : dir(v) === 'up' ? '▲' : dir(v) === 'down' ? '▼' : '■'} ${pct(v)}</span></a>`;
+    const tapeItems = TICK ? TICK.items.map((t) => tick(byId[t.id], t.change.d1)).join('') : CARDS.map((c) => tick(c, signal(c))).join('');
+    const tapeLabel = TICK ? 'DAILY MOVERS · ' + esc(TICK.label.toUpperCase()) : 'WEEKLY MOVERS';
     const el = document.getElementById('site-header');
     el.outerHTML = `
       <a class="skip" href="#main">Skip to content</a>
-      <div class="tape" role="region" aria-label="Weekly Movers ticker"><span class="tape-label">WEEKLY MOVERS${window.BPM_CARDS && window.BPM_CARDS.sample ? ' · SAMPLE' : ''}</span><div class="tape-track">${tapeItems}${tapeItems}</div></div>
+      <div class="tape" role="region" aria-label="${TICK ? 'Daily movers ticker: 1-day change in player indexes' : 'Weekly Movers ticker'}"><span class="tape-label">${tapeLabel}${window.BPM_CARDS && window.BPM_CARDS.sample ? ' · SAMPLE' : ''}</span><div class="tape-track">${tapeItems}${tapeItems}</div></div>
       <header class="site-header">
         <div class="wrap header-row">
           <a class="brand" href="index.html" aria-label="Bullpen Market home"><img src="assets/logo.svg" alt="Bullpen Market" width="164" height="54"></a>
@@ -400,7 +406,7 @@
         <button class="close-btn" aria-label="Close player details">${icon('x')}</button>
       </div>
       <div class="drawer-body">
-        <div class="price-line">${pill(c.change.d7)}<span class="muted" style="font-size:var(--text-sm)">this week</span></div>
+        <div class="price-line">${c.d1Day && c.change.d1 != null ? `${pill(c.change.d1)}<span class="muted" style="font-size:var(--text-sm)">1 day</span>` : ''}${pill(c.change.d7)}<span class="muted" style="font-size:var(--text-sm)">this week</span></div>
         <div class="stat-grid">
           <div><div class="lbl">7 days</div><div class="v ${dir(c.change.d7)}">${pct(c.change.d7)}</div></div>
           <div><div class="lbl">30 days</div><div class="v ${dir(c.change.d30)}">${pct(c.change.d30)}</div></div>

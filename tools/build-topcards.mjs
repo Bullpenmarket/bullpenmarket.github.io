@@ -20,7 +20,7 @@ fs.mkdirSync(OUT, { recursive: true });
 global.window = {};
 await import(path.join(ROOT, 'js/data-cards.js'));
 const BOARD = window.BPM_CARDS.cards;
-for (const f of ['data-news', 'data-edition', 'data-week']) await import(path.join(ROOT, 'js/' + f + '.js'));
+for (const f of ['data-news', 'data-edition', 'data-week', 'data-ticker']) await import(path.join(ROOT, 'js/' + f + '.js'));
 const slug = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
 const LEAGUE = { NBA: 'Basketball', WNBA: 'Basketball', NFL: 'Football', MLB: 'Baseball', NHL: 'Hockey', Soccer: 'Soccer', Golf: 'Golf' };
 
@@ -135,6 +135,7 @@ const norm = (x) => plain(String(x)).toLowerCase().replace(/[^a-z]/g, '');
 const onBoard = new Set(BOARD.flatMap((b) => [norm(b.player), norm(b.clPlayer || '')]));
 const T = BOARD.map((b) => ({ ...b, kind: b.kind || 'player' }));
 const seen = new Set(T.map((t) => t.id));
+for (const t of (window.BPM_TICKER?.items || [])) if (!seen.has(t.id)) { seen.add(t.id); T.push({ ...t, kind: 'player' }); }
 const addP = (name, league) => { const id = 'p-' + slug(name); if (!name || onBoard.has(norm(name)) || seen.has(id)) return; seen.add(id); T.push({ id, kind: 'player', player: name, sport: LEAGUE[league] || null }); };
 const addC = (q, league) => { const id = 'c-' + slug(q); if (!q || seen.has(id)) return; seen.add(id); T.push({ id, kind: 'card', query: q, category: LEAGUE[league] || null }); };
 for (const p of (window.BPM_WEEK?.picks || [])) { addP(p.player, p.league); if (/card/i.test(p.type)) addC(p.title, p.league); }
