@@ -100,7 +100,7 @@
   // ---------- Layout ----------
   const NAV = [
     ['index.html', 'Today'],
-    ['Market', [['board.html', 'Weekly Movers', 'Player risers and fallers'], ['auctions.html', 'Live Auctions', 'Closing soon at every house'], ['archive.html', 'Archive', 'Past editions']]],
+    ['Market', [['board.html', 'Weekly Movers', 'Player risers and fallers'], ['search.html', 'Card Search', 'Members: sales, graphs, add to vault'], ['auctions.html', 'Live Auctions', 'Closing soon at every house'], ['archive.html', 'Archive', 'Past editions']]],
     ['News', [['news.html', 'Player & Team News', 'In-depth stories and your teams'], ['week.html', 'Card & Player of the Week', 'Our weekly pick']]],
     ['Product Drops', [['drops.html', 'New & Upcoming', 'Chase cards, checklists, odds'], ['wax.html', 'Sealed Wax', 'Box prices vs. MSRP']]],
     ['community.html', 'Community'],

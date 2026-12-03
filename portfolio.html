@@ -36,14 +36,14 @@
         </div>
         <div id="pf-cards">
           <div class="pf-summary" id="pf-summary"></div>
-          <div class="section-head" style="margin-bottom:12px"><div class="seg" role="group" aria-label="Filter" id="pf-filter"><button aria-pressed="true" data-v="all">All</button><button aria-pressed="false" data-v="own">Own</button><button aria-pressed="false" data-v="buying">Buying</button><button aria-pressed="false" data-v="watching">Watching</button><button aria-pressed="false" data-v="player">Players</button></div><button class="btn primary" id="pf-add-btn">Add a card or player</button></div>
+          <div class="section-head" style="margin-bottom:12px"><div class="seg" role="group" aria-label="Filter" id="pf-filter"><button aria-pressed="true" data-v="all">All</button><button aria-pressed="false" data-v="own">Own</button><button aria-pressed="false" data-v="buying">Buying</button><button aria-pressed="false" data-v="watching">Watching</button><button aria-pressed="false" data-v="player">Players</button></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="search.html">Search all cards</a><button class="btn" id="pf-add-btn">Add a player or other card</button></div></div>
           <div class="panel form-panel" id="pf-add" hidden style="max-width:none;margin-bottom:16px">
             <form class="form" id="f-add" autocomplete="off">
               <div class="row2">
                 <label>Type<select class="select input" name="kind"><option value="card">Card</option><option value="player">Player</option></select></label>
                 <label>Status<select class="select input" name="status"><option value="watching">Watching</option><option value="buying">Buying</option><option value="own">Own</option></select></label>
               </div>
-              <label><span data-kind-label>Card</span> <span class="hint" data-kind-hint>Start typing to pick a tracked card for live prices, e.g. Skenes Topps Chrome Update</span><input class="input" name="title" required maxlength="140"></label>
+              <label><span data-kind-label>Card</span> <span class="hint" data-kind-hint>For live prices, use Search all cards instead</span><input class="input" name="title" required maxlength="140"></label>
               <ul class="pick-list" id="add-suggest" hidden></ul>
               <p class="note" id="add-picked"></p>
               <div class="row2" data-card-only>
@@ -99,6 +99,7 @@
   <script src="js/config.js"></script>
   <script src="js/auth.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/cardview.js"></script>
   <script src="js/portfolio.js"></script>
 </body>
 </html>

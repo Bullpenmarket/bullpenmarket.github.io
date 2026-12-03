@@ -11,7 +11,9 @@
   const pctTxt = (v) => (v == null ? '—' : `<span class="${v > 0.05 ? 'up' : v < -0.05 ? 'down' : ''}">${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%</span>`);
   const day = (d) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '');
   const sampleChip = (p) => (p && p.source === 'sample' ? ' <span class="chip" style="font-size:9px;padding:1px 5px">Sample</span>' : '');
-  const thumb = (i) => (i.photo_path && photos[i.photo_path] ? `<img src="${photos[i.photo_path]}" alt="">` : `<span>${esc((i.player || i.title || '?').trim().charAt(0))}</span>`);
+  const chImg = (i) => (P[i.card_ref] && P[i.card_ref].image_url) || '';
+  const thumb = (i) => (i.photo_path && photos[i.photo_path] ? `<img src="${photos[i.photo_path]}" alt="">` : chImg(i) ? `<img src="${esc(chImg(i))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc((i.player || i.title || '?').trim().charAt(0))}</span>`);
+  const isCh = (i) => !!(i.card_ref && i.card_ref.startsWith('ch:'));
   const msg = (el, text, cls = '') => { el.className = 'form-msg ' + cls; el.textContent = text; };
 
   // Value: tracked market value first, otherwise the member's own value
@@ -50,7 +52,7 @@
       <div><div class="lbl">Gain vs. paid</div><div class="v">${gain == null ? '—' : pctTxt(gain)}</div></div>`;
     const anySample = Object.values(P).some((p) => p.source === 'sample');
     $('#pf-note').innerHTML = [
-      'Values are Card Ladder values built from recent sales. “Since saved” compares today’s value to the value on the day you saved the card.',
+      'Values are the average of each card’s last 3 recorded sales, from Card Hedge. Tap a card for the sales and a price graph. “Saved” compares today’s value to the value on the day you saved the card.',
       manualN ? `Market value includes ${manualN} card${manualN === 1 ? '' : 's'} at the value you entered (marked Your value).` : '',
       ownPriced.length < own.length ? `Market value counts ${ownPriced.length} of ${own.length} owned cards. For cards we don’t track, tap Edit and enter your own value.` : '',
       anySample ? 'Cards marked Sample show preview numbers, not real sales, until live Card Ladder values are loaded.' : '',
@@ -74,7 +76,17 @@
         i.notes ? esc(i.notes) : '',
       ].filter(Boolean).join(' · ');
       let priceCol, chgCol;
-      if (isCard && p && p.value != null) {
+      if (isCard && isCh(i) && p && p.value != null) {
+        const since = pctv(p.value, i.price_at_save);
+        const vsPaid = i.cost ? pctv(p.value, Number(i.cost)) : null;
+        const s0 = (p.sales || [])[0];
+        priceCol = `<b class="mono">${moneyFull(p.value)}</b>${p.thin ? ' <span class="chip outline-gold" style="font-size:9px;padding:1px 5px">Thin market</span>' : ''}
+          <span class="sub">Avg of last ${(p.sales || []).length || 3} sales${s0 ? ' · newest ' + day(s0.date) : ''}</span>`;
+        chgCol = (vsPaid != null || since != null) ? `<div class="chg-grid"><span>${vsPaid != null ? 'Paid' : 'Saved'}</span>${pctTxt(vsPaid != null ? vsPaid : since)}</div>` : '';
+      } else if (isCard && isCh(i)) {
+        priceCol = `<span class="muted" style="font-size:var(--text-sm)">${p ? 'No recorded sales at this grade yet' : 'Updating price…'}</span>`;
+        chgCol = '';
+      } else if (isCard && p && p.value != null) {
         const since = pctv(p.value, i.price_at_save);
         const vsPaid = i.cost ? pctv(p.value, Number(i.cost)) : null;
         priceCol = `<b class="mono">${moneyFull(p.value)}</b>${sampleChip(p)}
@@ -96,12 +108,12 @@
       }
       return `<li>
         <div class="pf-thumb">${thumb(i)}</div>
-        <div class="t"><b>${esc(i.title)}</b><span>${meta}</span></div>
+        <div class="t">${isCh(i) ? `<button type="button" class="pf-link" data-cv="${esc(i.card_ref)}"><b>${esc(i.title)}</b></button>` : `<b>${esc(i.title)}</b>`}<span>${meta}</span></div>
         <div class="num price">${priceCol}</div>
         <div class="num">${chgCol}</div>
         <div class="acts">
           ${isCard ? `<button class="icon-btn" data-photo="${i.id}" aria-label="${i.photo_path ? 'Replace' : 'Add'} photo" title="${i.photo_path ? 'Replace' : 'Add'} photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg></button>` : ''}
-          ${i.card_ref && window.BPM.byId[i.card_ref] ? `<button class="btn" data-card="${i.card_ref}" style="min-height:36px;padding:6px 10px">Details</button>` : ''}
+          ${isCh(i) ? `<button class="btn" data-cv="${esc(i.card_ref)}" style="min-height:36px;padding:6px 10px">Sales &amp; graph</button>` : isCard ? `<a class="btn" href="search.html?q=${encodeURIComponent(String(i.title).replace(/\b(PSA|BGS|SGC|CGC)\s*[\d.]+\b/gi, '').trim())}&link=${i.id}" style="min-height:36px;padding:6px 10px" title="Find this exact card in Card Search for live prices">Find exact card</a>` : ''}
           <button class="btn" data-edit="${i.id}" aria-label="Edit ${esc(i.title)}" style="min-height:36px;padding:6px 10px">Edit</button>
           <button class="icon-btn" data-del="${i.id}" aria-label="Remove ${esc(i.title)}" title="Remove">${icon('x')}</button>
         </div>
@@ -212,6 +224,18 @@
     items = w.data || []; cols = c.data || []; colItems = ci.data || [];
     [P, photos] = await Promise.all([A.prices(items.map((i) => i.card_ref)), A.photoUrls(items.map((i) => i.photo_path))]);
     route();
+    refreshVault();
+  }
+  // Ask the server to update saved Card Hedge cards older than 12 hours, a few at a time.
+  let refreshing = false;
+  async function refreshVault(round = 0) {
+    const refs = [...new Set(items.filter(isCh).map((i) => i.card_ref))];
+    if (!refs.length || refreshing || round > 12) return;
+    refreshing = true;
+    const r = await A.cards('vault', { refs });
+    refreshing = false;
+    if (r.refreshed) { P = { ...P, ...(await A.prices(refs)) }; route(); }
+    if (r.more || r.error) setTimeout(() => refreshVault(round + 1), r.error ? 30000 : 8000);
   }
 
   function route() {
@@ -273,7 +297,7 @@
       form.querySelectorAll('[data-card-only]').forEach((r) => (r.hidden = !card || (r.hasAttribute('data-manual-only') && !!picked)));
       form.status.disabled = !card;
       $('[data-kind-label]').textContent = card ? 'Card' : 'Player';
-      $('[data-kind-hint]').textContent = card ? 'Start typing to pick a tracked card for live prices, e.g. Skenes Topps Chrome Update' : 'Player name, e.g. Paul Skenes';
+      $('[data-kind-hint]').textContent = card ? 'For live prices, use Search all cards instead' : 'Player name, e.g. Paul Skenes';
       if (!card) { setPicked(null); sug.hidden = true; }
     };
     form.kind.addEventListener('change', syncKind);
@@ -317,6 +341,8 @@
 
     // Remove + photos
     $('#pf-list').addEventListener('click', async (e) => {
+      const cv = e.target.closest('[data-cv]');
+      if (cv) { const [id, g] = cv.dataset.cv.slice(3).split('|'); window.BPM_CARDVIEW.open({ card_id: id, grade: g, saved: new Set(items.filter(isCh).map((x) => x.card_ref)) }); return; }
       const ed = e.target.closest('[data-edit]');
       if (ed) { openEdit(items.find((i) => String(i.id) === ed.dataset.edit)); return; }
       const ph = e.target.closest('[data-photo]');

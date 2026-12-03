@@ -133,12 +133,31 @@
   // Card prices are PAUSED: the card_prices table still holds preview numbers, so the site shows no
   // database prices until an accurate data source is in place. Set to false to turn them back on.
   const PRICES_PAUSED = true;
+  // Card Hedge prices (card_ref 'ch:<id>|<grade>') are live for members: avg of the last 3 sales, with the sales listed.
   async function prices(refs) {
-    if (PRICES_PAUSED) return {};
-    const list = [...new Set((refs || []).filter(Boolean))];
-    if (!client || !list.length) return {};
+    const all = [...new Set((refs || []).filter(Boolean))];
+    const chRefs = all.filter((r) => r.startsWith('ch:'));
+    let out = {};
+    if (client && chRefs.length) {
+      const { data } = await client.from('card_prices').select('*').eq('source', 'cardhedge').in('card_ref', chRefs);
+      out = Object.fromEntries((data || []).map((r) => [r.card_ref, r]));
+    }
+    if (PRICES_PAUSED) return out;
+    const list = all.filter((r) => !r.startsWith('ch:'));
+    if (!client || !list.length) return out;
     const { data } = await client.from('card_prices').select('*').in('card_ref', list);
-    return Object.fromEntries((data || []).map((r) => [r.card_ref, r]));
+    return { ...out, ...Object.fromEntries((data || []).map((r) => [r.card_ref, r])) };
+  }
+  // Members' Card Hedge requests go through the "cards" edge function, which holds the API key.
+  async function cards(action, body = {}) {
+    if (!client || !session) return { error: 'Sign in to search cards.', signin: true };
+    const { data, error } = await client.functions.invoke('cards', { body: { action, ...body } });
+    if (error) {
+      let m = 'Card prices are unavailable right now. Try again in a minute.';
+      try { const j = await error.context.json(); if (j && j.error) m = j.error; } catch (e) {}
+      return { error: m };
+    }
+    return data || {};
   }
   async function searchCards(q, minValue = 0) {
     if (!client || PRICES_PAUSED) return [];
@@ -200,6 +219,7 @@
     saveCard,
     prices,
     searchCards,
+    cards,
     pricesPaused: PRICES_PAUSED,
     photoUrls,
     paintHeader,
