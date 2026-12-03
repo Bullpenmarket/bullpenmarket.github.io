@@ -85,7 +85,7 @@
           <button class="btn primary" type="button" data-cv-add>Add to my vault</button>`}
           <p class="form-msg" id="cv-msg" role="status"></p>
         </div>
-        <p class="note">Prices from <a href="https://www.cardhedger.com" target="_blank" rel="noopener">Card Hedge</a>: the average of the last 3 recorded sales for this card and grade. Check the linked sales before you buy or sell.</p>
+        <p class="note">Price is the average of the last 3 recorded sales for this card and grade. Check the linked sales before you buy or sell.</p>
       </div>`;
   }
 

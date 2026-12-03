@@ -1,4 +1,4 @@
-/* Portfolio: saved cards with Card Ladder prices, photos and collections (Card Vault) */
+/* Portfolio: saved cards with market prices, photos and collections (Card Vault) */
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const { esc, money, moneyFull, pill, icon } = window.BPM;
@@ -52,10 +52,10 @@
       <div><div class="lbl">Gain vs. paid</div><div class="v">${gain == null ? '—' : pctTxt(gain)}</div></div>`;
     const anySample = Object.values(P).some((p) => p.source === 'sample');
     $('#pf-note').innerHTML = [
-      'Values are the average of each card’s last 3 recorded sales, from Card Hedge. Tap a card for the sales and a price graph. “Saved” compares today’s value to the value on the day you saved the card.',
+      'Values are the average of each card’s last 3 recorded sales. Tap a card for the sales and a price graph. “Saved” compares today’s value to the value on the day you saved the card.',
       manualN ? `Market value includes ${manualN} card${manualN === 1 ? '' : 's'} at the value you entered (marked Your value).` : '',
       ownPriced.length < own.length ? `Market value counts ${ownPriced.length} of ${own.length} owned cards. For cards we don’t track, tap Edit and enter your own value.` : '',
-      anySample ? 'Cards marked Sample show preview numbers, not real sales, until live Card Ladder values are loaded.' : '',
+      anySample ? 'Cards marked Sample show preview numbers, not real sales, until live market values are loaded.' : '',
       A.isPro() ? '' : `Free accounts can save ${LIMIT} items. <a href="pro.html">Go Pro</a> for unlimited.`,
     ].filter(Boolean).join(' ');
 

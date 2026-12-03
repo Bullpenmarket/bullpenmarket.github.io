@@ -73,9 +73,6 @@
     const full = encodeURIComponent(c.query);
     const short = encodeURIComponent(`${c.player.split('/')[0].trim()} ${c.year.slice(0, 4)} ${c.set.replace(/\(.*\)/, '').trim()}`.trim());
     return [
-      c.clUrl
-        ? { name: 'Card Ladder', sub: 'This exact card and grade', url: c.clUrl }
-        : { name: 'Card Ladder', sub: 'Search (exact page being confirmed)', url: 'https://app.cardladder.com/' },
       { name: 'eBay sold', sub: 'Recent sold listings', url: `https://www.ebay.com/sch/i.html?_nkw=${full}&LH_Sold=1&LH_Complete=1` },
       { name: 'eBay live auctions', sub: 'Ending soonest', url: `https://www.ebay.com/sch/i.html?_nkw=${full}&LH_Auction=1&_sop=1` },
       { name: 'Goldin', sub: 'Search live lots', url: `https://goldin.co/buy?search=${short}` },
@@ -202,7 +199,7 @@
     const col = up ? '#22B573' : '#E5484D';
     const ticks = [max, (max + min) / 2, min];
     const lbl = (v) => (v >= 10000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v).toLocaleString('en-US'));
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day chart of Card Ladder daily sale prices">
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day chart of daily sale prices">
       <defs><linearGradient id="g-${c.id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
       ${ticks.map((t) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(243,240,232,.08)"/><text x="${W - pad.r + 8}" y="${y(t) + 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${lbl(t)}</text>`).join('')}
       <path d="${area}" fill="url(#g-${c.id})"/>
@@ -441,22 +438,21 @@
             <div><dt>Parallel</dt><dd>${esc(c.parallel || 'To be confirmed')}</dd></div>
             <div><dt>Card #</dt><dd>${c.number ? '#' + esc(c.number) : 'To be confirmed'}</dd></div>
             <div><dt>Grade</dt><dd>${esc(c.grade)}</dd></div>
-            <div><dt>Card Ladder</dt><dd>${c.clUrl ? `<a href="${esc(c.clUrl)}" target="_blank" rel="noopener">${esc(c.clName)}</a>` : '<span class="muted">' + (c.noData ? 'Not on a public Card Ladder page' : 'Exact page being confirmed') + '</span>'}</dd></div>
           </dl>
         </div>
         <div>
           <div class="price-line"><span class="big">${money(c.value)}</span>${pill(signal(c))}<span class="muted" style="font-size:var(--text-sm)">${signalLabel(c)} change</span></div>
-          ${c.noData ? '<p class="note" style="margin-top:6px">Value not loaded yet. This card’s Card Ladder page is not public, so we show no price rather than a guess. Check the eBay sold link below.</p>' : `<p class="note" style="margin-top:6px">Card Ladder value${c.cl ? ', read ' + esc(c.cl.read) : ''}. Source: <a href="${esc(c.clUrl)}" target="_blank" rel="noopener">Card Ladder</a>.</p>`}
+          ${c.noData ? '<p class="note" style="margin-top:6px">Value not loaded yet, so we show no price rather than a guess. Check the eBay sold link below.</p>' : '<p class="note" style="margin-top:6px">Market value from recent sales.</p>'}
         </div>
         ${c.cl && c.clUrl ? `<div class="cl-live" style="border:1px solid var(--color-border,#ddd);border-radius:8px;padding:10px 12px">
-          <div class="lbl" style="font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.06em;opacity:.75">Card Ladder · real data, read ${esc(c.cl.read)}</div>
+          <div class="lbl" style="font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.06em;opacity:.75">Recent sales, read ${esc(c.cl.read)}</div>
           <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:6px">
             <div><div class="lbl">Last sale</div><b class="mono">${moneyFull(c.cl.lastSold)}</b> <span class="muted" style="font-size:var(--text-xs)">${esc(c.cl.lastSoldDate || '')}</span></div>
             <div><div class="lbl">30-day avg sale</div><b class="mono">${c.cl.n30 ? moneyFull(c.cl.avg30) : 'No sales'}</b></div>
             <div><div class="lbl">Sales (30 days)</div><b class="mono">${(c.cl.n30 || 0).toLocaleString()}</b></div>
             <div><div class="lbl">1 year</div><b class="mono ${dir(c.cl.y1)}">${pct(c.cl.y1)}</b></div>
           </div>
-          <p class="note" style="margin-top:6px">Data: <a href="${esc(c.clUrl)}" target="_blank" rel="noopener">Card Ladder</a>. Chart shows Card Ladder daily sale prices, held flat on days with no sale.</p>
+          <p class="note" style="margin-top:6px">Chart shows daily sale prices, held flat on days with no sale.</p>
         </div>` : ''}
         <div id="drawer-mine" data-ref="${c.id}">${saveRow(c)}</div>
         <div class="chart-wrap">${bigChart(c)}</div>
