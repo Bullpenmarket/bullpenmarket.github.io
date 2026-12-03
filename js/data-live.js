@@ -6,10 +6,96 @@
     round ("Round 2"), asOf (ISO ET), notes[] (upcoming only), leaders[{pos,name,toPar,thru}] (top 10 max),
     source, url (the news article the scores came from), board (official leaderboard link), teams[]}.
    Scores come from news coverage (AP, Golf Channel, GOLF.com, ESPN articles), never from
-   PGATour.com scoring pages or any scoring API. Not live: it is a snapshot with its "as of" time. */
+   PGATour.com scoring pages or any scoring API. Not live: it is a snapshot with its "as of" time.
+   "scores" (optional): today's final results, shown on the home page with tonight's games.
+   {date (YYYY-MM-DD, ET; hidden on other days), asOf (ISO ET), items[{league, away, awayScore, home, homeScore,
+    status ("Final", "Final/OT", "Final/SO"), teams[], note (one or two sentences: the card-relevant player angle), source, url}]}.
+   Finals only, each confirmed by two outlets, linked to a news recap or box score from a named outlet.
+   "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-02T16:15:00-05:00",
- "items": [
+ "updated": "2026-12-02T19:55:00-05:00",
+ "scores": {
+  "date": "2026-12-02",
+  "asOf": "2026-12-02T19:55:00-05:00",
+  "items": [
+   {
+    "league": "La Liga",
+    "away": "Atlético Madrid",
+    "awayScore": 1,
+    "home": "Barcelona",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-barcelona",
+     "soc-atl-tico-madrid"
+    ],
+    "note": "Lamine Yamal won a penalty and scored, then came off around the hour with an apparent hamstring issue. Flick said he thinks Yamal is fine; tests are Thursday. Barcelona lead La Liga by six.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50668020/lamine-yamal-injured-scoring-barcelona-atletico-madrid"
+   },
+   {
+    "league": "La Liga",
+    "away": "Real Madrid",
+    "awayScore": 4,
+    "home": "Real Sociedad",
+    "homeScore": 0,
+    "status": "Final",
+    "teams": [
+     "soc-real-madrid",
+     "soc-real-sociedad"
+    ],
+    "note": "Arda Güler scored once and set up two. Camavinga, Rüdiger and Vinícius Júnior also scored, and Madrid moved back into second.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/report/_/gameId/401882698"
+   },
+   {
+    "league": "Premier League",
+    "away": "Sunderland",
+    "awayScore": 1,
+    "home": "Liverpool",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-liverpool",
+     "soc-sunderland"
+    ],
+    "note": "Bradley Barcola won it in the fifth minute of stoppage time, his first Premier League goal. Florian Wirtz scored the opener.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/0/football/live/cxlyl9ndzdz9t"
+   },
+   {
+    "league": "Premier League",
+    "away": "Arsenal",
+    "awayScore": 1,
+    "home": "Brentford",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-arsenal",
+     "soc-brentford"
+    ],
+    "note": "Eberechi Eze scored first, but Dango Ouattara equalized in the 88th minute. Arsenal have dropped points in three straight league games and still lead by four.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/report/_/gameId/401878750"
+   },
+   {
+    "league": "Premier League",
+    "away": "Leeds United",
+    "awayScore": 0,
+    "home": "Manchester City",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-manchester-city",
+     "soc-leeds-united"
+    ],
+    "note": "Enzo Fernández and Erling Haaland scored, ending City's five-game league winless run. Haaland became City's second-highest scorer.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt"
+   }
+  ]
+ },
+  "items": [
   {
    "when": "Dec 2",
    "sport": "MLB",

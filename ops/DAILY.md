@@ -73,6 +73,21 @@ Clone it, edit only the data files below, check them, then commit and push.
        commercial use of its real-time scoring. `url` = that article. `board` = the official
        leaderboard page, as a plain link for readers only.
      - Use full player names spelled as the source spells them. Never guess a score or a hole.
+   - **Today's Scores** (`BPM_LIVE.scores`, shown with tonight's games; from 3 PM ET the whole
+     section moves up under Happening Now). Afternoon (4 PM) and evening (8 PM) runs:
+     - `{date: today (YYYY-MM-DD ET), asOf: real current ET time, items: [...]}`. Each item:
+       `{league, away, awayScore, home, homeScore, status, teams[], note, source, url}`.
+     - Finals only from today's games that matter to collectors: the games on tonight's list plus
+       big European soccer, NFL, NBA, MLB, NHL, WNBA and top college games. 4-12 items, newest first.
+     - Every score must match in two named outlets (ESPN, AP, BBC Sport, CBS Sports, NBC Sports, The
+       Athletic, league sites' recaps). `url` = a recap or box score from one of them. Never use a
+       scoring API, never post a game that is still in progress, never guess.
+     - `note` = one or two sentences on the player angle (big games, injuries, milestones). No card
+       prices or % moves.
+     - The morning run deletes `scores` (yesterday's results go into the edition instead).
+   - **Tonight's games refresh** (`BPM_LIVE.tonight`, optional, 4 PM run): if games were added,
+     moved or postponed since the morning, put the corrected list here as `{date, label, games}` in
+     the `BPM_EDITION.tonight` schema. It replaces the morning list on that date only.
 
 2. **Today's edition (short blog)** → `js/data-edition.js` (`window.BPM_EDITION`)
    - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
@@ -166,6 +181,7 @@ Clone it, edit only the data files below, check them, then commit and push.
 ```bash
 for f in js/data-*.js; do node --check "$f" || exit 1; done
 node -e "global.window={};for(const f of ['data-teams','data-news','data-drops','data-wax','data-week','data-edition','data-live'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));if(!window.BPM_AUCTIONS||!window.BPM_ARCHIVE){console.error('data-edition.js lost BPM_AUCTIONS or BPM_ARCHIVE');process.exit(1)}const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const T=(window.BPM_EDITION.tonight||{}).games||[];if(!T.length){console.error('tonight.games is empty');process.exit(1)}const badT=T.filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league);if(badT.length){console.error('tonight games missing start/game/league',badT.map(g=>g.game));process.exit(1)}const LV=(window.BPM_LIVE||{}).items||[];const badL=LV.filter(x=>!x.title||!x.source||!/^https:[/][/]/.test(x.url||'')||(/[$][0-9]/.test(x.title+(x.cardAngle||''))&&!(x.fee===true&&x.sport==='Market'&&/^https:[/][/](www[.])?(psacard|cgccards|beckett|gosgc)[.]com[/]/.test(x.url))));if(badL.length){console.error('Happening Now items need title, source, https url and no dollar prices (grading-fee exception: fee:true, sport Market, grader url)',badL.map(x=>x.title));process.exit(1)}const GF=(window.BPM_LIVE||{}).golf||[];const badG=GF.filter(e=>!e.event||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(e.start||'')||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(e.end||'')||!['upcoming','live','final'].includes(e.status)||!e.source||!/^https:[/][/]/.test(e.url||'')||/leaderboard|scoring/i.test(e.url)||(e.leaders||[]).length>10||(e.status!=='upcoming'&&!(e.leaders||[]).length)||/[$][0-9]/.test(JSON.stringify(e)));if(badG.length){console.error('golf leaderboard entries need event, dates, status, a news-article url (not a scoring page), 1-10 leaders once started, no dollar amounts',badG.map(e=>e.event));process.exit(1)}const bad=window.BPM_NEWS.items.flatMap(i=>i.teams).concat(T.flatMap(g=>g.teams||[])).concat(LV.flatMap(x=>x.teams||[])).filter(t=>!K.has(t));if(bad.length){console.error('unknown team keys',bad);process.exit(1)}const C=(()=>{eval(require('fs').readFileSync('js/data-cards.js','utf8'));return window.BPM_CARDS.cards})();const badC=C.filter(c=>(c.value!=null&&c.mode!=='players')||(c.clUrl&&!/^https:[/][/]www[.]cardladder[.]com[/]ladder[/]card[/][a-z0-9-]+$/.test(c.clUrl))||(c.img&&!c.imgCredit));if(badC.length){console.error('cards missing parallel / bad clUrl / img without credit',badC.map(c=>c.id));process.exit(1)}console.log('ok',C.length,'Weekly Movers entries,',LV.length,'Happening Now items,',GF.length,'golf events')"
+node -e "global.window={};for(const f of ['data-teams','data-live'])eval(require('fs').readFileSync('js/'+f+'.js','utf8'));const K=new Set(window.BPM_TEAMS.flatMap(g=>g.teams.map(t=>t.key)));const L=window.BPM_LIVE||{};const S=L.scores;if(S){if(!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(S.date||'')||isNaN(Date.parse(S.asOf))||!Array.isArray(S.items)){console.error('scores needs date, asOf, items');process.exit(1)}const b=S.items.filter(r=>!r.league||!r.away||!r.home||!Number.isInteger(r.awayScore)||!Number.isInteger(r.homeScore)||!/^Final/.test(r.status||'')||!r.source||!/^https:[/][/]/.test(r.url||'')||/[$][0-9]|[0-9]%/.test(r.note||'')||(r.teams||[]).some(t=>!K.has(t)));if(b.length){console.error('bad score items (need league, teams, integer scores, Final status, source, https url, known team keys, no prices)',b.map(r=>r.away+' at '+r.home));process.exit(1)}}const TN=L.tonight;if(TN){const b=(TN.games||[]).filter(g=>!g.start||isNaN(Date.parse(g.start))||!g.game||!g.league||(g.teams||[]).some(t=>!K.has(t)));if(!TN.date||b.length){console.error('BPM_LIVE.tonight needs date and valid games',b.map(g=>g.game));process.exit(1)}}console.log('ok scores',S?S.items.length:0,'tonight override',TN?(TN.games||[]).length:0)"
 ```
 
 Then:

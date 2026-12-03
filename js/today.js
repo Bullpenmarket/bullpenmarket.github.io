@@ -142,8 +142,37 @@ document.addEventListener('DOMContentLoaded', () => {
 /* Today & tonight's games (Today page) */
 document.addEventListener('DOMContentLoaded', () => {
   const { ED, byId, esc, ext, icon, short, dir, pct, signal } = window.BPM;
-  const T = ED.tonight, sec = document.getElementById('tonight-sec'), box = document.getElementById('tonight');
-  if (!sec || !T || !Array.isArray(T.games) || !T.games.length) return;
+  const L = window.BPM_LIVE || {};
+  const etDay = (d) => d.toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  const etHour = (d) => Number(d.toLocaleString('en-US', { hour: 'numeric', hourCycle: 'h23', timeZone: 'America/New_York' }));
+  const today = etDay(new Date());
+  // The afternoon update can refresh tonight's list in BPM_LIVE.tonight; otherwise use the morning edition's.
+  const T = (L.tonight && L.tonight.date === today && Array.isArray(L.tonight.games) && L.tonight.games.length) ? L.tonight : ED.tonight;
+  const S = (L.scores && L.scores.date === today && Array.isArray(L.scores.items) && L.scores.items.length) ? L.scores : null;
+  const sec = document.getElementById('tonight-sec'), box = document.getElementById('tonight'), sbox = document.getElementById('scores');
+  if (!sec || ((!T || !Array.isArray(T.games) || !T.games.length) && !S)) return;
+  // From 3 PM ET, move scores & tonight's games up to sit right under Happening Now.
+  if (etHour(new Date()) >= 15) {
+    const anchor = document.getElementById('live-sec');
+    if (anchor) anchor.after(sec);
+    document.getElementById('tonight-h').textContent = S ? 'Today’s Scores & Tonight’s Games' : 'Tonight’s Games That Move Cards';
+    sec.classList.add('tonight-up');
+  }
+  if (S && sbox) {
+    const asOf = new Date(S.asOf);
+    sbox.hidden = false;
+    sbox.innerHTML = `<div class="scores-head"><h3>Today’s results</h3>${isNaN(asOf) ? '' : `<span class="note">Final scores as of ${asOf.toLocaleString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' })} ET</span>`}</div>
+      <ul class="scores-list" role="list">${S.items.map((r) => {
+        const aw = Number(r.awayScore) > Number(r.homeScore), hw = Number(r.homeScore) > Number(r.awayScore);
+        return `<li class="score">
+          <div class="score-top"><span class="chip">${esc(r.league)}</span><span class="score-status mono">${esc(r.status || 'Final')}</span></div>
+          <div class="score-row${aw ? ' win' : ''}"><span>${esc(r.away)}</span><b class="mono">${esc(r.awayScore)}</b></div>
+          <div class="score-row${hw ? ' win' : ''}"><span>${esc(r.home)}</span><b class="mono">${esc(r.homeScore)}</b></div>
+          ${r.note ? `<p class="score-note">${esc(r.note)}</p>` : ''}
+          ${r.url ? `<a class="score-src" href="${r.url}" ${ext}>${esc(r.source || 'Recap')}${icon('out')}</a>` : ''}
+        </li>`; }).join('')}</ul>`;
+  }
+  if (!T || !Array.isArray(T.games)) { sec.hidden = false; box.hidden = true; return; }
   const TP = window.BPM_TEAMPICK;
   const LIVE_MS = 4 * 36e5; // keep a game up for about 4 hours after it starts
   let mine = new Set();
@@ -156,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
     sec.hidden = false;
     if (T.label) document.getElementById('tonight-kicker').textContent = T.label;
     if (!games.length) {
-      box.innerHTML = '<p class="muted">Today’s games are done. Results and card moves will be in the next edition.</p>';
+      box.innerHTML = '<p class="muted">Tonight’s games are done. Results and card moves will be in the next edition.</p>';
       return;
     }
     box.innerHTML = games.map((g) => {

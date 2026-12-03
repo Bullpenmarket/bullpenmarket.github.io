@@ -926,3 +926,23 @@ dialog.team-dlg[open] { display: grid; grid-template-rows: auto auto 1fr auto; p
 .ig-link:hover{background:rgba(127,127,127,.12)}
 .foot-ig{display:inline-flex;align-items:center;gap:6px}
 .foot-ig svg{flex:none}
+
+/* ---------- Today's scores (BPM_LIVE.scores) ---------- */
+.tonight-up { padding-top: 28px; }
+.scores { margin-bottom: 18px; }
+.scores-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.scores-head h3 { margin: 0; font-size: 1.05rem; }
+.scores-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.score { background: var(--ink-2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; align-content: start; }
+.score-top { display: flex; align-items: center; gap: 6px; }
+.score-status { margin-left: auto; font-size: 11px; letter-spacing: .08em; color: var(--slate); text-transform: uppercase; }
+.score-row { display: flex; justify-content: space-between; gap: 10px; color: var(--chalk-2); font-size: var(--text-sm); }
+.score-row b { font-size: 1rem; color: var(--chalk-2); }
+.score-row.win span, .score-row.win b { color: var(--chalk); font-weight: 700; }
+.score-note { margin: 2px 0 0; font-size: 12.5px; line-height: 1.4; color: var(--slate); }
+.score-src { font-size: 12px; color: var(--gold); display: inline-flex; align-items: center; gap: 4px; justify-self: start; }
+.score-src svg { width: 12px; height: 12px; }
+@media (max-width: 620px) {
+  .scores-list { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .score { scroll-snap-align: start; }
+}
