@@ -90,8 +90,10 @@ Clone it, edit only the data files below, check them, then commit and push.
 2. **Today's edition (short blog)** → `js/data-edition.js` (`window.BPM_EDITION`)
    - Bump `number`; set `date` and `dateLabel`. Write a new `headline`, `dek` and 3 `quick` items,
      3 `why` items, 9–12 `news` items (at least one each for Football, Basketball, Baseball,
-     Hockey, Soccer, Golf and WNBA; use those exact `sport` labels), a few `sales` and 4 `watch` items. Update `indexes`,
-     `composite` and `volume` if new numbers are out.
+     Hockey, Soccer, Golf and WNBA; use those exact `sport` labels), a few `sales` and 4 `watch` items. The Market Snapshot
+     was removed from the home page (owner decision Dec 3, 2026): leave `indexes`, `composite` and `volume`
+     alone; don't add hobby-index numbers from other sites. The home page "Market Indexes" panel reads the
+     Card Hedge category indexes from js/data-cards.js automatically.
    - What's hot: use this week's Weekly Movers (`js/data-cards.js`, Card Hedge) and the Card Hedge
      category indexes in it. Lead with the top trends in the card market and the sports world.
    - Before overwriting, move yesterday's edition into `BPM_ARCHIVE` (same file).

@@ -136,6 +136,9 @@ h3 { font-size: var(--text-xl); line-height: 1.05; font-weight: 800; }
 .edition-line .dot { width: 4px; height: 4px; background: var(--slate); border-radius: 50%; }
 .mast-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
 .mast-grid h1 { max-width: 18ch; }
+.mast-grid.solo { grid-template-columns: minmax(0, 1fr); }
+.mast-grid.solo h1 { max-width: 24ch; }
+.mast-grid.solo .quick { max-width: 1040px; }
 .mast-grid .lede { margin-top: var(--space-5); max-width: 56ch; }
 .quick { margin-top: var(--space-8); counter-reset: q; display: grid; gap: var(--space-4); }
 .quick-item { display: grid; grid-template-columns: 40px 1fr; gap: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--line); }

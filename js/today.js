@@ -22,17 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const linkrow = (ls) => `<div class="linkrow">${ls.map((l) => `<a href="${l.url}" ${ext}>${esc(l.label)}${icon('out')}</a>`).join('')}</div>`;
   $('#quick').innerHTML = ED.quick.map((q) => `<div class="quick-item"><div><span class="chip" style="margin-bottom:8px">${esc(q.tag)}</span><p>${esc(q.text)}</p>${linkrow(q.links)}</div></div>`).join('');
 
-  // Snapshot
-  $('#indexes').innerHTML = ED.indexes.map((i) => `<a class="idx" href="${i.url}" ${ext}><div class="idx-name">${esc(i.name)}</div><div class="idx-val ${dir(i.value)}">${icon(i.value >= 0 ? 'tri_up' : 'tri_down')}${pct(i.value)}</div><div class="idx-sub">${esc(i.source)}</div></a>`).join('');
-  const c = ED.composite, v = ED.volume;
-  $('#composite').innerHTML = `
-    <div class="composite"><div><div class="idx-name">${esc(c.name)}</div><div class="big">${esc(c.level)}</div></div><div style="text-align:right">${pill(c.value)}<div class="idx-sub" style="margin-top:4px">${esc(c.window)}</div></div></div>
-    <p class="note" style="padding:10px 0;border-bottom:1px solid var(--line)">${esc(c.note)} <a href="${c.url}" ${ext}>${esc(c.source)}</a></p>
-    <div class="snap-row"><span class="muted">${esc(v.label)}</span><span><span class="mono">${esc(v.value)}</span> <span class="muted">· ${esc(v.sub)}</span></span></div>
-    <p class="note">Source: <a href="${v.url}" ${ext}>${esc(v.source)}</a></p>`;
-  const ups = CARDS.filter((x) => signal(x) > 0.05).length, downs = CARDS.filter((x) => signal(x) < -0.05).length;
-  $('#breadth').innerHTML = `<div class="snap-row" style="border:0;padding-bottom:0"><span class="muted">Weekly breadth</span><span class="mono"><span class="up">${ups} up</span> · <span class="down">${downs} down</span></span></div><div class="breadth-bar" aria-hidden="true"><span style="width:${(ups / CARDS.length) * 100}%"></span><span style="width:${(downs / CARDS.length) * 100}%"></span></div>`;
-
   // Movers
   function renderMovers(f) {
     const pool = CARDS.filter((x) => f === 'all' || x.era === f);
@@ -55,6 +44,15 @@ document.addEventListener('DOMContentLoaded', () => {
     <div style="padding:4px 18px 10px">
       ${[['sports', 'Sports'], ['tcg', 'TCG'], ['nonsport', 'Non-sport']].map(([k, l]) => { const t = topOf(k); return t ? `<div class="snap-row"><span>${l}</span><button class="card-chip" data-card="${t.id}">${esc(t.player)} <span class="mono ${dir(signal(t))}">${pct(signal(t))}</span></button></div>` : ''; }).join('')}
     </div>`;
+  // Market indexes (Card Hedge category indexes, each a basket of 85-200+ staple cards, read daily)
+  const IX = ((window.BPM_CARDS || {}).indexes || []).filter((i) => i.d7 != null);
+  const mi = document.getElementById('mkt-idx');
+  if (mi && IX.length) {
+    mi.hidden = false;
+    mi.innerHTML = `<div class="panel-head"><h3>Market Indexes</h3><span class="chip">7 days</span></div>
+    <div style="padding:4px 18px 10px">${IX.map((i) => `<div class="snap-row"><span>${esc(i.label)}</span><span class="mono ${dir(i.d7)}">${pct(i.d7)}</span></div>`).join('')}</div>
+    <p class="note" style="padding:0 18px 14px">Each index tracks ${Math.min(...IX.map((i) => i.cards || 0))}-${Math.max(...IX.map((i) => i.cards || 0))} staple cards in that market.</p>`;
+  }
   $('#mover-seg').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     $('#mover-seg').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b));
