@@ -277,6 +277,71 @@
     const note = document.querySelector('#drawer-mine .note'); if (note) note.insertAdjacentHTML('beforeend', ' · <b>Saved</b>');
   });
 
+  // ---------- Top Card Hedge cards behind a Weekly Movers name (data/topcards/<id>.json, weekly) ----------
+  const TOP = {};
+  const usd2 = (n) => (n == null ? '—' : '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: n < 100 ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0 }));
+  const venueL = (v) => ({ ebay: 'eBay', fanatics: 'Fanatics', goldin: 'Goldin', heritage: 'Heritage', pwcc: 'PWCC', myslabs: 'MySlabs', alt: 'Alt' }[String(v || '').toLowerCase()] || v || '');
+  const dayL = (d) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '');
+  function tcChart(series, days, big) {
+    const cut = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
+    const pts = (series || []).filter((p) => p[0] >= cut);
+    if (pts.length < 2) return big ? '<p class="note" style="padding:22px 0;text-align:center">Not enough sales in this time frame to draw a graph.</p>' : '<span class="tc-nochart">Few sales</span>';
+    const W = big ? 500 : 120, H = big ? 180 : 40, L = big ? 52 : 2, R = big ? 8 : 2, T = big ? 10 : 4, B = big ? 24 : 4;
+    const xs = pts.map((p) => new Date(p[0] + 'T12:00:00').getTime()), ys = pts.map((p) => p[1]);
+    const x0 = Math.min(...xs), x1 = Math.max(...xs), lo = Math.min(...ys), hi = Math.max(...ys);
+    const pad = (hi - lo) * 0.08 || hi * 0.1 || 1, y0 = Math.max(0, lo - pad), y1 = hi + pad;
+    const X = (t) => L + ((t - x0) / (x1 - x0 || 1)) * (W - L - R), Y = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
+    const line = pts.map((p, i) => `${i ? 'L' : 'M'}${X(xs[i]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('');
+    const col = ys[ys.length - 1] >= ys[0] ? '#22B573' : '#E5484D';
+    if (!big) return `<svg class="tc-spark" viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${line}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+    const ticks = [y0 + (y1 - y0) * 0.1, (y0 + y1) / 2, y1 - (y1 - y0) * 0.1];
+    const fmt = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price graph, ${pts.length} sale days, ${usd2(ys[0])} to ${usd2(ys[ys.length - 1])}">
+      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${usd2(v)}</text>`).join('')}
+      <text x="${L}" y="${H - 6}" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmt(x0)}</text>
+      <text x="${W - R}" y="${H - 6}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmt(x1)}</text>
+      <path d="${line} L${X(x1)},${H - B} L${X(x0)},${H - B} Z" fill="${col}" opacity=".10"/>
+      <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      ${pts.length <= 70 ? pts.map((p, i) => `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="2.2" fill="${col}"><title>${dayL(p[0])}: ${usd2(p[1])}</title></circle>`).join('') : ''}
+    </svg>`;
+  }
+  function tcDetail(k, days) {
+    return `<div class="tc-detail">
+      <div class="cv-chart-head"><span class="dd-title" style="margin:0">Price history · ${esc(k.grade)}</span><div class="seg" role="group" aria-label="Time frame">${[[30, '1M'], [90, '3M'], [180, '6M']].map(([d, l]) => `<button type="button" data-tc-range="${d}" aria-pressed="${d === days}">${l}</button>`).join('')}</div></div>
+      <div class="chart-wrap">${tcChart(k.series, days, true)}</div>
+      <p class="note" style="margin-top:6px">Each point is a day with a recorded sale at this grade.</p>
+      <div class="dd-title" style="margin-top:12px">Last ${k.sales.length} sale${k.sales.length === 1 ? '' : 's'}</div>
+      <ul class="cv-sales" role="list">${k.sales.map((s) => `<li><span class="mono">${usd2(s.price)}</span><span class="muted">${esc(dayL(s.date))}</span><span>${esc(venueL(s.venue))}</span>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">View sale</a>` : '<span></span>'}</li>`).join('')}</ul>
+    </div>`;
+  }
+  function paintTop(box, rec) {
+    if (!rec || !rec.cards || !rec.cards.length) { box.remove(); return; }
+    box.innerHTML = `<div class="dd-title">Top cards</div>
+      <ol class="tc-list" role="list">${rec.cards.map((k, i) => `<li class="tc-item">
+        <button type="button" class="tc-row" data-tc="${i}" aria-expanded="false">
+          ${k.image ? `<img class="tc-img" src="${esc(k.image)}" alt="${esc(k.name)}" loading="lazy" referrerpolicy="no-referrer">` : '<span class="tc-img tc-noimg">No photo</span>'}
+          <span class="tc-who"><b>${esc(k.name)}</b><span class="tc-meta">${k.number ? '#' + esc(k.number) + ' ' : ''}<span class="chip">${esc(k.grade)}</span>${k.rookie ? ' <span class="chip outline-gold">RC</span>' : ''}</span><span class="muted">${k.sales30 != null ? k.sales30.toLocaleString() + ' sales in 30 days' : ''}</span></span>
+          <span class="tc-price"><b class="mono">${usd2(k.value)}</b><span class="muted">avg last ${k.sales.length || 3}${k.thin ? ' · thin' : ''}</span>${tcChart(k.series, 90, false)}</span>
+        </button>
+        <div class="tc-open" hidden></div>
+      </li>`).join('')}</ol>
+      <p class="note">Cards and prices from <a href="https://www.cardhedger.com" target="_blank" rel="noopener">Card Hedge</a>: the key cards in ${esc(rec.chPlayer)}’s Card Hedge index, each at the grade it trades most. Price is the average of the last 3 recorded sales. Tap a card for its graph and sales. Updated ${esc(dayL(rec.asOf))}.</p>`;
+    box.onclick = (e) => {
+      const rb = e.target.closest('[data-tc-range]');
+      if (rb) { const li = rb.closest('.tc-item'), k = rec.cards[li.querySelector('[data-tc]').dataset.tc]; li.querySelector('.tc-open').innerHTML = tcDetail(k, Number(rb.dataset.tcRange)); return; }
+      const b = e.target.closest('[data-tc]'); if (!b) return;
+      const op = b.nextElementSibling, show = op.hidden;
+      op.hidden = !show; b.setAttribute('aria-expanded', String(show));
+      if (show && !op.innerHTML) op.innerHTML = tcDetail(rec.cards[b.dataset.tc], 90);
+    };
+  }
+  async function loadTop(c) {
+    const box = document.getElementById('drawer-top'); if (!box) return;
+    let rec = null;
+    try { rec = TOP[c.id] || (TOP[c.id] = await fetch('data/topcards/' + encodeURIComponent(c.id) + '.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null))); } catch (e) {}
+    if (box.dataset.id === c.id && document.body.contains(box)) paintTop(box, rec);
+  }
+
   function openCard(id) {
     const c = byId[id];
     if (!c) return;
@@ -300,7 +365,8 @@
           <div><div class="lbl">90 days</div><div class="v ${dir(c.change.d90)}">${pct(c.change.d90)}</div></div>
           <div><div class="lbl">1 year</div><div class="v ${dir(c.y1)}">${pct(c.y1)}</div></div>
         </div>
-        <p class="note">These are % changes in ${esc(c.player)}’s <a href="${esc(c.idx.url)}" target="_blank" rel="noopener">Card Ladder ${c.era === 'tcg' ? 'index' : 'player index'}</a>, which tracks ${c.idx.cards.toLocaleString()} key cards. Read ${esc(c.idx.read)}. We don’t list a single card price here. Use the links below to check real sales for the exact card you want.</p>
+        <p class="note">These are % changes in ${esc(c.player)}’s <a href="${esc(c.idx.url)}" target="_blank" rel="noopener">Card Ladder ${c.era === 'tcg' ? 'index' : 'player index'}</a>, which tracks ${c.idx.cards.toLocaleString()} key cards. Read ${esc(c.idx.read)}.</p>
+        <div id="drawer-top" data-id="${esc(c.id)}"><div class="dd-title">Top cards</div><p class="note">Loading cards…</p></div>
         ${news.length ? `<div><div class="dd-title">In today’s report</div><ul class="drawer-news">${news.map((n) => `<li><b>${esc(n.title)}</b><span class="muted">${esc(n.effectText || '')}</span></li>`).join('')}</ul></div>` : ''}
         <div>
           <div class="dd-title">Check prices and live auctions</div>
@@ -311,6 +377,7 @@
       if (!d.open) d.showModal();
       d.scrollTop = 0;
       history.replaceState(null, '', '#' + id);
+      loadTop(c);
       return;
     }
     d.innerHTML = `

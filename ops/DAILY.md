@@ -157,11 +157,20 @@ Clone it, edit only the data files below, check them, then commit and push.
      b. Run `node tools/cl-players.js /tmp/clw <today YYYY-MM-DD>`. Entries whose page doesn't hold
         that exact index are removed automatically. Read the printed report.
      c. Update the "week of" date in `index.html` and `board.html` (search "week of").
+     d. Top cards (owner decision Dec 3, 2026): from `site/` start
+        `(set -m; nohup bash tools/topcards-weekly.sh > /tmp/topcards.log 2>&1 &)` (about 3 hours; it paces itself under the Card Hedge rate
+        limit and resumes from /tmp/chcache). It writes `data/topcards/<id>.json`: the top 6 cards
+        in each name's Card Hedge index, with Card Hedge photo URL, grade, last 3 sales (avg) and a
+        180-day graph. These show when a visitor taps a name on Weekly Movers. For one new name only:
+        `node tools/build-topcards.mjs <id>`. Never type in or edit a card price by hand. The script commits and pushes
+        `data/topcards` itself when it finishes; check /tmp/topcards.log for NO INDEX / FAIL lines. Names with no Card Hedge index simply show no Top cards section.
    - Adding a player: only if `cardladder.com/players/<Name>` returns that exact player in its
      `window.__NUXT__` data (`data[0].player.player`). Set `clPlayer` to Card Ladder's exact spelling
      (e.g. "Patrick Mahomes II", "Ronald Acuna Jr."). Card Ladder has no index for some players
      (Kareem Abdul-Jabbar, Elly De La Cruz, Travis Hunter, Fernando Mendoza, Scottie Scheffler); leave them off.
    - Images: never copy, download or hotlink card photos from eBay, Card Ladder, auction houses or PSA.
+     The only card photos allowed are the Card Hedge image URLs written by tools/build-topcards.mjs
+     and the members' Card Search (both from the owner's Card Hedge Enterprise plan).
    - Portfolio, Vault and Bullpen 10 prices are PAUSED (`PRICES_PAUSED` in `js/auth.js`). Do not
      change that flag or write to the `card_prices` table without the owner's approval.
 
