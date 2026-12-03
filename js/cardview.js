@@ -35,13 +35,14 @@
     const ticks = [y0 + (y1 - y0) * 0.1, (y0 + y1) / 2, y1 - (y1 - y0) * 0.1];
     const fmtT = (t) => new Date(t).toLocaleDateString('en-US', (x1 - x0) > 400 * 864e5 ? { month: 'short', year: '2-digit' } : { month: 'short', day: 'numeric' });
     const col = up ? '#22B573' : '#F06A6E';
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price graph, ${points.length} sale days, from ${usd(ys[0])} to ${usd(ys[ys.length - 1])}">
+    const hv = esc(JSON.stringify({ c: col, t: T, b: H - B, p: points.map((p, i) => [+X(xs[i]).toFixed(1), +Y(p.v).toFixed(1), day(p.d), usd(p.v)]) }));
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" data-hover="${hv}" aria-label="Price graph, ${points.length} sale days, from ${usd(ys[0])} to ${usd(ys[ys.length - 1])}. Drag across the graph to see each sale day.">
       ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${usd(v)}</text>`).join('')}
       <text x="${L}" y="${H - 6}" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmtT(x0)}</text>
       <text x="${W - R}" y="${H - 6}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmtT(x1)}</text>
       <path d="${line} L${X(x1)},${H - B} L${X(x0)},${H - B} Z" fill="${col}" opacity=".10"/>
       <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      ${points.length <= 60 ? points.map((p, i) => `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="2.2" fill="${col}"><title>${day(p.d)}: ${usd(p.v)}</title></circle>`).join('') : ''}
+      ${points.length <= 60 ? points.map((p, i) => `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="2.2" fill="${col}"/>`).join('') : ''}
     </svg>`;
   }
 
@@ -75,7 +76,7 @@
         <div>
           <div class="cv-chart-head"><span class="dd-title" style="margin:0">Price history · ${esc(st.grade)}</span><div class="seg" role="group" aria-label="Time frame">${RANGES.map(([k, l]) => `<button type="button" data-range="${k}" aria-pressed="${k === st.range}">${l}</button>`).join('')}</div></div>
           <div class="chart-wrap" id="cv-chart">${st.loadingChart ? '<p class="note cv-empty">Loading graph…</p>' : chart(st.points)}</div>
-          <p class="note" style="margin-top:6px">Each point is a day with a recorded sale at this grade.</p>
+          <p class="note" style="margin-top:6px">Each point is a day with a recorded sale at this grade. Hover or drag across the graph to see the date and price.</p>
         </div>
         <div class="cv-add">
           ${inVault ? '<p class="note"><b>In your vault.</b> Its value updates from the latest sales.</p>' : st.linkItem ? '<button class="btn primary" type="button" data-cv-add>Link this card and grade to your vault item</button>' : `

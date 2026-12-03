@@ -1019,3 +1019,11 @@ a.st-g:hover { color: var(--chalk); text-decoration: underline; text-underline-o
 .wk-ch:not(:has(:not([hidden]))) { display: none; }
 button.chip[data-player] { cursor: pointer; }
 button.chip[data-player]:hover, a.chip.ch-on:hover { border-color: var(--gold); color: var(--chalk); }
+
+/* Graph hover / drag */
+svg[data-hover] { touch-action: pan-y; cursor: crosshair; outline: none; }
+svg[data-hover]:focus-visible { box-shadow: 0 0 0 2px var(--gold, #E8B23A); border-radius: 6px; }
+.hv-tip { position: absolute; z-index: 3; pointer-events: none; background: #F3F0E8; color: #0B1620; border-radius: 8px; padding: 6px 10px; box-shadow: 0 6px 18px rgba(0,0,0,.35); white-space: nowrap; font-size: 12px; line-height: 1.3; display: flex; flex-direction: column; align-items: center; }
+.hv-tip b { font-family: 'JetBrains Mono', monospace; font-size: 14px; }
+.hv-tip[hidden] { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }

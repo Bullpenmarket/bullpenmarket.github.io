@@ -293,20 +293,21 @@
     if (!big) return `<svg class="tc-spark" viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${line}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
     const ticks = [y0 + (y1 - y0) * 0.1, (y0 + y1) / 2, y1 - (y1 - y0) * 0.1];
     const fmt = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price graph, ${pts.length} sale days, ${usd2(ys[0])} to ${usd2(ys[ys.length - 1])}">
+    const hv = esc(JSON.stringify({ c: col, t: T, b: H - B, p: pts.map((p, i) => [+X(xs[i]).toFixed(1), +Y(p[1]).toFixed(1), dayL(p[0]), usd2(p[1])]) }));
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" data-hover="${hv}" aria-label="Price graph, ${pts.length} sale days, ${usd2(ys[0])} to ${usd2(ys[ys.length - 1])}. Drag across the graph to see each sale day.">
       ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${usd2(v)}</text>`).join('')}
       <text x="${L}" y="${H - 6}" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmt(x0)}</text>
       <text x="${W - R}" y="${H - 6}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmt(x1)}</text>
       <path d="${line} L${X(x1)},${H - B} L${X(x0)},${H - B} Z" fill="${col}" opacity=".10"/>
       <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      ${pts.length <= 70 ? pts.map((p, i) => `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="2.2" fill="${col}"><title>${dayL(p[0])}: ${usd2(p[1])}</title></circle>`).join('') : ''}
+      ${pts.length <= 70 ? pts.map((p, i) => `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="2.2" fill="${col}"/>`).join('') : ''}
     </svg>`;
   }
   function tcDetail(k, days) {
     return `<div class="tc-detail">
       <div class="cv-chart-head"><span class="dd-title" style="margin:0">Price history · ${esc(k.grade)}</span><div class="seg" role="group" aria-label="Time frame">${[[30, '1M'], [90, '3M'], [180, '6M']].map(([d, l]) => `<button type="button" data-tc-range="${d}" aria-pressed="${d === days}">${l}</button>`).join('')}</div></div>
       <div class="chart-wrap">${tcChart(k.series, days, true)}</div>
-      <p class="note" style="margin-top:6px">Each point is a day with a recorded sale at this grade.</p>
+      <p class="note" style="margin-top:6px">Each point is a day with a recorded sale at this grade. Hover or drag across the graph to see the date and price.</p>
       <div class="dd-title" style="margin-top:12px">Last ${k.sales.length} sale${k.sales.length === 1 ? '' : 's'}</div>
       <ul class="cv-sales" role="list">${k.sales.map((s) => `<li><span class="mono">${usd2(s.price)}</span><span class="muted">${esc(dayL(s.date))}</span><span>${esc(venueL(s.venue))}</span>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">View sale</a>` : '<span></span>'}</li>`).join('')}</ul>
     </div>`;
@@ -567,4 +568,55 @@
     const h = location.hash.slice(1);
     if (h && byId[h]) setTimeout(() => openCard(h), 50);
   });
+})();
+
+// ---------- Graph hover / drag: date and price at each sale day ----------
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  function setup(svg) {
+    if (svg._hv) return svg._hv;
+    let d; try { d = JSON.parse(svg.getAttribute('data-hover')); } catch (e) { return null; }
+    if (!d || !d.p || !d.p.length) return null;
+    const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'hv-g'); g.style.pointerEvents = 'none';
+    const ln = document.createElementNS(NS, 'line'); ln.setAttribute('y1', d.t); ln.setAttribute('y2', d.b); ln.setAttribute('stroke', 'rgba(243,240,232,.45)'); ln.setAttribute('stroke-dasharray', '3 3'); ln.setAttribute('vector-effect', 'non-scaling-stroke');
+    const dot = document.createElementNS(NS, 'circle'); dot.setAttribute('r', '4.5'); dot.setAttribute('fill', d.c); dot.setAttribute('stroke', '#0B1620'); dot.setAttribute('stroke-width', '2');
+    g.append(ln, dot); svg.append(g); g.style.display = 'none';
+    const wrap = svg.parentNode; if (getComputedStyle(wrap).position === 'static') wrap.style.position = 'relative';
+    const tip = document.createElement('div'); tip.className = 'hv-tip'; tip.setAttribute('aria-hidden', 'true'); tip.hidden = true; wrap.append(tip);
+    const live = document.createElement('span'); live.className = 'sr-only'; live.setAttribute('aria-live', 'polite'); wrap.append(live);
+    svg.setAttribute('tabindex', '0');
+    return (svg._hv = { d, g, ln, dot, tip, live, i: d.p.length - 1 });
+  }
+  function show(svg, h, i) {
+    const p = h.d.p[i]; h.i = i;
+    h.ln.setAttribute('x1', p[0]); h.ln.setAttribute('x2', p[0]); h.dot.setAttribute('cx', p[0]); h.dot.setAttribute('cy', p[1]);
+    h.g.style.display = '';
+    h.tip.innerHTML = '<b>' + p[3] + '</b><span>' + p[2] + '</span>'; h.tip.hidden = false;
+    const vb = svg.viewBox.baseVal, r = svg.getBoundingClientRect(), wr = svg.parentNode.getBoundingClientRect();
+    const px = r.left - wr.left + (p[0] / vb.width) * r.width, py = r.top - wr.top + (p[1] / vb.height) * r.height;
+    const tw = h.tip.offsetWidth, th = h.tip.offsetHeight;
+    let left = px - tw / 2; left = Math.max(4, Math.min(wr.width - tw - 4, left));
+    let top = py - th - 12; if (top < 2) top = py + 14;
+    h.tip.style.left = left + 'px'; h.tip.style.top = top + 'px';
+    h.live.textContent = p[2] + ', ' + p[3];
+  }
+  function hide(h) { if (!h) return; h.g.style.display = 'none'; h.tip.hidden = true; }
+  function at(svg, h, clientX) {
+    const r = svg.getBoundingClientRect(), x = ((clientX - r.left) / r.width) * svg.viewBox.baseVal.width;
+    let best = 0, bd = Infinity; h.d.p.forEach((p, i) => { const dd = Math.abs(p[0] - x); if (dd < bd) { bd = dd; best = i; } });
+    return best;
+  }
+  const target = (e) => e.target.closest && e.target.closest('svg[data-hover]');
+  document.addEventListener('pointermove', (e) => { const svg = target(e); if (!svg) return; const h = setup(svg); if (h) show(svg, h, at(svg, h, e.clientX)); });
+  document.addEventListener('pointerdown', (e) => { const svg = target(e); if (!svg) return; const h = setup(svg); if (h) show(svg, h, at(svg, h, e.clientX)); });
+  document.addEventListener('pointerout', (e) => { const svg = target(e); if (!svg || (e.relatedTarget && svg.contains(e.relatedTarget))) return; if (e.pointerType === 'mouse') hide(svg._hv); });
+  document.addEventListener('pointerup', (e) => { const svg = target(e); if (svg && e.pointerType !== 'mouse') setTimeout(() => hide(svg._hv), 2500); });
+  document.addEventListener('keydown', (e) => {
+    const svg = document.activeElement && document.activeElement.matches && document.activeElement.matches('svg[data-hover]') ? document.activeElement : null; if (!svg) return;
+    const h = setup(svg); if (!h) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(svg, h, Math.max(0, Math.min(h.d.p.length - 1, h.i + (e.key === 'ArrowRight' ? 1 : -1)))); }
+    else if (e.key === 'Escape') hide(h);
+  });
+  document.addEventListener('focusin', (e) => { const svg = e.target.matches && e.target.matches('svg[data-hover]') ? e.target : null; if (svg) { const h = setup(svg); if (h) show(svg, h, h.i); } });
+  document.addEventListener('focusout', (e) => { if (e.target.matches && e.target.matches('svg[data-hover]')) hide(e.target._hv); });
 })();
