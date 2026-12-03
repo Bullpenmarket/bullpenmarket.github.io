@@ -290,10 +290,10 @@
     const X = (t) => L + ((t - x0) / (x1 - x0 || 1)) * (W - L - R), Y = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
     const line = pts.map((p, i) => `${i ? 'L' : 'M'}${X(xs[i]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('');
     const col = ys[ys.length - 1] >= ys[0] ? '#22B573' : '#E5484D';
-    if (!big) return `<svg class="tc-spark" viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${line}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+    const hv = esc(JSON.stringify({ s: big ? 0 : 1, c: col, t: T, b: H - B, p: pts.map((p, i) => [+X(xs[i]).toFixed(1), +Y(p[1]).toFixed(1), dayL(p[0]), usd2(p[1])]) }));
+    if (!big) return `<svg class="tc-spark" viewBox="0 0 ${W} ${H}" data-hover="${hv}" aria-hidden="true"><path d="${line}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
     const ticks = [y0 + (y1 - y0) * 0.1, (y0 + y1) / 2, y1 - (y1 - y0) * 0.1];
     const fmt = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-    const hv = esc(JSON.stringify({ c: col, t: T, b: H - B, p: pts.map((p, i) => [+X(xs[i]).toFixed(1), +Y(p[1]).toFixed(1), dayL(p[0]), usd2(p[1])]) }));
     return `<svg viewBox="0 0 ${W} ${H}" role="img" data-hover="${hv}" aria-label="Price graph, ${pts.length} sale days, ${usd2(ys[0])} to ${usd2(ys[ys.length - 1])}. Drag across the graph to see each sale day.">
       ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${usd2(v)}</text>`).join('')}
       <text x="${L}" y="${H - 6}" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmt(x0)}</text>
@@ -579,20 +579,20 @@
     if (!d || !d.p || !d.p.length) return null;
     const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'hv-g'); g.style.pointerEvents = 'none';
     const ln = document.createElementNS(NS, 'line'); ln.setAttribute('y1', d.t); ln.setAttribute('y2', d.b); ln.setAttribute('stroke', 'rgba(243,240,232,.45)'); ln.setAttribute('stroke-dasharray', '3 3'); ln.setAttribute('vector-effect', 'non-scaling-stroke');
-    const dot = document.createElementNS(NS, 'circle'); dot.setAttribute('r', '4.5'); dot.setAttribute('fill', d.c); dot.setAttribute('stroke', '#0B1620'); dot.setAttribute('stroke-width', '2');
+    const dot = document.createElementNS(NS, 'circle'); dot.setAttribute('r', d.s ? '3' : '4.5'); dot.setAttribute('fill', d.c); dot.setAttribute('stroke', '#0B1620'); dot.setAttribute('stroke-width', '2');
     g.append(ln, dot); svg.append(g); g.style.display = 'none';
-    const wrap = svg.parentNode; if (getComputedStyle(wrap).position === 'static') wrap.style.position = 'relative';
+    const wrap = svg.closest('.tc-row') || svg.parentNode; if (getComputedStyle(wrap).position === 'static') wrap.style.position = 'relative';
     const tip = document.createElement('div'); tip.className = 'hv-tip'; tip.setAttribute('aria-hidden', 'true'); tip.hidden = true; wrap.append(tip);
     const live = document.createElement('span'); live.className = 'sr-only'; live.setAttribute('aria-live', 'polite'); wrap.append(live);
-    svg.setAttribute('tabindex', '0');
-    return (svg._hv = { d, g, ln, dot, tip, live, i: d.p.length - 1 });
+    if (!d.s) svg.setAttribute('tabindex', '0');
+    return (svg._hv = { d, g, ln, dot, tip, live, wrap, i: d.p.length - 1 });
   }
   function show(svg, h, i) {
     const p = h.d.p[i]; h.i = i;
     h.ln.setAttribute('x1', p[0]); h.ln.setAttribute('x2', p[0]); h.dot.setAttribute('cx', p[0]); h.dot.setAttribute('cy', p[1]);
     h.g.style.display = '';
     h.tip.innerHTML = '<b>' + p[3] + '</b><span>' + p[2] + '</span>'; h.tip.hidden = false;
-    const vb = svg.viewBox.baseVal, r = svg.getBoundingClientRect(), wr = svg.parentNode.getBoundingClientRect();
+    const vb = svg.viewBox.baseVal, r = svg.getBoundingClientRect(), wr = h.wrap.getBoundingClientRect();
     const px = r.left - wr.left + (p[0] / vb.width) * r.width, py = r.top - wr.top + (p[1] / vb.height) * r.height;
     const tw = h.tip.offsetWidth, th = h.tip.offsetHeight;
     let left = px - tw / 2; left = Math.max(4, Math.min(wr.width - tw - 4, left));
