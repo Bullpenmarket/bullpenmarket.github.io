@@ -17,7 +17,7 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-03T08:21:00-05:00",
+ "updated": "2026-12-03T12:20:00-05:00",
  "scores": {
   "date": "2026-12-02",
   "asOf": "2026-12-03T08:21:00-05:00",
@@ -349,8 +349,31 @@ window.BPM_LIVE = {
  "items": [
   {
    "when": "Dec 3",
+   "sport": "Soccer",
+   "title": "Barcelona confirm a mild right hamstring injury for Lamine Yamal; he is out until after the Christmas break and misses the Manchester City game",
+   "teams": [
+    "soc-barcelona"
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/articles/c5y4jg8dymdko",
+   "cardAngle": "Yamal is one of the most collected young names in soccer, so his absence may keep his status in the conversation until he returns in the new year."
+  },
+  {
+   "when": "Dec 3",
+   "sport": "NBA",
+   "title": "Suns agree to send Jalen Green to the Pelicans for Dejounte Murray and two second-round picks, a person familiar with the deal tells AP",
+   "teams": [
+    "nba-phoenix-suns",
+    "nba-new-orleans-pelicans"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/pelicans-suns-trade-c05c7fb0e3ce7a51943faa415cca6c9f",
+   "cardAngle": "A change of team can put a young scorer like Green in front of new fans, though the effect on collecting interest is uncertain."
+  },
+  {
+   "when": "Dec 3",
    "sport": "Golf",
-   "title": "Tiger Woods returns at the Hero World Challenge today, teeing off at 11:57 AM ET with Justin Thomas",
+   "title": "Tiger Woods returns at the Hero World Challenge today, teeing off at 11:57 a.m. ET with Justin Thomas, his first tournament round since July 2024",
    "teams": [
     "golf-tiger-woods",
     "golf-pga-tour"
@@ -360,66 +383,41 @@ window.BPM_LIVE = {
    "cardAngle": "His first start in about 30 months, the biggest golf card storyline of the week."
   },
   {
-   "when": "Dec 3",
-   "sport": "Soccer",
-   "title": "Lamine Yamal and Jules Kounde have medical tests today after Barcelona's win over Atlético",
+   "when": "Dec 2",
+   "sport": "NBA",
+   "title": "Luka Doncic scores 45 with 12 rebounds, 11 assists and five steals as the Lakers beat the Pelicans 129-123",
    "teams": [
-    "soc-barcelona"
+    "nba-los-angeles-lakers",
+    "nba-new-orleans-pelicans"
    ],
-   "source": "Sports Illustrated",
-   "url": "https://www.si.com/soccer/hansi-flick-encouraging-lamine-yamal-injury-update-major-scare",
-   "cardAngle": "Flick thinks Yamal is okay; the result matters for one of soccer's most collected players."
+   "source": "AP",
+   "url": "https://apnews.com/article/lakers-luka-doncic-triple-double-49fe4cf27ebd808a99f1607ce595a034",
+   "cardAngle": "Historic stat lines like this tend to bring collectors back to a star's cards for a few days."
   },
   {
-   "when": "Dec 3",
-   "sport": "Golf",
-   "title": "Australian Open: five share the lead at 5 under; McIlroy opens with an even-par 71",
-   "teams": [
-    "golf-rory-mcilroy",
-    "golf-dp-world-tour"
-   ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.com/sport/golf/articles/cqj3kve14k05o",
-   "cardAngle": ""
+   "when": "Dec 2",
+   "sport": "MLB",
+   "title": "MLB has locked out its players over the salary cap fight, putting trades and free-agent signings on hold and threatening the 2027 season",
+   "teams": [],
+   "source": "AP",
+   "url": "https://apnews.com/article/7a793856c4d78cc0e698d72c3008cb73",
+   "cardAngle": "With signings and trades frozen, team-change storylines for baseball collectors may go quiet."
   },
   {
    "when": "Dec 2",
    "sport": "College",
-   "title": "Kentucky rallies from 15 down to beat No. 2 Virginia 76-73 behind Milan Momcilovic's 26",
+   "title": "Kentucky rallies from 15 down to upset No. 2 Virginia 76-73 as Milan Momcilovic scores 26",
    "teams": [
     "college-kentucky"
    ],
-   "source": "ESPN (AP)",
-   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920430",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 2",
-   "sport": "NBA",
-   "title": "Luka Doncic scores 45 with 12 rebounds and 11 assists, his first triple-double of the season, as the Lakers win at New Orleans",
-   "teams": [
-    "nba-los-angeles-lakers"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910081",
-   "cardAngle": "Star stat lines like this tend to bring buyers back for a few days."
-  },
-  {
-   "when": "Dec 2",
-   "sport": "Soccer",
-   "title": "Carles Gil's late free kick sends New England past Philadelphia and ends Cavan Sullivan's season",
-   "teams": [
-    "soc-new-england-revolution",
-    "soc-philadelphia-union"
-   ],
-   "source": "MLSsoccer.com",
-   "url": "https://www.mlssoccer.com/playoffs/2026/news/carles-gil-golazo-sends-new-england-revolution-to-conference-semifinals",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/college-basketball/news/kentucky-upsets-virginia-mark-pope-milan-momcilovic/",
    "cardAngle": ""
   },
   {
    "when": "Dec 2",
    "sport": "WNBA",
-   "title": "Liberty eye Fever coach Stephanie White after Indiana grants permission to interview",
+   "title": "Liberty eye Fever coach Stephanie White for their head coaching job after Indiana allowed an interview",
    "teams": [
     "wnba-new-york-liberty",
     "wnba-indiana-fever"
