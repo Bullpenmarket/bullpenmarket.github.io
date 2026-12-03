@@ -1014,3 +1014,8 @@ a.st-g:hover { color: var(--chalk); text-decoration: underline; text-underline-o
 .tc-nochart { font-size: 11px; color: var(--slate); }
 .tc-open { padding: 12px; }
 @media (max-width: 480px) { .tc-row { grid-template-columns: 48px minmax(0, 1fr); } .tc-img { width: 48px; height: 66px; } .tc-price { grid-column: 2; justify-items: start; grid-template-columns: auto auto 1fr; align-items: center; gap: 8px; } }
+.ch-name.ch-on { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.wk-ch { display: flex; flex-wrap: wrap; gap: 8px; }
+.wk-ch:not(:has(:not([hidden]))) { display: none; }
+button.chip[data-player] { cursor: pointer; }
+button.chip[data-player]:hover, a.chip.ch-on:hover { border-color: var(--gold); color: var(--chalk); }

@@ -157,6 +157,12 @@ Clone it, edit only the data files below, check them, then commit and push.
      b. Run `node tools/cl-players.js /tmp/clw <today YYYY-MM-DD>`. Entries whose page doesn't hold
         that exact index are removed automatically. Read the printed report.
      c. Update the "week of" date in `index.html` and `board.html` (search "week of").
+     d0. Every card, player and ticker on the site opens Card Hedge card data (owner decision Dec 3, 2026).
+        News `players[]` and `watch[].q`, tonight `players[]` and Card/Player of the Week all get
+        data files automatically. EVERY DAY after the edition is pushed, start from `site/`:
+        `(set -m; nohup bash tools/topcards-weekly.sh --new > /tmp/topcards-new.log 2>&1 &)`
+        (only names/cards with no file yet). Write `watch[].q` as a precise card description, e.g.
+        "2025 Topps Chrome Cooper Flagg rookie", so Card Hedge's card-match finds the exact card.
      d. Top cards (owner decision Dec 3, 2026): from `site/` start
         `(set -m; nohup bash tools/topcards-weekly.sh > /tmp/topcards.log 2>&1 &)` (about 3 hours; it paces itself under the Card Hedge rate
         limit and resumes from /tmp/chcache). It writes `data/topcards/<id>.json`: the top 6 cards

@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="tg-top"><span class="chip">${esc(g.league)}</span>${g.mine ? '<span class="chip gold">Your team</span>' : ''}<span class="tg-time mono">${live ? 'Under way' : esc(g.time || '')}</span></div>
         <h3 class="tg-game">${esc(g.game)}</h3>
         ${g.tv || g.stakes ? `<p class="tg-meta">${esc([g.tv, g.stakes].filter(Boolean).join(' · '))}</p>` : ''}
-        ${g.players && g.players.length ? `<p class="tg-players"><span class="muted">Watch:</span> ${esc(g.players.join(', '))}</p>` : ''}
+        ${g.players && g.players.length ? `<p class="tg-players"><span class="muted">Watch:</span> ${g.players.map((x) => `<span class="ch-name" data-player="${esc(x)}">${esc(x)}</span>`).join(', ')}</p>` : ''}
         <p class="tg-angle">${esc(g.angle || '')}</p>
         ${chips ? `<div class="card-chips">${chips}</div>` : ''}
         ${(g.links || []).length ? `<div class="linkrow">${g.links.map((l) => `<a href="${l.url}" ${ext}>${esc(l.label)}${icon('out')}</a>`).join('')}</div>` : ''}

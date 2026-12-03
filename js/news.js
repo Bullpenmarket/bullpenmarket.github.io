@@ -1,6 +1,6 @@
 /* Player & Team News: in-depth stories with league filters and My Teams */
 document.addEventListener('DOMContentLoaded', () => {
-  const { esc, icon, ext } = window.BPM;
+  const { esc, icon, ext, cardId } = window.BPM;
   const N = window.BPM_NEWS, TP = window.BPM_TEAMPICK;
   const $ = (s) => document.querySelector(s);
   const enc = encodeURIComponent;
@@ -22,7 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
         ${n.body.map((p) => `<p>${esc(p)}</p>`).join('')}
       </details>
       <div class="card-angle"><div class="dd-title">${icon('bolt')} The card angle</div><p>${esc(n.cardAngle)}</p></div>
-      ${n.watch.length ? `<div class="news-watch"><span class="muted">Cards to watch:</span>${n.watch.map((w) => `<a class="chip" href="https://www.ebay.com/sch/i.html?_nkw=${enc(w.q)}&LH_Sold=1&LH_Complete=1" ${ext}>${esc(w.card)}</a>`).join('')}</div>` : ''}
+      ${(n.players || []).length ? `<div class="news-watch" data-ch-wrap hidden><span class="muted">Top cards:</span>${n.players.map((x) => `<button type="button" class="chip" data-player="${esc(x)}" data-ch-only hidden>${esc(x)}</button>`).join('')}</div>` : ''}
+      ${n.watch.length ? `<div class="news-watch"><span class="muted">Cards to watch:</span>${n.watch.map((w) => `<a class="chip" href="https://www.ebay.com/sch/i.html?_nkw=${enc(w.q)}&LH_Sold=1&LH_Complete=1" ${ext} data-ch="${cardId(w.q)}" data-label="${esc(w.card)}">${esc(w.card)}</a>`).join('')}</div>` : ''}
       <div class="news-foot"><div class="news-teams">${n.teams.slice(0, 8).map((t) => `<span class="team-tag${state.mine.includes(t) ? ' on' : ''}">${esc(TP.NAME[t] || t)}</span>`).join('')}</div>
       <p class="drop-src">Sources: ${n.sources.map((s) => `<a href="${esc(s.url)}" ${ext}>${esc(s.name)}</a>`).join(' · ')}</p></div>
     </article>`;

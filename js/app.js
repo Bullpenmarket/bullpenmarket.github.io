@@ -315,12 +315,12 @@
     </div>`;
   }
   function paintTop(box, rec) {
-    if (!rec || !rec.cards || !rec.cards.length) { box.remove(); return; }
+    if (!rec || !rec.cards || !rec.cards.length) { if (byId[box.dataset.id]) box.remove(); else box.innerHTML = '<p class="note">Card Hedge sales for this one are still loading onto the site. Use the links below for now.</p>'; return; }
     box.innerHTML = `<div class="dd-title">Top cards</div>
       <ol class="tc-list" role="list">${rec.cards.map((k, i) => `<li class="tc-item">
         <button type="button" class="tc-row" data-tc="${i}" aria-expanded="false">
           ${k.image ? `<img class="tc-img" src="${esc(k.image)}" alt="${esc(k.name)}" loading="lazy" referrerpolicy="no-referrer">` : '<span class="tc-img tc-noimg">No photo</span>'}
-          <span class="tc-who"><b>${esc(k.name)}</b><span class="tc-meta">${k.number ? '#' + esc(k.number) + ' ' : ''}<span class="chip">${esc(k.grade)}</span>${k.rookie ? ' <span class="chip outline-gold">RC</span>' : ''}</span><span class="muted">${k.sales30 != null ? k.sales30.toLocaleString() + ' sales in 30 days' : ''}</span></span>
+          <span class="tc-who"><b>${esc(k.name)}</b><span class="tc-meta">${k.number ? '#' + esc(k.number) + ' ' : ''}<span class="chip">${esc(k.grade)}</span>${k.rookie ? ' <span class="chip outline-gold">RC</span>' : ''}</span><span class="muted">${k.sales30 != null ? k.sales30.toLocaleString() + ' sales in 30 days, all grades' : ''}</span></span>
           <span class="tc-price"><b class="mono">${usd2(k.value)}</b><span class="muted">avg last ${k.sales.length || 3}${k.thin ? ' · thin' : ''}</span>${tcChart(k.series, 90, false)}</span>
         </button>
         <div class="tc-open" hidden></div>
@@ -340,6 +340,50 @@
     let rec = null;
     try { rec = TOP[c.id] || (TOP[c.id] = await fetch('data/topcards/' + encodeURIComponent(c.id) + '.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null))); } catch (e) {}
     if (box.dataset.id === c.id && document.body.contains(box)) paintTop(box, rec);
+  }
+
+  // ---------- One panel for every card, player and ticker on the site ----------
+  // data-player="Name" opens that player's top cards (the Weekly Movers panel if they're on the board);
+  // data-ch="c-<slug>" opens one exact card. Elements whose data isn't built yet keep their normal link
+  // (or stay hidden if they have none), so nothing on the site is a dead click.
+  const chSlug = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
+  const chNorm = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
+  const boardByName = {}; CARDS.forEach((c) => { boardByName[chNorm(c.player)] = c.id; if (c.clPlayer) boardByName[chNorm(c.clPlayer)] = c.id; });
+  const playerId = (name) => boardByName[chNorm(name)] || 'p-' + chSlug(name);
+  const cardId = (q) => 'c-' + chSlug(q);
+  let CHIDX = null;
+  const chReady = fetch('data/topcards/index.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : { ids: [] })).catch(() => ({ ids: [] })).then((j) => { CHIDX = new Set(j.ids || []); chSweep(document); return CHIDX; });
+  const chHas = (id) => !!(CHIDX && CHIDX.has(id));
+  function chSweep(root) {
+    if (!CHIDX || !root.querySelectorAll) return;
+    root.querySelectorAll('[data-player],[data-ch]').forEach((el) => {
+      const id = el.dataset.ch || playerId(el.dataset.player);
+      const ok = chHas(id) || (!!byId[id] && !el.dataset.ch);
+      el.classList.toggle('ch-on', ok);
+      if (el.hasAttribute('data-ch-only')) el.hidden = !ok;
+    });
+    root.querySelectorAll('[data-ch-wrap]').forEach((w) => { w.hidden = !w.querySelector('[data-player]:not([hidden]),[data-ch]:not([hidden])'); });
+  }
+  new MutationObserver((ms) => { if (CHIDX) ms.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) { chSweep(n.parentNode || n); } })); }).observe(document.documentElement, { childList: true, subtree: true });
+  async function openCH(id, label) {
+    if (byId[id]) { openCard(id); return; }
+    const d = ensureDrawer();
+    d.innerHTML = `<div class="drawer-head"><div><span class="chip">${id.startsWith('c-') ? 'Card' : 'Player'}</span><h2 id="drawer-title" style="margin-top:10px">${esc(label || '')}</h2><p class="sub">Card Hedge sales data</p></div><button class="close-btn" aria-label="Close">${icon('x')}</button></div>
+      <div class="drawer-body"><div id="drawer-top" data-id="${esc(id)}"><div class="dd-title">${id.startsWith('c-') ? 'The card' : 'Top cards'}</div><p class="note">Loading cards…</p></div></div>`;
+    d.querySelector('.close-btn').addEventListener('click', () => d.close());
+    if (!d.open) d.showModal();
+    d.scrollTop = 0;
+    await loadTop({ id });
+    const rec = TOP[id];
+    if (rec) {
+      const h = d.querySelector('#drawer-title'), sub = d.querySelector('.drawer-head .sub');
+      if (rec.kind === 'card') { h.textContent = rec.player || label || ''; sub.textContent = rec.title; const b = d.querySelector('[data-tc="0"]'); if (b) b.click(); }
+      else { h.textContent = rec.chPlayer || label || ''; }
+      const name = rec.kind === 'card' ? rec.title : rec.chPlayer;
+      d.querySelector('.drawer-body').insertAdjacentHTML('beforeend', `<div><div class="dd-title">Check prices and live auctions</div><div class="dd-links">
+        <a href="https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(name)}&LH_Sold=1&LH_Complete=1" ${ext}><div>eBay sold<span>Every recent sale</span></div>${icon('out')}</a>
+        <a href="https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(name)}&LH_Auction=1&_sop=1" ${ext}><div>eBay live auctions<span>Ending soonest</span></div>${icon('out')}</a></div></div>`);
+    }
   }
 
   function openCard(id) {
@@ -450,9 +494,14 @@
     }
     const me = e.target.closest('[data-mine-edit]'), mc = e.target.closest('[data-mine-cancel]');
     if ((me || mc) && mine) { paintMine(byId[document.getElementById('drawer-mine').dataset.ref], mine, !!me); return; }
+    const pc = e.target.closest('[data-player],[data-ch]');
+    if (pc) {
+      const id = pc.dataset.ch || playerId(pc.dataset.player);
+      if (chHas(id) || (byId[id] && !pc.dataset.ch)) { e.preventDefault(); openCH(id, pc.dataset.label || pc.dataset.player || pc.textContent.trim()); }
+      return; // not built yet: normal link
+    }
     const t = e.target.closest('[data-card]');
     if (!t) return;
-    if (t.classList.contains('tape-item') && document.body.dataset.page !== 'board') return; // follow link to board
     e.preventDefault();
     openCard(t.dataset.card);
   });
@@ -512,7 +561,7 @@
     if (v === 'granted') load(); else if (v === null) show();
   }
 
-  window.BPM = { eraName, eraTag, PLAYERS, CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, slab, openCard, countdown, ext };
+  window.BPM = { playerId, cardId, chReady, chHas, openCH, eraName, eraTag, PLAYERS, CARDS, ED, byId, icon, esc, money, moneyFull, dir, pct, pill, chg, signal, signalLabel, short, spark, links, slab, openCard, countdown, ext };
 
   document.addEventListener('DOMContentLoaded', () => {
     header();
