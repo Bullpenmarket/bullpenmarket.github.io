@@ -58,21 +58,8 @@ Clone it, edit only the data files below, check them, then commit and push.
    - Only big news: deaths, major injuries, trades and signings, firings, labor news, record games,
      tournament starts and wins. Newest first. Set `updated` to the real current Eastern time.
    - `cardAngle` is one plain sentence or "". No card prices, % moves or "cards are up" claims here.
-   - **Golf leaderboard row** (`BPM_LIVE.golf`, shown above the Happening Now cards). Tournament weeks
-     only: PGA Tour, DP World Tour, LIV and LPGA events with a star in the field, plus every major,
-     The Players and the Ryder/Presidents/Solheim Cup. The page shows an event from 2 days before
-     `start` through the day after `end`; remove finished events after that.
-     - Before round 1: `status: "upcoming"`, 2-5 short `notes` (start day, key tee times, defending
-       champion), `leaders: []`.
-     - During play: `status: "live"`, `round` ("Round 2"), `asOf` = the time of the report you read,
-       top 5-10 `leaders` `{pos, name, toPar, thru}` (thru = hole number or "F").
-     - After the final round: `status: "final"` with the final top 5-10.
-     - Scores must come from a news article read this run (AP, Golf Channel, GOLF.com, Golf Digest,
-       ESPN or Reuters articles, the tour's own news articles). Do NOT read PGATour.com leaderboard or
-       scoring pages, and do not use any scoring API: the PGA Tour terms ban automated collection and
-       commercial use of its real-time scoring. `url` = that article. `board` = the official
-       leaderboard page, as a plain link for readers only.
-     - Use full player names spelled as the source spells them. Never guess a score or a hole.
+   - **Golf leaderboard row: removed from the home page (owner decision, Dec 3, 2026).** Leave
+     `BPM_LIVE.golf` as `[]`. Golf news still goes in News, the edition and Happening Now items.
    - **Today's Scores** (`BPM_LIVE.scores`, shown with tonight's games; from 3 PM ET the whole
      section moves up under Happening Now). Noon, 4 PM and 8 PM runs:
      - `{date: today (YYYY-MM-DD ET), asOf: real current ET time, items: [...]}`. Each item:
@@ -85,14 +72,13 @@ Clone it, edit only the data files below, check them, then commit and push.
      - `note` = one or two sentences on the player angle (big games, injuries, milestones). No card
        prices or % moves.
      - Key games in every sport in season. NBA is a priority in winter: every NBA final goes in
-       (stars, rookies and big markets as `items` with notes, the rest in `more`). Also NHL, NFL,
+       (stars, rookies and big markets with notes). Also NHL, NFL,
        college football and basketball, and the European soccer leagues.
-     - `more` = extra finals for the scrolling ticker only: `{league, away, awayScore, home,
-       homeScore, status, url}`, same two-outlet rule. The ticker shows `items` + `more`.
+     - The scrolling scores ticker was removed from the home page (owner decision, Dec 3, 2026).
+       Don't add `more`; put every final that matters in `items`.
      - Noon run: if no finals yet today, leave yesterday's `scores` alone.
      - The morning run keeps yesterday's `scores` (date stays yesterday), adds late finals the 8 PM
-       run missed (West Coast NBA/NHL), and deletes `tonight`. The ticker reads "LAST NIGHT" until
-       3 PM ET or until today's first finals replace it.
+       run missed (West Coast NBA/NHL), and deletes `tonight`.
    - **Tonight's games refresh** (`BPM_LIVE.tonight`, optional, 4 PM run): if games were added,
      moved or postponed since the morning, put the corrected list here as `{date, label, games}` in
      the `BPM_EDITION.tonight` schema. It replaces the morning list on that date only.
