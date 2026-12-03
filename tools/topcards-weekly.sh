@@ -15,7 +15,7 @@ publish() {
   git commit -q -m "$1
 
 Co-authored-by: Perplexity <noreply@perplexity.ai>"
-  git pull -q --rebase && git push -q
+  git pull -q --rebase --autostash && git push -q
 }
 if [ "$1" = "--daily" ]; then
   node tools/build-ticker.mjs || { git checkout js/data-ticker.js 2>/dev/null; exit 1; }

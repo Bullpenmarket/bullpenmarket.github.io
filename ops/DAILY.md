@@ -161,8 +161,15 @@ Clone it, edit only the data files below, check them, then commit and push.
      or social copy unless it comes from a linked sold result or this week's Weekly Movers / top-cards data.
    - Card data for every name on the site: News `players[]` and `watch[].q`, tonight `players[]`
      and Card/Player of the Week all get data files automatically. EVERY DAY after the edition is
-     pushed, start from `site/`: `(set -m; nohup bash tools/topcards-weekly.sh --new > /tmp/topcards-new.log 2>&1 &)`
-     (only names/cards with no file yet). Write `watch[].q` as a precise card description, e.g.
+     pushed, start from `site/` ONE chained job (never two at once; they share the API limit and git):
+       Mon: `(set -m; nohup bash -c 'bash tools/topcards-weekly.sh --monday; bash tools/topcards-weekly.sh --daily' > /tmp/topcards.log 2>&1 &)`
+       Tue-Sun: `(set -m; nohup bash -c 'bash tools/topcards-weekly.sh --daily; bash tools/topcards-weekly.sh --new' > /tmp/topcards-new.log 2>&1 &)`
+     `--new` = only names/cards with no file yet.
+   - Daily ticker (top of every page, js/data-ticker.js, owner decision Dec 3, 2026): `--daily` rebuilds it
+     from the biggest 1-day moves in Card Hedge player indexes (same pool and checks as the sports board,
+     index read within 2 days), builds card data for any ticker name missing it, and publishes. Never edit
+     data-ticker.js by hand. If fewer than 6 names qualify it keeps yesterday's ticker; the site falls back
+     to the weekly board once the ticker is 4+ days old. Ticker 1-day % moves may be quoted in the edition. Write `watch[].q` as a precise card description, e.g.
      "2025 Topps Chrome Cooper Flagg rookie", so Card Hedge's card-match finds the exact card.
      One name only: `node tools/build-topcards.mjs <id>`. Never type in or edit a card price by hand.
      Card prices = average of the last 3 recorded sales at that grade, outliers removed (IQR rule).
