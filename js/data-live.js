@@ -13,11 +13,41 @@
    Finals only, each confirmed by two outlets, linked to a news recap or box score from a named outlet.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-02T19:55:00-05:00",
+ "updated": "2026-12-02T20:20:00-05:00",
  "scores": {
   "date": "2026-12-02",
-  "asOf": "2026-12-02T19:55:00-05:00",
+  "asOf": "2026-12-02T20:20:00-05:00",
   "items": [
+   {
+    "league": "Premier League",
+    "away": "Manchester United",
+    "awayScore": 1,
+    "home": "Newcastle United",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-manchester-united",
+     "soc-newcastle-united"
+    ],
+    "note": "Harvey Barnes scored in each half for Newcastle, and Luke Shaw pulled one back late for United. Mauricio Pochettino has lost his first three league games in charge, the first United manager to do so since 1921, per ESPN.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/report/_/gameId/401879217"
+   },
+   {
+    "league": "Premier League",
+    "away": "Crystal Palace",
+    "awayScore": 1,
+    "home": "Chelsea",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-chelsea",
+     "soc-crystal-palace"
+    ],
+    "note": "Levi Colwill equalized in the 94th minute and Estevao won it two minutes later, ending Chelsea's losing run.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt"
+   },
    {
     "league": "La Liga",
     "away": "Atlético Madrid",
@@ -95,7 +125,7 @@ window.BPM_LIVE = {
    }
   ]
  },
-  "items": [
+ "items": [
   {
    "when": "Dec 2",
    "sport": "MLB",
