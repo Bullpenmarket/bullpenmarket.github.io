@@ -34,7 +34,9 @@
       return renderAccount(A);
     } else {
       $('#auth-ui').hidden = false;
-      showTab(params.get('tab') === 'signin' || next ? 'signin' : 'join');
+      const linkErr = window.BPM_AUTH_LINK_ERROR;
+      showTab(linkErr || params.get('tab') === 'signin' || next ? 'signin' : 'join');
+      if (linkErr) msg($('#f-signin'), 'That email link has expired or was already used. Sign in below, or use Forgot password for a new link.');
     }
 
     document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));

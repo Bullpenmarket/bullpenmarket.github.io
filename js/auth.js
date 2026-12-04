@@ -105,6 +105,17 @@
       await loadSdk();
       client = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey, { auth: { persistSession: true, autoRefreshToken: true } });
       client.auth.onAuthStateChange((e) => { if (e === 'PASSWORD_RECOVERY') recovery = true; });
+      // Email links point at bullpenmarket.com (?token_hash=...&type=...) instead of supabase.co,
+      // which keeps the sender and link domains matched for spam filters. Verify the token here.
+      const q = new URLSearchParams(location.search);
+      if (q.get('token_hash') && q.get('type')) {
+        const type = q.get('type');
+        const { error } = await client.auth.verifyOtp({ token_hash: q.get('token_hash'), type });
+        if (type === 'recovery' && !error) recovery = true;
+        if (error) window.BPM_AUTH_LINK_ERROR = error.message || 'This link has expired.';
+        ['token_hash', 'type'].forEach((k) => q.delete(k));
+        history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+      }
       const { data } = await client.auth.getSession();
       session = data.session;
       await loadProfile();
