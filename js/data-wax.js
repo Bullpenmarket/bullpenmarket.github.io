@@ -1,18 +1,18 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "watch": [
   {
    "product": "2025-26 Topps Five Star Basketball Hobby",
    "drop": "",
    "base": 2000,
    "baseLabel": "Topps raffle",
-   "now": 3095,
-   "nowLabel": "Lowest eBay ask",
-   "asOf": "2026-11-30",
+   "now": 3849.95,
+   "nowLabel": "WaxStat avg market",
+   "asOf": "2026-12-02",
    "src": {
-    "name": "CardWire",
-    "url": "https://cardwire.com/wire/2026-12-01-five-star-basketball-boxes-start-at-3-095-after-a-2-000-topps-raffle"
+    "name": "WaxStat",
+    "url": "https://www.waxstat.com/boxes/2025-26-topps-five-star-basketball-hobby-box"
    }
   },
   {

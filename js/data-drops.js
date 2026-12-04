@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -264,14 +264,14 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Football",
    "date": "2026-12-04",
-   "dateNote": "Ships Friday, Dec 4. Release dates can move.",
+   "dateNote": "Released Friday, Dec 4.",
    "summary": "An autograph-focused college football product: six autographs in every Hobby box, with Arch Manning, CJ Carr and legends like Tom Brady and Barry Sanders on the checklist.",
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$380 Topps presale; eBay asks $450-$600 (Dec 1)",
+     "price": "$380 Topps presale; WaxStat market $479.95 (Dec 4)",
      "contents": "6 packs of 5 cards; 6 autographs per box. Hobby-exclusive.",
-     "s": 5
+     "s": 6
     },
     {
      "name": "Mega Box",
@@ -380,6 +380,10 @@ window.BPM_DROPS = {
     {
      "name": "CardWire",
      "url": "https://cardwire.com/wire/2026-12-01-bowman-u-signature-boxes-ask-500-before-they-ship-friday"
+    },
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2026-bowman-university-signature-football-hobby-box"
     }
    ]
   },
@@ -2052,6 +2056,209 @@ window.BPM_DROPS = {
     {
      "name": "CardWire",
      "url": "https://cardwire.com/calendar/sports/topps"
+    }
+   ]
+  },
+  {
+   "id": "topps-chrome-marvel-studios-26",
+   "name": "2026 Topps Chrome Marvel Studios",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Non-sport",
+   "date": "2026-12-23",
+   "dateNote": "Pre-orders open. Release dates can move.",
+   "summary": "A 200-card Chrome set built around the Marvel Studios films, with Avengers: Doomsday Doctor Doom chase cards and actor autographs.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "$399.99 (per ICv2)",
+     "contents": "80 cards in 10 packs; Doom Packs and a Punisher: One Last Kill insert are Hobby-exclusive.",
+     "s": 1
+    },
+    {
+     "name": "Delight Box",
+     "price": "",
+     "contents": "15 cards with one guaranteed autograph.",
+     "s": 0
+    },
+    {
+     "name": "Value Box",
+     "price": "",
+     "contents": "32 cards with exclusive RayWave parallels.",
+     "s": 0
+    }
+   ],
+   "chase": [
+    {
+     "card": "Doctor Doom Superfractor",
+     "q": "2026 Topps Chrome Marvel Studios Doctor Doom Superfractor",
+     "detail": "1/1.",
+     "s": 0
+    },
+    {
+     "card": "Chris Evans and Pedro Pascal Superfractor autographs",
+     "q": "2026 Topps Chrome Marvel Studios Chris Evans autograph",
+     "detail": "1/1 signed Superfractors.",
+     "s": 0
+    },
+    {
+     "card": "Actor's Notes Dual Autographs",
+     "q": "2026 Topps Chrome Marvel Studios Actor's Notes dual autograph",
+     "detail": "1/1.",
+     "s": 1
+    },
+    {
+     "card": "Doom Mask shadowbox card",
+     "q": "2026 Topps Chrome Marvel Studios Doom Mask",
+     "detail": "Layered shadowbox design.",
+     "s": 0
+    }
+   ],
+   "odds": [
+    {
+     "item": "Doom Packs",
+     "odds": "About one per 10 Hobby cases; 3 cards with an autograph parallel in each pack.",
+     "s": 0
+    }
+   ],
+   "names": [
+    "Doctor Doom",
+    "Spider-Man",
+    "Captain America",
+    "Thor",
+    "The Thing"
+   ],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/shopping/news/avengers-doomsday-trading-cards-autographed-marvel-shop-online-1236964271/"
+    },
+    {
+     "name": "Versatile Collectibles",
+     "url": "https://www.versatilecollectibles.com/blogs/news/2026-12-02-topps-chrome-marvel-studios"
+    }
+   ]
+  },
+  {
+   "id": "pokemon-30th-ex-tin",
+   "name": "Pokemon TCG: 30th Celebration ex Tin",
+   "company": "The Pokemon Company",
+   "group": "TCG",
+   "category": "Pokemon",
+   "date": "2026-12-04",
+   "dateNote": "Releases Friday, Dec 4.",
+   "summary": "A tin with a foil Sylveon ex or Greninja ex promo and 30th Celebration booster packs.",
+   "formats": [
+    {
+     "name": "Tin",
+     "price": "",
+     "contents": "One foil promo (Sylveon ex or Greninja ex) plus 30th Celebration booster packs.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [
+    "Sylveon ex",
+    "Greninja ex"
+   ],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Pokemon.com",
+     "url": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "pokemon-mega-greninja-lbd",
+   "name": "Pokemon TCG: Mega Greninja ex League Battle Deck",
+   "company": "The Pokemon Company",
+   "group": "TCG",
+   "category": "Pokemon",
+   "date": "2026-12-11",
+   "dateNote": "Releases Dec 11.",
+   "summary": "A ready-to-play 60-card deck built around Mega Greninja ex.",
+   "formats": [
+    {
+     "name": "League Battle Deck",
+     "price": "",
+     "contents": "60-card deck, six damage-counter dice, coin-flip die, two condition markers, deck box and strategy sheet.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [
+    "Mega Greninja ex"
+   ],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Pokemon.com",
+     "url": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "op-ib09",
+   "name": "One Piece Card Game Illustration Box Vol.9",
+   "company": "Bandai",
+   "group": "TCG",
+   "category": "One Piece",
+   "date": "2026-12-11",
+   "dateNote": "US release Dec 11.",
+   "summary": "An illustration box with OP17 and OP-18 booster packs and two promo cards.",
+   "formats": [
+    {
+     "name": "Illustration Box",
+     "price": "$22.99 MSRP",
+     "contents": "2 OP17 packs, 2 OP-18 packs, 2 promo cards (2 types).",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "One Piece Card Game",
+     "url": "https://en.onepiece-cardgame.com/products/ib09.html"
+    }
+   ]
+  },
+  {
+   "id": "ygo-glorious-victors",
+   "name": "Yu-Gi-Oh! TCG Glorious Victors",
+   "company": "Konami",
+   "group": "TCG",
+   "category": "Yu-Gi-Oh!",
+   "date": "2026-12-04",
+   "dateNote": "General release and tournament legal Dec 4.",
+   "summary": "A new Yu-Gi-Oh! booster set, out at Official Tournament Stores since Dec 2.",
+   "formats": [
+    {
+     "name": "Booster Pack",
+     "price": "$4.49 per pack",
+     "contents": "",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "TapDrawRoll",
+     "url": "https://tapdrawroll.com/tabletop-releases-this-month/"
     }
    ]
   }

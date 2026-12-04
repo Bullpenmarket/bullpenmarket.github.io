@@ -1,230 +1,10 @@
 /* News feed. Updated daily; see ops/DAILY.md. Every item links to its sources. */
 window.BPM_NEWS = {
- "updated": "2026-12-03",
- "window": "Dec 2 games & news",
+ "updated": "2026-12-04",
+ "window": "Dec 3 games & news",
  "items": [
   {
-   "id": "n-doncic-45-1203",
-   "league": "NBA",
-   "teams": [
-    "nba-los-angeles-lakers",
-    "nba-new-orleans-pelicans"
-   ],
-   "players": [
-    "Luka Doncic"
-   ],
-   "headline": "Doncic posts 45, 12 and 11 for his first triple-double of the season as the Lakers win in New Orleans",
-   "dek": "Lakers 129, Pelicans 123. A season-best line from the Lakers star.",
-   "body": [
-    "Luka Doncic scored 45 points with 12 rebounds and 11 assists in a 129-123 win at New Orleans on Wednesday night.",
-    "It was his first triple-double of the season, per the ESPN recap."
-   ],
-   "cardAngle": "Big stat lines from Doncic tend to bring buyers back to his Lakers-era cards. Any move is likely short-lived without a run of games like it.",
-   "watch": [
-    {
-     "card": "Luka Doncic 2018 Prizm rookie",
-     "q": "Luka Doncic 2018 Prizm rookie PSA 10"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910081"
-    },
-    {
-     "name": "NBA House recap",
-     "url": "https://nbahouse.net/news/wednesday-nba-recap-scores-2026-12-02"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-wemby-harper-1203",
-   "league": "NBA",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-toronto-raptors"
-   ],
-   "players": [
-    "Victor Wembanyama",
-    "Dylan Harper"
-   ],
-   "headline": "Wembanyama 34 and 11, Dylan Harper 31 as the Spurs beat Toronto",
-   "dek": "Spurs 120, Raptors 109. San Antonio plays at Dallas in the NBA Cup quarterfinal on Friday.",
-   "body": [
-    "Victor Wembanyama had 34 points and 11 rebounds and second-year guard Dylan Harper added 31 in a 120-109 home win over Toronto.",
-    "The Spurs visit Dallas on Friday at 9:30 PM ET on Prime Video in the NBA Cup quarterfinals."
-   ],
-   "cardAngle": "Harper scoring next to Wembanyama keeps both in the conversation. Friday's Cup game against Cooper Flagg is a national stage for all three.",
-   "watch": [
-    {
-     "card": "Dylan Harper Prizm rookie",
-     "q": "Dylan Harper Prizm rookie"
-    },
-    {
-     "card": "Victor Wembanyama 2023 Prizm rookie",
-     "q": "Victor Wembanyama 2023 Prizm rookie PSA 10"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910088"
-    },
-    {
-     "name": "Newsday (AP)",
-     "url": "https://www.newsday.com/sports/basketball/magic-mavericks-score-wagner-flagg-p67413"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-flagg-magic-1203",
-   "league": "NBA",
-   "teams": [
-    "nba-dallas-mavericks",
-    "nba-orlando-magic"
-   ],
-   "players": [
-    "Cooper Flagg",
-    "Franz Wagner"
-   ],
-   "headline": "Flagg stuffs the box score, but Orlando rallies from 17 down to beat Dallas",
-   "dek": "Magic 104, Mavericks 96. Flagg had 28 points, 10 assists, 8 rebounds and 5 steals.",
-   "body": [
-    "Franz Wagner had 26 points and 12 rebounds as Orlando came back from 17 points down to win 104-96 in Dallas.",
-    "Cooper Flagg finished with 28 points, 10 assists, 8 rebounds and 5 steals. A late flopping technical helped swing the game, per AP.",
-    "Dallas hosts San Antonio on Friday in the NBA Cup quarterfinals."
-   ],
-   "cardAngle": "Flagg's all-around lines keep his rookie cards among the most watched in basketball. A loss doesn't usually change that; Friday's Cup game is the next test.",
-   "watch": [
-    {
-     "card": "Cooper Flagg Topps Chrome rookie",
-     "q": "Cooper Flagg Topps Chrome rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CBS Sports box score",
-     "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261202_ORL@DAL/"
-    },
-    {
-     "name": "Newsday (AP)",
-     "url": "https://www.newsday.com/sports/basketball/magic-mavericks-score-wagner-flagg-p67413"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-hyland-wolves-1203",
-   "league": "NBA",
-   "teams": [
-    "nba-minnesota-timberwolves",
-    "nba-la-clippers"
-   ],
-   "players": [
-    "Bones Hyland"
-   ],
-   "headline": "Bones Hyland hits the winner with 0.6 seconds left as Minnesota erases a 23-point deficit",
-   "dek": "Timberwolves 124, Clippers 122. Hyland finished with 32.",
-   "body": [
-    "Bones Hyland scored 32 points, including the game-winner with 0.6 seconds left, as Minnesota came back from 23 down to beat the Clippers 124-122 in Los Angeles."
-   ],
-   "cardAngle": "Bench-player heroics rarely move cards for long, but a game like this can bring short-term interest.",
-   "watch": [
-    {
-     "card": "Bones Hyland Prizm rookie",
-     "q": "Bones Hyland Prizm rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910084"
-    },
-    {
-     "name": "RealGM scores",
-     "url": "https://basketball.realgm.com/nba/scores/2026-12-02"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-nets-thunder-1203",
-   "league": "NBA",
-   "teams": [
-    "nba-brooklyn-nets",
-    "nba-oklahoma-city-thunder"
-   ],
-   "players": [
-    "Michael Porter Jr.",
-    "Mikel Brown Jr.",
-    "Shai Gilgeous-Alexander"
-   ],
-   "headline": "Nets win in Oklahoma City as rookie Mikel Brown Jr. sets a career high",
-   "dek": "Nets 119, Thunder 111. Porter Jr. scored 35, Brown Jr. 24 and Gilgeous-Alexander 33 in the loss.",
-   "body": [
-    "Michael Porter Jr. scored 35 points and rookie Mikel Brown Jr. added a career-high 24 as Brooklyn won 119-111 at Oklahoma City.",
-    "Shai Gilgeous-Alexander scored 33 for the Thunder."
-   ],
-   "cardAngle": "Career nights from rookies on rebuilding teams are what new collectors notice first. One game is a small sample.",
-   "watch": [
-    {
-     "card": "Mikel Brown Jr. rookie",
-     "q": "Mikel Brown Jr. rookie card"
-    }
-   ],
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/nets-thunder-score-f09e870046685a3d85f184528ad91604"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910082"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-sixers-nuggets-1203",
-   "league": "NBA",
-   "teams": [
-    "nba-philadelphia-76ers",
-    "nba-denver-nuggets"
-   ],
-   "players": [
-    "VJ Edgecombe",
-    "Tyrese Maxey",
-    "Nikola Jokic"
-   ],
-   "headline": "Edgecombe and Maxey score 26 each as Philadelphia beats Denver",
-   "dek": "76ers 119, Nuggets 103. Jamal Murray scored 39 and Nikola Jokic had a triple-double.",
-   "body": [
-    "VJ Edgecombe and Tyrese Maxey each scored 26 points, with Maxey adding 11 rebounds and 7 assists, in a 119-103 home win over Denver.",
-    "Jamal Murray scored 39 and Nikola Jokic posted a triple-double in the loss, per CBS Sports."
-   ],
-   "cardAngle": "Edgecombe is one of the second-year guards collectors track; strong games against good teams help his case.",
-   "watch": [
-    {
-     "card": "VJ Edgecombe Prizm rookie",
-     "q": "VJ Edgecombe Prizm rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261202_DEN@PHI/"
-    },
-    {
-     "name": "RealGM scores",
-     "url": "https://basketball.realgm.com/nba/scores/2026-12-02"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-tnf-chiefs-rams-1203",
+   "id": "n-chiefs-rams-1204",
    "league": "NFL",
    "teams": [
     "nfl-kansas-city-chiefs",
@@ -232,397 +12,522 @@ window.BPM_NEWS = {
    ],
    "players": [
     "Patrick Mahomes",
-    "Kenneth Walker III"
+    "Kenneth Walker III",
+    "Travis Kelce"
    ],
-   "headline": "Thursday Night Football: Chiefs at Rams, 8:15 PM ET on Prime Video",
-   "dek": "Mahomes was a full participant and has no injury designation. First meeting since the 54-51 game in 2018.",
+   "headline": "Chiefs end the Rams' five-game win streak, 17-10, on Thursday Night Football",
+   "dek": "Kenneth Walker III scored the go-ahead touchdown in his return from an ankle injury. Kansas City is 9-3.",
    "body": [
-    "Kansas City (8-3) visits the Rams (7-4) at SoFi Stadium. Patrick Mahomes practiced fully (knee/elbow) and carries no designation; Kenneth Walker III returns.",
-    "The Chiefs ruled out Trey Smith, Jalen Royals and Jaylon Moore. For the Rams, Coleman Shelton is out and Tyler Higbee will play.",
-    "It is the teams' first meeting since their 54-51 Monday night game in 2018."
+    "Walker ran in the go-ahead touchdown with 10:55 left, and Travis Kelce caught the 2-point conversion for a 17-10 lead.",
+    "Patrick Mahomes threw for 315 yards with two interceptions, ending his five-game run without one. Matthew Stafford was held to 126 passing yards as the Rams fell to 7-5."
    ],
-   "cardAngle": "A prime-time stage for two of the league's most collected passing offenses. Big games here tend to get noticed in the hobby, but any move is usually short.",
+   "cardAngle": "A prime-time win keeps Mahomes in the conversation, though two interceptions temper the stat line. Walker's return gives his Chiefs-era cards a talking point.",
    "watch": [
     {
      "card": "Patrick Mahomes 2017 Prizm rookie",
-     "q": "Patrick Mahomes 2017 Prizm rookie"
+     "q": "2017 Panini Prizm Patrick Mahomes rookie PSA 10"
     }
    ],
    "sources": [
     {
-     "name": "Chiefs.com",
-     "url": "https://www.chiefs.com/news/five-things-to-watch-on-thursday-chiefs-vs-rams"
+     "name": "AP",
+     "url": "https://apnews.com/18af0112b61463f8fd7ecb4023a2318b"
     },
     {
      "name": "NFL.com",
-     "url": "https://www.nfl.com/news/chiefs-vs-rams-three-must-know-storylines-for-thursday-s-week-13-prime-time-game"
+     "url": "https://www.nfl.com/news/chiefs-rams-on-thursday-night-football-what-we-learned-from-kansas-city-s-17-10-win"
     }
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "id": "n-von-miller-1203",
+   "id": "n-garrett-1204",
    "league": "NFL",
    "teams": [
-    "nfl-new-york-giants",
-    "nfl-dallas-cowboys"
+    "nfl-los-angeles-rams"
    ],
    "players": [
-    "Von Miller"
+    "Myles Garrett"
    ],
-   "headline": "Giants claim Von Miller off waivers from Dallas",
-   "dek": "The veteran pass rusher moves within the NFC East.",
+   "headline": "Myles Garrett leaves with a hamstring injury but expects to face the 49ers",
+   "dek": "The Rams pass rusher left in the fourth quarter on Thursday night.",
    "body": [
-    "The New York Giants claimed edge rusher Von Miller off waivers from the Cowboys."
+    "Garrett left the Chiefs game in the fourth quarter with a hamstring injury and did not return, per AP.",
+    "After the game he said he does not expect to miss more time."
    ],
-   "cardAngle": "A veteran on a new team rarely moves his cards much; a sack milestone or big game could bring short-term interest.",
+   "cardAngle": "Defensive stars rarely drive card prices week to week; the injury news matters more for Rams fans following the team.",
    "watch": [
     {
-     "card": "Von Miller 2011 rookie",
-     "q": "Von Miller 2011 rookie"
+     "card": "Myles Garrett 2017 Prizm rookie",
+     "q": "2017 Panini Prizm Myles Garrett rookie"
     }
    ],
    "sources": [
-    {
-     "name": "NBC Bay Area",
-     "url": "https://www.nbcbayarea.com/news/sports/nfl/giants-claim-von-miller-cowboys/4185110/"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-nfl-roundup-1203",
-   "league": "NFL",
-   "teams": [
-    "nfl-new-orleans-saints",
-    "nfl-san-francisco-49ers",
-    "nfl-pittsburgh-steelers"
-   ],
-   "players": [
-    "Tyler Shough",
-    "Brock Purdy",
-    "Aaron Rodgers"
-   ],
-   "headline": "Week 13 notes: Shough out, Rattler starts for the Saints; Purdy limited; no suitors for Rodgers",
-   "dek": "Injury and roster news heading into Sunday.",
-   "body": [
-    "Saints quarterback Tyler Shough is out with a shoulder injury, so Spencer Rattler starts, per NFL.com's Wednesday roundup. Brock Purdy was limited in practice.",
-    "NFL Network reports there are no current suitors for free-agent quarterback Aaron Rodgers after his release from the Steelers."
-   ],
-   "cardAngle": "Quarterback injuries can shift attention toward backups for a week. Rodgers' market is already driven by his career, not this season.",
-   "watch": [
-    {
-     "card": "Brock Purdy 2022 Prizm rookie",
-     "q": "Brock Purdy 2022 Prizm rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NFL.com roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
-    },
-    {
-     "name": "NFL.com on Rodgers",
-     "url": "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-mlb-lockout-1203",
-   "league": "MLB",
-   "teams": [],
-   "players": [],
-   "headline": "Lockout, day 2: MLB pulls player images from its sites; Manfred hopeful but sees a gap on the cap",
-   "dek": "No signings or trades during the stoppage. The salary cap is the main sticking point.",
-   "body": [
-    "MLB removed 40-man roster player likenesses from its websites after the lockout began, per CBS Sports' negotiation timeline.",
-    "Commissioner Rob Manfred said he is hopeful about 2027 but acknowledged a wide gap with players over a salary cap, per ESPN."
-   ],
-   "cardAngle": "With no transactions, baseball card news will lean on prospects and releases like Topps Chrome Update on Dec. 9.",
-   "watch": [
-    {
-     "card": "Paul Skenes Topps Chrome Update",
-     "q": "Paul Skenes Topps Chrome Update rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-pens-blues-1203",
-   "league": "NHL",
-   "teams": [
-    "nhl-pittsburgh-penguins",
-    "nhl-st-louis-blues"
-   ],
-   "players": [
-    "Ben Kindel",
-    "Evgeni Malkin",
-    "Sidney Crosby"
-   ],
-   "headline": "Ben Kindel scores the winner as Pittsburgh beats St. Louis 3-2",
-   "dek": "Malkin had a goal and an assist; Crosby added an assist.",
-   "body": [
-    "Ben Kindel scored the game-winner, Evgeni Malkin had a goal and an assist and Sidney Crosby added an assist in a 3-2 win in St. Louis."
-   ],
-   "cardAngle": "Kindel is a young Penguins forward collectors are starting to watch; game-winners help build that story.",
-   "watch": [
-    {
-     "card": "Ben Kindel Young Guns",
-     "q": "Ben Kindel Young Guns"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nhl/recap/_/gameId/401892841"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/pittsburgh-penguins-st-louis-blues-game-recap-december-2-2026"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-bolts-habs-1203",
-   "league": "NHL",
-   "teams": [
-    "nhl-tampa-bay-lightning",
-    "nhl-montreal-canadiens"
-   ],
-   "players": [
-    "Andrei Vasilevskiy"
-   ],
-   "headline": "Lightning edge Canadiens 2-1 in Montreal; Utah wins a shootout over Winnipeg",
-   "dek": "Sam O'Reilly scored the winner and Andrei Vasilevskiy made 21 saves. Mammoth 6, Jets 5 (SO).",
-   "body": [
-    "Sam O'Reilly scored the winner and Andrei Vasilevskiy stopped 21 shots as Tampa Bay won 2-1 at Montreal.",
-    "Utah beat Winnipeg 6-5 in a shootout at home."
-   ],
-   "cardAngle": "Quiet night for hockey cards; Thursday's 12-game slate is bigger.",
-   "watch": [
-    {
-     "card": "Andrei Vasilevskiy rookie",
-     "q": "Andrei Vasilevskiy Young Guns"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nhl/recap?gameId=401892840"
-    },
-    {
-     "name": "NHL.com video recap",
-     "url": "https://www.nhl.com/video/wpg-at-uta-recap-6409196120112"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-yamal-tests-1203",
-   "league": "Soccer",
-   "teams": [
-    "soc-barcelona"
-   ],
-   "players": [
-    "Lamine Yamal",
-    "Jules Kounde"
-   ],
-   "headline": "Yamal and Kounde have tests today after Barcelona's win over Atlético",
-   "dek": "Flick says Yamal was tired and he thinks it is not serious. Barcelona play Celta this weekend and Manchester City in the Champions League on Tuesday.",
-   "body": [
-    "Lamine Yamal scored and won a penalty before asking to come off in the 62nd minute with discomfort near his right hamstring in Wednesday's 2-1 win over Atlético Madrid.",
-    "Hansi Flick said the substitution was due to fatigue and that he thinks Yamal is okay, but tests are needed. Yamal and Jules Kounde are scheduled for exams on Thursday.",
-    "Barcelona face Celta Vigo this weekend and Manchester City in the Champions League next Tuesday."
-   ],
-   "cardAngle": "Yamal is one of the most collected players in soccer. Today's test result matters more than the scare itself; a clean scan would likely calm any nerves.",
-   "watch": [
-    {
-     "card": "Lamine Yamal Topps Chrome UCC rookie",
-     "q": "Lamine Yamal Topps Chrome rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sports Illustrated",
-     "url": "https://www.si.com/soccer/hansi-flick-encouraging-lamine-yamal-injury-update-major-scare"
-    },
     {
      "name": "Yahoo Sports",
-     "url": "https://ca.sports.yahoo.com/news/barcelona-schedule-medical-tests-key-080000875.html"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-mls-game3-1203",
-   "league": "Soccer",
-   "teams": [
-    "soc-new-england-revolution",
-    "soc-philadelphia-union",
-    "soc-san-jose-earthquakes",
-    "soc-houston-dynamo",
-    "soc-st-louis-city-sc",
-    "soc-lafc"
-   ],
-   "players": [
-    "Carles Gil",
-    "Cavan Sullivan"
-   ],
-   "headline": "MLS Game 3s: Gil's late free kick ends Philadelphia's season; San Jose and St. Louis advance",
-   "dek": "Revolution 2, Union 1. Earthquakes 3, Dynamo 1. St. Louis CITY 1, LAFC 0.",
-   "body": [
-    "Carles Gil scored on an 89th-minute free kick to send New England past Philadelphia, ending 17-year-old Cavan Sullivan's season.",
-    "San Jose beat Houston 3-1 behind two goals from Judd, and St. Louis CITY knocked out LAFC 1-0."
-   ],
-   "cardAngle": "Sullivan remains one of the top young American prospects for soccer collectors; a playoff exit doesn't change that long-term story.",
-   "watch": [
-    {
-     "card": "Cavan Sullivan Topps MLS",
-     "q": "Cavan Sullivan Topps rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "MLSsoccer.com",
-     "url": "https://www.mlssoccer.com/playoffs/2026/news/carles-gil-golazo-sends-new-england-revolution-to-conference-semifinals"
-    },
-    {
-     "name": "6abc",
-     "url": "https://6abc.com/post/revs-knock-union-cavan-sullivan-playoffs-game-3-win/20112299/"
-    },
-    {
-     "name": "MLSsoccer.com (San Jose)",
-     "url": "https://www.mlssoccer.com/playoffs/2026/news/san-jose-earthquakes-power-past-houston-dynamo-in-decisive-game-3"
-    },
-    {
-     "name": "MLSsoccer.com (St. Louis)",
-     "url": "https://www.mlssoccer.com/playoffs/2026/news/st-louis-city-sc-oust-lafc-with-game-3-triumph"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-spurs-fulham-1203",
-   "league": "Soccer",
-   "teams": [
-    "soc-tottenham-hotspur",
-    "soc-fulham"
-   ],
-   "players": [],
-   "headline": "Premier League today: Tottenham host Fulham, 3:00 PM ET on USA Network",
-   "dek": "The last match of the midweek round. Arsenal lead the table on 30 points, City 26, Liverpool 25.",
-   "body": [
-    "Tottenham Hotspur host London rivals Fulham on Thursday to close the midweek round.",
-    "Arsenal drew 1-1 at Brentford on Wednesday and lead Manchester City by four points."
-   ],
-   "cardAngle": "Premier League cards sell strongly in Europe; derby games bring attention but rarely move prices on their own.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Yahoo Sports preview",
-     "url": "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-vs-fulham-premier-120000061.html"
-    },
-    {
-     "name": "BBC Sport live",
-     "url": "https://www.bbc.co.uk/sport/football/live/cmkgkq10klqlt"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-tiger-hero-1203",
-   "league": "Golf",
-   "teams": [
-    "golf-tiger-woods",
-    "golf-pga-tour",
-    "golf-scottie-scheffler"
-   ],
-   "players": [
-    "Tiger Woods",
-    "Scottie Scheffler"
-   ],
-   "headline": "Tiger Woods returns at the Hero World Challenge today, his first start in about 30 months",
-   "dek": "Woods tees off at 11:57 AM ET with Justin Thomas. Scheffler follows at 12:08 PM. TV 1:30-4:30 PM ET.",
-   "body": [
-    "Tiger Woods plays the first round of his 20-player Hero World Challenge in Albany, Bahamas, paired with Justin Thomas at 11:57 AM ET.",
-    "Scottie Scheffler and Tom Kim go at 12:08 PM, Xander Schauffele and Matt Fitzpatrick at 12:19, and Cameron Young with defending champion Hideki Matsuyama at 12:30."
-   ],
-   "cardAngle": "Tiger starts bring the most attention to golf cards. How he plays over four rounds matters more than one day.",
-   "watch": [
-    {
-     "card": "Tiger Woods 2001 SP Authentic rookie",
-     "q": "Tiger Woods 2001 SP Authentic rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "GOLF.com",
-     "url": "https://golf.com/news/2026-hero-world-challenge-thursday-tee-times-round-1/"
-    },
-    {
-     "name": "Golf Channel",
-     "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-round-1-tee-times-pairings-and-how-to-watch"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-aus-open-r1-1203",
-   "league": "Golf",
-   "teams": [
-    "golf-dp-world-tour",
-    "golf-rory-mcilroy",
-    "golf-bryson-dechambeau"
-   ],
-   "players": [
-    "Rory McIlroy",
-    "Joaquin Niemann",
-    "Bryson DeChambeau"
-   ],
-   "headline": "Australian Open: five share the lead at 5 under; McIlroy opens with an even-par 71",
-   "dek": "Niemann and Marc Leishman are among the leaders at Kingston Heath. DeChambeau began his DP World Tour debut at Sun City this morning.",
-   "body": [
-    "Darius van Driel, Richard Mansell, Marc Leishman, Ross Steelman and Joaquin Niemann share the first-round lead at 5 under at Kingston Heath in Melbourne.",
-    "Rory McIlroy made five birdies and five bogeys in a scrappy 71, per the BBC.",
-    "At the Nedbank Golf Challenge in South Africa, Bryson DeChambeau teed off at 4:12 AM ET with Casey Jarvis and defending champion Kristoffer Reitan."
-   ],
-   "cardAngle": "McIlroy needs a better second round to stay in it. Golf cards follow the biggest names most.",
-   "watch": [
-    {
-     "card": "Rory McIlroy SP Authentic rookie",
-     "q": "Rory McIlroy SP Authentic rookie"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "url": "https://www.bbc.com/sport/golf/articles/cqj3kve14k05o"
+     "url": "https://ca.sports.yahoo.com/news/myles-garrett-says-he-doesnt-expect-to-miss-more-time-after-leaving-rams-chiefs-with-hamstring-injury-045902151.html"
     },
     {
      "name": "AP",
-     "url": "https://apnews.com/article/australian-open-golf-mcilroy-2647fa6aafa9f19798417143d5b3e9e2"
-    },
-    {
-     "name": "Golf Monthly (Nedbank tee times)",
-     "url": "https://www.golfmonthly.com/news/nedbank-golf-challenge-2026-tee-times-round-one"
+     "url": "https://apnews.com/18af0112b61463f8fd7ecb4023a2318b"
     }
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "id": "n-liberty-white-1203",
+   "id": "n-nfl-qbs-1204",
+   "league": "NFL",
+   "teams": [
+    "nfl-seattle-seahawks",
+    "nfl-new-england-patriots"
+   ],
+   "players": [
+    "Drake Maye",
+    "Drew Lock",
+    "Jayden Daniels"
+   ],
+   "headline": "QB injury report: Maye misses practice, Lock likely done, Daniels full",
+   "dek": "Seattle signed Nick Mullens after Drew Lock went on season-ending injured reserve.",
+   "body": [
+    "Patriots QB Drake Maye did not practice Thursday with a fibula injury. Commanders QB Jayden Daniels practiced in full, and Justin Herbert was upgraded to full after a concussion.",
+    "Seattle coach Mike Macdonald said Drew Lock is unlikely to return this season, and the Seahawks signed Nick Mullens off the Jaguars' practice squad."
+   ],
+   "cardAngle": "Maye's status for Sunday is the one to watch for second-year QB collectors. Injury weeks often slow buying until there is clarity.",
+   "watch": [
+    {
+     "card": "Drake Maye 2024 Prizm rookie",
+     "q": "2024 Panini Prizm Drake Maye rookie PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NFL.com",
+     "url": "https://fantasy-www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-place-ls-chris-stoll-on-ir-to-make-room-for-qb-nick-mullens"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-kings-christie-1204",
+   "league": "NBA",
+   "teams": [
+    "nba-sacramento-kings"
+   ],
+   "players": [
+    "Darius Acuff Jr."
+   ],
+   "headline": "Kings fire Doug Christie after a 2-19 start; Mike Woodson takes over",
+   "dek": "Sacramento has the NBA's worst record. Woodson's first game is Sunday at Denver.",
+   "body": [
+    "The Kings fired Christie on Thursday after a fifth straight loss left them 2-19, the worst start in franchise history.",
+    "ESPN reports Woodson was picked in part to keep continuity for rookie Darius Acuff Jr., and that Tom Thibodeau is expected to be a strong candidate for the full-time job after the season."
+   ],
+   "cardAngle": "A coaching change on a losing team can mean more minutes and touches for a rookie like Acuff. That is a long-term story, not a one-week one.",
+   "watch": [
+    {
+     "card": "Darius Acuff Jr. rookie",
+     "q": "Darius Acuff Jr. Topps Chrome rookie"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/sacramento-kings-doug-christie-fired-06026b705da92c1ac916adee208afbcd"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-green-trade-1204",
+   "league": "NBA",
+   "teams": [
+    "nba-new-orleans-pelicans",
+    "nba-phoenix-suns"
+   ],
+   "players": [
+    "Jalen Green",
+    "Dejounte Murray"
+   ],
+   "headline": "Jalen Green-Dejounte Murray trade is official",
+   "dek": "The Pelicans get Green and cash; the Suns get Murray, a future second-round pick and a second-round swap.",
+   "body": [
+    "New Orleans and Phoenix finalized the deal on Thursday, per the Pelicans and NBA.com.",
+    "Green gets a fresh start in New Orleans, and Murray joins a Suns backcourt that needed a playmaker."
+   ],
+   "cardAngle": "New-team trades can bring short bursts of interest in a player's cards. Results on the floor decide whether it lasts.",
+   "watch": [
+    {
+     "card": "Jalen Green 2021 Prizm rookie",
+     "q": "2021 Panini Prizm Jalen Green rookie PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pelicans.com",
+     "url": "https://pelicans.com/news/jalen-green-trade-new-orleans-pelicans-phoenix-suns-12-3-2026"
+    },
+    {
+     "name": "NBA.com",
+     "url": "https://www.nba.com/news/suns-pelicans-jalen-green-dejounte-murray-trade"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-heat-1204",
+   "league": "NBA",
+   "teams": [
+    "nba-miami-heat",
+    "nba-washington-wizards"
+   ],
+   "players": [
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Klay Thompson"
+   ],
+   "headline": "Heat erase a 16-point deficit to beat the Wizards; Klay Thompson passes Ray Allen",
+   "dek": "Heat 125, Wizards 121. Miami has won 14 of its last 17.",
+   "body": [
+    "Giannis Antetokounmpo had 29 points and 13 rebounds. Bam Adebayo had 23 points, 13 rebounds and 9 assists, one assist shy of a triple-double.",
+    "Klay Thompson scored 18, and one of his 3-pointers moved him past Ray Allen for third on the career list. Miami is 14-7."
+   ],
+   "cardAngle": "A milestone night gives Thompson's vintage Warriors rookies a reason to be searched. Heat collectors have a hot team to follow.",
+   "watch": [
+    {
+     "card": "Klay Thompson 2012 Prizm rookie",
+     "q": "2012 Panini Prizm Klay Thompson rookie PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910086"
+    },
+    {
+     "name": "AP via SF Chronicle",
+     "url": "https://www.sfchronicle.com/sports/article/heat-erase-16-point-deficit-on-thompson-s-big-22563782.php"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-nba-cup-qf-1204",
+   "league": "NBA",
+   "teams": [
+    "nba-san-antonio-spurs",
+    "nba-dallas-mavericks",
+    "nba-philadelphia-76ers",
+    "nba-atlanta-hawks"
+   ],
+   "players": [
+    "Victor Wembanyama",
+    "Cooper Flagg",
+    "VJ Edgecombe"
+   ],
+   "headline": "NBA Cup quarterfinals tonight: Wembanyama vs. Flagg in Dallas",
+   "dek": "76ers at Hawks at 7 PM ET, then Spurs at Mavericks at 9:30 PM ET, both on Prime.",
+   "body": [
+    "The knockout round starts tonight. NBA.com lists both games on Prime, with Celtics-Pistons and Grizzlies-Trail Blazers on Saturday.",
+    "The late game puts Victor Wembanyama and Dylan Harper against Cooper Flagg."
+   ],
+   "cardAngle": "National-TV games with young stars are where card attention spikes. Wembanyama and Flagg are two of the most-searched names in the hobby.",
+   "watch": [
+    {
+     "card": "Cooper Flagg 2025 Topps Chrome rookie",
+     "q": "2025 Topps Chrome Cooper Flagg rookie"
+    },
+    {
+     "card": "Victor Wembanyama 2023 Prizm rookie",
+     "q": "2023 Panini Prizm Victor Wembanyama rookie PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NBA.com",
+     "url": "https://www.nba.com/news/key-dates"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/nba/news/nba-cup-knockout-round-preview-analysis-breaking-down-wembanyamas-spurs-vs-flaggs-mavericks-more"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-mlb-lockout-1204",
+   "league": "MLB",
+   "teams": [
+    "mlb-pittsburgh-pirates"
+   ],
+   "players": [
+    "Paul Skenes"
+   ],
+   "headline": "MLBPA starts lockout stipends and says its war chest lasts through 2028",
+   "dek": "Eligible players can opt in to up to $225,000. The union says it won't accept a salary cap.",
+   "body": [
+    "The lockout began at 12:01 a.m. ET Wednesday. The union's executive board voted to start $15,000 payments in early January, ESPN reports.",
+    "Interim executive director Bruce Meyer, with Paul Skenes beside him, said owners were trying to \"bully and break the union.\" MLB wants a payroll cap of $258.2 million starting in 2028, per AP."
+   ],
+   "cardAngle": "In the 99-day 2021-22 lockout, top prospect cards held up, per CardWire. A long stoppage would test that again.",
+   "watch": [
+    {
+     "card": "Paul Skenes 2024 Topps Chrome Update rookie",
+     "q": "2024 Topps Chrome Update Paul Skenes rookie"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/mlb-lockout-0181d419e3558d830ef52c26cd2319c7"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/article/mlb-lockout-baseball-card-prices"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-nyr-10-1204",
+   "league": "NHL",
+   "teams": [
+    "nhl-new-york-rangers",
+    "nhl-san-jose-sharks"
+   ],
+   "players": [
+    "J.T. Miller",
+    "Alexis Lafreniere",
+    "Macklin Celebrini"
+   ],
+   "headline": "Rangers score 10 on the Sharks, their first double-digit game since 1998",
+   "dek": "Rangers 10, Sharks 3. J.T. Miller and Alexis Lafreniere had five points each.",
+   "body": [
+    "Miller and Lafreniere both matched career highs. Mika Zibanejad's three points tied Mark Messier for fifth on the Rangers' career list.",
+    "Macklin Celebrini scored for San Jose, which has allowed 21 goals in its last three games. The Sharks play the Islanders tonight."
+   ],
+   "cardAngle": "Celebrini keeps scoring on a losing team, which keeps his rookie cards in view. Big team scorelines rarely move individual cards much.",
+   "watch": [
+    {
+     "card": "Macklin Celebrini Young Guns rookie",
+     "q": "2024-25 Upper Deck Young Guns Macklin Celebrini"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nhl/recap/_/gameId/401892846"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nhl/articles/rangers-hit-double-figures-1st-031320161.html"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-mcdavid-1204",
+   "league": "NHL",
+   "teams": [
+    "nhl-edmonton-oilers",
+    "nhl-washington-capitals"
+   ],
+   "players": [
+    "Connor McDavid",
+    "Leon Draisaitl"
+   ],
+   "headline": "McDavid stretches his goal streak to five as Edmonton beats Washington",
+   "dek": "Oilers 4, Capitals 2. One goal and two assists, and a seven-game point streak.",
+   "body": [
+    "McDavid scored on a partial breakaway in the third period and has 12 points during a seven-game point streak, per NHL.com.",
+    "He reached 141 points in a calendar year for a sixth straight year, passing Phil Esposito for the second-longest such run behind Wayne Gretzky."
+   ],
+   "cardAngle": "McDavid's 200-point pace talk keeps his Young Guns rookie at the top of hockey collecting.",
+   "watch": [
+    {
+     "card": "Connor McDavid Young Guns rookie",
+     "q": "2015-16 Upper Deck Young Guns Connor McDavid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/washington-capitals-edmonton-oilers-game-recap-december-3-2026"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/oilers-mcdavid-bid-for-200-point-season-drawing-raves-from-gretzky-and-rest-of-hockey-world"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-wallstedt-1204",
+   "league": "NHL",
+   "teams": [
+    "nhl-minnesota-wild",
+    "nhl-los-angeles-kings"
+   ],
+   "players": [
+    "Jesper Wallstedt"
+   ],
+   "headline": "Wild goalie Jesper Wallstedt scores a goal in a 5-3 win at Los Angeles",
+   "dek": "A rare goalie goal for Minnesota on the road.",
+   "body": [
+    "Wallstedt scored as the Wild beat the Kings 5-3, per NHL.com and ESPN.",
+    "Goalie goals are rare in the NHL, which makes the night a milestone for the young netminder."
+   ],
+   "cardAngle": "Oddity moments like a goalie goal can spark short-term searches for a young goalie's rookie cards.",
+   "watch": [
+    {
+     "card": "Jesper Wallstedt Young Guns rookie",
+     "q": "Upper Deck Young Guns Jesper Wallstedt"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-recap-december-3-2026"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nhl/recap?gameId=401892854"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-tiger-77-1204",
+   "league": "Golf",
+   "teams": [
+    "golf-tiger-woods",
+    "golf-pga-tour"
+   ],
+   "players": [
+    "Tiger Woods"
+   ],
+   "headline": "Tiger Woods shoots 77 in his return and sits last at the Hero World Challenge",
+   "dek": "His first competitive round since the 2024 Open. Round 2 starts at 10:46 AM ET with Justin Thomas.",
+   "body": [
+    "Woods shot 5-over 77 with a double bogey on 18 and is last in the 20-man field, 12 shots behind Matt Fitzpatrick, per ESPN.",
+    "He said his speed and short game were not sharp but that he felt fine physically. He also said he would like to play both the PGA Tour and PGA Tour Champions in 2027."
+   ],
+   "cardAngle": "Tiger's cards trade on his name more than his scores. Talk of a 2027 schedule may matter more to collectors than one round.",
+   "watch": [
+    {
+     "card": "Tiger Woods 2001 SP Authentic rookie",
+     "q": "2001 SP Authentic Tiger Woods rookie"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge"
+    },
+    {
+     "name": "Golf Channel",
+     "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-optimistic-despite-a-rusty-77-to-open-hero-world-challenge"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-hero-lead-1204",
+   "league": "Golf",
+   "teams": [
+    "golf-scottie-scheffler",
+    "golf-xander-schauffele",
+    "golf-pga-tour"
+   ],
+   "players": [
+    "Matt Fitzpatrick",
+    "Scottie Scheffler",
+    "Xander Schauffele"
+   ],
+   "headline": "Fitzpatrick leads the Hero with a 65; Schauffele and Scheffler close behind",
+   "dek": "Schauffele shot 66 and Scheffler 67. TV starts at 12:30 PM ET on Golf Channel.",
+   "body": [
+    "Matt Fitzpatrick opened with a 7-under 65 in the Bahamas. Xander Schauffele shot 66 and Scottie Scheffler 67, per ESPN.",
+    "Golf Channel lists Friday coverage from 12:30 PM ET."
+   ],
+   "cardAngle": "Scheffler is the name golf card buyers follow most. An off-season win would not change much on its own.",
+   "watch": [
+    {
+     "card": "Scottie Scheffler Upper Deck golf rookie",
+     "q": "Scottie Scheffler Upper Deck golf rookie"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge"
+    },
+    {
+     "name": "Hero World Challenge",
+     "url": "https://heroworldchallenge.com/news/fitzpatrick-surges-to-first-round-lead-at-hero-world-challenge/"
+    },
+    {
+     "name": "Golf Channel",
+     "url": "https://www.golfchannel.com/pga-tour/news/hero-world-challenge-2026-round-2-tee-times-pairings-how-to-watch"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-aus-ned-1204",
+   "league": "Golf",
+   "teams": [
+    "golf-rory-mcilroy",
+    "golf-bryson-dechambeau",
+    "golf-dp-world-tour"
+   ],
+   "players": [
+    "Rory McIlroy",
+    "Bryson DeChambeau",
+    "Joaquin Niemann"
+   ],
+   "headline": "McIlroy six back at the Australian Open; DeChambeau opens at even par in South Africa",
+   "dek": "Joaquin Niemann leads in Australia at 8-under. Wyndham Clark and Davis Bryant lead the Nedbank Challenge.",
+   "body": [
+    "McIlroy shot 69 in the second round and is six behind Niemann at the halfway mark, per ESPN and Sky Sports.",
+    "DeChambeau shot 72 in his first DP World Tour event in nearly six years, per AP."
+   ],
+   "cardAngle": "Star golfers playing abroad keep their names in the news through the quiet season. Card moves usually wait for majors.",
+   "watch": [
+    {
+     "card": "Rory McIlroy Upper Deck rookie",
+     "q": "Rory McIlroy Upper Deck golf rookie"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/golf/story/_/id/50671942/australian-open-golf-round-2-results-rory-mcilroy"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/golf/news/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/golf-nedbank-challenge-dechambeau-clark-bryant-harman-d5bd3b31547e3f57f0a606335f602228"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-wnba-coaches-1204",
    "league": "WNBA",
    "teams": [
     "wnba-new-york-liberty",
@@ -630,21 +535,19 @@ window.BPM_NEWS = {
     "wnba-los-angeles-sparks"
    ],
    "players": [
-    "Stephanie White",
     "Caitlin Clark"
    ],
-   "headline": "Liberty eye Fever coach Stephanie White; Indiana grants permission to interview",
-   "dek": "New York hopes to hire early next week. The Sparks interviewed Lindsay Whalen.",
+   "headline": "Liberty eye Fever coach Stephanie White; Sparks search slowed by a possible sale",
+   "dek": "Coaching moves are the WNBA story of the off-season.",
    "body": [
-    "The New York Liberty are pursuing Indiana coach Stephanie White, and the Fever gave permission to interview her, per AP and ESPN.",
-    "Swish Appeal reports the Liberty aim to hire early next week. The Sparks interviewed Lindsay Whalen for their opening, per Yahoo Sports.",
-    "Elizabeth Williams was elected president of the WNBA players' union."
+    "The Liberty have targeted Indiana coach Stephanie White, according to an AP source. The Fever allowed her to explore the opening.",
+    "The Sparks have interviewed Lindsay Whalen, but a possible ownership sale has slowed their search, Yahoo Sports reports."
    ],
-   "cardAngle": "A coaching change in Indiana would be a new storyline around Caitlin Clark, whose cards lead the WNBA market.",
+   "cardAngle": "If White leaves Indiana, it changes the bench around Caitlin Clark, the WNBA's biggest card name. Coaching news alone rarely moves prices.",
    "watch": [
     {
-     "card": "Caitlin Clark Prizm rookie",
-     "q": "Caitlin Clark Prizm rookie"
+     "card": "Caitlin Clark 2024 Prizm WNBA rookie",
+     "q": "2024 Panini Prizm WNBA Caitlin Clark rookie"
     }
    ],
    "sources": [
@@ -653,148 +556,269 @@ window.BPM_NEWS = {
      "url": "https://apnews.com/article/liberty-coach-stephanie-white-8929e10d7a4902116ccf2cf8af43914d"
     },
     {
-     "name": "ESPN",
-     "url": "https://www.espn.com/wnba/story/_/id/50656592/sources-liberty-eye-fever-coach-white-head-coaching-job"
-    },
-    {
-     "name": "Swish Appeal",
-     "url": "https://www.swishappeal.com/wnba-content/91473/coaching-search-hire-fire-new-york-liberty-indiana-fever-stephanie-white-general-manager-gm-james-wade-allison-feaster-caitlin-clark-becky-bonner-sparks-la-ownership"
+     "name": "NetsDaily",
+     "url": "https://www.netsdaily.com/nyliberty/116903/the-ny-liberty-interview-stephanie-white-for-head-coaching-position-wnba-new-york"
     },
     {
      "name": "Yahoo Sports",
      "url": "https://sports.yahoo.com/wnba/articles/sparks-interviewed-lindsey-whalen-head-202415162.html"
     }
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "id": "n-kentucky-virginia-1203",
-   "league": "College",
-   "teams": [
-    "college-kentucky"
-   ],
-   "players": [
-    "Milan Momcilovic"
-   ],
-   "headline": "Kentucky rallies from 15 down to hand No. 2 Virginia its first loss, 76-73",
-   "dek": "Milan Momcilovic scored 26. Virginia missed all 12 of its second-half 3-pointers.",
-   "body": [
-    "Milan Momcilovic scored 26 points and Kentucky erased a 15-point second-half deficit to win 76-73 at No. 2 Virginia in the SEC/ACC Challenge.",
-    "The SEC won the Challenge 12-4.",
-    "Tonight in women's basketball, No. 1 South Carolina plays at No. 9 Duke at 7 PM ET."
-   ],
-   "cardAngle": "College basketball cards are a smaller market, but big upsets can lift interest in standouts ahead of the draft.",
-   "watch": [
-    {
-     "card": "Milan Momcilovic Bowman U",
-     "q": "Milan Momcilovic Bowman"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ESPN (AP)",
-     "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920430"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/kentucky-stuns-no-2-virginia-with-second-half-comeback--flm-2026-12-03/"
-    },
-    {
-     "name": "29 News",
-     "url": "https://www.29news.com/2026/12/03/kentucky-upsets-no-2-virginia-76-73-after-cavaliers-miss-all-12-second-half-3-pointers/"
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "n-tcg-grading-share-1203",
-   "league": "Market",
+   "id": "n-wnba-comm-1204",
+   "league": "WNBA",
    "teams": [],
    "players": [],
-   "headline": "TCG and non-sport cards now make up more than two-thirds of PSA grading in 2026",
-   "dek": "GemRate counts about 17.6 million TCG and non-sport cards and 7.5 million sports cards graded by PSA so far this year.",
+   "headline": "WNBA commissioner search continues as Engelbert's exit nears",
+   "dek": "More than a dozen candidates are in the mix; Engelbert says she will stay past Dec. 31 if needed.",
    "body": [
-    "According to GemRate figures cited by The Athletic, PSA has graded roughly 17.6 million TCG and non-sport cards and 7.5 million sports cards so far in 2026.",
-    "In 2024, TCG and non-sport made up about 6.2 million of more than 15 million PSA grades; in 2025 it was 11.55 million of 19.26 million.",
-    "PSA reopened Bulk grading on Dec. 1 at $31.99 a card for Collectors Club members."
+    "Cathy Engelbert plans to retire at the end of 2026 after leading the league since 2019, per AP.",
+    "NBA deputy commissioner Mark Tatum, who served as interim before Engelbert, has been mentioned as an option."
    ],
-   "cardAngle": "Pokémon and other TCGs now drive most grading volume, which affects turnaround times for sports collectors too.",
+   "cardAngle": "League leadership affects growth and licensing over years, not days.",
    "watch": [],
    "sources": [
     {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7827772/2026/12/01/psa-grading-service-tiers-backlog/"
-    },
-    {
-     "name": "PSA",
-     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns"
+     "name": "AP",
+     "url": "https://apnews.com/article/wnba-commissioner-search-engelbert-ae8c055235d3ac49dae0ad4e6548ed14"
     }
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "id": "n-acuff-1203",
-   "league": "Market",
+   "id": "n-yamal-1204",
+   "league": "Soccer",
    "teams": [
-    "nba-sacramento-kings"
+    "soc-barcelona",
+    "soc-manchester-city"
    ],
    "players": [
-    "Darius Acuff Jr."
+    "Lamine Yamal"
    ],
-   "headline": "Darius Acuff Jr. is drawing collector interest as he leads rookies in scoring",
-   "dek": "Sports Collectors Daily says his record-setting start is driving demand for his rookie cards and early Panini issues.",
+   "headline": "Lamine Yamal out for the rest of 2026, missing Barcelona vs. Manchester City",
+   "dek": "A minor right hamstring injury. He is expected back in training after the Christmas break.",
    "body": [
-    "Kings rookie Darius Acuff Jr. is averaging 25.4 points and 7.4 assists, per SI Collectibles' Week 5 rookie report.",
-    "Sports Collectors Daily reported on Dec. 2 that his start is driving demand for his rookie cards, early Panini issues, autographs and scarce Topps inserts."
+    "Yamal was hurt in Wednesday's 2-1 win over Atletico Madrid, in which he scored and won a penalty, per Reuters.",
+    "He is expected to miss at least five games, including the Champions League match with Manchester City at Camp Nou on Dec. 8."
    ],
-   "cardAngle": "Scoring leaders on losing teams can draw buyers early; staying power depends on efficiency and wins.",
+   "cardAngle": "Yamal is one of the biggest names in soccer collecting. A short absence usually means a quiet stretch for buyers rather than a sell-off.",
    "watch": [
     {
-     "card": "Darius Acuff Jr. 2026-27 Topps #262 rookie",
-     "q": "Darius Acuff Jr. Topps 262 rookie"
+     "card": "Lamine Yamal 2023-24 Topps Chrome UCL rookie",
+     "q": "Lamine Yamal Topps Chrome UEFA rookie"
     }
    ],
    "sources": [
     {
-     "name": "SI Collectibles via Yahoo",
-     "url": "https://sports.yahoo.com/articles/nba-week-5-rookie-report-152536556.html"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/lamine-miss-man-city-clash-rest-2026-with-hamstring-injury-2026-12-03/"
     },
     {
-     "name": "Sports Collectors Daily",
-     "url": "http://news.sportscollectorsdaily.com/"
+     "name": "AP",
+     "url": "https://apnews.com/article/lamine-yamal-injury-barcelona-aa9f5bdef5389239773ad57a8ea72a0b"
     }
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
-   "id": "n-cardwire-1203",
-   "league": "Market",
+   "id": "n-bayern-1204",
+   "league": "Soccer",
    "teams": [
-    "nfl-carolina-panthers"
+    "soc-bayern-munich"
    ],
    "players": [
-    "Bryce Young"
+    "Harry Kane",
+    "Jamal Musiala"
    ],
-   "headline": "CardWire: Bryce Young Prizm Silver sells for $218 on eBay; Panini still sells Crown Royale WNBA for $200",
-   "dek": "Young's PSA 10 sells for less now, with Carolina in first place, than it did in October, per CardWire.",
+   "headline": "Bayern host Paderborn without Kane, Neuer, Musiala and the suspended Kimmich",
+   "dek": "Kane is out until about March 2027 after ankle surgery. Kickoff is 2:30 PM ET.",
    "body": [
-    "CardWire reported a Bryce Young Prizm Silver rookie sold for $218 on eBay, and said his PSA 10 sells for less with the Panthers three games up than it did in October.",
-    "CardWire also noted Panini sells 2026 Crown Royale WNBA hobby boxes for $200, less than eBay asks."
+    "Bundesliga.com reports Kane injured his left ankle ligament on Nov. 20 and needed surgery. Musiala is out with a hamstring injury and Neuer with a foot injury.",
+    "Alphonso Davies is back in full training, but coach Vincent Kompany said Paderborn comes a bit too soon for him."
    ],
-   "cardAngle": "Team success hasn't yet lifted Young's cards. Analysis only, not advice.",
+   "cardAngle": "Long absences for Kane and Musiala take two big Bayern names out of the spotlight for the winter.",
    "watch": [
     {
-     "card": "Bryce Young Prizm Silver rookie",
-     "q": "Bryce Young Prizm Silver rookie"
+     "card": "Jamal Musiala Topps Chrome Bundesliga rookie",
+     "q": "Jamal Musiala Topps Chrome Bundesliga rookie"
     }
    ],
    "sources": [
     {
-     "name": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-02"
+     "name": "Bundesliga.com",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/vincent-kompany-bayern-munich-harry-kane-injury-return-neuer-musiala-40232"
+    },
+    {
+     "name": "Bavarian Football Works",
+     "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/289329/bayern-munich-vs-paderborn-2026-27-bundesliga-full-coverage"
     }
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-europe-fri-1204",
+   "league": "Soccer",
+   "teams": [
+    "soc-paris-saint-germain",
+    "soc-bologna",
+    "soc-roma",
+    "soc-juventus"
+   ],
+   "players": [
+    "Vitinha"
+   ],
+   "headline": "Friday in Europe: PSG at Toulouse and Bologna vs. Roma; Juventus advance in the Coppa Italia",
+   "dek": "PSG lead Ligue 1 by six points. Roma are second in Serie A.",
+   "body": [
+    "PSG visit 10th-place Toulouse at 2:45 PM ET; Vitinha leads Ligue 1 in line-breaking passes, per the club. Roma visit Bologna at the same time looking for a sixth straight win.",
+    "On Thursday, Juventus beat Sassuolo 2-1 in the Coppa Italia round of 16, with Kolo Muani doing enough, per ESPN and Yahoo."
+   ],
+   "cardAngle": "Friday night games are a light warm-up for the big Premier League weekend, including Chelsea-Liverpool and Tottenham-Arsenal.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "PSG.fr",
+     "url": "https://www.psg.fr/en/content/toulouse-fc-v-paris-saint-germain-the-preview-ligue-1-20262027"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://ca.sports.yahoo.com/news/preview-bologna-vs-roma-team-185000397.html"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401912261"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-big12-1204",
+   "league": "College",
+   "teams": [
+    "college-utah",
+    "college-texas-tech"
+   ],
+   "players": [
+    "Devon Dampier",
+    "Thomas Castellanos"
+   ],
+   "headline": "Big 12 title tonight: unbeaten Utah vs. Texas Tech, 8 PM ET on ABC",
+   "dek": "Utah has an FBS-best 18-game win streak and is chasing a first-round playoff bye.",
+   "body": [
+    "Utah quarterback Devon Dampier has 29 touchdown passes and 673 rushing yards. Texas Tech leads the series 3-0, per AP.",
+    "Conference title weekend continues Saturday with Georgia vs. Texas in the SEC and Ohio State vs. Indiana in the Big Ten."
+   ],
+   "cardAngle": "Title-game stars often see more interest in their Bowman U cards, which ship today.",
+   "watch": [
+    {
+     "card": "Devon Dampier Bowman U",
+     "q": "Devon Dampier Bowman U Chrome"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/big-12-championship-preview-texas-tech-utah-94b73b64a715533510339e711298291c"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/southeastern-conference-championship-georgia-texas-a66583ce170bbf6e8a2f5a6b43fd0a07"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-sales-1204",
+   "league": "Market",
+   "teams": [
+    "nba-cleveland-cavaliers",
+    "nba-san-antonio-spurs"
+   ],
+   "players": [
+    "LeBron James",
+    "Victor Wembanyama",
+    "Cooper Flagg"
+   ],
+   "headline": "LeBron Topps Chrome Refractor PSA 10 brings $72,000 at Fanatics Collect",
+   "dek": "Up from $66,000 for the same card in September. Wembanyama and Flagg also sold big.",
+   "body": [
+    "A 2003 Topps Chrome Refractor LeBron James rookie in PSA 10 sold for $72,000 in Fanatics Collect's weekly auction on Nov. 29, per Pop Won. The same card in the same grade sold for $66,000 on Sept. 27.",
+    "A 2023 Prizm Blue Ice Wembanyama /125 PSA 10 brought $35,400, and a 2025 Topps Definitive Cooper Flagg patch auto /5 sold for $27,000."
+   ],
+   "cardAngle": "Strong sold prices for blue-chip rookies show high-end demand is holding into December. Each sale is one data point.",
+   "watch": [
+    {
+     "card": "LeBron James 2003 Topps Chrome Refractor rookie",
+     "q": "2003 Topps Chrome Refractor LeBron James rookie PSA 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pop Won",
+     "url": "https://popwon.com/sports-card-auction-results-dec-1-2026/"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-tcg-1204",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "Pokemon led a November pullback; Marvel cards gained, per Gempire",
+   "dek": "Eight of 10 tracked markets fell. New TCG product lands today.",
+   "body": [
+    "Gempire's Pokemon index fell 10% in November. Yu-Gi-Oh and Dragon Ball were down about 7%, Lorcana 5% and One Piece 2%, while Marvel rose 4% and Magic 1%.",
+    "The Pokemon 30th Celebration ex Tin and Yu-Gi-Oh Glorious Victors both release today."
+   ],
+   "cardAngle": "A pullback after a hot run is normal. New releases can pull money toward sealed product for a few weeks.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Gempire",
+     "url": "https://www.gempirecards.com/news/pokemon-tcg-market-update-december-2026"
+    },
+    {
+     "name": "Pokemon.com",
+     "url": "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026"
+    },
+    {
+     "name": "TapDrawRoll",
+     "url": "https://tapdrawroll.com/tabletop-releases-this-month/"
+    }
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "n-marvel-ud-1204",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "Non-sport: Topps Chrome Marvel Studios set for Dec. 23; Upper Deck reveals a digital platform",
+   "dek": "The Marvel set has a 200-card base and Doctor Doom chase cards. Hobby boxes list at $399.99.",
+   "body": [
+    "Variety reports signed cards from Chris Evans and Pedro Pascal, plus Doom Packs about once every 10 Hobby cases. Versatile Collectibles cites a $399.99 Hobby price from ICv2.",
+    "Upper Deck unveiled its DXP digital platform on Thursday."
+   ],
+   "cardAngle": "Avengers: Doomsday tie-ins could make this one of the biggest non-sport releases of the winter.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/shopping/news/avengers-doomsday-trading-cards-autographed-marvel-shop-online-1236964271/"
+    },
+    {
+     "name": "Versatile Collectibles",
+     "url": "https://www.versatilecollectibles.com/blogs/news/2026-12-02-topps-chrome-marvel-studios"
+    },
+    {
+     "name": "Upper Deck",
+     "url": "https://upperdeck.com/news/"
+    }
+   ],
+   "date": "2026-12-04"
   }
  ]
 };
