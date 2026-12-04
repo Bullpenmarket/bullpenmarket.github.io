@@ -11,7 +11,7 @@
     if (/duplicate key|profiles_username_key|already registered|User already|Database error saving new user/i.test(t)) return 'That username or email is already taken.';
     if (/not authorized|rate limit|sending|smtp/i.test(t)) return 'We couldn’t send your confirmation email right now. Please try again in a little while.';
     if (/Invalid login/i.test(t)) return 'Email or password is incorrect.';
-    if (/Email not confirmed/i.test(t)) return 'Please confirm your email first. Check your inbox for the link.';
+    if (/Email not confirmed/i.test(t)) return 'Please confirm your email first. Check your inbox for the link, and your spam or junk folder if you don’t see it.';
     return t;
   };
 
@@ -52,7 +52,7 @@
       btn.disabled = false;
       if (error) return msg(f, friendly(error));
       if (data.session) { location.href = safeNext; return; }
-      msg(f, 'Check your email to confirm your account, then sign in.', 'ok');
+      msg(f, 'Check your email to confirm your account, then sign in. If it isn’t in your inbox within a few minutes, look in your spam or junk folder and mark it “Not spam.”', 'ok');
       f.reset();
     });
 
