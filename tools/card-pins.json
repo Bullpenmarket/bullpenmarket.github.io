@@ -1,0 +1,420 @@
+{
+ "2023-24 Panini Prizm Victor Wembanyama rookie #136": {
+  "description": "Victor Wembanyama 2023 Panini Prizm Basketball",
+  "player": "Victor Wembanyama",
+  "set": "2023 Panini Prizm Basketball",
+  "number": "136",
+  "variant": "Base",
+  "card_id": "1705983949020x237507615451300500",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1720527454975x806246816462568400/crop_image",
+  "category": "Basketball",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm Basketball",
+  "7 Day Sales": 180,
+  "30 Day Sales": 766,
+  "rookie": true,
+  "gain": 15.75,
+  "gain_30day": 25.98,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "394.32"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "123.61"
+   },
+   {
+    "grade": "Raw",
+    "price": "66.86"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "e9928dccd7e28e8864d7844e8178f199dc9cf497"
+ },
+ "2021-22 Panini Prizm Cade Cunningham rookie #282": {
+  "description": "Cade Cunningham 2021 Panini Prizm Basketball",
+  "player": "Cade Cunningham",
+  "set": "2021 Panini Prizm Basketball",
+  "number": "282",
+  "variant": "Base",
+  "card_id": "1657337573755x849602088066691700",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1721009141195x145820578344748600/crop_image",
+  "category": "Basketball",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm Basketball",
+  "7 Day Sales": 28,
+  "30 Day Sales": 126,
+  "rookie": true,
+  "gain": -18.73,
+  "gain_30day": -28.48,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "75.99"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "22.5"
+   },
+   {
+    "grade": "Raw",
+    "price": "2.5"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "6c306e779301feef96a0f5ec26b205949ae9cc7b"
+ },
+ "2020 Panini Prizm Jalen Hurts rookie #343": {
+  "description": "Jalen Hurts 2020 Panini Prizm Football",
+  "player": "Jalen Hurts",
+  "set": "2020 Panini Prizm Football",
+  "number": "343",
+  "variant": "Base",
+  "card_id": "1612156725627x327164185153933760",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1787202933908x803692360825201400/resize",
+  "category": "Football",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm Football",
+  "7 Day Sales": 12,
+  "30 Day Sales": 57,
+  "rookie": true,
+  "gain": 13.33,
+  "gain_30day": 2,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "51.0"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "8.0"
+   },
+   {
+    "grade": "Raw",
+    "price": "7.99"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "d9df0fad0f960cf091c75bf03aef43b2ccb3fda9"
+ },
+ "2026 Topps Flagship 1981 Topps Chrome Cameron Boozer rookie #81BKC-63": {
+  "description": "Cameron Boozer 2026 Topps Flagship 1981 Topps Chrome Basketball Basketball",
+  "player": "Cameron Boozer",
+  "set": "2026 Topps Flagship Basketball",
+  "number": "81BKC-63",
+  "variant": "Base",
+  "card_id": "1795451430285x184377009688065920",
+  "image": "https://nkzgyskcdwthqgdvrnak.supabase.co/storage/v1/object/public/card-images/1795451430285x184377009688065920/raw-1795452096292-2f434c47.jpg",
+  "category": "Basketball",
+  "category_group": "Sports Cards",
+  "set_type": "Topps Flagship Basketball",
+  "7 Day Sales": 40,
+  "30 Day Sales": 138,
+  "rookie": true,
+  "gain": -59,
+  "gain_30day": -84.77,
+  "stats_grade": "Raw",
+  "prices": [
+   {
+    "grade": "Raw",
+    "price": "5.33"
+   },
+   {
+    "grade": "Raw",
+    "price": "5.33"
+   }
+  ],
+  "subset": "1981 Topps Chrome Basketball",
+  "gemrate_id": null
+ },
+ "2024-25 Upper Deck Young Guns Macklin Celebrini #451": {
+  "description": "Macklin Celebrini 2024 Upper Deck Hockey",
+  "player": "Macklin Celebrini",
+  "set": "2024 Upper Deck Hockey",
+  "number": "451",
+  "variant": "Base",
+  "card_id": "1760883490860x820578442882311700",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1770876333577x126388679101755440/resize",
+  "category": "Hockey",
+  "category_group": "Sports Cards",
+  "set_type": "Upper Deck Hockey",
+  "7 Day Sales": 39,
+  "30 Day Sales": 195,
+  "rookie": true,
+  "gain": 4.52,
+  "gain_30day": -0.31,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "2195.0"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "403.98"
+   },
+   {
+    "grade": "Raw",
+    "price": "316.92"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "29018c7038d6bca82579b07fc5c838f5adf25ba2"
+ },
+ "2025-26 Upper Deck Young Guns Matthew Schaefer #451": {
+  "description": "Matthew Schaefer 2025 Upper Deck Hockey",
+  "player": "Matthew Schaefer",
+  "set": "2025 Upper Deck Hockey",
+  "number": "451",
+  "variant": "Base",
+  "card_id": "1796187213593x354936795688102660",
+  "image": "https://nkzgyskcdwthqgdvrnak.supabase.co/storage/v1/object/public/card-images/1796187213593x354936795688102660/raw-1796191155543-f6541857.jpg",
+  "category": "Hockey",
+  "category_group": "Sports Cards",
+  "set_type": "Upper Deck Hockey",
+  "7 Day Sales": 69,
+  "30 Day Sales": 381,
+  "rookie": true,
+  "gain": 0.72,
+  "gain_30day": 10.8,
+  "stats_grade": "PSA 9",
+  "prices": [
+   {
+    "grade": "PSA 9",
+    "price": "198.74"
+   },
+   {
+    "grade": "PSA 8.5",
+    "price": "129.95"
+   },
+   {
+    "grade": "Raw",
+    "price": "142.5"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "41a49335cfe3cfa7d495606b9b18a9af9af584a7"
+ },
+ "2025-26 Upper Deck Jimmy Snuggerud rookie #747": {
+  "description": "Jimmy Snuggerud 2025 Upper Deck Hockey",
+  "player": "Jimmy Snuggerud",
+  "set": "2025 Upper Deck Hockey",
+  "number": "747",
+  "variant": "Base",
+  "card_id": "1790822999296x400292716043634500",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1790833122613x555291016663883800/resize",
+  "category": "Hockey",
+  "category_group": "Sports Cards",
+  "set_type": "Upper Deck Hockey",
+  "7 Day Sales": 5,
+  "30 Day Sales": 17,
+  "rookie": true,
+  "gain": 47.96,
+  "gain_30day": 33.56,
+  "stats_grade": "Raw",
+  "prices": [
+   {
+    "grade": "Raw",
+    "price": "1.99"
+   },
+   {
+    "grade": "Raw",
+    "price": "1.99"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": null
+ },
+ "2024 Panini Prizm WNBA Angel Reese rookie #147": {
+  "description": "Angel Reese 2024 Panini Prizm WNBA Basketball",
+  "player": "Angel Reese",
+  "set": "2024 Panini Prizm WNBA Basketball",
+  "number": "147",
+  "variant": "Base",
+  "card_id": "1748955755661x947053699138400900",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1748997046704x530186624218866600/crop_image",
+  "category": "Basketball",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm WNBA Basketball",
+  "7 Day Sales": 4,
+  "30 Day Sales": 28,
+  "rookie": true,
+  "gain": 0,
+  "gain_30day": 0,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "53.0"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "29.95"
+   },
+   {
+    "grade": "Raw",
+    "price": "1.99"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "416c26073b1fab72aaf74148b810b74c32fd472f"
+ },
+ "2025 Topps Stadium Club Chrome UEFA Champions League Estevao Willian rookie #18": {
+  "description": "Estevao Willian 2025 Topps Stadium Club Chrome UEFA Champions League Soccer",
+  "player": "Estevao Willian",
+  "set": "2025 Topps Stadium Club Chrome UEFA Champions League Soccer",
+  "number": "18",
+  "variant": "Base",
+  "card_id": "1793977706876x586860752741179800",
+  "image": "",
+  "category": "Soccer",
+  "category_group": "Sports Cards",
+  "set_type": "Topps Stadium Club Chrome UEFA Champions League Soccer",
+  "7 Day Sales": 2,
+  "30 Day Sales": 6,
+  "rookie": true,
+  "gain": 83.33,
+  "gain_30day": 0,
+  "stats_grade": "Raw",
+  "prices": [
+   {
+    "grade": "Raw",
+    "price": "1.21"
+   },
+   {
+    "grade": "Raw",
+    "price": "1.21"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": null
+ },
+ "2025 Topps Chrome UEFA Club Competitions Michael Olise #4": {
+  "description": "Michael Olise 2025 Topps Chrome UEFA Club Competitions Soccer",
+  "player": "Michael Olise",
+  "set": "2025 Topps Chrome UEFA Club Competitions Soccer",
+  "number": "4",
+  "variant": "Base",
+  "card_id": "1794518595478x141882766634038320",
+  "image": "https://nkzgyskcdwthqgdvrnak.supabase.co/storage/v1/object/public/card-images/1794518595478x141882766634038320/raw-1795011762232-1fd6a586.jpg",
+  "category": "Soccer",
+  "category_group": "Sports Cards",
+  "set_type": "Topps Chrome UEFA Club Competitions Soccer",
+  "7 Day Sales": 1,
+  "30 Day Sales": 3,
+  "rookie": false,
+  "gain": 27.06,
+  "gain_30day": 0,
+  "stats_grade": "Raw",
+  "prices": [
+   {
+    "grade": "Raw",
+    "price": "1.08"
+   },
+   {
+    "grade": "Raw",
+    "price": "1.08"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": null
+ },
+ "2025 Bowman Chrome University Devon Dampier Prospect Autograph #BCA-DDA": {
+  "description": "Devon Dampier 2025 Bowman Chrome University Chrome Prospect Autographs Football",
+  "player": "Devon Dampier",
+  "set": "2025 Bowman Chrome University Football",
+  "number": "BCA-DDA",
+  "variant": "Base",
+  "card_id": "1778602180335x427536413412408240",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1778808174001x310684398338245000/resize",
+  "category": "Football",
+  "category_group": "Sports Cards",
+  "set_type": "Bowman Chrome University Football",
+  "7 Day Sales": 19,
+  "30 Day Sales": 57,
+  "rookie": false,
+  "gain": 0,
+  "gain_30day": 0,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "250.0"
+   },
+   {
+    "grade": "Raw",
+    "price": "45.66"
+   }
+  ],
+  "subset": "Bowman Chrome Prospect Autographs I",
+  "gemrate_id": null
+ },
+ "2026 Bowman Chrome Arch Manning Prospect Autograph #BCPA-AMA": {
+  "description": "Arch Manning 2026 Bowman Chrome Prospect Autographs Football",
+  "player": "Arch Manning",
+  "set": "2026 Bowman Football",
+  "number": "BCPA-AMA",
+  "variant": "Base",
+  "card_id": "1790857533162x415775298057570600",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1790947736821x248915359850427230/resize",
+  "category": "Football",
+  "category_group": "Sports Cards",
+  "set_type": "Bowman Football",
+  "7 Day Sales": 8,
+  "30 Day Sales": 15,
+  "rookie": false,
+  "gain": 0,
+  "gain_30day": -15.26,
+  "stats_grade": "Raw",
+  "prices": [
+   {
+    "grade": "Raw",
+    "price": "249.99"
+   },
+   {
+    "grade": "Raw",
+    "price": "249.99"
+   }
+  ],
+  "subset": "Chrome Prospect Autographs",
+  "gemrate_id": null
+ },
+ "2024-25 Upper Deck Young Guns Cutter Gauthier #212": {
+  "description": "Cutter Gauthier 2024 Upper Deck Hockey",
+  "player": "Cutter Gauthier",
+  "set": "2024 Upper Deck Hockey",
+  "number": "212",
+  "variant": "Base",
+  "card_id": "1760881897525x192317553783535550",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1760882504930x824486464783312100/crop_image",
+  "category": "Hockey",
+  "category_group": "Sports Cards",
+  "set_type": "Upper Deck Hockey",
+  "7 Day Sales": 72,
+  "30 Day Sales": 299,
+  "rookie": true,
+  "gain": -1.13,
+  "gain_30day": 95.71,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "523.99"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "144.38"
+   },
+   {
+    "grade": "Raw",
+    "price": "41.08"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "d7a0da19b9cf7e9d79df9e535a3a120d2e5b88bd"
+ }
+}

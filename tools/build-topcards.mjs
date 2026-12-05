@@ -88,8 +88,12 @@ async function cardRec(card_id, grade, m, sales30) {
 }
 
 // A specific card: card-match picks the exact card; grade from the text (e.g. "PSA 10"), else PSA 10, else Raw.
+// tools/card-pins.json: exact Card Hedge card records for "Cards to watch" queries that card-match misses
+// or gets wrong (key = the watch q text). Pinned cards skip card-match.
+const PINS = fs.existsSync(path.join(ROOT, 'tools/card-pins.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/card-pins.json'), 'utf8')) : {};
 async function buildCard(t) {
-  const r = await ch('card-match', { query: t.query, ...(t.category ? { category: t.category } : {}), max_candidates: 8 });
+  const pin = PINS[t.query];
+  const r = pin ? { body: { match: pin, confidence: 1 } } : await ch('card-match', { query: t.query, ...(t.category ? { category: t.category } : {}), max_candidates: 8 });
   const m = r.body?.match || r.body?.card || r.body?.best_match || (r.body?.cards || [])[0];
   if (!m || !m.card_id || (r.body?.confidence ?? m.confidence ?? 1) < 0.7) { console.log('NO MATCH', t.id, t.query); return { id: t.id, missing: true }; }
   const g = (t.query.match(/\b(PSA|BGS|SGC|CGC)\s?\d+(\.5)?\b/i) || [])[0];

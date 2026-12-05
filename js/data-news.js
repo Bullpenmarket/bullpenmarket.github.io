@@ -26,8 +26,8 @@ window.BPM_NEWS = {
    "cardAngle": "Two of the hobby's most collected young names went head to head on national TV. Flagg's player index is up 31.5% over the past week on our Weekly Movers board.",
    "watch": [
     {
-     "card": "2023 Panini Prizm Victor Wembanyama rookie",
-     "q": "2023-24 Panini Prizm Victor Wembanyama rookie"
+     "card": "2023 Panini Prizm Victor Wembanyama rookie #136",
+     "q": "2023-24 Panini Prizm Victor Wembanyama rookie #136"
     },
     {
      "card": "2025 Topps Chrome Cooper Flagg rookie",
@@ -119,12 +119,12 @@ window.BPM_NEWS = {
    "cardAngle": "Cunningham's status is the card story in Detroit. Boozer is one of the top rookie names, so his return date is worth watching.",
    "watch": [
     {
-     "card": "2021 Panini Prizm Cade Cunningham rookie",
-     "q": "2021-22 Panini Prizm Cade Cunningham rookie"
+     "card": "2021 Panini Prizm Cade Cunningham rookie #282",
+     "q": "2021-22 Panini Prizm Cade Cunningham rookie #282"
     },
     {
-     "card": "2025 Topps Chrome Cameron Boozer rookie",
-     "q": "2026-27 Topps Chrome Cameron Boozer rookie"
+     "card": "2026 Topps 1981 Topps Chrome Cameron Boozer rookie",
+     "q": "2026 Topps Flagship 1981 Topps Chrome Cameron Boozer rookie #81BKC-63"
     }
    ],
    "sources": [
@@ -162,8 +162,8 @@ window.BPM_NEWS = {
    "cardAngle": "Hurts' health and timeline matter more than any one game right now. There is no return date.",
    "watch": [
     {
-     "card": "2020 Panini Prizm Jalen Hurts rookie",
-     "q": "2020 Panini Prizm Jalen Hurts rookie"
+     "card": "2020 Panini Prizm Jalen Hurts rookie #343",
+     "q": "2020 Panini Prizm Jalen Hurts rookie #343"
     }
    ],
    "sources": [
@@ -265,12 +265,12 @@ window.BPM_NEWS = {
    "cardAngle": "Celebrini and Schaefer are two of hockey's most collected young names. A hot streak on a losing team still draws attention.",
    "watch": [
     {
-     "card": "2024-25 Upper Deck Young Guns Macklin Celebrini",
-     "q": "2024-25 Upper Deck Young Guns Macklin Celebrini"
+     "card": "2024-25 Upper Deck Young Guns Macklin Celebrini #451",
+     "q": "2024-25 Upper Deck Young Guns Macklin Celebrini #451"
     },
     {
-     "card": "2025-26 Upper Deck Young Guns Matthew Schaefer",
-     "q": "2025-26 Upper Deck Young Guns Matthew Schaefer"
+     "card": "2025-26 Upper Deck Young Guns Matthew Schaefer #451",
+     "q": "2025-26 Upper Deck Young Guns Matthew Schaefer #451"
     }
    ],
    "sources": [
@@ -300,8 +300,8 @@ window.BPM_NEWS = {
    "cardAngle": "Gauthier's player index is up 31% over 30 days on our Weekly Movers board, though down 15.9% over the past week.",
    "watch": [
     {
-     "card": "2024-25 Upper Deck Young Guns Cutter Gauthier",
-     "q": "2024-25 Upper Deck Young Guns Cutter Gauthier"
+     "card": "2024-25 Upper Deck Young Guns Cutter Gauthier #212",
+     "q": "2024-25 Upper Deck Young Guns Cutter Gauthier #212"
     }
    ],
    "sources": [
@@ -345,8 +345,8 @@ window.BPM_NEWS = {
    "cardAngle": "MacKinnon's return timeline is the one to watch for Avalanche collectors.",
    "watch": [
     {
-     "card": "2023-24 Upper Deck Young Guns Jimmy Snuggerud",
-     "q": "2024-25 Upper Deck Young Guns Jimmy Snuggerud"
+     "card": "2025-26 Upper Deck Jimmy Snuggerud rookie #747",
+     "q": "2025-26 Upper Deck Jimmy Snuggerud rookie #747"
     }
    ],
    "sources": [
@@ -390,10 +390,6 @@ window.BPM_NEWS = {
     {
      "card": "2001 SP Authentic Tiger Woods rookie",
      "q": "2001 SP Authentic Tiger Woods rookie"
-    },
-    {
-     "card": "2022 Upper Deck Scottie Scheffler rookie",
-     "q": "Scottie Scheffler Upper Deck rookie"
     }
    ],
    "sources": [
@@ -460,8 +456,8 @@ window.BPM_NEWS = {
    "cardAngle": "Team investment headlines keep the WNBA in the news in the off-season. Reese is one of the league's most collected names.",
    "watch": [
     {
-     "card": "2024 Panini Prizm Angel Reese rookie",
-     "q": "2024 Panini Prizm WNBA Angel Reese rookie"
+     "card": "2024 Panini Prizm WNBA Angel Reese rookie #147",
+     "q": "2024 Panini Prizm WNBA Angel Reese rookie #147"
     }
    ],
    "sources": [
@@ -492,8 +488,8 @@ window.BPM_NEWS = {
    "cardAngle": "Estevao is one of the most collected young players in European soccer, and big-club games draw the most attention.",
    "watch": [
     {
-     "card": "2024-25 Topps Chrome UEFA Estevao Willian rookie",
-     "q": "2024-25 Topps Chrome UEFA Estevao Willian"
+     "card": "2025 Topps Stadium Club Chrome UCL Estevao Willian rookie",
+     "q": "2025 Topps Stadium Club Chrome UEFA Champions League Estevao Willian rookie #18"
     }
    ],
    "sources": [
@@ -530,8 +526,8 @@ window.BPM_NEWS = {
    "cardAngle": "Olise is the main card name from Bayern's win and is one of the most collected players in the Bundesliga.",
    "watch": [
     {
-     "card": "2024-25 Topps Chrome UEFA Michael Olise",
-     "q": "2024-25 Topps Chrome UEFA Michael Olise"
+     "card": "2025 Topps Chrome UEFA Club Competitions Michael Olise",
+     "q": "2025 Topps Chrome UEFA Club Competitions Michael Olise #4"
     }
    ],
    "sources": [
@@ -596,8 +592,8 @@ window.BPM_NEWS = {
    "cardAngle": "A title-game moment like this tends to draw interest in a player's college cards. Bowman U Signature Football came out Friday.",
    "watch": [
     {
-     "card": "2025 Bowman Chrome University Devon Dampier",
-     "q": "Bowman University Devon Dampier auto"
+     "card": "2025 Bowman Chrome University Devon Dampier auto",
+     "q": "2025 Bowman Chrome University Devon Dampier Prospect Autograph #BCA-DDA"
     }
    ],
    "sources": [
@@ -718,8 +714,8 @@ window.BPM_NEWS = {
    "cardAngle": "Arch Manning is the biggest college card name on the field. Big games on national TV bring short bursts of interest.",
    "watch": [
     {
-     "card": "Bowman Chrome University Arch Manning auto",
-     "q": "Bowman Chrome University Arch Manning auto"
+     "card": "2026 Bowman Chrome Arch Manning Prospect Autograph",
+     "q": "2026 Bowman Chrome Arch Manning Prospect Autograph #BCPA-AMA"
     }
    ],
    "sources": [
