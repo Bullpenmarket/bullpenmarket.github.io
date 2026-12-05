@@ -332,7 +332,7 @@ window.BPM_EDITION = {
  "why": [
   {
    "title": "Wembanyama and Flagg put on a show",
-   "body": "Victor Wembanyama scored 40 and Dylan Harper 31 as San Antonio won 129-122 in Dallas. Cooper Flagg answered with 38 points, seven rebounds and eight assists in the loss. Flagg's player index was already up 49.3% over the past week on our Weekly Movers board.",
+   "body": "Victor Wembanyama scored 40 and Dylan Harper 31 as San Antonio won 129-122 in Dallas. Cooper Flagg answered with 38 points, seven rebounds and eight assists in the loss. Flagg's player index is up 31.5% over the past week on our Weekly Movers board.",
    "cards": [
     "wemby-23p",
     "flagg-25tc"
@@ -511,7 +511,7 @@ window.BPM_EDITION = {
    "what": "Anaheim beat Seattle 7-4. He is two behind Draisaitl for the league lead.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "His index is up 31.7% over 30 days but down 13% this week.",
+   "effectText": "His index is up 31% over 30 days but down 15.9% this week.",
    "links": [
     {
      "label": "ESPN",

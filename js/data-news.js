@@ -23,7 +23,7 @@ window.BPM_NEWS = {
     "Cooper Flagg had 38 points, seven rebounds and eight assists for Dallas, according to the Mavericks. Stephon Castle added 14 points and nine rebounds for San Antonio.",
     "The Spurs face the Memphis-Portland winner in the semifinals, per Reuters."
    ],
-   "cardAngle": "Two of the hobby's most collected young names went head to head on national TV. Flagg's player index was up 49.3% over the past week on our Weekly Movers board before the game.",
+   "cardAngle": "Two of the hobby's most collected young names went head to head on national TV. Flagg's player index is up 31.5% over the past week on our Weekly Movers board.",
    "watch": [
     {
      "card": "2023 Panini Prizm Victor Wembanyama rookie",
@@ -196,7 +196,7 @@ window.BPM_NEWS = {
     "Joe Burrow is questionable, but Zac Taylor said he expects him to play against Cleveland. Michael Penix Jr. sat out Friday and was getting an MRI. Brock Purdy is off the injury report.",
     "Seattle's Drew Lock will have season-ending elbow surgery next week. The Rams say Myles Garrett has a hamstring strain and is week to week."
    ],
-   "cardAngle": "QB availability drives football card demand week to week. Maye's player index was down 5.6% over the past week on our Weekly Movers board.",
+   "cardAngle": "QB availability drives football card demand week to week. Maye's player index is down 3.5% over the past week on our Weekly Movers board.",
    "watch": [
     {
      "card": "2024 Panini Prizm Drake Maye rookie",
@@ -297,7 +297,7 @@ window.BPM_NEWS = {
     "Gauthier scored in the first period for his first goal of December and added an assist, per ESPN's AP recap. Anaheim snapped a three-game skid.",
     "He scored 20 goals in November, tying the NHL record for a calendar month held by Joe Malone and Teemu Selanne, per AP."
    ],
-   "cardAngle": "Gauthier's player index was up 31.7% over 30 days on our Weekly Movers board, though down 13% over the past week.",
+   "cardAngle": "Gauthier's player index is up 31% over 30 days on our Weekly Movers board, though down 15.9% over the past week.",
    "watch": [
     {
      "card": "2024-25 Upper Deck Young Guns Cutter Gauthier",
