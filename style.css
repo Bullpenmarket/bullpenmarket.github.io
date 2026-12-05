@@ -1050,3 +1050,8 @@ svg[data-hover]:focus-visible { box-shadow: 0 0 0 2px var(--gold, #E8B23A); bord
 .hv-tip b { font-family: 'JetBrains Mono', monospace; font-size: 14px; }
 .hv-tip[hidden] { display: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.nav > a, .nav-top { white-space: nowrap; }
+@media (min-width: 1041px) and (max-width: 1200px) {
+  .nav > a, .nav-top { padding-inline: 8px; }
+  .header-row { gap: 12px; }
+}
