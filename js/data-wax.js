@@ -1,7 +1,20 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "watch": [
+  {
+   "product": "2026 Topps Chrome Disney Hobby",
+   "drop": "",
+   "base": 419.99,
+   "baseLabel": "EQL presale",
+   "now": 924.95,
+   "nowLabel": "WaxStat avg market",
+   "asOf": "2026-12-04",
+   "src": {
+    "name": "WaxStat",
+    "url": "https://www.waxstat.com/boxes/2026-topps-chrome-disney-hobby-box"
+   }
+  },
   {
    "product": "2025-26 Topps Five Star Basketball Hobby",
    "drop": "",
@@ -137,12 +150,12 @@ window.BPM_WAX = {
    "drop": "bowman-u-sig-fb-26",
    "base": 380,
    "baseLabel": "Topps presale",
-   "now": 500,
-   "nowLabel": "Typical eBay ask",
-   "asOf": "2026-12-01",
+   "now": 477.45,
+   "nowLabel": "WaxStat avg market",
+   "asOf": "2026-12-04",
    "src": {
-    "name": "CardWire",
-    "url": "https://cardwire.com/wire/2026-12-01-bowman-u-signature-boxes-ask-500-before-they-ship-friday"
+    "name": "WaxStat",
+    "url": "https://www.waxstat.com/boxes/2026-bowman-university-signature-football-hobby-box"
    }
   }
  ]

@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -269,7 +269,7 @@ window.BPM_DROPS = {
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$380 Topps presale; WaxStat market $479.95 (Dec 4)",
+     "price": "$380 Topps presale; WaxStat avg market $477.45 (Dec 4)",
      "contents": "6 packs of 5 cards; 6 autographs per box. Hobby-exclusive.",
      "s": 6
     },
@@ -1865,12 +1865,12 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Entertainment",
    "date": "2026-12-18",
-   "dateNote": "Distributor date; Panini lists 'Coming Soon'.",
+   "dateNote": "Dec 18 per GameStop and distributors; Panini lists Coming Soon.",
    "summary": "Panini's GTA VI set uses fictional sports characters from the game, with Legend Gold 1/1s and Elite autographs. It's a crossover product that could pull new buyers into the hobby.",
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$299.95 (pre-order)",
+     "price": "$299.95 (pre-order); GameStop $299.99",
      "contents": "4 packs × 4 cards; 2 Rookies, 1 Retro, 1 Illustrated, 4 Special Silvers on average.",
      "s": 0
     },
@@ -1924,6 +1924,10 @@ window.BPM_DROPS = {
     {
      "name": "CardWire",
      "url": "https://cardwire.com/wire/2026-11-24-gta-vi-trading-cards-hit-hobby-shelves-dec-18-as-panini-s-fortnite-chase-sells-for-10-000"
+    },
+    {
+     "name": "GameStop",
+     "url": "https://www.gamestop.com/toys-games/trading-cards/products/2026-panini-grand-theft-auto-vi-sports-trading-card-collection-hobby-box/455093.html"
     }
    ]
   },
@@ -2362,6 +2366,39 @@ window.BPM_DROPS = {
     {
      "name": "Card Culture",
      "url": "https://cardculture.com/pages/buying-top-10"
+    }
+   ]
+  },
+  {
+   "id": "topps-royalty-wwe-26",
+   "name": "2026 Topps Royalty WWE",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Non-sport",
+   "date": "2026-12-04",
+   "dateNote": "Released Dec 4 through a one-hour EQL.",
+   "summary": "A premium WWE set built around autographs and event-worn memorabilia of WWE Superstars.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "$899.99 MSRP",
+     "contents": "1 pack of 10 cards; 6 autographs per box.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-royalty-wwe/"
+    },
+    {
+     "name": "Topps",
+     "url": "https://launches.topps.com/en-US/launch/2026-topps-royalty-wwe-hobby-box"
     }
    ]
   }

@@ -17,242 +17,254 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-04T05:20:00-05:00",
+ "updated": "2026-12-05T05:15:00-05:00",
  "scores": {
-  "date": "2026-12-03",
-  "asOf": "2026-12-04T05:20:00-05:00",
+  "date": "2026-12-04",
+  "asOf": "2026-12-05T05:15:00-05:00",
   "items": [
    {
-    "league": "NFL",
-    "away": "Kansas City Chiefs",
-    "awayScore": 17,
-    "home": "Los Angeles Rams",
-    "homeScore": 10,
+    "league": "NBA",
+    "away": "San Antonio Spurs",
+    "awayScore": 129,
+    "home": "Dallas Mavericks",
+    "homeScore": 122,
     "status": "Final",
     "teams": [
-     "nfl-kansas-city-chiefs",
-     "nfl-los-angeles-rams"
+     "nba-san-antonio-spurs",
+     "nba-dallas-mavericks"
     ],
-    "note": "Kenneth Walker III scored the go-ahead touchdown in his return, and Mahomes threw for 315 yards. Myles Garrett left with a hamstring injury.",
-    "source": "AP",
-    "url": "https://apnews.com/18af0112b61463f8fd7ecb4023a2318b"
+    "note": "Wembanyama had 40 and Harper 31. Flagg scored 38 for Dallas. NBA Cup quarterfinal.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/"
+   },
+   {
+    "league": "College",
+    "away": "Texas Tech",
+    "awayScore": 33,
+    "home": "Utah",
+    "homeScore": 34,
+    "status": "Final",
+    "teams": [
+     "college-texas-tech",
+     "college-utah"
+    ],
+    "note": "Big 12 title. Dampier threw the winning TD with 3 seconds left; Utah is 13-0.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/recap/_/gameId/401869533"
+   },
+   {
+    "league": "NHL",
+    "away": "Seattle Kraken",
+    "awayScore": 4,
+    "home": "Anaheim Ducks",
+    "homeScore": 7,
+    "status": "Final",
+    "teams": [
+     "nhl-seattle-kraken",
+     "nhl-anaheim-ducks"
+    ],
+    "note": "Cutter Gauthier scored his 25th goal, two behind Draisaitl for the NHL lead.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/recap?gameId=401892858"
+   },
+   {
+    "league": "NHL",
+    "away": "Buffalo Sabres",
+    "awayScore": 6,
+    "home": "Vancouver Canucks",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [
+     "nhl-buffalo-sabres",
+     "nhl-vancouver-canucks"
+    ],
+    "note": "Zach Benson had two goals and two assists.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/buffalo-sabres-vancouver-canucks-game-recap-december-4-2026"
    },
    {
     "league": "NBA",
-    "away": "Portland Trail Blazers",
-    "awayScore": 118,
-    "home": "Utah Jazz",
-    "homeScore": 109,
+    "away": "Philadelphia 76ers",
+    "awayScore": 98,
+    "home": "Atlanta Hawks",
+    "homeScore": 107,
     "status": "Final",
     "teams": [
-     "nba-portland-trail-blazers",
-     "nba-utah-jazz"
+     "nba-philadelphia-76ers",
+     "nba-atlanta-hawks"
     ],
-    "note": "Deni Avdija scored 27 for Portland.",
+    "note": "Aaron Wiggins scored all 18 of his points in the fourth. LeBron had a season-high 28.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910089"
+    "url": "https://www.espn.com/nba/recap?gameId=401909450"
    },
    {
-    "league": "NHL",
-    "away": "Minnesota Wild",
-    "awayScore": 5,
-    "home": "Los Angeles Kings",
-    "homeScore": 3,
+    "league": "College",
+    "away": "No. 16 UConn",
+    "awayScore": 68,
+    "home": "No. 4 Illinois",
+    "homeScore": 90,
     "status": "Final",
     "teams": [
-     "nhl-minnesota-wild",
-     "nhl-los-angeles-kings"
+     "college-uconn"
     ],
-    "note": "Goalie Jesper Wallstedt scored a goal for Minnesota.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-recap-december-3-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Vegas Golden Knights",
-    "awayScore": 6,
-    "home": "Utah Mammoth",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "nhl-vegas-golden-knights",
-     "nhl-utah-mammoth"
-    ],
-    "note": "Shea Theodore scored twice.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/utah-mammoth-vegas-golden-knights-game-recap-december-3-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Edmonton Oilers",
-    "awayScore": 4,
-    "home": "Washington Capitals",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-washington-capitals"
-    ],
-    "note": "Connor McDavid had a goal and two assists, extending his goal streak to five games.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/washington-capitals-edmonton-oilers-game-recap-december-3-2026"
+    "note": "Andrej Stojakovic and Stefan Vaaks scored 19 each.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401913532"
    },
    {
     "league": "NHL",
     "away": "San Jose Sharks",
     "awayScore": 3,
-    "home": "New York Rangers",
-    "homeScore": 10,
-    "status": "Final",
-    "teams": [
-     "nhl-san-jose-sharks",
-     "nhl-new-york-rangers"
-    ],
-    "note": "J.T. Miller and Alexis Lafreniere had five points each; Macklin Celebrini scored for San Jose.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/recap/_/gameId/401892846"
-   },
-   {
-    "league": "NBA",
-    "away": "Cleveland Cavaliers",
-    "awayScore": 116,
-    "home": "Chicago Bulls",
-    "homeScore": 104,
-    "status": "Final",
-    "teams": [
-     "nba-cleveland-cavaliers",
-     "nba-chicago-bulls"
-    ],
-    "note": "Jarrett Allen had 22 and 12 and Donovan Mitchell 22 as Cleveland ended a four-game skid.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910087"
-   },
-   {
-    "league": "NBA",
-    "away": "Washington Wizards",
-    "awayScore": 121,
-    "home": "Miami Heat",
-    "homeScore": 125,
-    "status": "Final",
-    "teams": [
-     "nba-washington-wizards",
-     "nba-miami-heat"
-    ],
-    "note": "Giannis Antetokounmpo had 29 and 13, and Klay Thompson passed Ray Allen for third on the career 3-point list.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910086"
-   },
-   {
-    "league": "Coppa Italia",
-    "away": "Sassuolo",
-    "awayScore": 1,
-    "home": "Juventus",
+    "home": "New York Islanders",
     "homeScore": 2,
     "status": "Final",
     "teams": [
-     "soc-juventus"
+     "nhl-san-jose-sharks",
+     "nhl-new-york-islanders"
     ],
-    "note": "Juventus reach the quarterfinals; Kolo Muani did enough up front.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401912261"
+    "note": "Macklin Celebrini scored in his fifth straight game.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-recap-december-4-2026"
    },
    {
-    "league": "Premier League",
-    "away": "Fulham",
-    "awayScore": 1,
-    "home": "Tottenham Hotspur",
+    "league": "NHL",
+    "away": "Chicago Blackhawks",
+    "awayScore": 0,
+    "home": "St. Louis Blues",
+    "homeScore": 3,
+    "status": "Final",
+    "teams": [
+     "nhl-chicago-blackhawks",
+     "nhl-st-louis-blues"
+    ],
+    "note": "Jimmy Snuggerud had two goals and an assist; Joel Hofer made 19 saves.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/recap/_/gameId/401892856"
+   },
+   {
+    "league": "Serie A",
+    "away": "Roma",
+    "awayScore": 0,
+    "home": "Bologna",
     "homeScore": 1,
     "status": "Final",
     "teams": [
-     "soc-fulham",
-     "soc-tottenham-hotspur"
+     "soc-roma",
+     "soc-bologna"
     ],
-    "note": "Rodrigo Muniz put Fulham ahead in the first half and Tottenham pulled level after the break; ESPN reports a Spurs goal was ruled out. Fulham move up to 16th in the table.",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.com/sport/football/live/cmkgkq10klqlt?post=asset:16f58a92-7dfe-43c6-925e-2500efd9479c"
+    "note": "Pobega scored and Skorupski saved a penalty, ending Roma's unbeaten start.",
+    "source": "Goal",
+    "url": "https://www.goal.com/en/news/bologna-beat-roma-pobega-scores-winner-as-skorupski-saves-malen-penalty/blt7c88f38f9402ced4"
+   },
+   {
+    "league": "Ligue 1",
+    "away": "Toulouse",
+    "awayScore": 0,
+    "home": "Paris Saint-Germain",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-paris-saint-germain"
+    ],
+    "note": "PSG's 10th straight league win; they lead by nine points.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/match/_/gameId/401876378/paris-saint-germain-toulouse"
+   },
+   {
+    "league": "Bundesliga",
+    "away": "Paderborn",
+    "awayScore": 0,
+    "home": "Bayern Munich",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-bayern-munich"
+    ],
+    "note": "Michael Olise scored early; Bayern go top for now.",
+    "source": "FOX Sports",
+    "url": "https://www.foxsports.com/soccer/bundesliga-bayern-munich-vs-sc-paderborn-dec-04-2026-game-boxscore-912645"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 3",
-   "sport": "NFL",
-   "title": "Chiefs 17, Rams 10: Kenneth Walker III scores the go-ahead touchdown in his return and Kansas City snaps the Rams' five-game win streak",
-   "teams": [
-    "nfl-kansas-city-chiefs",
-    "nfl-los-angeles-rams"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/18af0112b61463f8fd7ecb4023a2318b",
-   "cardAngle": "Mahomes threw for 315 yards in prime time, though with two interceptions."
-  },
-  {
-   "when": "Dec 3",
-   "sport": "Golf",
-   "title": "Tiger Woods shoots 77 in his first round since 2024 and is last at the Hero World Challenge; Round 2 tees off at 10:46 AM ET",
-   "teams": [
-    "golf-tiger-woods"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge",
-   "cardAngle": "Woods said he wants to play both the PGA Tour and PGA Tour Champions in 2027."
-  },
-  {
-   "when": "Dec 3",
+   "when": "Dec 4",
    "sport": "NBA",
-   "title": "Kings fire Doug Christie after a 2-19 start; Mike Woodson named interim coach",
+   "title": "Wembanyama scores 40 and Harper 31 as the Spurs beat Flagg's Mavericks 129-122 to reach the NBA Cup semifinals",
    "teams": [
-    "nba-sacramento-kings"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/sacramento-kings-doug-christie-fired-06026b705da92c1ac916adee208afbcd",
-   "cardAngle": "ESPN says the choice was partly about continuity for rookie Darius Acuff Jr."
-  },
-  {
-   "when": "Dec 3",
-   "sport": "NBA",
-   "title": "Pelicans-Suns trade official: Jalen Green to New Orleans, Dejounte Murray to Phoenix",
-   "teams": [
-    "nba-new-orleans-pelicans",
-    "nba-phoenix-suns"
-   ],
-   "source": "NBA.com",
-   "url": "https://www.nba.com/news/suns-pelicans-jalen-green-dejounte-murray-trade",
-   "cardAngle": "Both guards get a fresh start with a new team."
-  },
-  {
-   "when": "Dec 3",
-   "sport": "Soccer",
-   "title": "Lamine Yamal will miss the rest of 2026 with a hamstring injury, including Barcelona vs. Manchester City on Dec. 8",
-   "teams": [
-    "soc-barcelona"
+    "nba-san-antonio-spurs",
+    "nba-dallas-mavericks"
    ],
    "source": "Reuters",
-   "url": "https://www.reuters.com/sports/soccer/lamine-miss-man-city-clash-rest-2026-with-hamstring-injury-2026-12-03/",
-   "cardAngle": "One of soccer's most collected young names is out until after Christmas."
+   "url": "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/",
+   "cardAngle": "Flagg scored 38 in the loss."
   },
   {
-   "when": "Dec 3",
-   "sport": "NHL",
-   "title": "Rangers score 10 on the Sharks, their first double-digit game since 1998; Miller and Lafreniere five points each",
+   "when": "Dec 4",
+   "sport": "College",
+   "title": "Utah wins the Big 12 on a touchdown with 3 seconds left, rallying from 19 down to beat Texas Tech 34-33 and stay unbeaten",
    "teams": [
-    "nhl-new-york-rangers",
-    "nhl-san-jose-sharks"
+    "college-utah",
+    "college-texas-tech"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nhl/recap/_/gameId/401892846",
-   "cardAngle": "Macklin Celebrini scored again for San Jose."
+   "url": "https://www.espn.com/college-football/recap/_/gameId/401869533",
+   "cardAngle": "Devon Dampier set a Big 12 title game record with 495 total yards."
   },
   {
-   "when": "Dec 3",
-   "sport": "NFL",
-   "title": "Seahawks say Drew Lock is unlikely to return this season; Patriots QB Drake Maye misses practice with a fibula injury",
+   "when": "Dec 4",
+   "sport": "NBA",
+   "title": "Hawks beat the 76ers 107-98 in the NBA Cup quarterfinals behind Aaron Wiggins' 18-point fourth quarter",
    "teams": [
-    "nfl-seattle-seahawks",
-    "nfl-new-england-patriots"
+    "nba-atlanta-hawks",
+    "nba-philadelphia-76ers"
    ],
-   "source": "NFL.com",
-   "url": "https://fantasy-www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3",
+   "source": "AP",
+   "url": "https://apnews.com/bedcb16920714e777e236a118dcd373e",
+   "cardAngle": "LeBron James scored a season-high 28 in the loss."
+  },
+  {
+   "when": "Dec 4",
+   "sport": "NFL",
+   "title": "NFL and NFLPA open an independent review of how Jalen Hurts' blood clots were handled",
+   "teams": [
+    "nfl-philadelphia-eagles"
+   ],
+   "source": "Yahoo Sports",
+   "url": "https://ca.sports.yahoo.com/news/live/nfl-news-injury-updates-week-13-163138734.html",
+   "cardAngle": "Hurts remains on injured reserve with no return date."
+  },
+  {
+   "when": "Dec 4",
+   "sport": "Golf",
+   "title": "Scheffler leads the Hero World Challenge by one; Tiger Woods shoots 75 and is last",
+   "teams": [
+    "golf-scottie-scheffler",
+    "golf-tiger-woods"
+   ],
+   "source": "PGATour.com",
+   "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/04/round-2-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup",
+   "cardAngle": "Woods tees off Round 3 at 11:11 AM ET."
+  },
+  {
+   "when": "Dec 4",
+   "sport": "NHL",
+   "title": "Celebrini scores in a fifth straight game as the Sharks beat the Islanders 3-2",
+   "teams": [
+    "nhl-san-jose-sharks",
+    "nhl-new-york-islanders"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-recap-december-4-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 4",
+   "sport": "MLB",
+   "title": "Trump says he would step into the MLB lockout \"at the right point,\" but for now the sides should \"fight\"",
+   "teams": [],
+   "source": "Reuters",
+   "url": "https://www.newsobserver.com/sports/article318395124.html",
    "cardAngle": ""
   }
  ],
