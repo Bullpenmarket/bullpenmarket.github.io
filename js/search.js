@@ -50,7 +50,7 @@
   }
   window.BPM_AUTH.onReady(async (auth) => {
     A = auth;
-    if (!A.enabled || !A.client || !A.session) { $('#need-login').hidden = false; return; }
+    if (!A.enabled || !A.client || !A.session) { const sq = new URLSearchParams(location.search).get('q'); if (sq) $('#need-login a').href = 'account.html?next=' + encodeURIComponent('search.html?q=' + encodeURIComponent(sq.slice(0, 120))); $('#need-login').hidden = false; return; }
     $('#cs-ui').hidden = false;
     loadSaved();
     A.cards('categories').then((r) => {

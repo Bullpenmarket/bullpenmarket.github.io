@@ -4,7 +4,7 @@
   const { esc } = window.BPM;
   const params = new URLSearchParams(location.search);
   const next = params.get('next');
-  const safeNext = next && /^[a-z0-9_-]+\.html(#[\w-]+)?$/i.test(next) ? next : 'portfolio.html';
+  const safeNext = next && /^[a-z0-9_-]+\.html(\?[\w%.~=&+-]{0,300})?(#[\w-]+)?$/i.test(next) ? next : 'portfolio.html';
   const msg = (form, text, kind = 'err') => { const m = form.querySelector('.form-msg'); m.className = 'form-msg ' + kind; m.textContent = text; };
   const friendly = (e) => {
     const t = (e && e.message) || 'Something went wrong. Try again.';
@@ -49,7 +49,7 @@
       if (taken) { btn.disabled = false; return msg(f, 'That username is taken. Try another.'); }
       const { data, error } = await sb.auth.signUp({
         email: d.email, password: d.password,
-        options: { data: { username: d.username }, emailRedirectTo: location.origin + '/account.html?next=' + safeNext },
+        options: { data: { username: d.username }, emailRedirectTo: location.origin + '/account.html?next=' + encodeURIComponent(safeNext) },
       });
       btn.disabled = false;
       if (error) return msg(f, friendly(error));
