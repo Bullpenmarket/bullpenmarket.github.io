@@ -2261,6 +2261,109 @@ window.BPM_DROPS = {
      "url": "https://tapdrawroll.com/tabletop-releases-this-month/"
     }
    ]
+  },
+  {
+   "id": "panini-prizm-disney-ff-26",
+   "name": "2026 Panini Prizm Disney Friends and Foes",
+   "company": "Panini",
+   "group": "Panini",
+   "category": "Non-sport",
+   "date": "2026-12-15",
+   "dateNote": "Releases Dec. 15 in Europe and other regions outside North America. Not distributed in the U.S. or Canada (Fanatics holds the North American Disney license).",
+   "summary": "The first Disney set in Panini Prizm: a 100-card chromium base set of Disney and Pixar heroes and villains, with Prizm parallels, Color Blast and Manga short prints, and three relic sets.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "Not announced. EU dealer buy offer: €520 (Card Culture)",
+     "contents": "12 packs of 12 cards; 2 relics per box; about 36 Prizms (12 numbered) and 36 inserts.",
+     "s": 0
+    },
+    {
+     "name": "Blaster Box",
+     "price": "",
+     "contents": "6 packs of 5 cards; 9 Prizms including 6 blaster-only Sparkle Prizms.",
+     "s": 1
+    }
+   ],
+   "chase": [
+    {
+     "card": "Color Blast",
+     "q": "2026 Panini Prizm Disney Color Blast",
+     "detail": "20-card short-print insert; Dual Color Blast is a separate 10-card set.",
+     "s": 2
+    },
+    {
+     "card": "Manga",
+     "q": "2026 Panini Prizm Disney Manga",
+     "detail": "20-card short-print insert.",
+     "s": 2
+    },
+    {
+     "card": "Prizmania",
+     "q": "2026 Panini Prizm Disney Prizmania",
+     "detail": "20-card short-print insert.",
+     "s": 2
+    },
+    {
+     "card": "Base Black Prizm",
+     "q": "2026 Panini Prizm Disney Black Prizm 1/1",
+     "detail": "1/1, Hobby only. Rose Gold /5 and Orange and Black /23 are also Hobby only.",
+     "s": 0
+    }
+   ],
+   "odds": [
+    {
+     "item": "Pack odds",
+     "odds": "Not published by Panini.",
+     "s": 2
+    },
+    {
+     "item": "Relics",
+     "odds": "2 per Hobby box.",
+     "s": 0
+    },
+    {
+     "item": "Signature cards",
+     "odds": "Reported as facsimile character autographs, not hand-signed.",
+     "s": 3
+    }
+   ],
+   "names": [
+    "Mickey Mouse",
+    "Stitch",
+    "Simba",
+    "Elsa",
+    "Ursula",
+    "Jafar"
+   ],
+   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-disney-friends-and-foes/",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Cardsmiths Breaks",
+     "url": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-disney-friends-and-foes-hobby-box/"
+    },
+    {
+     "name": "Trader Cracks",
+     "url": "https://www.tradercracks.com/2026-panini-prizm-disney-friends-and-foes-trading-cards-details"
+    },
+    {
+     "name": "Cardsmiths Breaks checklist",
+     "url": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-disney-friends-and-foes/"
+    },
+    {
+     "name": "SI Collectibles",
+     "url": "https://www.si.com/collectibles/panini-shockingly-announces-marvel-and-disney-prizm-sets"
+    },
+    {
+     "name": "Collector Nation",
+     "url": "https://thecollectornation.com/news/panini-announced-prizm-disney-and-friends-and-prizm-marvel-villains"
+    },
+    {
+     "name": "Card Culture",
+     "url": "https://cardculture.com/pages/buying-top-10"
+    }
+   ]
   }
  ]
 };

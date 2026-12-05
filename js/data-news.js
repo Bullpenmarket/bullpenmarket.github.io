@@ -4,6 +4,88 @@ window.BPM_NEWS = {
  "window": "Dec 3 games & news",
  "items": [
   {
+   "id": "n-panini-disney-prizm-1204",
+   "date": "2026-12-04",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "Panini Prizm Disney Friends and Foes lands Dec. 15 in Europe, and American collectors are already lining up to import it",
+   "dek": "Disney gets the full Prizm treatment for the first time. It won't be sold in North America, where Topps holds the license, so U.S. demand will run through overseas shops.",
+   "body": [
+    "Panini is bringing its biggest brand to Disney. 2026 Panini Prizm Disney Friends and Foes releases on Dec. 15, according to Trader Cracks and Cardsmiths Breaks. It is the first Disney set in Prizm, the line that runs the sports card hobby.",
+    "There is a catch for American collectors. Fanatics, which owns Topps, holds the exclusive North American license for Disney and Marvel cards. That license covers only North America, so Panini is releasing this set and a companion Prizm Marvel Villains set in Europe and other regions, per Collector Nation. Panini isn't selling them through U.S. or Canadian stores.",
+    "That won't stop U.S. demand. Prizm is the most familiar brand in the hobby, and Disney is now one of the strongest non-sport markets. American buyers will have to order from European shops or buy singles from overseas sellers. Expect international shipping, currency conversion and possible import charges. Sports Illustrated Collectibles said how hard shipping and tariffs will be for U.S. buyers is still unclear.",
+    "The early demand signal is strong. Card Culture, a European dealer, lists the Hobby box first on its buy list at €520 a box for up to 120 boxes. That is what a dealer will pay before release, not a retail price. UK retailer Sports Cards Worldwide already shows the Hobby box sold out on pre-order.",
+    "What's in the box: Hobby boxes have 12 packs of 12 cards, with two relics per box, per Cardsmiths Breaks. Trader Cracks says that works out to about 36 Prizms (12 of them numbered) and 36 inserts per box. Blasters have 6 packs of 5 cards and add Sparkle Prizms you won't find in Hobby. The base set is 100 cards on chromium stock, from Mickey and Stitch to Simba, Elsa and the new Hoppers characters.",
+    "The chase is pure Prizm. Black Prizm 1/1s, Rose Gold /5 and Orange and Black /23 parallels are Hobby-only. The short-print inserts are Color Blast, Manga and Prizmania, and images show a Lilo and Stitch Dual Color Blast. There are three relic sets: Fabled Fabrics, Magical Memorabilia and Once Upon a Time Signature Patches. Panini has not published pack odds.",
+    "One important difference: the signature cards are reported to be facsimile character autographs, not hand-signed cards, per SI's report on retailer box details. Topps Chrome Disney offers real autographs from voice actors and on-screen talent.",
+    "How it compares to Topps Chrome Disney: the 2026 Topps set came out June 17 with a 200-card base, twice the size of Panini's. Hobby was $429.99, with $69.99 Mega and $39.99 Blaster boxes. Topps Hobby boxes hold 12 packs of 6 cards and guarantee four numbered parallels or short prints. The draws are signers like Miley Cyrus and Johnny Depp, plus inserts like The One and Only and Ink and Paint.",
+    "The Topps market sets the bar. A 2026 Topps Chrome Disney Hobby box averages $924.95 on WaxStat today, more than double its $419.99 presale price. A 2026 Topps Chrome Disney Superfractor Mickey Mouse 1/1 in BGS 9 sold for $222,000 at Fanatics Collect on Sept. 25. A 2023 Topps Chrome Disney 100 Superfractor Mickey 1/1 in PSA 9 sold for $500,000 on Alt in October 2024, per GradeX Media.",
+    "What it could mean: Prizm Disney gives the market a second major Disney chrome product, and the first with Prizm's color system. That could pull in sports collectors who know Prizm parallels, along with Disney fans who already buy Topps. Limited supply in the U.S. could push early prices up. But the set has no real autographs and a smaller checklist. It is a new product with no price history, and pre-release premiums often cool after the first few weeks."
+   ],
+   "cardAngle": "A first-ever Prizm Disney set with no North American distribution could carry an import premium in the U.S. early on. Treat pre-order prices with caution until boxes ship and real sales show up.",
+   "watch": [
+    {
+     "card": "2026 Panini Prizm Disney Friends and Foes Mickey Mouse Color Blast",
+     "q": "2026 Panini Prizm Disney Friends and Foes Mickey Mouse Color Blast"
+    },
+    {
+     "card": "2026 Panini Prizm Disney Friends and Foes Stitch",
+     "q": "2026 Panini Prizm Disney Friends and Foes Stitch"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Trader Cracks",
+     "url": "https://www.tradercracks.com/2026-panini-prizm-disney-friends-and-foes-trading-cards-details"
+    },
+    {
+     "name": "Cardsmiths Breaks",
+     "url": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-disney-friends-and-foes-hobby-box/"
+    },
+    {
+     "name": "Collector Nation",
+     "url": "https://thecollectornation.com/news/panini-announced-prizm-disney-and-friends-and-prizm-marvel-villains"
+    },
+    {
+     "name": "SI Collectibles",
+     "url": "https://www.si.com/collectibles/panini-shockingly-announces-marvel-and-disney-prizm-sets"
+    },
+    {
+     "name": "The Collectibles Exchange",
+     "url": "https://thecollectiblesexchange.com/news/panini-plans-disney-and-marvel-villains-prizm-sets-for-europe-outside-fanatics-n"
+    },
+    {
+     "name": "Card Culture buy list",
+     "url": "https://cardculture.com/pages/buying-top-10"
+    },
+    {
+     "name": "Sports Cards Worldwide",
+     "url": "https://sportscardsworldwide.com/products/panini-prizm-disney-friends-foes-2026-hobby-box"
+    },
+    {
+     "name": "Yahoo (Topps Chrome Disney)",
+     "url": "https://shopping.yahoo.com/toys-games/articles/2026-topps-chrome-disney-debut-192053834.html"
+    },
+    {
+     "name": "Cardsmiths Breaks (Topps Chrome Disney)",
+     "url": "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-disney-hobby-box/"
+    },
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-disney-hobby-box"
+    },
+    {
+     "name": "Fanatics Collect",
+     "url": "https://www.fanaticscollect.com/premier/5bbda240-9be3-11f1-ac86-0a58a9feac02/2026-topps-chrome-disney-superfractor-mickey-mouse-11-50-bgs-9-mint"
+    },
+    {
+     "name": "GradeX Media",
+     "url": "https://gradexmedia.com/nonsport-card-sales/"
+    }
+   ]
+  },
+  {
    "id": "n-chiefs-rams-1204",
    "league": "NFL",
    "teams": [
