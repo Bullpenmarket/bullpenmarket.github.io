@@ -149,11 +149,14 @@ Clone it, edit only the data files below, check them, then commit and push.
      One Piece, Magic, Yu-Gi-Oh, Lorcana, ...) and Non-sport (Disney, Marvel, Star Wars, Garbage Pail
      Kids, movie/TV cards, ...) = single cards ranked by their 7-day market-price change at the grade
      they trade most. Plus the 6 Card Hedge category indexes. Never edit this file by hand.
-   - Monday: from `site/` start `(set -m; nohup bash tools/topcards-weekly.sh --monday > /tmp/topcards.log 2>&1 &)`.
-     It builds the new board (about 15 min at the current 10 requests/min key limit), publishes it,
-     then builds top cards / recent sales for every board name, then for the rest of the site, and
-     publishes again. Don't wait for it; check /tmp/topcards.log on the next run. It refuses to
-     publish a board with fewer than 30 entries.
+   - Monday: from `site/` run `bash tools/topcards-weekly.sh --monday > /tmp/topcards.log 2>&1` in the
+     FOREGROUND and wait for it (poll the command until it exits). It builds the new board (about 15 min
+     at the current 10 requests/min key limit), publishes it, then builds top cards / recent sales for
+     every board name, then for the rest of the site, and publishes again. It refuses to publish a board
+     with fewer than 30 entries.
+   - FOREGROUND ONLY (owner decision Dec 5, 2026): the Card Hedge credential only resolves while the run
+     is active. Detached nohup jobs fail with "credential resolution denied (401)" once the run ends.
+     Never start card jobs with nohup or `&`; run them in the foreground and wait before replying.
    - Do NOT touch it on other days. The daily update is news, the morning edition, Happening Now,
      drops, wax and team following.
    Happening Now exception: a grading company's own published service fee (PSA, CGC, Beckett, SGC)
@@ -163,9 +166,10 @@ Clone it, edit only the data files below, check them, then commit and push.
      or social copy unless it comes from a linked sold result or this week's Weekly Movers / top-cards data.
    - Card data for every name on the site: News `players[]` and `watch[].q`, tonight `players[]`
      and Card/Player of the Week all get data files automatically. EVERY DAY after the edition is
-     pushed, start from `site/` ONE chained job (never two at once; they share the API limit and git):
-       Mon: `(set -m; nohup bash -c 'bash tools/topcards-weekly.sh --monday; bash tools/topcards-weekly.sh --daily' > /tmp/topcards.log 2>&1 &)`
-       Tue-Sun: `(set -m; nohup bash -c 'bash tools/topcards-weekly.sh --daily; bash tools/topcards-weekly.sh --new' > /tmp/topcards-new.log 2>&1 &)`
+     pushed, run from `site/` ONE chained job in the FOREGROUND and wait for it to exit (never two at
+     once; they share the API limit and git). Check the log for "denied" and report it:
+       Mon: `bash -c 'bash tools/topcards-weekly.sh --monday; bash tools/topcards-weekly.sh --daily' > /tmp/topcards.log 2>&1`
+       Tue-Sun: `bash -c 'bash tools/topcards-weekly.sh --daily; bash tools/topcards-weekly.sh --new' > /tmp/topcards-new.log 2>&1`
      `--new` = only names/cards with no file yet.
    - Daily ticker (top of every page, js/data-ticker.js, owner decision Dec 3, 2026): `--daily` rebuilds it
      from the biggest 1-day moves in Card Hedge player indexes (same pool and checks as the sports board,
