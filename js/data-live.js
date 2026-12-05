@@ -17,255 +17,127 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-05T05:15:00-05:00",
+ "updated": "2026-12-05T18:10:00-05:00",
  "scores": {
-  "date": "2026-12-04",
-  "asOf": "2026-12-05T05:15:00-05:00",
+  "date": "2026-12-05",
+  "asOf": "2026-12-05T18:10:00-05:00",
   "items": [
    {
-    "league": "NBA",
-    "away": "San Antonio Spurs",
-    "awayScore": 129,
-    "home": "Dallas Mavericks",
-    "homeScore": 122,
+    "league": "Serie A",
+    "away": "Napoli",
+    "awayScore": 0,
+    "home": "Lecce",
+    "homeScore": 1,
     "status": "Final",
     "teams": [
-     "nba-san-antonio-spurs",
-     "nba-dallas-mavericks"
+     "soc-napoli"
     ],
-    "note": "Wembanyama had 40 and Harper 31. Flagg scored 38 for Dallas. NBA Cup quarterfinal.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/"
+    "note": "Wilfried Geubbels scored in the 10th minute and Lecce held on at Napoli. The loss leaves Napoli ninth in the table.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/c6qx5315z211t"
    },
    {
-    "league": "College",
-    "away": "Texas Tech",
-    "awayScore": 33,
-    "home": "Utah",
+    "league": "College Football",
+    "away": "Miami (FL)",
+    "awayScore": 31,
+    "home": "Wake Forest",
     "homeScore": 34,
     "status": "Final",
     "teams": [
-     "college-texas-tech",
-     "college-utah"
+     "college-miami-fl"
     ],
-    "note": "Big 12 title. Dampier threw the winning TD with 3 seconds left; Utah is 13-0.",
+    "note": "Gio Lopez threw for 206 yards and two touchdowns and ran for 82 more as Wake Forest won the ACC title and a College Football Playoff berth, per AP.",
     "source": "ESPN",
-    "url": "https://www.espn.com/college-football/recap/_/gameId/401869533"
+    "url": "https://www.espn.com/college-football/recap?gameId=401858318"
    },
    {
-    "league": "NHL",
-    "away": "Seattle Kraken",
-    "awayScore": 4,
-    "home": "Anaheim Ducks",
-    "homeScore": 7,
+    "league": "College Basketball",
+    "away": "Arizona",
+    "awayScore": 62,
+    "home": "St. John's",
+    "homeScore": 64,
     "status": "Final",
-    "teams": [
-     "nhl-seattle-kraken",
-     "nhl-anaheim-ducks"
-    ],
-    "note": "Cutter Gauthier scored his 25th goal, two behind Draisaitl for the NHL lead.",
+    "teams": [],
+    "note": "Keyshawn Hall scored 19 of his 20 points in the second half, including the winning free throws with 3.7 seconds left, for No. 15 St. John's over No. 6 Arizona.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nhl/recap?gameId=401892858"
+    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695387/st-john-beats-no-6-arizona-elusive-nonconference-win"
    },
    {
-    "league": "NHL",
-    "away": "Buffalo Sabres",
-    "awayScore": 6,
-    "home": "Vancouver Canucks",
-    "homeScore": 4,
-    "status": "Final",
-    "teams": [
-     "nhl-buffalo-sabres",
-     "nhl-vancouver-canucks"
-    ],
-    "note": "Zach Benson had two goals and two assists.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/buffalo-sabres-vancouver-canucks-game-recap-december-4-2026"
-   },
-   {
-    "league": "NBA",
-    "away": "Philadelphia 76ers",
-    "awayScore": 98,
-    "home": "Atlanta Hawks",
-    "homeScore": 107,
-    "status": "Final",
-    "teams": [
-     "nba-philadelphia-76ers",
-     "nba-atlanta-hawks"
-    ],
-    "note": "Aaron Wiggins scored all 18 of his points in the fourth. LeBron had a season-high 28.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401909450"
-   },
-   {
-    "league": "College",
-    "away": "No. 16 UConn",
-    "awayScore": 68,
-    "home": "No. 4 Illinois",
-    "homeScore": 90,
-    "status": "Final",
-    "teams": [
-     "college-uconn"
-    ],
-    "note": "Andrej Stojakovic and Stefan Vaaks scored 19 each.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401913532"
-   },
-   {
-    "league": "NHL",
-    "away": "San Jose Sharks",
-    "awayScore": 3,
-    "home": "New York Islanders",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-san-jose-sharks",
-     "nhl-new-york-islanders"
-    ],
-    "note": "Macklin Celebrini scored in his fifth straight game.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-recap-december-4-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Chicago Blackhawks",
-    "awayScore": 0,
-    "home": "St. Louis Blues",
+    "league": "Premier League",
+    "away": "Coventry City",
+    "awayScore": 1,
+    "home": "Manchester United",
     "homeScore": 3,
     "status": "Final",
     "teams": [
-     "nhl-chicago-blackhawks",
-     "nhl-st-louis-blues"
+     "soc-coventry-city",
+     "soc-manchester-united"
     ],
-    "note": "Jimmy Snuggerud had two goals and an assist; Joel Hofer made 19 saves.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/recap/_/gameId/401892856"
+    "note": "Matheus Cunha scored twice in the first 10 minutes and Bruno Fernandes added a third, giving Mauricio Pochettino his first win in charge after a fan protest delayed kickoff by 95 minutes.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt?page=2"
    },
    {
-    "league": "Serie A",
-    "away": "Roma",
+    "league": "Premier League",
+    "away": "Liverpool",
     "awayScore": 0,
-    "home": "Bologna",
-    "homeScore": 1,
+    "home": "Chelsea",
+    "homeScore": 3,
     "status": "Final",
     "teams": [
-     "soc-roma",
-     "soc-bologna"
+     "soc-liverpool",
+     "soc-chelsea"
     ],
-    "note": "Pobega scored and Skorupski saved a penalty, ending Roma's unbeaten start.",
-    "source": "Goal",
-    "url": "https://www.goal.com/en/news/bologna-beat-roma-pobega-scores-winner-as-skorupski-saves-malen-penalty/blt7c88f38f9402ced4"
-   },
-   {
-    "league": "Ligue 1",
-    "away": "Toulouse",
-    "awayScore": 0,
-    "home": "Paris Saint-Germain",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "soc-paris-saint-germain"
-    ],
-    "note": "PSG's 10th straight league win; they lead by nine points.",
-    "source": "ESPN",
-    "url": "https://global.espn.com/football/match/_/gameId/401876378/paris-saint-germain-toulouse"
-   },
-   {
-    "league": "Bundesliga",
-    "away": "Paderborn",
-    "awayScore": 0,
-    "home": "Bayern Munich",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "soc-bayern-munich"
-    ],
-    "note": "Michael Olise scored early; Bayern go top for now.",
-    "source": "FOX Sports",
-    "url": "https://www.foxsports.com/soccer/bundesliga-bayern-munich-vs-sc-paderborn-dec-04-2026-game-boxscore-912645"
+    "note": "Moises Caicedo, Emmanuel Emegha and Estevao scored for Chelsea after Liverpool's Bradley Barcola was sent off.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 4",
+   "when": "Dec 5",
+   "sport": "Soccer",
+   "title": "Manchester United beat Coventry 3-1 for Mauricio Pochettino's first win, after a fan protest at their training ground delayed kickoff by 95 minutes",
+   "teams": [
+    "soc-manchester-united",
+    "soc-coventry-city"
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt?page=2",
+   "cardAngle": "Matheus Cunha's two early goals may keep a Premier League name in the conversation for collectors."
+  },
+  {
+   "when": "Dec 5",
+   "sport": "College",
+   "title": "Wake Forest rallies past Miami 34-31 to win the ACC title and a College Football Playoff berth",
+   "teams": [
+    "college-miami-fl"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 5",
+   "sport": "College",
+   "title": "No. 15 St. John's beats No. 6 Arizona 64-62 on Keyshawn Hall's late free throws at Madison Square Garden",
+   "teams": [],
+   "source": "AP via NBC Sports",
+   "url": "https://www.nbcsports.com/mens-college-basketball/news/halls-big-2nd-second-half-and-clutch-free-throws-lift-no-15-st-johns-over-no-6-arizona-64-62",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 5",
    "sport": "NBA",
-   "title": "Wembanyama scores 40 and Harper 31 as the Spurs beat Flagg's Mavericks 129-122 to reach the NBA Cup semifinals",
+   "title": "Spurs beat Mavericks 129-122 to reach the NBA Cup semifinals; Celtics at Pistons and Grizzlies at Trail Blazers decide the other spots tonight",
    "teams": [
     "nba-san-antonio-spurs",
     "nba-dallas-mavericks"
    ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/",
-   "cardAngle": "Flagg scored 38 in the loss."
-  },
-  {
-   "when": "Dec 4",
-   "sport": "College",
-   "title": "Utah wins the Big 12 on a touchdown with 3 seconds left, rallying from 19 down to beat Texas Tech 34-33 and stay unbeaten",
-   "teams": [
-    "college-utah",
-    "college-texas-tech"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/recap/_/gameId/401869533",
-   "cardAngle": "Devon Dampier set a Big 12 title game record with 495 total yards."
-  },
-  {
-   "when": "Dec 4",
-   "sport": "NBA",
-   "title": "Hawks beat the 76ers 107-98 in the NBA Cup quarterfinals behind Aaron Wiggins' 18-point fourth quarter",
-   "teams": [
-    "nba-atlanta-hawks",
-    "nba-philadelphia-76ers"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/bedcb16920714e777e236a118dcd373e",
-   "cardAngle": "LeBron James scored a season-high 28 in the loss."
-  },
-  {
-   "when": "Dec 4",
-   "sport": "NFL",
-   "title": "NFL and NFLPA open an independent review of how Jalen Hurts' blood clots were handled",
-   "teams": [
-    "nfl-philadelphia-eagles"
-   ],
-   "source": "Yahoo Sports",
-   "url": "https://ca.sports.yahoo.com/news/live/nfl-news-injury-updates-week-13-163138734.html",
-   "cardAngle": "Hurts remains on injured reserve with no return date."
-  },
-  {
-   "when": "Dec 4",
-   "sport": "Golf",
-   "title": "Scheffler leads the Hero World Challenge by one; Tiger Woods shoots 75 and is last",
-   "teams": [
-    "golf-scottie-scheffler",
-    "golf-tiger-woods"
-   ],
-   "source": "PGATour.com",
-   "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/04/round-2-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup",
-   "cardAngle": "Woods tees off Round 3 at 11:11 AM ET."
-  },
-  {
-   "when": "Dec 4",
-   "sport": "NHL",
-   "title": "Celebrini scores in a fifth straight game as the Sharks beat the Islanders 3-2",
-   "teams": [
-    "nhl-san-jose-sharks",
-    "nhl-new-york-islanders"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-recap-december-4-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 4",
-   "sport": "MLB",
-   "title": "Trump says he would step into the MLB lockout \"at the right point,\" but for now the sides should \"fight\"",
-   "teams": [],
-   "source": "Reuters",
-   "url": "https://www.newsobserver.com/sports/article318395124.html",
-   "cardAngle": ""
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+   "cardAngle": "The Wembanyama-Flagg matchup keeps both young stars in the spotlight."
   }
  ],
  "golf": []
