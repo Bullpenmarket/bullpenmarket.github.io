@@ -177,7 +177,7 @@ Clone it, edit only the data files below, check them, then commit and push.
      data-ticker.js by hand. If fewer than 6 names qualify it keeps yesterday's ticker; the site falls back
      to the weekly board once the ticker is 4+ days old. Ticker 1-day % moves may be quoted in the edition. Write `watch[].q` as a precise card description, e.g.
      "2025 Topps Chrome Cooper Flagg rookie", so Card Hedge's card-match finds the exact card.
-     One name only: `node tools/build-topcards.mjs <id>`. Never type in or edit a card price by hand.
+     If a watch card logs NO MATCH or matches the wrong card, find the exact card with Card Hedge search-cards-wsort (player, sort by sales_30day), write the q with the card number (e.g. "2024-25 Upper Deck Young Guns Macklin Celebrini #451") and pin that search record under the same q in tools/card-pins.json. One name only: `node tools/build-topcards.mjs <id>`. Never type in or edit a card price by hand.
      Card prices = average of the last 3 recorded sales at that grade, outliers removed (IQR rule).
    - Images: never copy, download or hotlink card photos from eBay, Card Ladder, auction houses or PSA.
      The only card photos allowed are the Card Hedge image URLs written by tools/build-topcards.mjs
