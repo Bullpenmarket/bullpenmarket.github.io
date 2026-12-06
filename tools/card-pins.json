@@ -416,5 +416,175 @@
   ],
   "subset": "Base Set",
   "gemrate_id": "d7a0da19b9cf7e9d79df9e535a3a120d2e5b88bd"
+ },
+ "2018 Panini Prizm Josh Allen rookie #205": {
+  "description": "Josh Allen 2018 Panini Prizm Football",
+  "player": "Josh Allen",
+  "set": "2018 Panini Prizm Football",
+  "number": "205",
+  "variant": "Base",
+  "card_id": "1587143674936x748645060471685100",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1776137154897x868865363553530900/resize",
+  "category": "Football",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm Football",
+  "7 Day Sales": 29,
+  "30 Day Sales": 110,
+  "rookie": true,
+  "gain": -8.39,
+  "gain_30day": -11.25,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "710.0"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "225.0"
+   },
+   {
+    "grade": "Raw",
+    "price": "140.0"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "849a1491a8a3e1ba668718950795d5ecc4a8ba3c"
+ },
+ "2025 Panini Prizm Jaxson Dart rookie #332": {
+  "description": "Jaxson Dart 2025 Panini Prizm Football",
+  "player": "Jaxson Dart",
+  "set": "2025 Panini Prizm Football",
+  "number": "332",
+  "variant": "Base",
+  "card_id": "1768673582094x885602214810118100",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1768942762258x665660229500847100/resize",
+  "category": "Football",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm Football",
+  "7 Day Sales": 35,
+  "30 Day Sales": 112,
+  "rookie": false,
+  "gain": -5.26,
+  "gain_30day": 20,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "90.0"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "24.99"
+   },
+   {
+    "grade": "Raw",
+    "price": "2.5"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "b01ca2d390d3e4dca3a628d9ee91fdf788ab9b49"
+ },
+ "2024 Panini Prizm WNBA Caitlin Clark rookie #22": {
+  "description": "Caitlin Clark 2024 Panini Prizm WNBA Basketball",
+  "player": "Caitlin Clark",
+  "set": "2024 Panini Prizm WNBA Basketball",
+  "number": "22",
+  "variant": "Base",
+  "card_id": "1740166998309x506055384619024400",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1778689627419x969723108289507100/resize",
+  "category": "Basketball",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm WNBA Basketball",
+  "7 Day Sales": 33,
+  "30 Day Sales": 177,
+  "rookie": true,
+  "gain": 1.96,
+  "gain_30day": -22.36,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "213.5"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "44.0"
+   },
+   {
+    "grade": "Raw",
+    "price": "38.82"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "3d429095b03234d06b541bb9c507fc46ffe0d672"
+ },
+ "2024 Topps Chrome Update Paul Skenes rookie #USC88": {
+  "description": "Paul Skenes 2024 Topps Chrome Update Baseball",
+  "player": "Paul Skenes",
+  "set": "2024 Topps Chrome Update Baseball",
+  "number": "USC88",
+  "variant": "Base",
+  "card_id": "1733687840609x910533527660592800",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1733688151620x625026331041085300/crop_image",
+  "category": "Baseball",
+  "category_group": "Sports Cards",
+  "set_type": "Topps Chrome Update Baseball",
+  "7 Day Sales": 11,
+  "30 Day Sales": 60,
+  "rookie": true,
+  "gain": -45.64,
+  "gain_30day": 8.73,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "81.53"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "30.04"
+   },
+   {
+    "grade": "Raw",
+    "price": "2.25"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "2db873228477a22c33f9031dcbcb3c6ac5e31387"
+ },
+ "2017 Topps Chrome UEFA Champions League Kylian Mbappe rookie #41": {
+  "description": "Kylian Mbappe 2017 Topps Chrome UEFA Champions League Soccer",
+  "player": "Kylian Mbappe",
+  "set": "2017 Topps Chrome UEFA Champions League Soccer",
+  "number": "41",
+  "variant": "Base",
+  "card_id": "1658199896565x628413527592765300",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1767327802846x443092915683516800/resize",
+  "category": "Soccer",
+  "category_group": "Sports Cards",
+  "set_type": "Topps Chrome UEFA Champions League Soccer",
+  "7 Day Sales": 8,
+  "30 Day Sales": 24,
+  "rookie": true,
+  "gain": -13.93,
+  "gain_30day": -23.58,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "408.86"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "195.0"
+   },
+   {
+    "grade": "Raw",
+    "price": "23.24"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "2dc4b6fb269e01095c6065ef7bf6879582143887"
  }
 }

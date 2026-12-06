@@ -67,12 +67,7 @@ window.BPM_NEWS = {
     "Hoover was 8 of 13 for 115 yards. His 43-yard touchdown pass with 2:57 left sealed it after UCLA pulled within three, per ESPN."
    ],
    "cardAngle": "The defending national champions are in again. A playoff run keeps Hoover and Indiana's skill players in the college card conversation.",
-   "watch": [
-    {
-     "card": "Bowman University Josh Hoover auto",
-     "q": "Bowman University Josh Hoover auto"
-    }
-   ],
+   "watch": [],
    "sources": [
     {
      "name": "AP",
@@ -147,7 +142,7 @@ window.BPM_NEWS = {
     },
     {
      "card": "2018 Panini Prizm Josh Allen rookie",
-     "q": "2018 Panini Prizm Josh Allen rookie"
+     "q": "2018 Panini Prizm Josh Allen rookie #205"
     },
     {
      "card": "2020 Panini Prizm Joe Burrow rookie",
@@ -197,7 +192,7 @@ window.BPM_NEWS = {
    "watch": [
     {
      "card": "2025 Panini Prizm Jaxson Dart rookie",
-     "q": "2025 Panini Prizm Jaxson Dart rookie"
+     "q": "2025 Panini Prizm Jaxson Dart rookie #332"
     }
    ],
    "sources": [
@@ -225,12 +220,7 @@ window.BPM_NEWS = {
     "NBC has Houston at Pittsburgh in prime time, a rematch of last season's AFC wild-card game, per NBC Sports. The Texans are 5-6, per NFL.com."
    ],
    "cardAngle": "Prime-time QB games get the biggest audience of the week. Stroud gets the national stage with Houston at 5-6.",
-   "watch": [
-    {
-     "card": "2023 Panini Prizm C.J. Stroud rookie",
-     "q": "2023 Panini Prizm C.J. Stroud rookie"
-    }
-   ],
+   "watch": [],
    "sources": [
     {
      "name": "NBC Sports",
@@ -270,7 +260,7 @@ window.BPM_NEWS = {
     },
     {
      "card": "2021 Panini Prizm Cade Cunningham rookie",
-     "q": "2021-22 Panini Prizm Cade Cunningham rookie"
+     "q": "2021-22 Panini Prizm Cade Cunningham rookie #282"
     }
    ],
    "sources": [
@@ -316,7 +306,7 @@ window.BPM_NEWS = {
    "watch": [
     {
      "card": "2023 Panini Prizm Victor Wembanyama rookie",
-     "q": "2023-24 Panini Prizm Victor Wembanyama rookie"
+     "q": "2023-24 Panini Prizm Victor Wembanyama rookie #136"
     }
    ],
    "sources": [
@@ -394,8 +384,8 @@ window.BPM_NEWS = {
    "cardAngle": "No trades or signings during the lockout means fewer new-team stories for baseball cards. Prospects and Topps Chrome Update, out Wednesday, carry the baseball hobby for now.",
    "watch": [
     {
-     "card": "2026 Topps Chrome Update Paul Skenes",
-     "q": "Paul Skenes Topps Chrome Update"
+     "card": "2024 Topps Chrome Update Paul Skenes rookie",
+     "q": "2024 Topps Chrome Update Paul Skenes rookie #USC88"
     }
    ],
    "sources": [
@@ -473,12 +463,7 @@ window.BPM_NEWS = {
     "Mikko Rantanen had two goals and an assist in Dallas' 5-2 win in Vancouver, and Jake Oettinger got his 200th win, per NHL.com."
    ],
    "cardAngle": "Hagens is one of the most collected rookies in hockey. MacKinnon's return date is the Avalanche card story.",
-   "watch": [
-    {
-     "card": "2026-27 Upper Deck Young Guns James Hagens",
-     "q": "Upper Deck Young Guns James Hagens"
-    }
-   ],
+   "watch": [],
    "sources": [
     {
      "name": "ESPN",
@@ -561,8 +546,8 @@ window.BPM_NEWS = {
    "cardAngle": "Estevao scoring on a big Saturday stage is the kind of game that draws attention to his Topps Chrome cards.",
    "watch": [
     {
-     "card": "2024-25 Topps Chrome UEFA Estevao Willian",
-     "q": "2024-25 Topps Chrome UEFA Estevao Willian"
+     "card": "2025 Topps Stadium Club Chrome UEFA Estevao Willian rookie",
+     "q": "2025 Topps Stadium Club Chrome UEFA Champions League Estevao Willian rookie #18"
     }
    ],
    "sources": [
@@ -607,8 +592,8 @@ window.BPM_NEWS = {
    "cardAngle": "Mbappe is the biggest card name in European soccer. Big-club games carry the most weight for soccer card demand.",
    "watch": [
     {
-     "card": "Topps Chrome UEFA Kylian Mbappe",
-     "q": "Topps Chrome UEFA Kylian Mbappe"
+     "card": "2017 Topps Chrome UEFA Kylian Mbappe rookie",
+     "q": "2017 Topps Chrome UEFA Champions League Kylian Mbappe rookie #41"
     }
    ],
    "sources": [
@@ -812,7 +797,7 @@ window.BPM_NEWS = {
    "watch": [
     {
      "card": "2024 Panini Prizm WNBA Caitlin Clark rookie",
-     "q": "2024 Panini Prizm WNBA Caitlin Clark rookie"
+     "q": "2024 Panini Prizm WNBA Caitlin Clark rookie #22"
     }
    ],
    "sources": [
@@ -839,12 +824,7 @@ window.BPM_NEWS = {
     "Already graded cards sent for review will be judged on their current condition. A week in, Mega Gardevoir ex PSA 10s are holding their higher prices while raw copies stay flat, per CardWire."
    ],
    "cardAngle": "When a grader closes the door, existing slabs often get scarcer. Raw copies of these cards can no longer reach a PSA 10.",
-   "watch": [
-    {
-     "card": "Mega Gardevoir ex Mega Hyper Rare PSA 10",
-     "q": "Mega Gardevoir ex Mega Evolution PSA 10"
-    }
-   ],
+   "watch": [],
    "sources": [
     {
      "name": "LevelUp",
@@ -908,8 +888,8 @@ window.BPM_NEWS = {
    "cardAngle": "Pre-release prices are mostly presales and asks, not settled sales. The first week after release is usually the most volatile for a hobby box.",
    "watch": [
     {
-     "card": "2026 Topps Chrome Update Paul Skenes",
-     "q": "Paul Skenes Topps Chrome Update"
+     "card": "2024 Topps Chrome Update Paul Skenes rookie",
+     "q": "2024 Topps Chrome Update Paul Skenes rookie #USC88"
     }
    ],
    "sources": [
