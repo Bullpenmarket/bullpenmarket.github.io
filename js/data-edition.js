@@ -1,243 +1,237 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 6,
- "date": "2026-12-05",
- "dateLabel": "Saturday, December 5, 2026",
- "readMinutes": 8,
- "headline": "Wembanyama 40, Flagg 38, Utah's last-second title, and a stacked Championship Saturday",
- "dek": "The Spurs knocked Dallas out of the NBA Cup and Utah stayed unbeaten on a touchdown with 3 seconds left. Today: Chelsea-Liverpool, Georgia-Texas, Indiana-UCLA and two more Cup quarterfinals. In the market, a Jordan card passed $4 million at Heritage.",
+ "number": 7,
+ "date": "2026-12-06",
+ "dateLabel": "Sunday, December 6, 2026",
+ "readMinutes": 12,
+ "headline": "Georgia beats Arch Manning again, the playoff bracket drops today, and PSA shuts the door on gold Megas",
+ "dek": "Georgia and Indiana won their title games, the Celtics and Grizzlies reached the NBA Cup semifinals, and Ovechkin finally scored. Today: Selection Sunday, a full NFL slate, Spurs-Arsenal and Lakers-Thunder. In the market, Five Star Basketball keeps climbing and Chrome Update lands Wednesday.",
  "tonight": {
-  "label": "Saturday, Dec 5 · Today & tonight",
+  "label": "Sunday, Dec 6 · Today & tonight",
   "games": [
    {
     "league": "Soccer",
-    "game": "Chelsea vs Liverpool",
-    "start": "2026-12-05T07:30:00-05:00",
-    "time": "7:30 AM ET",
+    "game": "Tottenham vs Arsenal",
+    "start": "2026-12-06T11:30:00-05:00",
+    "time": "11:30 AM ET",
     "tv": "",
-    "stakes": "Premier League. Liverpool are five points behind Arsenal.",
+    "stakes": "Premier League. Arsenal lead City by three.",
     "teams": [
-     "soc-chelsea",
-     "soc-liverpool"
+     "soc-tottenham-hotspur",
+     "soc-arsenal"
     ],
     "players": [
-     "Estevao Willian",
-     "Alexander Isak"
+     "Declan Rice",
+     "James Maddison"
     ],
-    "angle": "Two of Europe's most collected clubs. A big game from a young star like Estevao tends to draw attention.",
+    "angle": "The 200th North London derby, with Saka out for Arsenal.",
     "cards": [],
     "links": [
      {
-      "label": "We Ain't Got No History",
-      "url": "https://weaintgotnohistory.sbnation.com/premier-league/174587/chelsea-vs-liverpool-premier-league-preview-team-news-how-to-watch"
+      "label": "FOX Sports",
+      "url": "https://www.foxsports.com/soccer/premier-league/schedule?date=2026-12-06"
      },
      {
-      "label": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/chelsea-vs-liverpool-preview-premier-league-team-news-tv/"
+      "label": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/tottenham-vs-arsenal-match-preview-060400561.html"
      }
     ]
    },
    {
-    "league": "College",
-    "game": "No. 6 Miami vs No. 7 Wake Forest, ACC Championship",
-    "start": "2026-12-05T12:00:00-05:00",
-    "time": "12:00 PM ET",
-    "tv": "ABC",
-    "stakes": "ACC title and a playoff spot in Charlotte.",
-    "teams": [
-     "college-miami-fl"
-    ],
-    "players": [],
-    "angle": "Title-game standouts often get a short lift in their college cards.",
-    "cards": [],
-    "links": [
-     {
-      "label": "ACC",
-      "url": "https://admin.theacc.com/news/2026/12/2/football-no-6-miami-no-7-wake-forest-meet-for-acc-title-in-charlotte-on-saturday.aspx"
-     },
-     {
-      "label": "AP",
-      "url": "https://apnews.com/0246affe3ad0178da0fd0f7310d96089"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Napoli vs Lecce",
-    "start": "2026-12-05T14:45:00-05:00",
-    "time": "2:45 PM ET",
+    "league": "NFL",
+    "game": "Bengals at Browns",
+    "start": "2026-12-06T13:00:00-05:00",
+    "time": "1:00 PM ET",
     "tv": "",
-    "stakes": "Serie A, a day after Roma's loss at Bologna.",
+    "stakes": "Cincinnati is 8-3. Burrow is questionable with an ankle injury.",
     "teams": [
-     "soc-napoli"
-    ],
-    "players": [],
-    "angle": "A chance for Napoli to gain ground. One league result rarely moves cards.",
-    "cards": [],
-    "links": [
-     {
-      "label": "BBC Sport",
-      "url": "https://www.bbc.com/sport/football/live/c6qx5315z211t"
-     }
-    ]
-   },
-   {
-    "league": "College",
-    "game": "No. 1 Georgia vs No. 3 Texas, SEC Championship",
-    "start": "2026-12-05T16:00:00-05:00",
-    "time": "4:00 PM ET",
-    "tv": "ABC",
-    "stakes": "The final SEC title game. A Texas loss could knock the Longhorns out of the top four.",
-    "teams": [
-     "college-georgia",
-     "college-texas"
+     "nfl-cincinnati-bengals",
+     "nfl-cleveland-browns"
     ],
     "players": [
-     "Arch Manning",
-     "Gunner Stockton"
+     "Joe Burrow"
     ],
-    "angle": "Arch Manning is the biggest college card name in the sport. A big game on ABC is the kind that moves his Bowman cards.",
+    "angle": "Burrow's ankle is the card story. He is expected to play.",
     "cards": [],
     "links": [
      {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/"
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
      },
      {
-      "label": "247Sports",
-      "url": "https://247sports.com/college/georgia/article/rise-and-grind-arch-manning-rivals-gunner-stockton-georgia-bulldogs-texas-longhorns-kirby-smart-steve-sarkisian-sec-championship-game-293844428/"
+      "label": "ESPN",
+      "url": "https://www.espn.ph/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Lions at Falcons",
+    "start": "2026-12-06T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "",
+    "stakes": "Detroit is 8-3. Penix is questionable with a back issue.",
+    "teams": [
+     "nfl-detroit-lions",
+     "nfl-atlanta-falcons"
+    ],
+    "players": [
+     "Jahmyr Gibbs",
+     "Michael Penix Jr."
+    ],
+    "angle": "If Penix sits, Andy Dalton starts. Gibbs is one of the most collected running backs.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
+     },
+     {
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Avalanche at Rangers",
-    "start": "2026-12-05T19:00:00-05:00",
+    "game": "Sharks at Penguins",
+    "start": "2026-12-06T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "NHL Network",
+    "stakes": "Celebrini centers the top line in Pittsburgh.",
+    "teams": [
+     "nhl-san-jose-sharks",
+     "nhl-pittsburgh-penguins"
+    ],
+    "players": [
+     "Macklin Celebrini",
+     "Sidney Crosby"
+    ],
+    "angle": "Celebrini scored in five straight games through Friday.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/san-jose-sharks-pittsburgh-penguins-game-preview-december-6-2026"
+     },
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-recap-december-4-2026"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Bills at Patriots",
+    "start": "2026-12-06T16:25:00-05:00",
+    "time": "4:25 PM ET",
+    "tv": "",
+    "stakes": "AFC East. Drake Maye is out with a broken fibula.",
+    "teams": [
+     "nfl-buffalo-bills",
+     "nfl-new-england-patriots"
+    ],
+    "players": [
+     "Josh Allen",
+     "Drake Maye"
+    ],
+    "angle": "Allen gets a national window. Maye's absence is the Patriots card story.",
+    "cards": [
+     "maye-24p"
+    ],
+    "links": [
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
+     },
+     {
+      "label": "Patriots.com",
+      "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Lakers at Thunder",
+    "start": "2026-12-06T19:00:00-05:00",
     "time": "7:00 PM ET",
-    "tv": "ESPN+",
-    "stakes": "Colorado goes for a seventh straight win without MacKinnon.",
+    "tv": "",
+    "stakes": "The 17-5 Lakers make their first trip to Oklahoma City this season.",
     "teams": [
-     "nhl-colorado-avalanche",
-     "nhl-new-york-rangers"
+     "nba-los-angeles-lakers",
+     "nba-oklahoma-city-thunder"
     ],
     "players": [
-     "Cale Makar"
+     "Luka Doncic",
+     "LeBron James",
+     "Shai Gilgeous-Alexander"
     ],
-    "angle": "A big-market game after the Rangers' 10-goal night. Adam Fox may sit.",
+    "angle": "Luka is coming off a 45-point triple-double. OKC has six players on its injury report.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-thunder-preview-first-072605108.html"
+     },
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261206/"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Oilers at Blackhawks",
+    "start": "2026-12-06T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "Sportsnet",
+    "stakes": "McDavid has goals in five straight games.",
+    "teams": [
+     "nhl-edmonton-oilers",
+     "nhl-chicago-blackhawks"
+    ],
+    "players": [
+     "Connor McDavid",
+     "Connor Bedard"
+    ],
+    "angle": "McDavid vs. Bedard: two of the most collected names in hockey.",
     "cards": [],
     "links": [
      {
       "label": "Reuters",
-      "url": "https://www.reuters.com/sports/nhl/after-10-goal-outburst-rangers-face-stingier-opponent-avalanche--flm-2026-12-05/"
+      "url": "https://www.reuters.com/sports/nhl/oilers-being-carried-by-stars-entering-blackhawks-clash--flm-2026-12-06/"
      },
      {
-      "label": "ESPN",
-      "url": "https://www.espn.com/nhl/preview?gameId=401892865"
+      "label": "Oilers",
+      "url": "https://www.nhl.com/oilers/news/topic/game-previews/preview-oilers-at-blackhawks-12-06-26"
      }
     ]
    },
    {
-    "league": "NBA",
-    "game": "Celtics at Pistons",
-    "start": "2026-12-05T19:30:00-05:00",
-    "time": "7:30 PM ET",
-    "tv": "Prime",
-    "stakes": "NBA Cup quarterfinal. The winner plays Atlanta.",
+    "league": "NFL",
+    "game": "Texans at Steelers",
+    "start": "2026-12-06T20:20:00-05:00",
+    "time": "8:20 PM ET",
+    "tv": "NBC",
+    "stakes": "Sunday Night Football, a wild-card rematch.",
     "teams": [
-     "nba-boston-celtics",
-     "nba-detroit-pistons"
+     "nfl-houston-texans",
+     "nfl-pittsburgh-steelers"
     ],
     "players": [
-     "Jayson Tatum",
-     "Cade Cunningham"
+     "C.J. Stroud",
+     "T.J. Watt"
     ],
-    "angle": "Cunningham is questionable with knee tendinopathy. His status is the card story.",
+    "angle": "Prime time is the biggest stage of the week for Stroud.",
     "cards": [],
     "links": [
      {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261205/"
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/pressbox/press-releases/t-j-watt-and-pittsburgh-steelers-host-c-j-stroud-and-houston-texans-in-afc-wild-card-rematch-on-sunday-night-football-on-nbc-peacock-and-universo"
      },
      {
-      "label": "The Detroit News",
-      "url": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/04/detroit-pistons-host-boston-celtics-nba-cup-quarterfinal/93085525007/"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Columbus Crew at New England Revolution",
-    "start": "2026-12-05T19:30:00-05:00",
-    "time": "7:30 PM ET",
-    "tv": "Apple TV",
-    "stakes": "MLS Eastern Conference semifinal, one game.",
-    "teams": [
-     "soc-columbus-crew",
-     "soc-new-england-revolution"
-    ],
-    "players": [],
-    "angle": "Playoff runs give MLS names a short boost.",
-    "cards": [],
-    "links": [
-     {
-      "label": "New England Revolution",
-      "url": "https://www.oursportscentral.com/services/releases/preview-mls-originals-square-off-in-eastern-conference-semifinal-at-gillette-stadium-on-saturday-night/n-6428535"
-     },
-     {
-      "label": "Footie Report",
-      "url": "https://www.footiereport.com/watch/columbus-vs-new-england-2026-12-05.html"
-     }
-    ]
-   },
-   {
-    "league": "College",
-    "game": "Indiana vs UCLA, Big Ten Championship",
-    "start": "2026-12-05T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "FOX",
-    "stakes": "The final Big Ten title game, in Indianapolis.",
-    "teams": [
-     "college-indiana",
-     "college-ucla"
-    ],
-    "players": [
-     "Josh Hoover",
-     "Charlie Becker"
-    ],
-    "angle": "Prime-time title games bring new names into the college card conversation.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Big Ten",
-      "url": "https://admin.bigten.org/news/2026/12/2/football-one-last-time-hoosiers-and-bruins-meet-for-big-ten-title.aspx"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Grizzlies at Trail Blazers",
-    "start": "2026-12-05T22:00:00-05:00",
-    "time": "10:00 PM ET",
-    "tv": "Prime",
-    "stakes": "NBA Cup quarterfinal. The winner plays the Spurs.",
-    "teams": [
-     "nba-memphis-grizzlies",
-     "nba-portland-trail-blazers"
-    ],
-    "players": [
-     "Ja Morant",
-     "Cedric Coward"
-    ],
-    "angle": "Morant is back after missing 15 games, and rookie Cameron Boozer is sidelined. Lillard is also out.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/grizzlies-blazers-collide-unlikely-nba-cup-quarterfinalists--flm-2026-12-05/"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261205/"
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
      }
     ]
    }
@@ -246,39 +240,43 @@ window.BPM_EDITION = {
  "quick": [
   {
    "tag": "College",
-   "text": "Championship Saturday: Miami vs. Wake Forest at noon (ABC), Georgia vs. Texas at 4 PM ET (ABC), Indiana vs. UCLA at 8 PM ET (FOX).",
+   "text": "The 12-team playoff bracket is revealed today, noon to 3 PM ET on ESPN. Georgia and Indiana won their leagues; Texas waits after losing 34-17.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/"
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/college-football/news/when-is-2026-27-college-football-playoff-selection-sunday-how-to-watch-the-final-12-team-bracket-reveal"
     },
     {
-     "label": "Big Ten",
-     "url": "https://admin.bigten.org/news/2026/12/2/football-one-last-time-hoosiers-and-bruins-meet-for-big-ten-title.aspx"
+     "label": "AP",
+     "url": "https://www.foxsports.com/articles/cfb/no-1-georgia-beats-no-5-texas-3417-to-close-out-sec-title-game-era-with-3rd-straight-championship"
     }
    ]
   },
   {
-   "tag": "NBA",
-   "text": "NBA Cup quarterfinals on Prime: Celtics at Pistons at 7:30 PM ET, then Grizzlies at Trail Blazers at 10 PM ET. Cade Cunningham is questionable.",
+   "tag": "NFL",
+   "text": "Drake Maye is out for Bills at Patriots (4:25 PM ET). Burrow is questionable but expected to play at Cleveland. Penix is a game-time call.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/schedule/20261205/"
+     "label": "Patriots.com",
+     "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
     },
     {
-     "label": "The Detroit News",
-     "url": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/04/detroit-pistons-host-boston-celtics-nba-cup-quarterfinal/93085525007/"
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
     }
    ]
   },
   {
-   "tag": "Golf",
-   "text": "Tiger Woods tees off Round 3 of the Hero at 11:11 AM ET. Scheffler leads at 10 under and goes off at 12:55 PM ET.",
+   "tag": "Soccer",
+   "text": "Tottenham vs. Arsenal at 11:30 AM ET, Athletic vs. Real Madrid at 10:15 AM ET, and Lazio vs. Atalanta at 9 AM ET.",
    "links": [
     {
-     "label": "GOLF.com",
-     "url": "https://golf.com/news/2026-hero-world-challenge-saturday-tee-times-round-3/?amp=1"
+     "label": "FOX Sports",
+     "url": "https://www.foxsports.com/soccer/premier-league/schedule?date=2026-12-06"
+    },
+    {
+     "label": "Bolavip",
+     "url": "https://bolavip.com/en/soccer/athletic-club-vs-real-madrid-how-to-watch-live-stream-tv-channel-and-time-for-a-laliga-game-on-december-6-2026"
     }
    ]
   }
@@ -331,159 +329,159 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Wembanyama and Flagg put on a show",
-   "body": "Victor Wembanyama scored 40 and Dylan Harper 31 as San Antonio won 129-122 in Dallas. Cooper Flagg answered with 38 points, seven rebounds and eight assists in the loss. Flagg's player index is up 31.5% over the past week on our Weekly Movers board.",
-   "cards": [
-    "wemby-23p",
-    "flagg-25tc"
-   ],
-   "effect": "bullish",
-   "effectText": "Big national-TV games keep both rookies-turned-stars in demand. One game is a small sample.",
-   "links": [
-    {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/"
-    },
-    {
-     "label": "Mavs.com",
-     "url": "https://mavs.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game"
-    }
-   ]
-  },
-  {
-   "title": "Championship Saturday puts college names in the spotlight",
-   "body": "Utah's Devon Dampier threw for 401 yards and the winning touchdown with 3 seconds left. Today Arch Manning and Texas get another shot at Georgia, and Indiana plays UCLA for the Big Ten title. Bowman U Signature Football came out Friday.",
+   "title": "Arch Manning loses to Georgia again and finishes banged up",
+   "body": "Georgia won the last SEC title game 34-17. Manning threw for 194 yards, ran for a score and played late with tape on his collarbone. Indiana beat UCLA for the Big Ten. The playoff field is set today.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Title-game heroes often see more interest in their college cards. Playoff spots are set Sunday.",
+   "effectText": "Manning's injury status and Texas' seed decide where his cards go next. Watch for any health update this week.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/recap/_/gameId/401869533"
+     "label": "AP",
+     "url": "https://www.foxsports.com/articles/cfb/no-1-georgia-beats-no-5-texas-3417-to-close-out-sec-title-game-era-with-3rd-straight-championship"
     },
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/georgia-texas-prediction-pick-odds-spread-where-to-watch-live-sec-championship-game-2026/"
+     "label": "Tide Sports",
+     "url": "https://www.tidesports.com/story/sports/ncaaf/sec/2026/12/05/georgia-texas-football-sec-championship-game-live-updates-score--live/93054439007/"
     }
    ]
   },
   {
-   "title": "Big money is still flowing at the top",
-   "body": "A 1997 Upper Deck Game Jersey Michael Jordan autograph #4/23 is past $4 million at Heritage with bidding open until Dec. 20. In Pokemon, Goldin's TCG sale brought $23.81 million, and a sealed 1st Edition Base Set box sold for $1,171,200.",
+   "title": "PSA stops grading English Mega Hyper Rare Pokemon cards",
+   "body": "PSA says the gold foil on the nine Mega Evolution MHR cards can fade over time, so it is returning new submissions ungraded. A week in, Mega Gardevoir ex PSA 10s are holding their higher prices while raw copies stay flat.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Strong top-end results, but a paid $990,000 Charizard came in below its last sale.",
+   "effectText": "Existing PSA slabs could get scarcer. Raw copies lose the PSA path.",
    "links": [
     {
-     "label": "Sports Collectors Digest",
-     "url": "https://sportscollectorsdigest.com/rare-michael-jordan-auto-patch-card-surges-past-4-million-at-heritage"
+     "label": "LevelUp",
+     "url": "https://www.levelup.com/en/news/psa-halts-grading-on-ultra-rare-pokemon-cards-sparking-price-surge-concerns"
     },
     {
-     "label": "TCGCharts",
-     "url": "https://tcgcharts.com/research/market-pulse-4-december-2026"
+     "label": "CardWire",
+     "url": "https://cardwire.com/wire/2026-12-04"
+    }
+   ]
+  },
+  {
+   "title": "High-end sealed keeps climbing",
+   "body": "2025-26 Topps Five Star Basketball hobby is averaging $4,174.95 on WaxStat, up from $3,849.95 when we last checked on Dec 2. Topps Chrome Update hobby is averaging $399.95 before Wednesday's release.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Strong demand at the top of sealed basketball. Presale numbers can drop fast after release day.",
+   "links": [
+    {
+     "label": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2025-26-topps-five-star-basketball-hobby-box"
+    },
+    {
+     "label": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-hobby-box"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "Basketball",
+   "sport": "Football",
    "type": "Game",
    "time": "Last night",
-   "title": "Spurs 129, Mavericks 122",
-   "what": "Wembanyama 40, Harper 31, Flagg 38. The Spurs play for a spot in the Cup final on Dec. 8.",
-   "cards": [
-    "wemby-23p",
-    "flagg-25tc"
-   ],
-   "effect": "bullish",
-   "effectText": "Both young stars delivered on national TV.",
-   "links": [
-    {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Hawks 107, 76ers 98",
-   "what": "Aaron Wiggins scored all 18 in the fourth. LeBron had a season-high 28.",
+   "title": "Georgia 34, Texas 17 for the SEC title",
+   "what": "Manning ran for a TD but took a beating. Georgia has won three straight.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "A season high for LeBron in a loss.",
+   "effect": "watch",
+   "effectText": "Manning's health is the card story.",
    "links": [
     {
      "label": "AP",
-     "url": "https://apnews.com/bedcb16920714e777e236a118dcd373e"
+     "url": "https://www.foxsports.com/articles/cfb/no-1-georgia-beats-no-5-texas-3417-to-close-out-sec-title-game-era-with-3rd-straight-championship"
     }
    ]
   },
   {
    "sport": "Football",
-   "type": "Investigation",
-   "time": "Friday",
-   "title": "NFL and union review the handling of Jalen Hurts' blood clots",
-   "what": "Three independent experts will look at his diagnosis, his London start and his travel.",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Indiana 31, UCLA 21 for the Big Ten title",
+   "what": "Hoover threw two TDs. The defending champions are back in the playoff.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "No return date for Hurts.",
+   "effect": "bullish",
+   "effectText": "Another playoff run for Indiana's names.",
    "links": [
     {
-     "label": "Yahoo Sports",
-     "url": "https://ca.sports.yahoo.com/news/live/nfl-news-injury-updates-week-13-163138734.html"
+     "label": "AP",
+     "url": "https://apnews.com/article/indiana-hooosiers-ucla-bruins-score-big-ten-cb816f99437be8484a11a72d8d14978a"
     }
    ]
   },
   {
    "sport": "Football",
    "type": "Injury",
-   "time": "Friday",
-   "title": "Maye out vs. Buffalo; Burrow expected to play",
-   "what": "Penix is questionable after an MRI. Drew Lock needs season-ending elbow surgery.",
+   "time": "Today",
+   "title": "Maye out, Burrow expected to play, Penix questionable",
+   "what": "Watson and Dart are done for the regular season. A.J. Brown is on IR.",
    "cards": [
     "maye-24p"
    ],
    "effect": "watch",
-   "effectText": "Sunday QB news moves football cards most.",
+   "effectText": "QB news moves football cards most.",
    "links": [
     {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-13-injury-report-deshaun-watsons-season-ends-ajb-to-ir-tee-higgins-still-sidelined"
+    },
+    {
+     "label": "Patriots.com",
+     "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
     }
    ]
   },
   {
-   "sport": "Football",
+   "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Utah 34, Texas Tech 33 for the Big 12 title",
-   "what": "Dampier hit Wayshawn Parker with 3 seconds left. Utah is 13-0.",
+   "title": "Celtics 117, Pistons 103",
+   "what": "Tatum 27. Cade Cunningham missed a sixth straight game. Boston plays Atlanta Tuesday.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "A signature moment for Dampier's college cards.",
+   "effect": "watch",
+   "effectText": "No return date for Cunningham.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/college-football/recap/_/gameId/401869533"
+     "url": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Grizzlies 102, Trail Blazers 88",
+   "what": "Cam Spencer had 24. Memphis hosts Wembanyama and the Spurs Tuesday.",
+   "cards": [
+    "wemby-23p"
+   ],
+   "effect": "neutral",
+   "effectText": "Wemby gets a Cup semifinal stage.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401909453"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "Labor",
-   "time": "Friday",
-   "title": "Trump says he would step into the lockout \"at the right point\"",
-   "what": "For now, he said, the sides should fight it out. No trades or signings during the lockout.",
+   "time": "Day 5",
+   "title": "Owners and players take the lockout to the fans",
+   "what": "The salary cap is still the dispute. Trump says he will get involved \"at the right point.\"",
    "cards": [],
    "effect": "neutral",
-   "effectText": "A quiet winter for new-team baseball stories.",
+   "effectText": "Prospects and Chrome Update carry baseball for now.",
    "links": [
     {
-     "label": "Reuters",
-     "url": "https://www.newsobserver.com/sports/article318395124.html"
+     "label": "AP",
+     "url": "https://www.timesobserver.com/sports/local-sports/2026/12/mlb-owners-players-pitching-hard-to-sway-fans/"
     }
    ]
   },
@@ -491,47 +489,39 @@ window.BPM_EDITION = {
    "sport": "Hockey",
    "type": "Game",
    "time": "Last night",
-   "title": "Celebrini scores in a fifth straight game",
-   "what": "The Sharks beat the Islanders 3-2 a night after allowing 10 at MSG.",
+   "title": "Ovechkin scores in his 1,600th game",
+   "what": "Washington beat Calgary 10-3. Colorado won a seventh straight in OT at the Rangers.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "Streaks keep young stars in the spotlight.",
+   "effect": "neutral",
+   "effectText": "Career milestones keep Ovechkin in the news.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-recap-december-4-2026"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Gauthier scores his 25th after a record November",
-   "what": "Anaheim beat Seattle 7-4. He is two behind Draisaitl for the league lead.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "His index is up 31% over 30 days but down 15.9% this week.",
-   "links": [
+     "url": "https://www.nhl.com/news/washington-capitals-calgary-flames-game-recap-december-5-2026"
+    },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nhl/recap?gameId=401892858"
+     "url": "https://www.espn.com/nhl/recap/_/gameId/401892865"
     }
    ]
   },
   {
-   "sport": "Golf",
-   "type": "Tournament",
-   "time": "Friday",
-   "title": "Scheffler leads the Hero; Tiger shoots 75",
-   "what": "Scheffler is at 10 under, one ahead of Schauffele. Woods is 8 over and last.",
+   "sport": "Soccer",
+   "type": "Game",
+   "time": "Saturday",
+   "title": "Chelsea 3, Liverpool 0; Barca go nine clear",
+   "what": "Estevao scored. Raphinha got his 100th Barcelona goal. Leipzig lost their first league game.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Off-season golf rarely moves cards.",
+   "effect": "bullish",
+   "effectText": "A big-stage goal for Estevao.",
    "links": [
     {
-     "label": "PGATour.com",
-     "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/04/round-2-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup"
+     "label": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et"
+    },
+    {
+     "label": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t"
     }
    ]
   },
@@ -539,113 +529,129 @@ window.BPM_EDITION = {
    "sport": "Soccer",
    "type": "Game",
    "time": "Today",
-   "title": "Chelsea vs. Liverpool, 7:30 AM ET",
-   "what": "Liverpool are without Gakpo and Gravenberch. Estevao could be a factor for Chelsea.",
+   "title": "Tottenham vs. Arsenal, 11:30 AM ET",
+   "what": "The league leaders, without Saka, in the 200th North London derby.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Big-club games draw the most European card attention.",
+   "effectText": "The biggest Premier League game of the day.",
    "links": [
     {
-     "label": "This Is Anfield",
-     "url": "https://www.thisisanfield.com/2026/12/chelsea-vs-liverpool-preview-premier-league-team-news-tv/"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-vs-arsenal-match-preview-060400561.html"
     }
    ]
   },
   {
-   "sport": "Soccer",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Bayern top, PSG win 10 straight, Roma lose",
-   "what": "Olise scored for Bayern, PSG won 2-0 at Toulouse, and Bologna beat Roma 1-0.",
+   "sport": "Golf",
+   "type": "Tournament",
+   "time": "Today",
+   "title": "Scheffler and Burns tied at 14 under at the Hero",
+   "what": "Final group at 12:30 PM ET. Niemann won the Australian Open in a playoff.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Olise stays in form for the league leaders.",
+   "effectText": "Off-season golf rarely moves cards.",
    "links": [
     {
-     "label": "Bundesliga.com",
-     "url": "https://www.bundesliga.com/en/bundesliga/live-blog-all-games-fixtures-results-scores-conference"
+     "label": "Golf Channel",
+     "url": "https://www.golfchannel.com/pga-tour/news/scheffler-and-burns-share-the-world-challenge-lead-with-stars-lined-up-behind-them-and-woods-in-last"
     },
     {
-     "label": "Goal",
-     "url": "https://www.goal.com/en/news/bologna-beat-roma-pobega-scores-winner-as-skorupski-saves-malen-penalty/blt7c88f38f9402ced4"
+     "label": "AP",
+     "url": "https://www.goskagit.com/sports/ap/niemann-wins-australian-open-after-tense-playoff-with-hisatsune-mcilroy-fades/article_4e1a4b10-f0a2-5696-9935-2ba1bbf03da5.html"
     }
    ]
   },
   {
    "sport": "WNBA",
-   "type": "Team news",
-   "time": "Friday",
-   "title": "Dream buy the WNBA's largest training center",
-   "what": "It should be ready for 2027 camp. Angel Reese said she \"can't wait to get back.\"",
+   "type": "Coaching",
+   "time": "This week",
+   "title": "Liberty interview Fever coach Stephanie White",
+   "what": "Indiana gave permission. White has one year left on her deal.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Off-season team news around one of the league's top names.",
+   "effect": "watch",
+   "effectText": "A change in Indiana would touch Caitlin Clark.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/wnba/news/angel-reese-atlanta-dream-transformational-new-practice-facility/"
+     "label": "AP",
+     "url": "https://apnews.com/article/liberty-coach-stephanie-white-8929e10d7a4902116ccf2cf8af43914d"
+    }
+   ]
+  },
+  {
+   "sport": "Market",
+   "type": "Hobby",
+   "time": "Friday",
+   "title": "Masterworks to buy Rally",
+   "what": "Trading on Rally pauses while accounts move over in mid-December.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Worth knowing if you hold fractional shares.",
+   "links": [
+    {
+     "label": "Columbia Sports Cards",
+     "url": "https://columbiasportscard.com/blogs/hobby-headlines/rally-to-be-acquired-by-fine-art-platform-masterworks"
     }
    ]
   }
  ],
  "sales": [
   {
-   "title": "1999 Pokemon Base Set 1st Edition booster box (sealed)",
-   "grade": "Factory sealed",
-   "price": 1171200,
-   "venue": "Goldin",
-   "date": "Nov 29",
-   "note": "A record for sealed Pokemon",
-   "url": "https://collectiblesnews.com/2026/11/30/sealed-1999-pokemon-first-edition-base-set-booster-box-sells-for-1-17-million-at-goldin/"
-  },
-  {
-   "title": "1999 Pokemon Best Photo Contest Squirtle (Japanese)",
-   "grade": "CGC 9",
-   "price": 2440000,
-   "venue": "Goldin",
-   "date": "Nov 29",
-   "note": "Top lot of the $23.81M TCG Elite Auction, per TCGCharts",
-   "url": "https://tcgcharts.com/research/market-pulse-4-december-2026"
-  },
-  {
-   "title": "Rayquaza Gold Star #107, Deoxys",
+   "title": "Japanese Corporate History Marnie (Creatures Deck)",
    "grade": "PSA 10",
-   "price": 1689700,
-   "venue": "Goldin",
-   "date": "Nov 29",
-   "note": "Per TCGCharts",
-   "url": "https://tcgcharts.com/research/market-pulse-4-december-2026"
-  },
-  {
-   "title": "1999 Pokemon Base Set 1st Edition Charizard",
-   "grade": "PSA 10",
-   "price": 990000,
+   "price": 84000,
    "venue": "Fanatics Collect",
-   "date": "Nov 20 (paid Dec 2)",
-   "note": "28% below the $1.38M October sale of the same slab, per TCGCharts",
-   "url": "https://tcgcharts.com/research/market-pulse-4-december-2026"
+   "date": "Nov 30",
+   "note": "53 bids, with buyer's premium, per Collectors Trend",
+   "url": "https://collectorstrend.com/blog/marnie-wooper-psa-10-pokemon-cards-132000-fanatics-collect/"
+  },
+  {
+   "title": "Wooper Reverse Holo #81, Team Rocket Returns",
+   "grade": "PSA 10",
+   "price": 48000,
+   "venue": "Fanatics Collect",
+   "date": "Nov 30",
+   "note": "The same grade sold for $9,150 in August, per Collectors Trend",
+   "url": "https://collectorstrend.com/blog/marnie-wooper-psa-10-pokemon-cards-132000-fanatics-collect/"
+  },
+  {
+   "title": "Mega Gardevoir ex Mega Hyper Rare",
+   "grade": "PSA 10",
+   "price": 1650,
+   "venue": "eBay",
+   "date": "Dec 4",
+   "note": "Holding after PSA stopped grading the tier, per CardWire",
+   "url": "https://cardwire.com/wire/2026-12-04"
+  },
+  {
+   "title": "2018-19 Panini Prizm Luka Doncic base rookie",
+   "grade": "PSA 10",
+   "price": 200,
+   "venue": "eBay",
+   "date": "Dec 4",
+   "note": "Unmoved after his 45-point triple-double, per CardWire",
+   "url": "https://cardwire.com/wire/2026-12-04"
   }
  ],
  "watch": [
   {
-   "when": "Today 7:30 AM ET",
-   "what": "Chelsea vs. Liverpool",
-   "why": "The Premier League's big early game"
+   "when": "Today noon ET",
+   "what": "College Football Playoff selection show",
+   "why": "Which college names get a month of national TV"
   },
   {
-   "when": "Today 4 PM ET",
-   "what": "Georgia vs. Texas, SEC Championship",
-   "why": "Arch Manning on the biggest stage"
+   "when": "Today 4:25 PM ET",
+   "what": "Bills at Patriots",
+   "why": "Josh Allen against a Patriots team without Maye"
   },
   {
-   "when": "Tonight 7:30 PM ET",
-   "what": "Celtics at Pistons, NBA Cup quarterfinal",
-   "why": "Is Cade Cunningham in"
+   "when": "Tue Dec 8",
+   "what": "NBA Cup semifinals",
+   "why": "Wembanyama's Spurs at Memphis; Hawks vs. Celtics"
   },
   {
-   "when": "Sun Dec 20",
-   "what": "Heritage Winter Sports Auction closes",
-   "why": "Where the $4M Jordan Game Jersey auto lands"
+   "when": "Wed Dec 9",
+   "what": "Topps Chrome Update Baseball releases",
+   "why": "Hobby boxes average $399.95 before release"
   }
  ],
  "releases": [
@@ -675,12 +681,20 @@ window.BPM_EDITION = {
    "name": "Topps Hoops Basketball"
   },
   {
+   "date": "2026-12-16",
+   "name": "Topps Black and White Baseball"
+  },
+  {
    "date": "2026-12-17",
    "name": "Topps Stadium Club Football"
   },
   {
    "date": "2026-12-18",
    "name": "Panini GTA VI cards"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "One Piece starter decks ST-37 and ST-38"
   }
  ],
  "releasesSource": {
@@ -690,6 +704,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 6,
+  "date": "2026-12-05",
+  "dateLabel": "Sat, Dec 5, 2026",
+  "headline": "Wembanyama 40, Flagg 38, Utah's last-second title, and a stacked Championship Saturday",
+  "tags": [
+   "Wemby 40, Flagg 38",
+   "Utah walk-off",
+   "Chelsea-Liverpool"
+  ]
+ },
  {
   "number": 5,
   "date": "2026-12-04",

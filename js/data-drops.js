@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -14,9 +14,9 @@ window.BPM_DROPS = {
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$525 (eBay listings, Dec 1)",
+     "price": "$524.95 (WaxStat avg, Dec 4)",
      "contents": "20 packs of 4 cards; 80 cards total; 1 autograph guaranteed. The page also estimates about 3 numbered cards, 4 Prism Refractors, and 2 Refractors per box.",
-     "s": 4
+     "s": 5
     },
     {
      "name": "Jumbo Box",
@@ -133,6 +133,10 @@ window.BPM_DROPS = {
     {
      "name": "HobbyMonitor",
      "url": "https://www.hobbymonitor.com/breaks/2026-topps-chrome-football-checklist-hobby-box"
+    },
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"
     }
    ]
   },
@@ -148,9 +152,9 @@ window.BPM_DROPS = {
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$355.00 (eBay ask, Nov 2026)",
+     "price": "$399.95 (WaxStat avg, Dec 6)",
      "contents": "20 packs × 4 cards; 80 cards per box; 1 guaranteed autograph; 2 exclusive parallels.",
-     "s": 0
+     "s": 3
     },
     {
      "name": "Jumbo Box",
@@ -254,6 +258,10 @@ window.BPM_DROPS = {
     {
      "name": "Topps",
      "url": "https://www.topps.com/products/2026-topps-chrome-update-series-baseball-hobby-box"
+    },
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-hobby-box"
     }
    ]
   },
@@ -269,7 +277,7 @@ window.BPM_DROPS = {
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$380 Topps presale; WaxStat avg market $477.45 (Dec 4)",
+     "price": "$380 Topps presale; WaxStat avg market $473.28 (Dec 5)",
      "contents": "6 packs of 5 cards; 6 autographs per box. Hobby-exclusive.",
      "s": 6
     },
@@ -417,9 +425,9 @@ window.BPM_DROPS = {
     },
     {
      "name": "Members Only Box",
-     "price": "$1,939.90 (eBay ask)",
+     "price": "$1,208.28 (WaxStat avg, Dec 6)",
      "contents": "3 packs × 5 cards; 15 cards per box; 2 autographs guaranteed.",
-     "s": 0
+     "s": 2
     }
    ],
    "chase": [
@@ -506,6 +514,10 @@ window.BPM_DROPS = {
     {
      "name": "Chronic Sports Cards",
      "url": "https://chronicsportscards.com/blogs/the-chronicle/2025-26-topps-stadium-club-basketball"
+    },
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2025-26-topps-stadium-club-basketball-members-only-box"
     }
    ]
   },
@@ -2399,6 +2411,78 @@ window.BPM_DROPS = {
     {
      "name": "Topps",
      "url": "https://launches.topps.com/en-US/launch/2026-topps-royalty-wwe-hobby-box"
+    }
+   ]
+  },
+  {
+   "id": "topps-bw-bb-26",
+   "name": "2026 Topps Black and White Baseball",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Baseball",
+   "date": "2026-12-16",
+   "dateNote": "Dec 16, confirmed by Topps per CardWire.",
+   "summary": "A black-and-white themed baseball release in hobby and hobby lite formats.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "",
+     "contents": "",
+     "s": 0
+    },
+    {
+     "name": "Hobby Lite Box",
+     "price": "",
+     "contents": "",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar"
+    }
+   ]
+  },
+  {
+   "id": "op-st37-st38",
+   "name": "One Piece Card Game Starter Decks ST-37 and ST-38",
+   "company": "Bandai",
+   "group": "TCG",
+   "category": "One Piece",
+   "date": "2026-12-18",
+   "dateNote": "Dec 18, per Bandai.",
+   "summary": "Two starter decks: The Desert Princess and the Pirates (ST-37, Red/Blue, Straw Hats and Alabasta) and Baroque Works (ST-38).",
+   "formats": [
+    {
+     "name": "Starter Deck",
+     "price": "$16.99 MSRP",
+     "contents": "51-card deck plus a three-card bonus pack, per CardWire.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "One Piece Card Game",
+     "url": "https://en.onepiece-cardgame.com/products/st37.html"
+    },
+    {
+     "name": "One Piece Card Game",
+     "url": "https://en.onepiece-cardgame.com/products/"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar"
     }
    ]
   }

@@ -1,6 +1,6 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "watch": [
   {
    "product": "2026 Topps Chrome Disney Hobby",
@@ -20,9 +20,9 @@ window.BPM_WAX = {
    "drop": "",
    "base": 2000,
    "baseLabel": "Topps raffle",
-   "now": 3849.95,
+   "now": 4174.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-04",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2025-26-topps-five-star-basketball-hobby-box"
@@ -85,12 +85,12 @@ window.BPM_WAX = {
    "drop": "topps-chrome-fb-26",
    "base": 650,
    "baseLabel": "Presale (approx.)",
-   "now": 525,
-   "nowLabel": "eBay listings",
-   "asOf": "2026-12-01",
+   "now": 524.95,
+   "nowLabel": "WaxStat avg market",
+   "asOf": "2026-12-04",
    "src": {
-    "name": "HobbyMonitor",
-    "url": "https://www.hobbymonitor.com/breaks/2026-topps-chrome-football-checklist-hobby-box"
+    "name": "WaxStat",
+    "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"
    }
   },
   {
@@ -150,9 +150,9 @@ window.BPM_WAX = {
    "drop": "bowman-u-sig-fb-26",
    "base": 380,
    "baseLabel": "Topps presale",
-   "now": 477.45,
+   "now": 473.28,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-bowman-university-signature-football-hobby-box"

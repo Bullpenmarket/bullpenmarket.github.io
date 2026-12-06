@@ -17,10 +17,10 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-05T18:10:00-05:00",
+ "updated": "2026-12-06T05:13:00-05:00",
  "scores": {
   "date": "2026-12-05",
-  "asOf": "2026-12-05T18:10:00-05:00",
+  "asOf": "2026-12-06T05:13:00-05:00",
   "items": [
    {
     "league": "Serie A",
@@ -91,53 +91,273 @@ window.BPM_LIVE = {
     "note": "Moises Caicedo, Emmanuel Emegha and Estevao scored for Chelsea after Liverpool's Bradley Barcola was sent off.",
     "source": "BBC Sport",
     "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et"
+   },
+   {
+    "league": "College Football",
+    "away": "Texas",
+    "awayScore": 17,
+    "home": "Georgia",
+    "homeScore": 34,
+    "status": "Final",
+    "teams": [
+     "college-texas",
+     "college-georgia"
+    ],
+    "note": "SEC title, Georgia's third straight. Manning threw for 194 yards and ran for a TD; Stockton threw for 255.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia"
+   },
+   {
+    "league": "College Football",
+    "away": "UCLA",
+    "awayScore": 21,
+    "home": "Indiana",
+    "homeScore": 31,
+    "status": "Final",
+    "teams": [
+     "college-ucla",
+     "college-indiana"
+    ],
+    "note": "Big Ten title. Hoover threw two TDs and Indiana ran for 188 yards.",
+    "source": "AP",
+    "url": "https://apnews.com/article/indiana-hooosiers-ucla-bruins-score-big-ten-cb816f99437be8484a11a72d8d14978a"
+   },
+   {
+    "league": "NBA",
+    "away": "Boston Celtics",
+    "awayScore": 117,
+    "home": "Detroit Pistons",
+    "homeScore": 103,
+    "status": "Final",
+    "teams": [
+     "nba-boston-celtics",
+     "nba-detroit-pistons"
+    ],
+    "note": "NBA Cup quarterfinal. Tatum 27, Pritchard 23. Boston plays Atlanta Tuesday.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons"
+   },
+   {
+    "league": "NBA",
+    "away": "Memphis Grizzlies",
+    "awayScore": 102,
+    "home": "Portland Trail Blazers",
+    "homeScore": 88,
+    "status": "Final",
+    "teams": [
+     "nba-memphis-grizzlies",
+     "nba-portland-trail-blazers"
+    ],
+    "note": "NBA Cup quarterfinal. Cam Spencer had 24 with five threes. Memphis hosts the Spurs.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909453"
+   },
+   {
+    "league": "NHL",
+    "away": "Colorado Avalanche",
+    "awayScore": 4,
+    "home": "New York Rangers",
+    "homeScore": 3,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-colorado-avalanche",
+     "nhl-new-york-rangers"
+    ],
+    "note": "Kadri scored in overtime for a seventh straight Colorado win.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/recap/_/gameId/401892865"
+   },
+   {
+    "league": "NHL",
+    "away": "Washington Capitals",
+    "awayScore": 10,
+    "home": "Calgary Flames",
+    "homeScore": 3,
+    "status": "Final",
+    "teams": [
+     "nhl-washington-capitals",
+     "nhl-calgary-flames"
+    ],
+    "note": "Ovechkin scored in his 1,600th game, ending a 21-game drought.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/washington-capitals-calgary-flames-game-recap-december-5-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Detroit Red Wings",
+    "awayScore": 3,
+    "home": "Boston Bruins",
+    "homeScore": 6,
+    "status": "Final",
+    "teams": [
+     "nhl-detroit-red-wings",
+     "nhl-boston-bruins"
+    ],
+    "note": "Geekie scored twice; rookie James Hagens had a goal and an assist.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/detroit-red-wings-boston-bruins-game-recap-december-5-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Dallas Stars",
+    "awayScore": 5,
+    "home": "Vancouver Canucks",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "nhl-dallas-stars",
+     "nhl-vancouver-canucks"
+    ],
+    "note": "Rantanen had two goals and an assist; Oettinger got his 200th win.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/dallas-stars-vancouver-canucks-game-recap-december-5-2026"
+   },
+   {
+    "league": "MLS",
+    "away": "Columbus Crew",
+    "awayScore": 1,
+    "home": "New England Revolution",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-columbus-crew",
+     "soc-new-england-revolution"
+    ],
+    "note": "East semifinal. Carles Gil scored an 89th-minute penalty.",
+    "source": "ESPN",
+    "url": "https://www.espn.co.uk/football/report/_/gameId/401937601"
+   },
+   {
+    "league": "La Liga",
+    "away": "Celta Vigo",
+    "awayScore": 1,
+    "home": "Barcelona",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [
+     "soc-celta-vigo",
+     "soc-barcelona"
+    ],
+    "note": "Raphinha scored twice, including his 100th Barcelona goal.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t"
+   },
+   {
+    "league": "Bundesliga",
+    "away": "Mainz",
+    "awayScore": 3,
+    "home": "RB Leipzig",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-rb-leipzig"
+    ],
+    "note": "Leipzig's first league loss of the season.",
+    "source": "Bundesliga.com",
+    "url": "https://www.bundesliga.com/en/bundesliga/matchday"
+   },
+   {
+    "league": "Premier League",
+    "away": "Manchester City",
+    "awayScore": 1,
+    "home": "Brentford",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-manchester-city",
+     "soc-brentford"
+    ],
+    "note": "City drop points and sit three behind Arsenal.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/live/cm20q6y5w9nnt?page=31"
    }
   ]
  },
  "items": [
   {
    "when": "Dec 5",
-   "sport": "Soccer",
-   "title": "Manchester United beat Coventry 3-1 for Mauricio Pochettino's first win, after a fan protest at their training ground delayed kickoff by 95 minutes",
+   "sport": "College",
+   "title": "Georgia beats Texas 34-17 for a third straight SEC title; Arch Manning finishes banged up",
    "teams": [
-    "soc-manchester-united",
-    "soc-coventry-city"
+    "college-georgia",
+    "college-texas"
    ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/live/cwvg2mj2n88yt?page=2",
-   "cardAngle": "Matheus Cunha's two early goals may keep a Premier League name in the conversation for collectors."
+   "source": "AP",
+   "url": "https://www.foxsports.com/articles/cfb/no-1-georgia-beats-no-5-texas-3417-to-close-out-sec-title-game-era-with-3rd-straight-championship",
+   "cardAngle": "Manning played with tape on his collarbone late."
   },
   {
    "when": "Dec 5",
    "sport": "College",
-   "title": "Wake Forest rallies past Miami 34-31 to win the ACC title and a College Football Playoff berth",
+   "title": "Indiana beats UCLA 31-21 for back-to-back Big Ten titles and a playoff bid",
    "teams": [
-    "college-miami-fl"
+    "college-indiana",
+    "college-ucla"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 5",
-   "sport": "College",
-   "title": "No. 15 St. John's beats No. 6 Arizona 64-62 on Keyshawn Hall's late free throws at Madison Square Garden",
-   "teams": [],
-   "source": "AP via NBC Sports",
-   "url": "https://www.nbcsports.com/mens-college-basketball/news/halls-big-2nd-second-half-and-clutch-free-throws-lift-no-15-st-johns-over-no-6-arizona-64-62",
-   "cardAngle": ""
+   "source": "AP",
+   "url": "https://apnews.com/article/indiana-hooosiers-ucla-bruins-score-big-ten-cb816f99437be8484a11a72d8d14978a",
+   "cardAngle": "The playoff bracket is revealed today at noon ET on ESPN."
   },
   {
    "when": "Dec 5",
    "sport": "NBA",
-   "title": "Spurs beat Mavericks 129-122 to reach the NBA Cup semifinals; Celtics at Pistons and Grizzlies at Trail Blazers decide the other spots tonight",
+   "title": "Celtics beat the Pistons 117-103 behind Tatum's 27 to reach the NBA Cup semifinals",
    "teams": [
-    "nba-san-antonio-spurs",
-    "nba-dallas-mavericks"
+    "nba-boston-celtics",
+    "nba-detroit-pistons"
    ],
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
-   "cardAngle": "The Wembanyama-Flagg matchup keeps both young stars in the spotlight."
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons",
+   "cardAngle": "Cade Cunningham missed a sixth straight game."
+  },
+  {
+   "when": "Dec 5",
+   "sport": "NBA",
+   "title": "Grizzlies beat the Trail Blazers 102-88 and will host Wembanyama's Spurs in Tuesday's semifinal",
+   "teams": [
+    "nba-memphis-grizzlies",
+    "nba-portland-trail-blazers",
+    "nba-san-antonio-spurs"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401909453",
+   "cardAngle": "Cam Spencer scored 24."
+  },
+  {
+   "when": "Dec 5",
+   "sport": "NHL",
+   "title": "Ovechkin ends a 21-game goal drought in his 1,600th game as the Capitals beat Calgary 10-3",
+   "teams": [
+    "nhl-washington-capitals",
+    "nhl-calgary-flames"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/washington-capitals-calgary-flames-game-recap-december-5-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 5",
+   "sport": "Soccer",
+   "title": "Carles Gil's late penalty sends New England past Columbus and into the MLS East final",
+   "teams": [
+    "soc-new-england-revolution",
+    "soc-columbus-crew"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.co.uk/football/report/_/gameId/401937601",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 6",
+   "sport": "Golf",
+   "title": "Joaquin Niemann wins the Australian Open in a playoff; Rory McIlroy fades with a closing 73",
+   "teams": [
+    "golf-dp-world-tour",
+    "golf-rory-mcilroy"
+   ],
+   "source": "AP",
+   "url": "https://www.goskagit.com/sports/ap/niemann-wins-australian-open-after-tense-playoff-with-hisatsune-mcilroy-fades/article_4e1a4b10-f0a2-5696-9935-2ba1bbf03da5.html",
+   "cardAngle": ""
   }
  ],
  "golf": []
