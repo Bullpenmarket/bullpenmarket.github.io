@@ -654,5 +654,39 @@
   ],
   "subset": "Base Set",
   "gemrate_id": "d8ef6b4645a24465f43db219f010ecf021bc8f5b"
+ },
+ "2024-25 Upper Deck Young Guns Macklin Celebrini": {
+  "description": "Macklin Celebrini 2024 Upper Deck Hockey",
+  "player": "Macklin Celebrini",
+  "set": "2024 Upper Deck Hockey",
+  "number": "451",
+  "variant": "Base",
+  "card_id": "1760883490860x820578442882311700",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1770876333577x126388679101755440/resize",
+  "category": "Hockey",
+  "category_group": "Sports Cards",
+  "set_type": "Upper Deck Hockey",
+  "7 Day Sales": 43,
+  "30 Day Sales": 186,
+  "rookie": true,
+  "gain": -6.8,
+  "gain_30day": -11.11,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "1957.3"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "400.0"
+   },
+   {
+    "grade": "Raw",
+    "price": "294.57"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "29018c7038d6bca82579b07fc5c838f5adf25ba2"
  }
 }
