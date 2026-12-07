@@ -586,5 +586,73 @@
   ],
   "subset": "Base Set",
   "gemrate_id": "2dc4b6fb269e01095c6065ef7bf6879582143887"
+ },
+ "2025 Panini Prizm Shedeur Sanders rookie": {
+  "description": "Shedeur Sanders 2025 Panini Prizm Football",
+  "player": "Shedeur Sanders",
+  "set": "2025 Panini Prizm Football",
+  "number": "302",
+  "variant": "Base",
+  "card_id": "1768673559877x318142869955092540",
+  "image": "https://942284f33c575895b4be9de571ca6e40.cdn.bubble.io/d112/f1768951173779x497833322348545860/resize",
+  "category": "Football",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm Football",
+  "7 Day Sales": 24,
+  "30 Day Sales": 38,
+  "rookie": false,
+  "gain": 12.12,
+  "gain_30day": -15.58,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "37.0"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "19.5"
+   },
+   {
+    "grade": "Raw",
+    "price": "1.32"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "1ad59e03d9bcfcb019e731620a9f8ae76dcbdce1"
+ },
+ "2023 Panini Prizm Jahmyr Gibbs rookie": {
+  "description": "Jahmyr Gibbs 2023 Panini Prizm Football",
+  "player": "Jahmyr Gibbs",
+  "set": "2023 Panini Prizm Football",
+  "number": "331",
+  "variant": "Base",
+  "card_id": "1704769876204x351176249315925400",
+  "image": "https://nkzgyskcdwthqgdvrnak.supabase.co/storage/v1/object/public/card-images/1704769876204x351176249315925400/raw-1795535595383-3bddc7c7.jpg",
+  "category": "Football",
+  "category_group": "Sports Cards",
+  "set_type": "Panini Prizm Football",
+  "7 Day Sales": 78,
+  "30 Day Sales": 249,
+  "rookie": true,
+  "gain": 93.8,
+  "gain_30day": 112.37,
+  "stats_grade": "PSA 10",
+  "prices": [
+   {
+    "grade": "PSA 10",
+    "price": "250.0"
+   },
+   {
+    "grade": "PSA 9",
+    "price": "27.0"
+   },
+   {
+    "grade": "Raw",
+    "price": "3.26"
+   }
+  ],
+  "subset": "Base Set",
+  "gemrate_id": "d8ef6b4645a24465f43db219f010ecf021bc8f5b"
  }
 }
