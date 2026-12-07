@@ -1,7 +1,109 @@
 /* Card & Player of the Week. Updated weekly (Mondays) — see ops/DAILY.md. */
 window.BPM_WEEK = {
- "week": "Week of Nov 30, 2026",
+ "week": "Week of Dec 7, 2026",
  "picks": [
+  {
+   "type": "Card of the Week",
+   "title": "2005 Japanese PLAY Promo Gold Star Espeon #025",
+   "player": "Espeon",
+   "team": "",
+   "teamName": "Pokemon TCG",
+   "league": "TCG",
+   "why": [
+    "A PSA 10 sold for $1,952,000 in Goldin's Fall Goldin 100, per CollectiblesNews.",
+    "It was a Players Club reward in Japan that took 40,000 points to earn, and PSA had graded only 38 examples a 10.",
+    "It is the sixth Pokemon item to top $1 million at Goldin in about a week, alongside a Pokemon Snap Squirtle and a Gold Star Rayquaza."
+   ],
+   "risk": "Seven-figure sales are thin markets with few buyers. One result does not set a price for lower grades, and auction totals include buyer's premium.",
+   "stats": [
+    [
+     "Sale",
+     "$1,952,000"
+    ],
+    [
+     "Grade",
+     "PSA 10 (pop 38)"
+    ],
+    [
+     "Venue",
+     "Goldin, Dec 7"
+    ]
+   ],
+   "links": [
+    {
+     "label": "Goldin results",
+     "url": "https://goldin.co/results"
+    },
+    {
+     "label": "eBay sold: Gold Star Espeon",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=gold+star+espeon+play+promo&LH_Sold=1&LH_Complete=1"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CollectiblesNews",
+     "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/"
+    },
+    {
+     "name": "Pricing Culture",
+     "url": "https://pricingculture.com/auctions/results"
+    }
+   ]
+  },
+  {
+   "type": "Player of the Week",
+   "title": "Shedeur Sanders",
+   "player": "Shedeur Sanders",
+   "team": "nfl-cleveland-browns",
+   "teamName": "Cleveland Browns",
+   "league": "NFL",
+   "why": [
+    "Threw two touchdowns as Cleveland beat the AFC North-leading Bengals 27-10, per AP.",
+    "Went 14 of 21 for 209 yards in his second start, per the Browns, with the defense sacking Joe Burrow five times.",
+    "The Browns are 7-5 and in the AFC playoff race, per NBC Sports Chicago."
+   ],
+   "risk": "Two starts is a small sample. Young QB cards swing hard week to week, and one bad game can erase a gain.",
+   "stats": [
+    [
+     "Line",
+     "14-21, 209 yds, 2 TD"
+    ],
+    [
+     "Result",
+     "27-10 vs. CIN"
+    ],
+    [
+     "Record",
+     "7-5"
+    ]
+   ],
+   "links": [
+    {
+     "label": "eBay sold: Sanders Prizm RC",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=2025+Panini+Prizm+Shedeur+Sanders+rookie&LH_Sold=1&LH_Complete=1"
+    },
+    {
+     "label": "Card Search",
+     "url": "search.html?q=Shedeur+Sanders"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/bengals-browns-score-416c46a009d2695983938c04dbf2ebcc"
+    },
+    {
+     "name": "Cleveland Browns",
+     "url": "https://www.clevelandbrowns.com/news/browns-27-bengals-10-final-score-stats-game-recap"
+    },
+    {
+     "name": "NBC Sports Chicago",
+     "url": "https://www.nbcchicago.com/news/sports/nfl/steelers-texans-score-mason-rudolph-stroud/4025618/?amp"
+    }
+   ]
+  }
+ ],
+ "past": [
   {
    "type": "Card of the Week",
    "title": "2026 Topps Chrome Fernando Mendoza Rookie",
@@ -64,7 +166,8 @@ window.BPM_WEEK = {
      "name": "Cardsmiths Breaks",
      "url": "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-football/"
     }
-   ]
+   ],
+   "week": "Week of Nov 30, 2026"
   },
   {
    "type": "Player of the Week",
@@ -124,8 +227,8 @@ window.BPM_WEEK = {
      "name": "Cardsmiths Breaks",
      "url": "https://cardsmithsbreaks.com/full-checklist/2025-26-topps-merlin-uefa-club-competitions-soccer/"
     }
-   ]
+   ],
+   "week": "Week of Nov 30, 2026"
   }
- ],
- "past": []
+ ]
 };

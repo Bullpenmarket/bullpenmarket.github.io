@@ -1,6 +1,6 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "watch": [
   {
    "product": "2026 Topps Chrome Disney Hobby",
@@ -22,7 +22,7 @@ window.BPM_WAX = {
    "baseLabel": "Topps raffle",
    "now": 4174.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-06",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2025-26-topps-five-star-basketball-hobby-box"

@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -1983,7 +1983,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-07",
-   "dateNote": "Dec 7 at 2 PM ET on Topps EQL. Moved from Nov 13.",
+   "dateNote": "Dec 7 at 1 PM ET on Topps EQL, open for one hour, per Breaking Analytics.",
    "summary": "A tribute to the 1911 T205 tobacco cards, sold as four-box cartons.",
    "formats": [
     {
@@ -2006,6 +2006,10 @@ window.BPM_DROPS = {
     {
      "name": "CardWire",
      "url": "https://cardwire.com/calendar/sports/topps"
+    },
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-t205-baseball/"
     }
    ]
   },
@@ -2483,6 +2487,39 @@ window.BPM_DROPS = {
     {
      "name": "CardWire",
      "url": "https://cardwire.com/calendar"
+    }
+   ]
+  },
+  {
+   "id": "topps-museum-wbc-26",
+   "name": "2026 Topps Museum Collection World Baseball Classic",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Baseball",
+   "date": "2026-12-07",
+   "dateNote": "Presale on Topps EQL Dec 7 at noon ET, per ChaseLedger. Ship date not announced.",
+   "summary": "A premium Museum Collection release built around the World Baseball Classic. Yaykey reports game-used base pieces in the box. Topps has not announced the price or configuration.",
+   "formats": [
+    {
+     "name": "Box",
+     "price": "",
+     "contents": "Not announced.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "ChaseLedger",
+     "url": "https://thechaseledger.com/sports-card-release-calendar"
+    },
+    {
+     "name": "Yaykey",
+     "url": "https://www.yaykey.com/en/knowledge/topps-t205-wbc-museum-release/"
     }
    ]
   }

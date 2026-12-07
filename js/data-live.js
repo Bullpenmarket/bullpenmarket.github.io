@@ -17,11 +17,203 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-06T18:15:00-05:00",
+ "updated": "2026-12-07T05:12:00-05:00",
  "scores": {
   "date": "2026-12-06",
-  "asOf": "2026-12-06T18:15:00-05:00",
+  "asOf": "2026-12-07T05:12:00-05:00",
   "items": [
+   {
+    "league": "NFL",
+    "away": "Houston Texans",
+    "awayScore": 10,
+    "home": "Pittsburgh Steelers",
+    "homeScore": 13,
+    "status": "Final",
+    "teams": [
+     "nfl-houston-texans",
+     "nfl-pittsburgh-steelers"
+    ],
+    "note": "Sunday Night Football. Boswell won it as time ran out; Pittsburgh leads the AFC North.",
+    "source": "The Athletic",
+    "url": "https://www.nytimes.com/athletic/7842905/2026/12/06/texans-steelers-nfl-week-13-score-result-takeaways"
+   },
+   {
+    "league": "NBA",
+    "away": "Sacramento Kings",
+    "awayScore": 102,
+    "home": "Denver Nuggets",
+    "homeScore": 115,
+    "status": "Final",
+    "teams": [
+     "nba-sacramento-kings",
+     "nba-denver-nuggets"
+    ],
+    "note": "Jokic had a 30-point triple-double, his 204th.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401937102"
+   },
+   {
+    "league": "NBA",
+    "away": "Los Angeles Lakers",
+    "awayScore": 117,
+    "home": "Oklahoma City Thunder",
+    "homeScore": 113,
+    "status": "Final",
+    "teams": [
+     "nba-los-angeles-lakers",
+     "nba-oklahoma-city-thunder"
+    ],
+    "note": "Luka 27, Reaves 26 with 12 in the fourth.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937101"
+   },
+   {
+    "league": "NBA",
+    "away": "LA Clippers",
+    "awayScore": 104,
+    "home": "Minnesota Timberwolves",
+    "homeScore": 105,
+    "status": "Final",
+    "teams": [
+     "nba-la-clippers",
+     "nba-minnesota-timberwolves"
+    ],
+    "note": "Kuminga's dunk with 6.4 seconds left won it.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100"
+   },
+   {
+    "league": "NBA",
+    "away": "Phoenix Suns",
+    "awayScore": 110,
+    "home": "Houston Rockets",
+    "homeScore": 121,
+    "status": "Final",
+    "teams": [
+     "nba-phoenix-suns",
+     "nba-houston-rockets"
+    ],
+    "note": "Sengun scored 35; Houston is 13-1 at home.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937096"
+   },
+   {
+    "league": "NBA",
+    "away": "Washington Wizards",
+    "awayScore": 115,
+    "home": "New York Knicks",
+    "homeScore": 112,
+    "status": "Final",
+    "teams": [
+     "nba-washington-wizards",
+     "nba-new-york-knicks"
+    ],
+    "note": "Anthony Davis had 37 and 16. The Knicks have lost five straight.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937099"
+   },
+   {
+    "league": "NBA",
+    "away": "Milwaukee Bucks",
+    "awayScore": 109,
+    "home": "Utah Jazz",
+    "homeScore": 136,
+    "status": "Final",
+    "teams": [
+     "nba-milwaukee-bucks",
+     "nba-utah-jazz"
+    ],
+    "note": "Ace Bailey 23, rookie Darryn Peterson 21.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937097"
+   },
+   {
+    "league": "NBA",
+    "away": "Orlando Magic",
+    "awayScore": 118,
+    "home": "Cleveland Cavaliers",
+    "homeScore": 105,
+    "status": "Final",
+    "teams": [
+     "nba-orlando-magic",
+     "nba-cleveland-cavaliers"
+    ],
+    "note": "Franz Wagner scored 21 of his 37 in the fourth.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098"
+   },
+   {
+    "league": "NHL",
+    "away": "Edmonton Oilers",
+    "awayScore": 4,
+    "home": "Chicago Blackhawks",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "nhl-edmonton-oilers",
+     "nhl-chicago-blackhawks"
+    ],
+    "note": "Draisaitl had a goal and two assists; McDavid had two assists.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "San Jose Sharks",
+    "awayScore": 2,
+    "home": "Pittsburgh Penguins",
+    "homeScore": 3,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-san-jose-sharks",
+     "nhl-pittsburgh-penguins"
+    ],
+    "note": "Crosby scored twice, including the OT winner. Celebrini had two assists.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/san-jose-sharks-pittsburgh-penguins-game-recap-december-6-2026"
+   },
+   {
+    "league": "NFL",
+    "away": "Buffalo Bills",
+    "awayScore": 24,
+    "home": "New England Patriots",
+    "homeScore": 26,
+    "status": "Final",
+    "teams": [
+     "nfl-buffalo-bills",
+     "nfl-new-england-patriots"
+    ],
+    "note": "The Patriots stopped Josh Allen on fourth-and-goal late. DeVito threw two TDs.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873105"
+   },
+   {
+    "league": "La Liga",
+    "away": "Real Madrid",
+    "awayScore": 1,
+    "home": "Athletic Club",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-real-madrid",
+     "soc-athletic-club"
+    ],
+    "note": "Ten-man Real got a Huijsen equalizer and trail Barcelona by eight.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/report/_/gameId/401882785"
+   },
+   {
+    "league": "MLS",
+    "away": "San Jose Earthquakes",
+    "awayScore": 2,
+    "home": "Vancouver Whitecaps",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [],
+    "note": "West semifinal. Thomas Muller scored twice.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401937447/san-jose-earthquakes-vancouver-whitecaps"
+   },
    {
     "league": "NFL",
     "away": "Washington Commanders",
@@ -146,51 +338,99 @@ window.BPM_LIVE = {
  },
  "items": [
   {
-   "when": "Dec 6",
-   "sport": "NFL",
-   "title": "Lions beat the Falcons 20-12 but lose running back Jahmyr Gibbs and tackle Penei Sewell to injuries, both carted to the locker room",
-   "teams": [
-    "nfl-detroit-lions",
-    "nfl-atlanta-falcons"
-   ],
-   "source": "Reuters",
-   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93115154007?channel=vqx101",
-   "cardAngle": "Gibbs is a leading MVP candidate, so his injury status may draw collector attention until the team gives an update."
+   "when": "Dec 7",
+   "sport": "Market",
+   "title": "A 2005 Japanese Gold Star Espeon PSA 10 sells at Goldin for nearly two million, the sixth Pokemon item over a million there in about a week",
+   "teams": [],
+   "source": "CollectiblesNews",
+   "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/",
+   "cardAngle": "The top of the Pokemon market keeps setting records."
   },
   {
    "when": "Dec 6",
    "sport": "NFL",
-   "title": "Shedeur Sanders throws two touchdown passes and runs for 75 yards as the Browns beat the AFC North-leading Bengals 27-10",
+   "title": "Boswell's walk-off field goal gives the Steelers a 13-10 win over the Texans and first place in the AFC North",
    "teams": [
-    "nfl-cleveland-browns",
-    "nfl-cincinnati-bengals"
+    "nfl-pittsburgh-steelers",
+    "nfl-houston-texans"
    ],
-   "source": "AP",
-   "url": "https://apnews.com/article/bengals-browns-score-416c46a009d2695983938c04dbf2ebcc",
-   "cardAngle": "A strong start for Sanders, with Deshaun Watson out for the year, may keep collectors watching the Browns quarterback spot."
+   "source": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7842905/2026/12/06/texans-steelers-nfl-week-13-score-result-takeaways",
+   "cardAngle": "Houston fell to 5-7."
   },
   {
    "when": "Dec 6",
    "sport": "NFL",
-   "title": "Caleb Williams throws three touchdowns in the rain as the Bears beat the Jaguars 27-9 for their seventh straight win",
+   "title": "Patriots stuff Josh Allen at the 1 late and upset the Bills 26-24 behind Tommy DeVito",
    "teams": [
-    "nfl-chicago-bears",
-    "nfl-jacksonville-jaguars"
+    "nfl-new-england-patriots",
+    "nfl-buffalo-bills"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nfl/recap/_/gameId/401873100",
-   "cardAngle": "A winning streak and a three-touchdown game keep Williams in the conversation among young quarterbacks."
+   "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+   "cardAngle": "New England did it without Drake Maye."
+  },
+  {
+   "when": "Dec 6",
+   "sport": "College",
+   "title": "Playoff bracket set: Georgia, Utah, Notre Dame and Wake Forest get byes; Texas hosts Boise State",
+   "teams": [
+    "college-georgia",
+    "college-utah",
+    "college-notre-dame",
+    "college-texas"
+   ],
+   "source": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7840530/2026/12/06/college-football-playoff-bracket-seeds-schedule/",
+   "cardAngle": "Heisman finalists are named tonight on ESPN."
+  },
+  {
+   "when": "Dec 6",
+   "sport": "NBA",
+   "title": "Luka scores 27 and Reaves 26 as the Lakers win 117-113 at Oklahoma City",
+   "teams": [
+    "nba-los-angeles-lakers",
+    "nba-oklahoma-city-thunder"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401937101",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 6",
+   "sport": "Golf",
+   "title": "Scottie Scheffler shoots 64 to win the Hero World Challenge for a third time",
+   "teams": [
+    "golf-scottie-scheffler",
+    "golf-pga-tour"
+   ],
+   "source": "Hero World Challenge",
+   "url": "https://heroworldchallenge.com/news/scheffler-outduels-young-for-third-victory-at-hero-world-challenge/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 6",
+   "sport": "NHL",
+   "title": "Sidney Crosby scores twice, including the OT winner, as the Penguins beat Celebrini's Sharks 3-2",
+   "teams": [
+    "nhl-pittsburgh-penguins",
+    "nhl-san-jose-sharks"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/san-jose-sharks-pittsburgh-penguins-game-recap-december-6-2026",
+   "cardAngle": ""
   },
   {
    "when": "Dec 6",
    "sport": "Soccer",
-   "title": "Arsenal draw 1-1 at Tottenham after Gabriel's late header answers Mohammed Kudus's volley, leaving the Gunners four points clear",
+   "title": "Ten-man Real Madrid draw 1-1 at Athletic Club and sit eight points behind Barcelona",
    "teams": [
-    "soc-arsenal",
-    "soc-tottenham-hotspur"
+    "soc-real-madrid",
+    "soc-athletic-club",
+    "soc-barcelona"
    ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
+   "source": "ESPN",
+   "url": "https://global.espn.com/football/report/_/gameId/401882785",
    "cardAngle": ""
   }
  ],
