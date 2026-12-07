@@ -1066,3 +1066,6 @@ svg[data-hover]:focus-visible { box-shadow: 0 0 0 2px var(--gold, #E8B23A); bord
   .hs-form { grid-template-columns: minmax(0, 1fr) auto; }
   .hs-label { grid-column: 1 / -1; }
 }
+
+/* Squeezed Card Hedge photos (see js/app.js): show them at true card shape */
+img.img-fix { aspect-ratio: 5 / 7; object-fit: fill !important; }

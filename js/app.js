@@ -627,3 +627,16 @@
   document.addEventListener('focusin', (e) => { const svg = e.target.matches && e.target.matches('svg[data-hover]') ? e.target : null; if (svg) { const h = setup(svg); if (h) show(svg, h, h.i); } });
   document.addEventListener('focusout', (e) => { if (e.target.matches && e.target.matches('svg[data-hover]')) hide(e.target._hv); });
 })();
+
+/* Card Hedge serves some photos squeezed into fixed 705x1200 or 700x1050 files (narrower than a real
+   2.5 x 3.5 in card). Stretch only those back to the true card shape; every other photo keeps its own shape. */
+(function () {
+  const SQUEEZED = { '705x1200': 1, '700x1050': 1 };
+  const fix = (img) => {
+    if (!img || img.tagName !== 'IMG' || !img.naturalWidth) return;
+    if (!/cdn\.bubble\.io|supabase\.co\/storage/.test(img.currentSrc || img.src)) return;
+    if (SQUEEZED[img.naturalWidth + 'x' + img.naturalHeight]) img.classList.add('img-fix');
+  };
+  document.addEventListener('load', (e) => fix(e.target), true);
+  document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('img').forEach((i) => { if (i.complete) fix(i); }));
+})();
