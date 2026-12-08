@@ -1,6 +1,6 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "watch": [
   {
    "product": "2026 Topps Chrome Disney Hobby",
@@ -85,9 +85,9 @@ window.BPM_WAX = {
    "drop": "topps-chrome-fb-26",
    "base": 650,
    "baseLabel": "Presale (approx.)",
-   "now": 524.95,
+   "now": 522.45,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-07",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"

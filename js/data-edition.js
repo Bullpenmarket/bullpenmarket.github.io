@@ -1,180 +1,211 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 8,
- "date": "2026-12-07",
- "dateLabel": "Monday, December 7, 2026",
+ "number": 9,
+ "date": "2026-12-08",
+ "dateLabel": "Tuesday, December 8, 2026",
  "readMinutes": 12,
- "headline": "A $1.95 million Espeon, Shedeur's statement win and a playoff bracket that sends Arch Manning home",
- "dek": "Goldin's Fall Goldin 100 closed with another seven-figure Pokemon card. On the field, Shedeur Sanders beat the Bengals, the Patriots stopped Josh Allen at the 1, Scheffler won in the Bahamas and the playoff bracket is set. Tonight: Heisman finalists and Cowboys at Seahawks.",
+ "headline": "Curry's 47-point return, a Monday night rout in Seattle and the four Heisman finalists",
+ "dek": "Stephen Curry came back from a torn oblique with nine 3-pointers, Scottie Barnes tied a Raptors record with 54, and the Seahawks forced three Dak Prescott turnovers. Tonight: the NBA Cup semifinals on Prime and Barcelona vs. Man City in the Champions League. Topps Chrome Update lands Wednesday at noon.",
  "tonight": {
-  "label": "Monday, Dec 7 · Today & tonight",
+  "label": "Tuesday, Dec 8 · Today & tonight",
   "games": [
    {
-    "league": "NHL",
-    "game": "Avalanche at Islanders",
-    "start": "2026-12-07T13:00:00-05:00",
-    "time": "1:00 PM ET",
-    "tv": "NHL Network",
-    "stakes": "Colorado has won seven straight.",
+    "league": "Soccer",
+    "game": "Barcelona vs. Man City",
+    "start": "2026-12-08T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "Paramount+",
+    "stakes": "Champions League Matchday 6.",
     "teams": [
-     "nhl-colorado-avalanche",
-     "nhl-new-york-islanders"
+     "soc-barcelona",
+     "soc-manchester-city"
     ],
     "players": [
-     "Cale Makar",
-     "Mathew Barzal"
+     "Lamine Yamal",
+     "Erling Haaland"
     ],
-    "angle": "Makar leads Colorado while MacKinnon is still listed as injured.",
+    "angle": "The top soccer card names on the same field.",
     "cards": [],
     "links": [
      {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/colorado-avalanche-new-york-islanders-game-preview-december-7-2026"
+      "label": "UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-phase-fixtures/"
      },
      {
-      "label": "Avalanche",
-      "url": "https://www.nhl.com/avalanche/news/game-preview-12-07-26"
+      "label": "Paramount+",
+      "url": "https://www.paramountplus.com/sneak-peak/uefa-champions-league-matchday-6-2026-schedule/"
      }
     ]
    },
    {
-    "league": "NBA",
-    "game": "Heat at Pacers",
-    "start": "2026-12-07T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "",
-    "stakes": "An East matchup to open the Monday slate.",
+    "league": "Soccer",
+    "game": "Aston Villa vs. PSG",
+    "start": "2026-12-08T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "Paramount+",
+    "stakes": "Champions League Matchday 6.",
     "teams": [
-     "nba-miami-heat",
-     "nba-indiana-pacers"
+     "soc-aston-villa",
+     "soc-paris-saint-germain"
     ],
     "players": [],
-    "angle": "A quieter card night; the NBA Cup semifinals are Tuesday.",
+    "angle": "The European champions in Birmingham.",
     "cards": [],
     "links": [
      {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-ae040f0f5b60ea9be92f2b3cb6dfff51"
+      "label": "UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-phase-fixtures/"
      }
     ]
    },
    {
-    "league": "NHL",
-    "game": "Devils at Rangers",
-    "start": "2026-12-07T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "NHL Network",
-    "stakes": "A Hudson River rivalry game.",
+    "league": "Soccer",
+    "game": "Man United vs. Leipzig",
+    "start": "2026-12-08T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "Paramount+",
+    "stakes": "Champions League Matchday 6 at Old Trafford.",
     "teams": [
-     "nhl-new-jersey-devils",
-     "nhl-new-york-rangers"
+     "soc-manchester-united",
+     "soc-rb-leipzig"
     ],
-    "players": [
-     "Jack Hughes"
-    ],
-    "angle": "Rivalry games in New York draw a big audience.",
+    "players": [],
+    "angle": "United drew Chelsea in the FA Cup on Monday.",
     "cards": [],
     "links": [
      {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-7-2026"
+      "label": "UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-phase-fixtures/"
      }
     ]
    },
    {
-    "league": "NBA",
-    "game": "Nets at Bulls",
-    "start": "2026-12-07T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "",
-    "stakes": "Brooklyn is 6-15.",
+    "league": "NCAAB",
+    "game": "No. 1 Houston vs. No. 24 Alabama",
+    "start": "2026-12-08T18:30:00-05:00",
+    "time": "6:30 PM ET",
+    "tv": "ESPN",
+    "stakes": "Jimmy V Classic at Madison Square Garden. Duke plays Georgia at 9 PM ET.",
     "teams": [
-     "nba-brooklyn-nets",
-     "nba-chicago-bulls"
+     "college-alabama",
+     "college-duke",
+     "college-georgia"
     ],
-    "players": [
-     "Josh Giddey"
-    ],
-    "angle": "A lower-stakes game for collectors.",
+    "players": [],
+    "angle": "A Garden showcase for top college names.",
     "cards": [],
     "links": [
      {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-ae040f0f5b60ea9be92f2b3cb6dfff51"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Warriors at Pelicans",
-    "start": "2026-12-07T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "",
-    "stakes": "Golden State on the road in New Orleans.",
-    "teams": [
-     "nba-golden-state-warriors",
-     "nba-new-orleans-pelicans"
-    ],
-    "players": [
-     "Stephen Curry"
-    ],
-    "angle": "Curry is the card name; check the injury report before tip.",
-    "cards": [],
-    "links": [
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-ae040f0f5b60ea9be92f2b3cb6dfff51"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Cowboys at Seahawks",
-    "start": "2026-12-07T20:15:00-05:00",
-    "time": "8:15 PM ET",
-    "tv": "ABC, ESPN",
-    "stakes": "Monday Night Football. Dallas is 5-7, Seattle 6-5.",
-    "teams": [
-     "nfl-dallas-cowboys",
-     "nfl-seattle-seahawks"
-    ],
-    "players": [
-     "Jaxson Smith-Njigba",
-     "Dak Prescott"
-    ],
-    "angle": "Prime time is the biggest stage of the week. Dallas is without Jake Ferguson.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
+      "label": "ESPN",
+      "url": "https://www.espn.in/mens-college-basketball/story/_/id/50716329/2026-jimmy-v-classic-how-watch-schedule"
      },
      {
-      "label": "ABC",
-      "url": "https://abc.com/news/cd5e63c8-c463-4a5f-b64b-bcda875c5506/category/1138628"
+      "label": "AP",
+      "url": "https://apnews.com/2571ecccff95aec06d6a4c9b66307841"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Celtics at Hawks",
+    "start": "2026-12-08T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "Prime Video",
+    "stakes": "NBA Cup semifinal. Boston has won three straight.",
+    "teams": [
+     "nba-boston-celtics",
+     "nba-atlanta-hawks"
+    ],
+    "players": [
+     "Jaylen Brown"
+    ],
+    "angle": "Atlanta listed CJ McCollum out as of Monday.",
+    "cards": [],
+    "links": [
+     {
+      "label": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     },
+     {
+      "label": "Fanatics Markets",
+      "url": "https://fanaticsmarkets.com/learn/2026-nba-cup-semifinals-preview"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Capitals at Canucks",
-    "start": "2026-12-07T21:00:00-05:00",
-    "time": "9:00 PM ET",
+    "game": "Blackhawks at Penguins",
+    "start": "2026-12-08T19:30:00-05:00",
+    "time": "7:30 PM ET",
     "tv": "",
-    "stakes": "Ovechkin ended his goal drought Saturday.",
+    "stakes": "Crosby won Sunday in OT.",
     "teams": [
-     "nhl-washington-capitals",
-     "nhl-vancouver-canucks"
+     "nhl-chicago-blackhawks",
+     "nhl-pittsburgh-penguins"
     ],
     "players": [
-     "Alex Ovechkin"
+     "Connor Bedard",
+     "Sidney Crosby"
     ],
-    "angle": "Every Ovechkin goal adds to the record chase.",
+    "angle": "Two of hockey's most collected names.",
     "cards": [],
     "links": [
      {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-7-2026"
+      "label": "AP",
+      "url": "https://apnews.com/2571ecccff95aec06d6a4c9b66307841"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Oilers at Wild",
+    "start": "2026-12-08T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "",
+    "stakes": "Edmonton has won four straight.",
+    "teams": [
+     "nhl-edmonton-oilers",
+     "nhl-minnesota-wild"
+    ],
+    "players": [
+     "Connor McDavid"
+    ],
+    "angle": "McDavid is the top modern hockey card.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP",
+      "url": "https://apnews.com/2571ecccff95aec06d6a4c9b66307841"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Spurs at Grizzlies",
+    "start": "2026-12-08T21:30:00-05:00",
+    "time": "9:30 PM ET",
+    "tv": "Prime Video",
+    "stakes": "NBA Cup semifinal. San Antonio is 19-5.",
+    "teams": [
+     "nba-san-antonio-spurs",
+     "nba-memphis-grizzlies"
+    ],
+    "players": [
+     "Victor Wembanyama",
+     "Zach Edey"
+    ],
+    "angle": "Memphis listed rookie Cameron Boozer out as of Monday.",
+    "cards": [
+     "wemby-23p"
+    ],
+    "links": [
+     {
+      "label": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     },
+     {
+      "label": "Fanatics Markets",
+      "url": "https://fanaticsmarkets.com/learn/2026-nba-cup-semifinals-preview"
      }
     ]
    }
@@ -182,36 +213,36 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Market",
-   "text": "A 2005 Japanese Gold Star Espeon PSA 10 sold for $1,952,000 at Goldin. Six Pokemon items have topped $1 million there in about a week.",
+   "tag": "NBA",
+   "text": "NBA Cup semifinals tonight on Prime: Celtics at Hawks at 7 PM ET, Spurs at Grizzlies at 9:30 PM ET.",
    "links": [
     {
-     "label": "CollectiblesNews",
-     "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
     }
    ]
   },
   {
-   "tag": "College",
-   "text": "Georgia is the No. 1 seed. Texas hosts Boise State Dec. 19 or 20; Heisman finalists are named tonight on ESPN starting at 6 PM ET.",
+   "tag": "Soccer",
+   "text": "Champions League: Barcelona vs. Man City, Aston Villa vs. PSG and Man United vs. Leipzig, all at 3 PM ET.",
    "links": [
     {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7840530/2026/12/06/college-football-playoff-bracket-seeds-schedule/"
+     "label": "UEFA",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-phase-fixtures/"
+    }
+   ]
+  },
+  {
+   "tag": "Drops",
+   "text": "Topps Chrome Update Baseball releases Wednesday at noon ET, with signed 1-of-1 Rookie Debut Patch cards.",
+   "links": [
+    {
+     "label": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-chrome-update-series-baseball/"
     },
     {
-     "label": "SpinMoveSports",
-     "url": "https://spinmovesports.com/blog/heisman-finalists-announcement-time/"
-    }
-   ]
-  },
-  {
-   "tag": "NFL",
-   "text": "Cowboys at Seahawks, 8:15 PM ET on ABC and ESPN. Dallas is without Jake Ferguson.",
-   "links": [
-    {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
+     "label": "Kansas City Star",
+     "url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318438736.html?taid=6b16ffe5b6a45a0001ec871c"
     }
    ]
   }
@@ -264,251 +295,241 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Gold Star Espeon brings $1.95 million as the Pokemon high end keeps climbing",
-   "body": "The 2005 Japanese PLAY promo, one of 38 PSA 10s, sold in the Fall Goldin 100. It joins a Pokemon Snap Squirtle ($2,440,000) and a Gold Star Rayquaza ($1,689,700) in a run of six seven-figure Pokemon sales at Goldin in about a week.",
+   "title": "Curry is back, and loudly",
+   "body": "Curry scored 47 with nine 3-pointers in his first game after missing nine with a torn right oblique, and Golden State won 120-119 in New Orleans to end a six-game road losing streak.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Record-level money is going into rare Japanese promos and vintage. It does not carry over to modern pulls.",
+   "effectText": "A big national return night eases the injury worry around one of the most collected modern players.",
    "links": [
     {
-     "label": "CollectiblesNews",
-     "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/"
-    }
-   ]
-  },
-  {
-   "title": "Shedeur Sanders beats the first-place Bengals",
-   "body": "Sanders threw for 209 yards and two touchdowns and Cleveland sacked Joe Burrow five times in a 27-10 win. The Browns are 7-5, and Pittsburgh now leads the AFC North.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "A win over a division leader is the kind of game that moves young QB cards. One game is not a trend.",
-   "links": [
-    {
-     "label": "Cleveland Browns",
-     "url": "https://www.clevelandbrowns.com/news/browns-27-bengals-10-final-score-stats-game-recap"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401937106"
     },
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/bengals-browns-score-416c46a009d2695983938c04dbf2ebcc"
+     "label": "Golden State Warriors",
+     "url": "https://warriors.com/news/gameday-recap-20261207"
     }
    ]
   },
   {
-   "title": "The playoff field is set",
-   "body": "Georgia, Utah, Notre Dame and Wake Forest have byes. Texas hosts Boise State, and Indiana visits BYU for a shot at Georgia. Heisman finalists are named tonight.",
+   "title": "Heisman finalists are set",
+   "body": "Jeremiah Smith, Devon Dampier, Gio Lopez and Darian Mensah head to New York. The winner is named Saturday at 7 PM ET on ABC.",
    "cards": [],
    "effect": "watch",
-   "effectText": "College autographs of playoff and Heisman names tend to get the most December attention.",
+   "effectText": "Bowman University and Bowman Chrome autographs of the finalists usually get the most attention this week.",
    "links": [
     {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7840530/2026/12/06/college-football-playoff-bracket-seeds-schedule/"
+     "label": "NCAA.com",
+     "url": "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four"
     },
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/b75f0708891943f090ef52d01bd226d0"
+     "label": "FOX Sports",
+     "url": "https://www.foxsports.com/stories/college-football/2026-heisman-trophy-finalists"
+    }
+   ]
+  },
+  {
+   "title": "Chrome Update arrives during the lockout",
+   "body": "With no MLB talks in a week, Wednesday's Topps Chrome Update is baseball's biggest card event. It includes signed 1-of-1 Rookie Debut Patch cards; Paul Skenes' sold for $1.11 million in 2025, per the Kansas City Star.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Release week is the most volatile stretch for a hobby box.",
+   "links": [
+    {
+     "label": "Kansas City Star",
+     "url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318438736.html?taid=6b16ffe5b6a45a0001ec871c"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "Football",
+   "sport": "Basketball",
    "type": "Game",
-   "time": "Sunday",
-   "title": "Browns 27, Bengals 10",
-   "what": "Shedeur Sanders threw two TDs; Burrow was sacked five times.",
+   "time": "Last night",
+   "title": "Warriors 120, Pelicans 119",
+   "what": "Curry scored 47 with nine 3s in his return from a torn oblique.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "A statement win for Sanders.",
+   "effectText": "The health question is answered for now.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401937106"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Seahawks 36, Cowboys 10",
+   "what": "Prescott had three turnovers; Charbonnet ran for 111 and two TDs. Dallas is 5-8.",
+   "cards": [],
+   "effect": "bearish",
+   "effectText": "A prime-time loss weighs on Dallas names.",
+   "links": [
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261207_DAL@SEA/"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Award",
+   "time": "Last night",
+   "title": "Heisman finalists named",
+   "what": "Jeremiah Smith, Devon Dampier, Gio Lopez and Darian Mensah. The winner is named Saturday.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "College autographs get their biggest week.",
+   "links": [
+    {
+     "label": "NCAA.com",
+     "url": "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Coaching",
+   "time": "Monday",
+   "title": "Chargers fire OC Mike McDaniel",
+   "what": "Los Angeles is 1-11. Topps NOW also issued a Shedeur Sanders card, on sale until Dec. 10.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Topps NOW print runs depend on orders.",
    "links": [
     {
      "label": "AP",
-     "url": "https://apnews.com/article/bengals-browns-score-416c46a009d2695983938c04dbf2ebcc"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Sunday",
-   "title": "Patriots 26, Bills 24",
-   "what": "New England stuffed Josh Allen at the 1 late, without Drake Maye.",
-   "cards": [
-    "maye-24p"
-   ],
-   "effect": "watch",
-   "effectText": "Maye's fibula is still the Patriots card story.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873105"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Steelers 13, Texans 10",
-   "what": "Boswell won it at the gun; Houston fell to 5-7.",
-   "cards": [],
-   "effect": "bearish",
-   "effectText": "A losing season weighs on Stroud.",
-   "links": [
-    {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7842905/2026/12/06/texans-steelers-nfl-week-13-score-result-takeaways"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Sunday",
-   "title": "Gibbs carted off, then cleared",
-   "what": "Dan Campbell said Gibbs was cleared to return but held out. Sewell was also carted off.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Watch the Lions' injury report this week.",
-   "links": [
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/dan-campbell-provides-encouraging-jahmyr-215710286.html"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Lakers 117, Thunder 113",
-   "what": "Luka 27, Reaves 26. The Lakers are 18-5.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Big nights rarely move common Luka slabs.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401937101"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Jazz 136, Bucks 109",
-   "what": "Ace Bailey 23, rookie Darryn Peterson 21. Jokic had his 204th triple-double in Denver.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Peterson is a top rookie card name.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401937097"
+     "url": "https://apnews.com/article/mike-mcdaniel-chargers-fired-9976d3f7e3c60d2ffd28a74badc74e2d"
     },
     {
+     "label": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/shedeur_sanders_iconic_move_inspires_unexpected_decision_by_topps_trading_cards/s1_17615_44680068"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Raptors 117, Hornets 111",
+   "what": "Scottie Barnes scored a career-high 54, tying the franchise record.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "A record night for Barnes.",
+   "links": [
+    {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401937102"
+     "url": "https://www.espn.com/nba/recap?gameId=401937104"
     }
    ]
   },
   {
    "sport": "Basketball",
    "type": "Schedule",
-   "time": "Tuesday",
-   "title": "NBA Cup semifinals",
-   "what": "Celtics at Hawks 7 PM ET; Spurs at Grizzlies 9:30 PM ET, on Prime Video.",
+   "time": "Tonight",
+   "title": "NBA Cup semifinals on Prime",
+   "what": "Celtics at Hawks at 7 PM ET; Spurs at Grizzlies at 9:30 PM ET. Memphis lists Cameron Boozer out.",
    "cards": [
     "wemby-23p"
    ],
    "effect": "watch",
-   "effectText": "Wemby on a Cup stage.",
+   "effectText": "Wemby vs. Edey with a final spot on the line.",
    "links": [
     {
      "label": "ESPN",
      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
-    }
-   ]
-  },
-  {
-   "sport": "Baseball",
-   "type": "Release",
-   "time": "Wednesday",
-   "title": "Topps Chrome Update lands during the lockout",
-   "what": "Topps lists Dec. 9. The lockout is in day six with no talks reported.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "The new rookies carry baseball for now.",
-   "links": [
-    {
-     "label": "Topps",
-     "url": "https://www.topps.com/products/2026-topps-chrome-update-series-baseball-hobby-box"
     },
     {
-     "label": "AP",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-owners-players-pitching-hard-134642653.html"
+     "label": "Fanatics Markets",
+     "url": "https://fanaticsmarkets.com/learn/2026-nba-cup-semifinals-preview"
     }
    ]
   },
   {
    "sport": "Hockey",
    "type": "Game",
-   "time": "Sunday",
-   "title": "Crosby's OT winner beats the Sharks",
-   "what": "Celebrini had two assists; his goal streak ended at five. Draisaitl had three points in Chicago.",
+   "time": "Last night",
+   "title": "Devils 9, Rangers 2",
+   "what": "An eighth straight win. Cole Hutson extended his rookie point streak to seven in Vancouver.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Two of hockey's most collected names.",
+   "effect": "bullish",
+   "effectText": "Hutson is a fast-rising rookie name.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/san-jose-sharks-pittsburgh-penguins-game-recap-december-6-2026"
+     "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026"
     },
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026"
+     "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026"
+    }
+   ]
+  },
+  {
+   "sport": "Baseball",
+   "type": "League",
+   "time": "Week 1",
+   "title": "Lockout: no talks, TwinsFest canceled",
+   "what": "Chrome Update releases Wednesday with Debut Patch 1/1s.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "New rookies carry baseball for now.",
+   "links": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"
+    },
+    {
+     "label": "FOX 9",
+     "url": "https://www.fox9.com/sports/minnesota-twins-cancel-twinsfest-winter-caravan-due-mlb-lockout"
     }
    ]
   },
   {
    "sport": "Soccer",
-   "type": "Game",
-   "time": "Sunday",
-   "title": "Spurs 1, Arsenal 1; Real Madrid drop points",
-   "what": "Arsenal stay four clear. Ten-man Real draw at Athletic and trail Barcelona by eight.",
+   "type": "Schedule",
+   "time": "Today",
+   "title": "Barcelona vs. Man City",
+   "what": "Champions League Matchday 6. Arsenal host Real Madrid Wednesday. The FA Cup draw set Chelsea vs. Man United.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Arsenal host Real in the Champions League Wednesday.",
+   "effectText": "Yamal vs. Haaland on the biggest club stage.",
    "links": [
     {
-     "label": "BBC Sport",
-     "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+     "label": "UEFA",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-phase-fixtures/"
     },
     {
-     "label": "ESPN",
-     "url": "https://global.espn.com/football/report/_/gameId/401882785"
+     "label": "The FA",
+     "url": "https://www.thefa.com/news/2026/dec/07/emirates-fa-cup-third-round-proper-2026-27-draw-made-20260712"
     }
    ]
   },
   {
    "sport": "Golf",
-   "type": "Tournament",
-   "time": "Sunday",
-   "title": "Scheffler wins the Hero for a third time",
-   "what": "A closing 64 beat Cameron Young by two. Puig edged Justin Rose at the Nedbank.",
+   "type": "Tour",
+   "time": "This week",
+   "title": "Niemann suspended after Australian Open win",
+   "what": "Two DP World Tour events. The Grant Thornton Invitational starts in Naples.",
    "cards": [],
    "effect": "neutral",
    "effectText": "Off-season golf rarely moves cards.",
    "links": [
     {
-     "label": "Hero World Challenge",
-     "url": "https://heroworldchallenge.com/news/scheffler-outduels-young-for-third-victory-at-hero-world-challenge/"
+     "label": "GOLF.com",
+     "url": "https://golf.com/news/ex-liv-star-suspended-dp-world-tour-victory/"
     },
     {
-     "label": "BBC Sport",
-     "url": "https://www.bbc.com/sport/golf/articles/cmy0x1rd2yr4o"
+     "label": "GolfMagic",
+     "url": "https://www.golfmagic.com/tour/pga-tour/grant-thornton-invitational-2026-teams-format-and-prize-money-after-late-withdrawals"
     }
    ]
   },
@@ -516,19 +537,15 @@ window.BPM_EDITION = {
    "sport": "WNBA",
    "type": "League",
    "time": "This month",
-   "title": "Commissioner search heads to the corporate world",
-   "what": "Engelbert leaves Dec. 31. The Liberty also have permission to talk to Fever coach Stephanie White.",
+   "title": "Union to meet commissioner finalists",
+   "what": "Engelbert leaves at the end of December.",
    "cards": [],
    "effect": "watch",
-   "effectText": "A change in Indiana would touch Caitlin Clark.",
+   "effectText": "The next commissioner shapes the next era for Caitlin Clark and the league.",
    "links": [
     {
-     "label": "Just Women's Sports",
-     "url": "https://justwomenssports.com/reads/wnba-commissioner-search-cathy-engelbert-kristyn-cook-allison-feaster-caitlin-clark/"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/liberty-coach-stephanie-white-8929e10d7a4902116ccf2cf8af43914d"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/wnba/articles/wnbpa-leaders-meet-finalists-wnba-235212550.html"
     }
    ]
   }
@@ -540,63 +557,42 @@ window.BPM_EDITION = {
    "price": 1952000,
    "venue": "Goldin",
    "date": "Dec 7",
-   "note": "Fall Goldin 100; one of 38 PSA 10s, per CollectiblesNews",
+   "note": "Fall Goldin 100, per CollectiblesNews",
    "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/"
   },
   {
-   "title": "1999 Pokemon Snap Squirtle",
+   "title": "1997 Upper Deck Game Jersey Michael Jordan auto",
    "grade": "",
-   "price": 2440000,
-   "venue": "Goldin",
-   "date": "Dec 2",
-   "note": "Fall TCG Elite Auction, per CollectiblesNews",
-   "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/"
-  },
-  {
-   "title": "2005 Gold Star Rayquaza",
-   "grade": "",
-   "price": 1689700,
-   "venue": "Goldin",
-   "date": "Dec 2",
-   "note": "Fall TCG Elite Auction, per CollectiblesNews",
-   "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/"
+   "price": 4900000,
+   "venue": "Heritage",
+   "date": "Open",
+   "note": "Current bid with buyer's premium in the Dec. 18-20 Winter Sports Catalog Auction, per The Raz Report citing Sports Collectors Digest. Not a final price.",
+   "url": "https://razmania.com/trading-card/the-raz-report-december-7-2026/"
   }
  ],
  "watch": [
   {
-   "when": "Today 6 PM ET",
-   "what": "Heisman finalists on ESPN",
-   "why": "Which college names get the biggest stage of the year"
+   "when": "Today 3 PM ET",
+   "what": "Barcelona vs. Man City, Villa vs. PSG",
+   "why": "Yamal vs. Haaland in the Champions League"
   },
   {
-   "when": "Today 8:15 PM ET",
-   "what": "Cowboys at Seahawks",
-   "why": "Monday Night Football; Dallas is 5-7"
+   "when": "Today 7 and 9:30 PM ET",
+   "what": "NBA Cup semifinals",
+   "why": "Celtics at Hawks; Wembanyama at Memphis"
   },
   {
-   "when": "Tue Dec 8",
-   "what": "NBA Cup semifinals and Barcelona vs. Man City",
-   "why": "Wembanyama at Memphis; Yamal vs. Haaland"
+   "when": "Wed Dec 9, noon ET",
+   "what": "Topps Chrome Update Baseball",
+   "why": "The biggest baseball release of the month, with Debut Patch 1/1s"
   },
   {
-   "when": "Wed Dec 9",
-   "what": "Topps Chrome Update Baseball and Arsenal vs. Real Madrid",
-   "why": "The biggest baseball release of the month; Mbappe in London"
+   "when": "Sat Dec 12, 7 PM ET",
+   "what": "Heisman Trophy",
+   "why": "Smith, Dampier, Lopez or Mensah"
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-07",
-   "name": "Topps Museum Collection Baseball"
-  },
-  {
-   "date": "2026-12-07",
-   "name": "Topps T205 Baseball"
-  },
-  {
-   "date": "2026-12-07",
-   "name": "Topps Museum Collection World Baseball Classic (presale)"
-  },
   {
    "date": "2026-12-09",
    "name": "Topps Chrome Update Baseball",
@@ -638,6 +634,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 8,
+  "date": "2026-12-07",
+  "dateLabel": "Mon, Dec 7, 2026",
+  "headline": "A $1.95 million Espeon, Shedeur's statement win and a playoff bracket that sends Arch Manning home",
+  "tags": [
+   "Espeon $1.95M",
+   "Playoff bracket",
+   "Shedeur"
+  ]
+ },
  {
   "number": 7,
   "date": "2026-12-06",

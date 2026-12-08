@@ -17,11 +17,146 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-07T18:15:00-05:00",
+ "updated": "2026-12-08T05:12:00-05:00",
  "scores": {
   "date": "2026-12-07",
-  "asOf": "2026-12-07T18:15:00-05:00",
+  "asOf": "2026-12-08T05:12:00-05:00",
   "items": [
+   {
+    "league": "NFL",
+    "away": "Dallas Cowboys",
+    "awayScore": 10,
+    "home": "Seattle Seahawks",
+    "homeScore": 36,
+    "status": "Final",
+    "teams": [
+     "nfl-dallas-cowboys",
+     "nfl-seattle-seahawks"
+    ],
+    "note": "Monday Night Football. Prescott had three turnovers; Charbonnet ran for 111 and two TDs.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261207_DAL@SEA/"
+   },
+   {
+    "league": "NBA",
+    "away": "Golden State Warriors",
+    "awayScore": 120,
+    "home": "New Orleans Pelicans",
+    "homeScore": 119,
+    "status": "Final",
+    "teams": [
+     "nba-golden-state-warriors",
+     "nba-new-orleans-pelicans"
+    ],
+    "note": "Curry scored 47 with nine 3s in his return.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401937106"
+   },
+   {
+    "league": "NBA",
+    "away": "Charlotte Hornets",
+    "awayScore": 111,
+    "home": "Toronto Raptors",
+    "homeScore": 117,
+    "status": "Final",
+    "teams": [
+     "nba-charlotte-hornets",
+     "nba-toronto-raptors"
+    ],
+    "note": "Scottie Barnes scored a career-high 54, tying the franchise record.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401937104"
+   },
+   {
+    "league": "NBA",
+    "away": "Miami Heat",
+    "awayScore": 110,
+    "home": "Indiana Pacers",
+    "homeScore": 138,
+    "status": "Final",
+    "teams": [
+     "nba-miami-heat",
+     "nba-indiana-pacers"
+    ],
+    "note": "Haliburton had a season-high 33 in 21 minutes.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401937103"
+   },
+   {
+    "league": "NBA",
+    "away": "Brooklyn Nets",
+    "awayScore": 118,
+    "home": "Chicago Bulls",
+    "homeScore": 91,
+    "status": "Final",
+    "teams": [
+     "nba-brooklyn-nets",
+     "nba-chicago-bulls"
+    ],
+    "note": "Randle scored 24; Brooklyn's first back-to-back wins of the season.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937105"
+   },
+   {
+    "league": "NHL",
+    "away": "New Jersey Devils",
+    "awayScore": 9,
+    "home": "New York Rangers",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "nhl-new-jersey-devils",
+     "nhl-new-york-rangers"
+    ],
+    "note": "Eighth straight win. Evangelista six points, Hischier five.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Washington Capitals",
+    "awayScore": 4,
+    "home": "Vancouver Canucks",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "nhl-washington-capitals",
+     "nhl-vancouver-canucks"
+    ],
+    "note": "Cole Hutson had a goal and an assist, extending his point streak to seven.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Columbus Blue Jackets",
+    "awayScore": 3,
+    "home": "Tampa Bay Lightning",
+    "homeScore": 2,
+    "status": "Final/SO",
+    "teams": [
+     "nhl-columbus-blue-jackets",
+     "nhl-tampa-bay-lightning"
+    ],
+    "note": "Kent Johnson won it in the shootout; Greaves made 35 saves.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/columbus-blue-jackets-tampa-bay-lightning-game-recap-december-7-2026"
+   },
+   {
+    "league": "NCAAB",
+    "away": "Indiana",
+    "awayScore": 91,
+    "home": "Iowa",
+    "homeScore": 71,
+    "status": "Final",
+    "teams": [
+     "college-indiana",
+     "college-iowa"
+    ],
+    "note": "No. 15 Indiana moved to 10-0; Darren Harris scored 24.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401921882"
+   },
    {
     "league": "NHL",
     "away": "Colorado Avalanche",
@@ -42,97 +177,86 @@ window.BPM_LIVE = {
  "items": [
   {
    "when": "Dec 7",
+   "sport": "NBA",
+   "title": "Stephen Curry scores 47 with nine 3-pointers in his return from a nine-game absence as the Warriors win 120-119 in New Orleans",
+   "teams": [
+    "nba-golden-state-warriors",
+    "nba-new-orleans-pelicans"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap?gameId=401937106",
+   "cardAngle": "He had been out with a torn oblique."
+  },
+  {
+   "when": "Dec 7",
    "sport": "NFL",
-   "title": "Chargers fire offensive coordinator Mike McDaniel after 12 games and a 1-11 start, with Shane Day expected to take over play-calling",
+   "title": "Seahawks force three Dak Prescott turnovers and rout the Cowboys 36-10 on Monday Night Football",
+   "teams": [
+    "nfl-seattle-seahawks",
+    "nfl-dallas-cowboys"
+   ],
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261207_DAL@SEA/",
+   "cardAngle": "Charbonnet ran for 111 yards and two TDs."
+  },
+  {
+   "when": "Dec 7",
+   "sport": "College",
+   "title": "Heisman finalists: Jeremiah Smith, Devon Dampier, Gio Lopez and Darian Mensah",
+   "teams": [
+    "college-ohio-state",
+    "college-utah",
+    "college-miami-fl"
+   ],
+   "source": "NCAA.com",
+   "url": "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four",
+   "cardAngle": "The winner is named Saturday at 7 PM ET on ABC."
+  },
+  {
+   "when": "Dec 7",
+   "sport": "NBA",
+   "title": "Scottie Barnes scores a career-high 54 to tie the Raptors record in a win over Charlotte",
+   "teams": [
+    "nba-toronto-raptors",
+    "nba-charlotte-hornets"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap?gameId=401937104",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 7",
+   "sport": "NHL",
+   "title": "Devils score nine at the Garden for an eighth straight win; Evangelista has six points",
+   "teams": [
+    "nhl-new-jersey-devils",
+    "nhl-new-york-rangers"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 7",
+   "sport": "NHL",
+   "title": "Cole Hutson runs his point streak to seven, a Capitals rookie-defenseman record, in a 4-2 win at Vancouver",
+   "teams": [
+    "nhl-washington-capitals",
+    "nhl-vancouver-canucks"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 7",
+   "sport": "NFL",
+   "title": "Chargers fire offensive coordinator Mike McDaniel after a 1-11 start",
    "teams": [
     "nfl-los-angeles-chargers"
    ],
    "source": "AP",
    "url": "https://apnews.com/article/mike-mcdaniel-chargers-fired-9976d3f7e3c60d2ffd28a74badc74e2d",
-   "cardAngle": "A new play-caller could change how Justin Herbert and the Chargers receivers are used the rest of the season."
-  },
-  {
-   "when": "Dec 7",
-   "sport": "NBA",
-   "title": "Pelicans trade Dejounte Murray to the Suns for Jalen Green, and the Kings fire coach Doug Christie after a 2-19 start",
-   "teams": [
-    "nba-phoenix-suns",
-    "nba-new-orleans-pelicans",
-    "nba-sacramento-kings"
-   ],
-   "source": "NBC Sports",
-   "url": "https://www.nbcsports.com/nba/news/2026-27-nba-news-injury-updates-dec-7-dejounte-murray-traded-coach-doug-christie-fired",
-   "cardAngle": "Green moves to New Orleans and Murray to Phoenix, so both players get new roles worth watching."
-  },
-  {
-   "when": "Dec 7",
-   "sport": "Market",
-   "title": "A 2005 Japanese Gold Star Espeon PSA 10 sells at Goldin for nearly two million, the sixth Pokemon item over a million there in about a week",
-   "teams": [],
-   "source": "CollectiblesNews",
-   "url": "https://collectiblesnews.com/2026/12/07/rare-pokemon-gold-star-espeon-card-sells-for-1-952-million-at-goldin/",
-   "cardAngle": "The top of the Pokemon market keeps setting records."
-  },
-  {
-   "when": "Dec 6",
-   "sport": "NFL",
-   "title": "Boswell's walk-off field goal gives the Steelers a 13-10 win over the Texans and first place in the AFC North",
-   "teams": [
-    "nfl-pittsburgh-steelers",
-    "nfl-houston-texans"
-   ],
-   "source": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7842905/2026/12/06/texans-steelers-nfl-week-13-score-result-takeaways",
-   "cardAngle": "Houston fell to 5-7."
-  },
-  {
-   "when": "Dec 6",
-   "sport": "NFL",
-   "title": "Patriots stuff Josh Allen at the 1 late and upset the Bills 26-24 behind Tommy DeVito",
-   "teams": [
-    "nfl-new-england-patriots",
-    "nfl-buffalo-bills"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
-   "cardAngle": "New England did it without Drake Maye."
-  },
-  {
-   "when": "Dec 6",
-   "sport": "College",
-   "title": "Playoff bracket set: Georgia, Utah, Notre Dame and Wake Forest get byes; Texas hosts Boise State",
-   "teams": [
-    "college-georgia",
-    "college-utah",
-    "college-notre-dame",
-    "college-texas"
-   ],
-   "source": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7840530/2026/12/06/college-football-playoff-bracket-seeds-schedule/",
-   "cardAngle": "Heisman finalists are named tonight on ESPN."
-  },
-  {
-   "when": "Dec 6",
-   "sport": "NBA",
-   "title": "Luka scores 27 and Reaves 26 as the Lakers win 117-113 at Oklahoma City",
-   "teams": [
-    "nba-los-angeles-lakers",
-    "nba-oklahoma-city-thunder"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/game/_/gameId/401937101",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 6",
-   "sport": "Golf",
-   "title": "Scottie Scheffler shoots 64 to win the Hero World Challenge for a third time",
-   "teams": [
-    "golf-scottie-scheffler",
-    "golf-pga-tour"
-   ],
-   "source": "Hero World Challenge",
-   "url": "https://heroworldchallenge.com/news/scheffler-outduels-young-for-third-victory-at-hero-world-challenge/",
    "cardAngle": ""
   }
  ],

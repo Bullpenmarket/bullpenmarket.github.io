@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -147,7 +147,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Scheduled. Release dates can move.",
+   "dateNote": "Dec 9 at 12 PM ET, per Breaking Analytics. Release dates can move.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -262,6 +262,14 @@ window.BPM_DROPS = {
     {
      "name": "WaxStat",
      "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-hobby-box"
+    },
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-chrome-update-series-baseball/"
+    },
+    {
+     "name": "Kansas City Star",
+     "url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318438736.html?taid=6b16ffe5b6a45a0001ec871c"
     }
    ]
   },
@@ -2520,6 +2528,39 @@ window.BPM_DROPS = {
     {
      "name": "Yaykey",
      "url": "https://www.yaykey.com/en/knowledge/topps-t205-wbc-museum-release/"
+    }
+   ]
+  },
+  {
+   "id": "ud-the-cup-2526",
+   "name": "2025-26 Upper Deck The Cup Hockey",
+   "company": "Upper Deck",
+   "group": "Upper Deck",
+   "category": "Hockey",
+   "date": "2026-12-09",
+   "dateNote": "Dec 9, per Card Industry and Lava Cards.",
+   "summary": "Upper Deck's high-end hockey release, known for rookie patch autographs. Upper Deck has not posted price or configuration details we could confirm.",
+   "formats": [
+    {
+     "name": "Hobby box",
+     "price": "",
+     "contents": "Not confirmed.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Card Industry",
+     "url": "https://cardindustry.com/product-releases"
+    },
+    {
+     "name": "Lava Cards",
+     "url": "https://lava.cards/release-calendar/"
     }
    ]
   }
