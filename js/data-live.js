@@ -17,164 +17,96 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-08T05:12:00-05:00",
+ "updated": "2026-12-08T18:15:00-05:00",
  "scores": {
-  "date": "2026-12-07",
-  "asOf": "2026-12-08T05:12:00-05:00",
+  "date": "2026-12-08",
+  "asOf": "2026-12-08T18:15:00-05:00",
   "items": [
    {
-    "league": "NFL",
-    "away": "Dallas Cowboys",
-    "awayScore": 10,
-    "home": "Seattle Seahawks",
-    "homeScore": 36,
-    "status": "Final",
-    "teams": [
-     "nfl-dallas-cowboys",
-     "nfl-seattle-seahawks"
-    ],
-    "note": "Monday Night Football. Prescott had three turnovers; Charbonnet ran for 111 and two TDs.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261207_DAL@SEA/"
-   },
-   {
-    "league": "NBA",
-    "away": "Golden State Warriors",
-    "awayScore": 120,
-    "home": "New Orleans Pelicans",
-    "homeScore": 119,
-    "status": "Final",
-    "teams": [
-     "nba-golden-state-warriors",
-     "nba-new-orleans-pelicans"
-    ],
-    "note": "Curry scored 47 with nine 3s in his return.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401937106"
-   },
-   {
-    "league": "NBA",
-    "away": "Charlotte Hornets",
-    "awayScore": 111,
-    "home": "Toronto Raptors",
-    "homeScore": 117,
-    "status": "Final",
-    "teams": [
-     "nba-charlotte-hornets",
-     "nba-toronto-raptors"
-    ],
-    "note": "Scottie Barnes scored a career-high 54, tying the franchise record.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401937104"
-   },
-   {
-    "league": "NBA",
-    "away": "Miami Heat",
-    "awayScore": 110,
-    "home": "Indiana Pacers",
-    "homeScore": 138,
-    "status": "Final",
-    "teams": [
-     "nba-miami-heat",
-     "nba-indiana-pacers"
-    ],
-    "note": "Haliburton had a season-high 33 in 21 minutes.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401937103"
-   },
-   {
-    "league": "NBA",
-    "away": "Brooklyn Nets",
-    "awayScore": 118,
-    "home": "Chicago Bulls",
-    "homeScore": 91,
-    "status": "Final",
-    "teams": [
-     "nba-brooklyn-nets",
-     "nba-chicago-bulls"
-    ],
-    "note": "Randle scored 24; Brooklyn's first back-to-back wins of the season.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401937105"
-   },
-   {
-    "league": "NHL",
-    "away": "New Jersey Devils",
-    "awayScore": 9,
-    "home": "New York Rangers",
+    "league": "Champions League",
+    "away": "Manchester City",
+    "awayScore": 1,
+    "home": "Barcelona",
     "homeScore": 2,
     "status": "Final",
     "teams": [
-     "nhl-new-jersey-devils",
-     "nhl-new-york-rangers"
+     "soc-manchester-city",
+     "soc-barcelona"
     ],
-    "note": "Eighth straight win. Evangelista six points, Hischier five.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026"
+    "note": "Fermin Lopez and Raphinha scored for Barcelona, and Erling Haaland equalized for City in the 73rd minute before Raphinha's winner.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t"
    },
    {
-    "league": "NHL",
-    "away": "Washington Capitals",
-    "awayScore": 4,
-    "home": "Vancouver Canucks",
-    "homeScore": 2,
+    "league": "Champions League",
+    "away": "Slavia Prague",
+    "awayScore": 5,
+    "home": "Bayern Munich",
+    "homeScore": 3,
     "status": "Final",
     "teams": [
-     "nhl-washington-capitals",
-     "nhl-vancouver-canucks"
+     "soc-bayern-munich"
     ],
-    "note": "Cole Hutson had a goal and an assist, extending his point streak to seven.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026"
+    "note": "Slavia won at the Allianz Arena after trailing in the fifth minute, their first Champions League win since 2007.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt"
    },
    {
-    "league": "NHL",
-    "away": "Columbus Blue Jackets",
-    "awayScore": 3,
-    "home": "Tampa Bay Lightning",
-    "homeScore": 2,
-    "status": "Final/SO",
-    "teams": [
-     "nhl-columbus-blue-jackets",
-     "nhl-tampa-bay-lightning"
-    ],
-    "note": "Kent Johnson won it in the shootout; Greaves made 35 saves.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/columbus-blue-jackets-tampa-bay-lightning-game-recap-december-7-2026"
-   },
-   {
-    "league": "NCAAB",
-    "away": "Indiana",
-    "awayScore": 91,
-    "home": "Iowa",
-    "homeScore": 71,
-    "status": "Final",
-    "teams": [
-     "college-indiana",
-     "college-iowa"
-    ],
-    "note": "No. 15 Indiana moved to 10-0; Darren Harris scored 24.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401921882"
-   },
-   {
-    "league": "NHL",
-    "away": "Colorado Avalanche",
-    "awayScore": 2,
-    "home": "New York Islanders",
+    "league": "Champions League",
+    "away": "Paris Saint-Germain",
+    "awayScore": 1,
+    "home": "Aston Villa",
     "homeScore": 1,
-    "status": "Final/SO",
+    "status": "Final",
     "teams": [
-     "nhl-colorado-avalanche",
-     "nhl-new-york-islanders"
+     "soc-paris-saint-germain",
+     "soc-aston-villa"
     ],
-    "note": "Goalie Ilya Nabokov stopped 27 shots in his NHL debut and Cale Makar scored the shootout winner as Colorado won its eighth straight.",
+    "note": "PSG pulled level late after Villa led at the break, in a rematch of August's Super Cup.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nhl/recap/_/gameId/401892877"
+    "url": "https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germain-aston-villa"
+   },
+   {
+    "league": "Champions League",
+    "away": "RB Leipzig",
+    "awayScore": 1,
+    "home": "Manchester United",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-rb-leipzig",
+     "soc-manchester-united"
+    ],
+    "note": "Mason Mount scored first for United, but Leipzig equalized and United's knockout hopes remain in doubt, per ESPN.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/report/_/gameId/401915371"
    }
   ]
  },
  "items": [
+  {
+   "when": "Dec 8",
+   "sport": "Soccer",
+   "title": "Slavia Prague stun Bayern Munich 5-3 in Munich for their first Champions League win in 19 years",
+   "teams": [
+    "soc-bayern-munich"
+   ],
+   "source": "BBC Sport",
+   "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 8",
+   "sport": "Soccer",
+   "title": "Raphinha scores his 26th goal of the season as Barcelona beat Manchester City 2-1 and top the Champions League table",
+   "teams": [
+    "soc-barcelona",
+    "soc-manchester-city"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401915285",
+   "cardAngle": "Raphinha's form may keep collector attention on Barcelona forwards; nothing here implies a price move."
+  },
   {
    "when": "Dec 7",
    "sport": "NBA",
@@ -201,19 +133,6 @@ window.BPM_LIVE = {
   },
   {
    "when": "Dec 7",
-   "sport": "College",
-   "title": "Heisman finalists: Jeremiah Smith, Devon Dampier, Gio Lopez and Darian Mensah",
-   "teams": [
-    "college-ohio-state",
-    "college-utah",
-    "college-miami-fl"
-   ],
-   "source": "NCAA.com",
-   "url": "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four",
-   "cardAngle": "The winner is named Saturday at 7 PM ET on ABC."
-  },
-  {
-   "when": "Dec 7",
    "sport": "NBA",
    "title": "Scottie Barnes scores a career-high 54 to tie the Raptors record in a win over Charlotte",
    "teams": [
@@ -222,30 +141,6 @@ window.BPM_LIVE = {
    ],
    "source": "ESPN",
    "url": "https://www.espn.com/nba/recap?gameId=401937104",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 7",
-   "sport": "NHL",
-   "title": "Devils score nine at the Garden for an eighth straight win; Evangelista has six points",
-   "teams": [
-    "nhl-new-jersey-devils",
-    "nhl-new-york-rangers"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 7",
-   "sport": "NHL",
-   "title": "Cole Hutson runs his point streak to seven, a Capitals rookie-defenseman record, in a 4-2 win at Vancouver",
-   "teams": [
-    "nhl-washington-capitals",
-    "nhl-vancouver-canucks"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026",
    "cardAngle": ""
   },
   {
