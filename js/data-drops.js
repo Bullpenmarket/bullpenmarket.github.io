@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -147,7 +147,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Dec 9 at 12 PM ET, per Breaking Analytics. Release dates can move.",
+   "dateNote": "Today, Dec 9, at 12 PM ET on Topps.com, per CardWire. 197 Rookie Debut Patch autographs on the current checklist, down from 270 in 2025.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -270,6 +270,10 @@ window.BPM_DROPS = {
     {
      "name": "Kansas City Star",
      "url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318438736.html?taid=6b16ffe5b6a45a0001ec871c"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/article/topps-chrome-update-2026-debut-patches"
     }
    ]
   },

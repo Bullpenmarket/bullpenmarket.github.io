@@ -17,11 +17,144 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-08T18:15:00-05:00",
+ "updated": "2026-12-09T05:11:00-05:00",
  "scores": {
   "date": "2026-12-08",
-  "asOf": "2026-12-08T18:15:00-05:00",
+  "asOf": "2026-12-09T05:11:00-05:00",
   "items": [
+   {
+    "league": "NBA",
+    "away": "San Antonio Spurs",
+    "awayScore": 109,
+    "home": "Memphis Grizzlies",
+    "homeScore": 91,
+    "status": "Final",
+    "teams": [
+     "nba-san-antonio-spurs",
+     "nba-memphis-grizzlies"
+    ],
+    "note": "NBA Cup semifinal. Wembanyama had 35 and 14.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937080"
+   },
+   {
+    "league": "NBA",
+    "away": "Boston Celtics",
+    "awayScore": 111,
+    "home": "Atlanta Hawks",
+    "homeScore": 97,
+    "status": "Final",
+    "teams": [
+     "nba-boston-celtics",
+     "nba-atlanta-hawks"
+    ],
+    "note": "NBA Cup semifinal. Tatum scored 33 with seven 3s.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks"
+   },
+   {
+    "league": "NHL",
+    "away": "Edmonton Oilers",
+    "awayScore": 5,
+    "home": "Minnesota Wild",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "nhl-edmonton-oilers",
+     "nhl-minnesota-wild"
+    ],
+    "note": "McDavid reached 70 points in 33 games; fifth straight Oilers win.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Seattle Kraken",
+    "awayScore": 4,
+    "home": "San Jose Sharks",
+    "homeScore": 5,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-seattle-kraken",
+     "nhl-san-jose-sharks"
+    ],
+    "note": "Will Smith won it in OT; Celebrini had three assists.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-december-8-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Colorado Avalanche",
+    "awayScore": 2,
+    "home": "St. Louis Blues",
+    "homeScore": 5,
+    "status": "Final",
+    "teams": [
+     "nhl-colorado-avalanche",
+     "nhl-st-louis-blues"
+    ],
+    "note": "Snuggerud scored twice; Colorado's eight-game streak ended.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/colorado-avalanche-st-louis-blues-game-recap-december-8-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Chicago Blackhawks",
+    "awayScore": 3,
+    "home": "Pittsburgh Penguins",
+    "homeScore": 5,
+    "status": "Final",
+    "teams": [
+     "nhl-chicago-blackhawks",
+     "nhl-pittsburgh-penguins"
+    ],
+    "note": "Rookie Atley Calvert scored his first two NHL goals.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/chicago-blackhawks-pittsburgh-penguins-game-recap-december-8-2026"
+   },
+   {
+    "league": "NCAAB",
+    "away": "Alabama",
+    "awayScore": 78,
+    "home": "Houston",
+    "homeScore": 84,
+    "status": "Final",
+    "teams": [
+     "college-alabama"
+    ],
+    "note": "Jimmy V Classic. Dedan Thomas Jr. scored all 26 after halftime; Houston is 11-0.",
+    "source": "AP",
+    "url": "https://apnews.com/article/houston-alabama-basketball-score-jimmy-v-classic-d6352ce11e39d4b6c76a9d6cf42a8208"
+   },
+   {
+    "league": "NCAAB",
+    "away": "Georgia",
+    "awayScore": 63,
+    "home": "Duke",
+    "homeScore": 74,
+    "status": "Final",
+    "teams": [
+     "college-georgia",
+     "college-duke"
+    ],
+    "note": "Jimmy V Classic. Freshman Joaquim Boumtje Boumtje had 21 and 11.",
+    "source": "AP",
+    "url": "https://apnews.com/article/duke-georgia-basketball-score-jimmy-v-classic-389ced05347bb2101616ea79e820583f"
+   },
+   {
+    "league": "Champions League",
+    "away": "Club Brugge",
+    "awayScore": 1,
+    "home": "Napoli",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-napoli"
+    ],
+    "note": "Hojlund scored, and De Bruyne won it from the spot.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/"
+   },
    {
     "league": "Champions League",
     "away": "Manchester City",
@@ -86,72 +219,83 @@ window.BPM_LIVE = {
  "items": [
   {
    "when": "Dec 8",
-   "sport": "Soccer",
-   "title": "Slavia Prague stun Bayern Munich 5-3 in Munich for their first Champions League win in 19 years",
+   "sport": "NBA",
+   "title": "Wembanyama scores 35, with 20 in the first quarter, as the Spurs beat Memphis 109-91 to reach the NBA Cup final",
    "teams": [
-    "soc-bayern-munich"
+    "nba-san-antonio-spurs",
+    "nba-memphis-grizzlies"
    ],
-   "source": "BBC Sport",
-   "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401937080",
+   "cardAngle": "Dylan Harper left with a rolled ankle."
+  },
+  {
+   "when": "Dec 8",
+   "sport": "NBA",
+   "title": "Jayson Tatum scores 33 as the Celtics beat the Hawks 111-97 and set up a Friday final against San Antonio",
+   "teams": [
+    "nba-boston-celtics",
+    "nba-atlanta-hawks"
+   ],
+   "source": "NBC Boston",
+   "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-hawks-highlights-score-nba-cup/4061288/",
    "cardAngle": ""
   },
   {
    "when": "Dec 8",
-   "sport": "Soccer",
-   "title": "Raphinha scores his 26th goal of the season as Barcelona beat Manchester City 2-1 and top the Champions League table",
+   "sport": "NHL",
+   "title": "Connor McDavid becomes the fastest to 70 points since Mario Lemieux as the Oilers win 5-1 at Minnesota",
    "teams": [
-    "soc-barcelona",
-    "soc-manchester-city"
+    "nhl-edmonton-oilers",
+    "nhl-minnesota-wild"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/report/_/gameId/401915285",
-   "cardAngle": "Raphinha's form may keep collector attention on Barcelona forwards; nothing here implies a price move."
-  },
-  {
-   "when": "Dec 7",
-   "sport": "NBA",
-   "title": "Stephen Curry scores 47 with nine 3-pointers in his return from a nine-game absence as the Warriors win 120-119 in New Orleans",
-   "teams": [
-    "nba-golden-state-warriors",
-    "nba-new-orleans-pelicans"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap?gameId=401937106",
-   "cardAngle": "He had been out with a torn oblique."
-  },
-  {
-   "when": "Dec 7",
-   "sport": "NFL",
-   "title": "Seahawks force three Dak Prescott turnovers and rout the Cowboys 36-10 on Monday Night Football",
-   "teams": [
-    "nfl-seattle-seahawks",
-    "nfl-dallas-cowboys"
-   ],
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261207_DAL@SEA/",
-   "cardAngle": "Charbonnet ran for 111 yards and two TDs."
-  },
-  {
-   "when": "Dec 7",
-   "sport": "NBA",
-   "title": "Scottie Barnes scores a career-high 54 to tie the Raptors record in a win over Charlotte",
-   "teams": [
-    "nba-toronto-raptors",
-    "nba-charlotte-hornets"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap?gameId=401937104",
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 7",
-   "sport": "NFL",
-   "title": "Chargers fire offensive coordinator Mike McDaniel after a 1-11 start",
+   "when": "Dec 8",
+   "sport": "NHL",
+   "title": "Celebrini has three assists as the Sharks rally from 3-0 down to beat the Kraken 5-4 in overtime",
    "teams": [
-    "nfl-los-angeles-chargers"
+    "nhl-san-jose-sharks",
+    "nhl-seattle-kraken"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-december-8-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 8",
+   "sport": "College",
+   "title": "No. 1 Houston beats Alabama 84-78 at Madison Square Garden behind 26 second-half points from Dedan Thomas Jr.",
+   "teams": [
+    "college-alabama"
    ],
    "source": "AP",
-   "url": "https://apnews.com/article/mike-mcdaniel-chargers-fired-9976d3f7e3c60d2ffd28a74badc74e2d",
+   "url": "https://apnews.com/article/houston-alabama-basketball-score-jimmy-v-classic-d6352ce11e39d4b6c76a9d6cf42a8208",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 8",
+   "sport": "NFL",
+   "title": "Seahawks sign Joe Mixon to the practice squad after rookie Jadarian Price tears his ACL",
+   "teams": [
+    "nfl-seattle-seahawks"
+   ],
+   "source": "ESPN",
+   "url": "https://global.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 8",
+   "sport": "WNBA",
+   "title": "Indiana Fever hire Orlando Magic executive Becky Bonner as general manager",
+   "teams": [
+    "wnba-indiana-fever"
+   ],
+   "source": "USA Today",
+   "url": "https://www.knoxnews.com/story/sports/wnba/2026/12/08/becky-bonner-indiana-fever-hire-gm-orlando-magic/93148495007/",
    "cardAngle": ""
   }
  ],
