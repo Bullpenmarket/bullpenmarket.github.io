@@ -17,228 +17,138 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-09T05:11:00-05:00",
+ "updated": "2026-12-09T18:20:00-05:00",
  "scores": {
-  "date": "2026-12-08",
-  "asOf": "2026-12-09T05:11:00-05:00",
+  "date": "2026-12-09",
+  "asOf": "2026-12-09T18:20:00-05:00",
   "items": [
    {
-    "league": "NBA",
-    "away": "San Antonio Spurs",
-    "awayScore": 109,
-    "home": "Memphis Grizzlies",
-    "homeScore": 91,
-    "status": "Final",
-    "teams": [
-     "nba-san-antonio-spurs",
-     "nba-memphis-grizzlies"
-    ],
-    "note": "NBA Cup semifinal. Wembanyama had 35 and 14.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401937080"
-   },
-   {
-    "league": "NBA",
-    "away": "Boston Celtics",
-    "awayScore": 111,
-    "home": "Atlanta Hawks",
-    "homeScore": 97,
-    "status": "Final",
-    "teams": [
-     "nba-boston-celtics",
-     "nba-atlanta-hawks"
-    ],
-    "note": "NBA Cup semifinal. Tatum scored 33 with seven 3s.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks"
-   },
-   {
-    "league": "NHL",
-    "away": "Edmonton Oilers",
-    "awayScore": 5,
-    "home": "Minnesota Wild",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-minnesota-wild"
-    ],
-    "note": "McDavid reached 70 points in 33 games; fifth straight Oilers win.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Seattle Kraken",
+    "league": "Champions League",
+    "away": "Real Madrid",
     "awayScore": 4,
-    "home": "San Jose Sharks",
-    "homeScore": 5,
-    "status": "Final/OT",
+    "home": "Arsenal",
+    "homeScore": 2,
+    "status": "Final",
     "teams": [
-     "nhl-seattle-kraken",
-     "nhl-san-jose-sharks"
+     "soc-real-madrid",
+     "soc-arsenal"
     ],
-    "note": "Will Smith won it in OT; Celebrini had three assists.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-december-8-2026"
+    "note": "Kylian Mbappe scored twice, Yan Diomande and Jude Bellingham also scored, and Real Madrid are the first team into the last 16. Viktor Gyokeres scored for Arsenal.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401915367"
    },
    {
-    "league": "NHL",
-    "away": "Colorado Avalanche",
+    "league": "Champions League",
+    "away": "Porto",
     "awayScore": 2,
-    "home": "St. Louis Blues",
-    "homeScore": 5,
-    "status": "Final",
-    "teams": [
-     "nhl-colorado-avalanche",
-     "nhl-st-louis-blues"
-    ],
-    "note": "Snuggerud scored twice; Colorado's eight-game streak ended.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/colorado-avalanche-st-louis-blues-game-recap-december-8-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Chicago Blackhawks",
-    "awayScore": 3,
-    "home": "Pittsburgh Penguins",
-    "homeScore": 5,
-    "status": "Final",
-    "teams": [
-     "nhl-chicago-blackhawks",
-     "nhl-pittsburgh-penguins"
-    ],
-    "note": "Rookie Atley Calvert scored his first two NHL goals.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/chicago-blackhawks-pittsburgh-penguins-game-recap-december-8-2026"
-   },
-   {
-    "league": "NCAAB",
-    "away": "Alabama",
-    "awayScore": 78,
-    "home": "Houston",
-    "homeScore": 84,
-    "status": "Final",
-    "teams": [
-     "college-alabama"
-    ],
-    "note": "Jimmy V Classic. Dedan Thomas Jr. scored all 26 after halftime; Houston is 11-0.",
-    "source": "AP",
-    "url": "https://apnews.com/article/houston-alabama-basketball-score-jimmy-v-classic-d6352ce11e39d4b6c76a9d6cf42a8208"
-   },
-   {
-    "league": "NCAAB",
-    "away": "Georgia",
-    "awayScore": 63,
-    "home": "Duke",
-    "homeScore": 74,
-    "status": "Final",
-    "teams": [
-     "college-georgia",
-     "college-duke"
-    ],
-    "note": "Jimmy V Classic. Freshman Joaquim Boumtje Boumtje had 21 and 11.",
-    "source": "AP",
-    "url": "https://apnews.com/article/duke-georgia-basketball-score-jimmy-v-classic-389ced05347bb2101616ea79e820583f"
-   },
-   {
-    "league": "Champions League",
-    "away": "Club Brugge",
-    "awayScore": 1,
-    "home": "Napoli",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "soc-napoli"
-    ],
-    "note": "Hojlund scored, and De Bruyne won it from the spot.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/"
-   },
-   {
-    "league": "Champions League",
-    "away": "Manchester City",
-    "awayScore": 1,
-    "home": "Barcelona",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "soc-manchester-city",
-     "soc-barcelona"
-    ],
-    "note": "Fermin Lopez and Raphinha scored for Barcelona, and Erling Haaland equalized for City in the 73rd minute before Raphinha's winner.",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t"
-   },
-   {
-    "league": "Champions League",
-    "away": "Slavia Prague",
-    "awayScore": 5,
-    "home": "Bayern Munich",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "soc-bayern-munich"
-    ],
-    "note": "Slavia won at the Allianz Arena after trailing in the fifth minute, their first Champions League win since 2007.",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt"
-   },
-   {
-    "league": "Champions League",
-    "away": "Paris Saint-Germain",
-    "awayScore": 1,
-    "home": "Aston Villa",
+    "home": "Liverpool",
     "homeScore": 1,
     "status": "Final",
     "teams": [
-     "soc-paris-saint-germain",
-     "soc-aston-villa"
+     "soc-porto",
+     "soc-liverpool"
     ],
-    "note": "PSG pulled level late after Villa led at the break, in a rematch of August's Super Cup.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germain-aston-villa"
+    "note": "Florian Wirtz put Liverpool ahead before Porto scored twice in the last eight minutes.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-beat-arsenal-seal-last-16-place-2026-12-09/"
    },
    {
     "league": "Champions League",
-    "away": "RB Leipzig",
+    "away": "Inter Milan",
     "awayScore": 1,
-    "home": "Manchester United",
+    "home": "Borussia Dortmund",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-inter-milan",
+     "soc-borussia-dortmund"
+    ],
+    "note": "Maximilian Beier scored Dortmund's stoppage-time winner, per BBC Sport.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cw808jljdgp2t"
+   },
+   {
+    "league": "Champions League",
+    "away": "PSV",
+    "awayScore": 1,
+    "home": "Atletico Madrid",
     "homeScore": 1,
     "status": "Final",
     "teams": [
-     "soc-rb-leipzig",
-     "soc-manchester-united"
+     "soc-psv",
+     "soc-atl-tico-madrid"
     ],
-    "note": "Mason Mount scored first for United, but Leipzig equalized and United's knockout hopes remain in doubt, per ESPN.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/report/_/gameId/401915371"
+    "note": "Atletico went ahead on a first-half penalty by Alex Grimaldo and PSV equalized through Pepi late on.",
+    "source": "Gazzetta dello Sport",
+    "url": "https://www.gazzetta.it/en/football/champions-league/09-12-2026/champions-league-arsenal-2-4-real-madrid-psv-1-1-atletico-madrid-liverpool-1-2-porto.shtml"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 8",
-   "sport": "NBA",
-   "title": "Wembanyama scores 35, with 20 in the first quarter, as the Spurs beat Memphis 109-91 to reach the NBA Cup final",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-memphis-grizzlies"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401937080",
-   "cardAngle": "Dylan Harper left with a rolled ankle."
+   "when": "Dec 9",
+   "sport": "NFL",
+   "title": "The NFL suspends free-agent receiver Tyreek Hill for the rest of the 2026 season, playoffs included, under its personal conduct policy",
+   "teams": [],
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-tyreek-hill-for-the-rest-of-the-2026-season?cid=nbcnews",
+   "cardAngle": "Hill has not signed with a team, so collectors may watch where he lands next year."
   },
   {
-   "when": "Dec 8",
+   "when": "Dec 9",
+   "sport": "Soccer",
+   "title": "Kylian Mbappe scores twice as Real Madrid beat Arsenal 4-2 and become the first team into the Champions League last 16",
+   "teams": [
+    "soc-real-madrid",
+    "soc-arsenal"
+   ],
+   "source": "Reuters",
+   "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-beat-arsenal-seal-last-16-place-2026-12-09/",
+   "cardAngle": "Mbappe, Bellingham and Yan Diomande all scored, which may keep Real Madrid names in collectors' sights."
+  },
+  {
+   "when": "Dec 9",
+   "sport": "Soccer",
+   "title": "Porto score twice late to beat Liverpool 2-1 at Anfield, leaving the English champions outside the top eight",
+   "teams": [
+    "soc-liverpool",
+    "soc-porto"
+   ],
+   "source": "AP via FOX Sports",
+   "url": "https://www.foxsports.com/articles/soccer/champions-league-real-madrid-beats-arsenal-in-sixgoal-thriller-liverpool-shocked-by-porto",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 9",
    "sport": "NBA",
-   "title": "Jayson Tatum scores 33 as the Celtics beat the Hawks 111-97 and set up a Friday final against San Antonio",
+   "title": "Celtics and Spurs reach the NBA Cup final on Friday after Tatum scores 33 and Wembanyama scores 35; Spurs guard Dylan Harper left with an ankle injury",
    "teams": [
     "nba-boston-celtics",
-    "nba-atlanta-hawks"
+    "nba-san-antonio-spurs"
    ],
-   "source": "NBC Boston",
-   "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-hawks-highlights-score-nba-cup/4061288/",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/news/starting-5-december-9-2026",
+   "cardAngle": "A Tatum-Wembanyama final may bring extra attention to both stars."
+  },
+  {
+   "when": "Dec 9",
+   "sport": "MLB",
+   "title": "MLB and the players' union plan to resume labor talks Thursday for the first time since the lockout began",
+   "teams": [],
+   "source": "AP via NBC Sports",
+   "url": "https://www.nbcsports.com/mlb/news/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout",
+   "cardAngle": "Free agent signings and trades remain frozen during the lockout, so offseason moves that often draw collector attention are on hold."
+  },
+  {
+   "when": "Dec 9",
+   "sport": "NFL",
+   "title": "Falcons put quarterback Michael Penix Jr. on injured reserve with a shoulder injury and the Texans place running back David Montgomery on IR",
+   "teams": [
+    "nfl-atlanta-falcons",
+    "nfl-houston-texans"
+   ],
+   "source": "NFL.com",
+   "url": "https://fantasy-www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9",
    "cardAngle": ""
   },
   {
@@ -251,51 +161,6 @@ window.BPM_LIVE = {
    ],
    "source": "NHL.com",
    "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 8",
-   "sport": "NHL",
-   "title": "Celebrini has three assists as the Sharks rally from 3-0 down to beat the Kraken 5-4 in overtime",
-   "teams": [
-    "nhl-san-jose-sharks",
-    "nhl-seattle-kraken"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-december-8-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 8",
-   "sport": "College",
-   "title": "No. 1 Houston beats Alabama 84-78 at Madison Square Garden behind 26 second-half points from Dedan Thomas Jr.",
-   "teams": [
-    "college-alabama"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/houston-alabama-basketball-score-jimmy-v-classic-d6352ce11e39d4b6c76a9d6cf42a8208",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 8",
-   "sport": "NFL",
-   "title": "Seahawks sign Joe Mixon to the practice squad after rookie Jadarian Price tears his ACL",
-   "teams": [
-    "nfl-seattle-seahawks"
-   ],
-   "source": "ESPN",
-   "url": "https://global.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 8",
-   "sport": "WNBA",
-   "title": "Indiana Fever hire Orlando Magic executive Becky Bonner as general manager",
-   "teams": [
-    "wnba-indiana-fever"
-   ],
-   "source": "USA Today",
-   "url": "https://www.knoxnews.com/story/sports/wnba/2026/12/08/becky-bonner-indiana-fever-hire-gm-orlando-magic/93148495007/",
    "cardAngle": ""
   }
  ],
