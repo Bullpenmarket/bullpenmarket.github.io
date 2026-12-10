@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -147,7 +147,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Today, Dec 9, at 12 PM ET on Topps.com, per CardWire. 197 Rookie Debut Patch autographs on the current checklist, down from 270 in 2025.",
+   "dateNote": "Released Dec 9. Topps.com shows hobby and mega boxes sold out as of Dec 10.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -274,6 +274,10 @@ window.BPM_DROPS = {
     {
      "name": "CardWire",
      "url": "https://cardwire.com/article/topps-chrome-update-2026-debut-patches"
+    },
+    {
+     "name": "Topps",
+     "url": "https://www.topps.com/products/2026-topps-chrome-update-series-baseball-jumbo-box"
     }
    ]
   },
@@ -1537,7 +1541,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Soccer",
    "date": "2026-12-10",
-   "dateNote": "Topps.com lists Dec 10. Some calendars showed Dec 3; we follow Topps.",
+   "dateNote": "Releases today, Dec 10. 215 rookies and 129 autographs on the checklist, per The Collector Station.",
    "summary": "Merlin's Champions League chrome returns with Hobby-only Match Ball Signatures and a deep autograph class led by Estêvão, Rio Ngumoha, Franco Mastantuono and Lennart Karl, plus Yamal, Salah and Doué.",
    "formats": [
     {
@@ -1635,6 +1639,10 @@ window.BPM_DROPS = {
     {
      "name": "Cardsmiths Breaks",
      "url": "https://cardsmithsbreaks.com/full-checklist/2025-26-topps-merlin-uefa-club-competitions-soccer/"
+    },
+    {
+     "name": "The Collector Station",
+     "url": "https://app.thecollectorstation.com/releases/topps-merlin-uefa-club-competitions-2025-26"
     }
    ]
   },
