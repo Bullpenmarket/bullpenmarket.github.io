@@ -1,221 +1,184 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 11,
- "date": "2026-12-10",
- "dateLabel": "Thursday, December 10, 2026",
+ "number": 12,
+ "date": "2026-12-11",
+ "dateLabel": "Friday, December 11, 2026",
  "readMinutes": 10,
- "headline": "A Babe Ruth rookie found in a basement, Chrome Update sells out on Topps.com, and Maye is out again tonight",
- "dek": "A 1914 Babe Ruth rookie surfaced in a house cleanout and heads to Heritage in February. Chrome Update hobby boxes are sold out on Topps.com. Mbappe scored twice as Real Madrid won at Arsenal, and the Devils won their ninth straight. Tonight: Tommy DeVito starts for New England against Minnesota, and Curry plays his first home game since his return.",
+ "headline": "Porter and Murphy swap teams, a Jeter 1/1 sets a record, and the NBA Cup final is tonight",
+ "dek": "The Nets sent Michael Porter Jr. to New Orleans for Trey Murphy III in a four-pick deal. A 1999 Gem Masters Derek Jeter 1/1 sold for a record $634,479 at Lelands. Minnesota edged New England 10-9 and McDavid reached 20 goals again. Tonight: Spurs vs. Celtics for the NBA Cup, with Wembanyama questionable.",
  "tonight": {
-  "label": "Thursday, Dec 10 · Today & tonight",
+  "label": "Friday, Dec 11 · Today & tonight",
   "games": [
    {
-    "league": "Soccer",
-    "game": "Jagiellonia vs. Crystal Palace",
-    "start": "2026-12-10T12:45:00-05:00",
-    "time": "12:45 PM ET",
-    "tv": "Paramount+",
-    "stakes": "Europa League Matchday 6.",
+    "league": "Golf",
+    "game": "Grant Thornton Invitational, Round 1",
+    "start": "2026-12-11T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "Golf Channel",
+    "stakes": "Mixed PGA Tour and LPGA teams in Naples, Fla.",
     "teams": [
-     "soc-crystal-palace"
+     "golf-pga-tour",
+     "golf-lpga-tour"
     ],
-    "players": [],
-    "angle": "A Premier League side on the road in Poland.",
+    "players": [
+     "Lydia Ko",
+     "Blades Brown",
+     "Nelly Korda"
+    ],
+    "angle": "Ko teams with 19-year-old Blades Brown.",
     "cards": [],
     "links": [
      {
-      "label": "Real Time Sports",
-      "url": "https://www.realtimesportsapi.com/schedules/europa-league/2026-12-10"
+      "label": "LPGA",
+      "url": "https://www.lpga.com/content_1.aspx"
      },
      {
-      "label": "UEFA",
-      "url": "https://www.uefa.com/uefaeuropaleague/fixtures-results/"
+      "label": "Golfweek",
+      "url": "https://www.galvnews.com/news_reuters/nation/lydia-ko-29-hopes-to-find-some-youthful-energy-with-grant-thornton-partner-blades-brown/article_590d0b39-219b-585b-9032-837b1f7cf2b1.html"
      }
     ]
    },
    {
     "league": "Soccer",
-    "game": "AC Milan vs. Sunderland",
-    "start": "2026-12-10T15:00:00-05:00",
+    "game": "Hamburg vs. Schalke",
+    "start": "2026-12-11T14:30:00-05:00",
+    "time": "2:30 PM ET",
+    "tv": "",
+    "stakes": "Bundesliga Matchday 13.",
+    "teams": [
+     "soc-hamburg"
+    ],
+    "players": [],
+    "angle": "Schalke are 16th with seven points.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/hamburger-sv-vs-fc-schalke-04/liveticker/"
+     },
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/soccer/bundesliga/schedule/20261211/"
+     }
+    ]
+   },
+   {
+    "league": "Soccer",
+    "game": "Elche vs. Sevilla",
+    "start": "2026-12-11T15:00:00-05:00",
     "time": "3:00 PM ET",
-    "tv": "Paramount+",
-    "stakes": "Europa League Matchday 6 at San Siro.",
+    "tv": "ESPN+",
+    "stakes": "LaLiga Friday night.",
     "teams": [
-     "soc-ac-milan",
-     "soc-sunderland"
+     "soc-sevilla"
     ],
     "players": [],
-    "angle": "A big European night at San Siro for a Premier League club.",
+    "angle": "A quieter card night before the weekend slate.",
     "cards": [],
     "links": [
      {
       "label": "Real Time Sports",
-      "url": "https://www.realtimesportsapi.com/schedules/europa-league/2026-12-10"
-     },
-     {
-      "label": "OneFootball",
-      "url": "https://onefootball.com/en/news/europa-league-matchday-6-fixtures-and-standings-43932125"
+      "url": "https://www.realtimesportsapi.com/schedules/la-liga/2026-12-11"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Oilers at Sabres",
-    "start": "2026-12-10T19:00:00-05:00",
+    "game": "Islanders at Hurricanes",
+    "start": "2026-12-11T19:00:00-05:00",
     "time": "7:00 PM ET",
-    "tv": "ESPN+",
-    "stakes": "Edmonton goes for a sixth straight win.",
+    "tv": "",
+    "stakes": "Carolina hosts New York.",
     "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-buffalo-sabres"
+     "nhl-new-york-islanders",
+     "nhl-carolina-hurricanes"
     ],
-    "players": [
-     "Connor McDavid"
-    ],
-    "angle": "McDavid brings a nine-game point streak and 70 points.",
+    "players": [],
+    "angle": "Carolina comes in at 23-4-3.",
     "cards": [],
     "links": [
      {
-      "label": "Oilers",
-      "url": "https://www.nhl.com/oilers/news/preview-oilers-at-sabres-12-10-26"
-     },
+      "label": "The Athletic",
+      "url": "https://www.nytimes.com/athletic/nhl/schedule/2026-12-11/"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Rangers at Red Wings",
+    "start": "2026-12-11T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "NHL Network",
+    "stakes": "Detroit has lost five straight.",
+    "teams": [
+     "nhl-new-york-rangers",
+     "nhl-detroit-red-wings"
+    ],
+    "players": [],
+    "angle": "Two big Original Six card markets.",
+    "cards": [],
+    "links": [
      {
-      "label": "iHeart Sports",
-      "url": "https://sports.iheart.com/content/2026-12-09-oilers-vs-sabres-prediction-picks-dec-10/"
+      "label": "The Athletic",
+      "url": "https://www.nytimes.com/athletic/nhl/schedule/2026-12-11/"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Pistons at 76ers",
-    "start": "2026-12-10T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "",
-    "stakes": "Detroit is 14-8.",
-    "teams": [
-     "nba-detroit-pistons",
-     "nba-philadelphia-76ers"
-    ],
-    "players": [
-     "Cade Cunningham"
-    ],
-    "angle": "Cunningham is one of the most collected young guards.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBA.com",
-      "url": "https://www.nba.com/pistons/game/0022601227-pistons-vs-sixers-philadelphia-pa-12-10-2026"
-     },
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-794b63e6749b706eb4cbfa74a355f604"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Penguins at Panthers",
-    "start": "2026-12-10T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "",
-    "stakes": "Pittsburgh visits Florida.",
-    "teams": [
-     "nhl-pittsburgh-penguins",
-     "nhl-florida-panthers"
-    ],
-    "players": [
-     "Sidney Crosby"
-    ],
-    "angle": "Crosby remains a steady hockey card name.",
-    "cards": [],
-    "links": [
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-794b63e6749b706eb4cbfa74a355f604"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Vikings at Patriots",
-    "start": "2026-12-10T20:15:00-05:00",
-    "time": "8:15 PM ET",
+    "game": "NBA Cup final: Spurs vs. Celtics",
+    "start": "2026-12-11T20:00:00-05:00",
+    "time": "8:00 PM ET",
     "tv": "Prime Video",
-    "stakes": "Thursday Night Football. Minnesota is 9-3, New England 7-5.",
+    "stakes": "The Cup title at Hinkle Fieldhouse in Indianapolis.",
     "teams": [
-     "nfl-minnesota-vikings",
-     "nfl-new-england-patriots"
+     "nba-san-antonio-spurs",
+     "nba-boston-celtics"
     ],
     "players": [
-     "Tommy DeVito",
-     "Drake Maye",
-     "Justin Jefferson"
+     "Victor Wembanyama",
+     "Dylan Harper",
+     "Jayson Tatum",
+     "Jaylen Brown"
     ],
-    "angle": "Maye is out with a fractured fibula; DeVito makes a third straight start.",
+    "angle": "Wembanyama (knee) and Harper (ankle) are questionable.",
     "cards": [],
     "links": [
      {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/schedules"
+      "label": "ESPN",
+      "url": "https://www.espn.com/nba/schedule/_/view/default"
      },
-     {
-      "label": "Patriots.com",
-      "url": "https://www.patriots.com/news/game-preview-patriots-vs-vikings-nfl-week-14"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Thunder at Suns",
-    "start": "2026-12-10T21:00:00-05:00",
-    "time": "9:00 PM ET",
-    "tv": "",
-    "stakes": "Oklahoma City on the road in Phoenix.",
-    "teams": [
-     "nba-oklahoma-city-thunder",
-     "nba-phoenix-suns"
-    ],
-    "players": [
-     "Shai Gilgeous-Alexander"
-    ],
-    "angle": "SGA is one of the top modern basketball card names.",
-    "cards": [],
-    "links": [
      {
       "label": "AP",
-      "url": "https://apnews.com/article/general-news-794b63e6749b706eb4cbfa74a355f604"
-     },
-     {
-      "label": "NBA Calendar",
-      "url": "https://nbacalendar.com/schedule/2026-12-10/"
+      "url": "https://apnews.com/article/general-news-226c384a3d206ef5f2bc455934e8e816"
      }
     ]
    },
    {
-    "league": "NBA",
-    "game": "Nuggets at Warriors",
-    "start": "2026-12-10T22:00:00-05:00",
+    "league": "NHL",
+    "game": "Kings at Sharks",
+    "start": "2026-12-11T22:00:00-05:00",
     "time": "10:00 PM ET",
-    "tv": "",
-    "stakes": "Curry's first home game since returning from a torn oblique.",
+    "tv": "ESPN+",
+    "stakes": "Second game in three nights between the rivals.",
     "teams": [
-     "nba-denver-nuggets",
-     "nba-golden-state-warriors"
+     "nhl-los-angeles-kings",
+     "nhl-san-jose-sharks"
     ],
     "players": [
-     "Stephen Curry",
-     "Nikola Jokic"
+     "Macklin Celebrini",
+     "Ivar Stenberg"
     ],
-    "angle": "Curry scored 47 in his return Monday.",
+    "angle": "Celebrini and rookie Stenberg both bring eight-game point streaks.",
     "cards": [],
     "links": [
      {
-      "label": "Warriors.com",
-      "url": "https://warriors.com/news/gameday-preview-20261210"
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/lak-vs-sjs/2026/12/11/2026020513"
      },
      {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-794b63e6749b706eb4cbfa74a355f604"
+      "label": "Kings",
+      "url": "https://www.nhl.com/kings/schedule/2026/fullseason"
      }
     ]
    }
@@ -223,36 +186,40 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Football",
-   "text": "Drake Maye is out again. Tommy DeVito starts for the Patriots against the Vikings at 8:15 PM ET on Prime Video.",
+   "tag": "Basketball",
+   "text": "NBA Cup final tonight: Spurs vs. Celtics at 8 PM ET on Prime Video. Wembanyama and Harper are questionable.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/fantasy/football/news/patriots-drake-maye-return-to-game-action-not-imminent/"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/spurs-stars-wembanyama-harper-questionable-184609490.html"
     },
     {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/schedules"
+     "label": "AP",
+     "url": "https://apnews.com/article/general-news-226c384a3d206ef5f2bc455934e8e816"
     }
    ]
   },
   {
    "tag": "Drops",
-   "text": "2025-26 Topps Merlin UEFA Club Competitions and 2026-27 Topps Hoops release today.",
+   "text": "Pokemon Mega Greninja ex League Battle Deck and One Piece Illustration Box Vol. 9 release today.",
    "links": [
     {
-     "label": "The Collector Station",
-     "url": "https://app.thecollectorstation.com/releases/topps-merlin-uefa-club-competitions-2025-26"
+     "label": "Game World",
+     "url": "https://shopgameworld.com/news/pokemon-tcg-mega-greninja-ex-league-battle-deck-launches-dec-11/"
+    },
+    {
+     "label": "Bandai",
+     "url": "https://en.onepiece-cardgame.com/products/ib09.html"
     }
    ]
   },
   {
-   "tag": "Soccer",
-   "text": "Europa League today: Sunderland at AC Milan, 3 PM ET on Paramount+.",
+   "tag": "Auctions",
+   "text": "Goldin Sports Elite closes Saturday, Dec. 12.",
    "links": [
     {
-     "label": "Real Time Sports",
-     "url": "https://www.realtimesportsapi.com/schedules/europa-league/2026-12-10"
+     "label": "Auction Report",
+     "url": "https://www.auctionreport.com/the-goldin-sports-elite-auction-ends-december-12-2026/"
     }
    ]
   }
@@ -305,151 +272,151 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "A Babe Ruth rookie found in a cleanout",
-   "body": "A 1914 Baltimore News Ruth graded PSA 1, the 11th known example, turned up in an East Coast basement. Heritage estimates $2 million for its Feb. 27-28 auction.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Finds like this draw new attention to top-end vintage.",
-   "links": [
-    {
-     "label": "Collectibles News",
-     "url": "https://collectiblesnews.com/2026/12/08/newly-discovered-1914-babe-ruth-rookie-card-found-in-basement-heads-to-heritage-auctions/"
-    },
-    {
-     "label": "Sports Collectors Digest",
-     "url": "https://sportscollectorsdigest.com/rare-1914-babe-ruth-rookie-card-a-lottery-find-in-gold-mine-collection"
-    }
-   ]
-  },
-  {
-   "title": "Chrome Update sells out on Topps.com",
-   "body": "Hobby and mega boxes show sold out, and WaxStat had hobby averaging $442.45 this morning, up 8.4% in seven days. Konnor Griffin unveiled his debut patch 1/1.",
+   "title": "A four-pick trade reshuffles two rosters",
+   "body": "Brooklyn gets Trey Murphy III and Jordan Poole; New Orleans gets Michael Porter Jr., Terance Mann, two firsts and two seconds.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Release-week prices are the most volatile; watch where they settle.",
+   "effectText": "New teams change which cards collectors chase.",
    "links": [
     {
-     "label": "Topps",
-     "url": "https://www.topps.com/products/2026-topps-chrome-update-series-baseball-jumbo-box"
+     "label": "NBA.com",
+     "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade"
     },
     {
-     "label": "WaxStat",
-     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-hobby-box"
-    },
-    {
-     "label": "USA Today",
-     "url": "https://www.galvnews.com/news_reuters/nation/konnor-griffin-gets-surreal-debut-patch-topps-chrome-card/article_215969da-a132-5f58-9815-0b8725236676.html"
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7386778/2026/12/11/trey-murphy-trade-pelicans-nets-porter-mann"
     }
    ]
   },
   {
-   "title": "Maye stays out as DeVito starts",
-   "body": "Mike Vrabel said Maye's return from a fractured fibula is still quite a ways away. New England hosts 9-3 Minnesota tonight.",
+   "title": "Jeter 1/1 sets a 1990s record",
+   "body": "A 1999 Metal Universe Gem Masters Jeter graded PSA 8 brought $634,479 at Lelands, topping the $600,000 Jeter record from 2022.",
    "cards": [],
-   "effect": "bearish",
-   "effectText": "A long absence tends to cool a young QB's cards.",
+   "effect": "bullish",
+   "effectText": "1990s insert 1/1s keep proving their top-end demand.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/fantasy/football/news/patriots-drake-maye-return-to-game-action-not-imminent/"
+     "label": "Sports Collectors Digest",
+     "url": "https://sportscollectorsdigest.com/derek-jeter-gem-masters-card-sets-record-pete-rose-jersey-sells-for-six-figures-at-lelands"
+    },
+    {
+     "label": "Collectibles News",
+     "url": "https://collectiblesnews.com/2026/12/06/rare-one-of-one-1999-derek-jeter-gem-masters-card-sets-record-634479-at-lelands/"
+    }
+   ]
+  },
+  {
+   "title": "Wembanyama questionable for the Cup final",
+   "body": "He has a left knee bruise but said he intends to play. Harper has a right ankle sprain.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "A title-game night on Prime Video can move his cards either way.",
+   "links": [
+    {
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7853310/2026/12/10/victory-wembanyama-nba-cup-final-play-injury/"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/spurs-stars-wembanyama-harper-questionable-184609490.html"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Tonight",
-   "title": "Maye out; DeVito starts on TNF",
-   "what": "The Patriots host the Vikings at 8:15 PM ET.",
-   "cards": [],
-   "effect": "bearish",
-   "effectText": "Maye's return is still weeks away.",
-   "links": [
-    {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/fantasy/football/news/patriots-drake-maye-return-to-game-action-not-imminent/"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "League",
-   "time": "Wednesday",
-   "title": "Tyreek Hill suspended for the season",
-   "what": "Includes the playoffs, under the personal conduct policy.",
-   "cards": [],
-   "effect": "bearish",
-   "effectText": "Takes Hill out of the 2026 conversation.",
-   "links": [
-    {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/free-agent-wr-tyreek-hill-suspended-for-rest-of-2026-season-for-violating-personal-conduct-policy"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Wednesday",
-   "title": "Gibbs sits out walkthrough",
-   "what": "Campbell said he is feeling better. Penix and Montgomery went on IR.",
+   "sport": "Basketball",
+   "type": "Trade",
+   "time": "Overnight",
+   "title": "Porter to New Orleans, Murphy to Brooklyn",
+   "what": "Pelicans also get Mann and four picks; Nets get Poole.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Watch Gibbs' practice status before Sunday.",
+   "effectText": "Fresh starts for both forwards.",
    "links": [
     {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9"
+     "label": "NBA.com",
+     "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade"
     }
    ]
   },
   {
    "sport": "Basketball",
-   "type": "Schedule",
+   "type": "Game",
    "time": "Tonight",
-   "title": "Curry's first home game since his return",
-   "what": "Warriors host Denver at 10 PM ET after his 47-point night.",
+   "title": "NBA Cup final: Spurs vs. Celtics",
+   "what": "8 PM ET on Prime Video. Wembanyama and Harper questionable.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Milestone nights keep Curry in the spotlight.",
+   "effectText": "A national stage for Wembanyama.",
    "links": [
     {
-     "label": "Warriors.com",
-     "url": "https://warriors.com/news/gameday-preview-20261210"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/spurs-stars-wembanyama-harper-questionable-184609490.html"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Warriors 142, Nuggets 117",
+   "what": "Rookie Yaxel Lendeborg had 25, 9 and 8; Curry scored 23.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Lendeborg is a rising rookie name.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401937114"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Vikings 10, Patriots 9",
+   "what": "Rookie Jacob Thomas intercepted DeVito with 47 seconds left.",
+   "cards": [],
+   "effect": "bearish",
+   "effectText": "New England is 7-6 with Maye still out.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873109"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Injury",
+   "time": "Thursday",
+   "title": "Gibbs misses practice again",
+   "what": "Burrow upgraded to full; Penix has a Grade 2 AC sprain.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Gibbs' Friday status is the one to watch.",
+   "links": [
+    {
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-10"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "Today",
-   "title": "Lockout talks resume",
-   "what": "First face-to-face meeting since the lockout began.",
+   "time": "Thursday",
+   "title": "Union rejects a 154-game season",
+   "what": "Expanded playoffs also rejected; next session is Dec. 17.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Progress would help baseball sentiment.",
+   "effect": "bearish",
+   "effectText": "No deal in sight yet.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://www.coloradohometownweekly.com/2026/12/08/mlb-lockout-talks/"
-    }
-   ]
-  },
-  {
-   "sport": "Baseball",
-   "type": "Product",
-   "time": "Wednesday",
-   "title": "Griffin unveils his debut patch 1/1",
-   "what": "Chrome Update hobby and mega boxes show sold out on Topps.com.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Debut patches are the set's top chase.",
-   "links": [
-    {
-     "label": "USA Today",
-     "url": "https://www.galvnews.com/news_reuters/nation/konnor-griffin-gets-surreal-debut-patch-topps-chrome-card/article_215969da-a132-5f58-9815-0b8725236676.html"
+     "label": "MLB.com",
+     "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026"
     }
    ]
   },
@@ -457,15 +424,15 @@ window.BPM_EDITION = {
    "sport": "Hockey",
    "type": "Game",
    "time": "Last night",
-   "title": "Devils 7, Red Wings 1",
-   "what": "Hischier hat trick; ninth straight win. Jack Hughes has a seven-game point streak.",
+   "title": "Oilers 3, Sabres 1",
+   "what": "McDavid had two goals for 20 in an 11th straight season and a 10-game point streak.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "A hot team lifts the Hughes brothers.",
+   "effectText": "The top modern hockey name keeps rolling.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/detroit-red-wings-new-jersey-devils-game-recap-december-9-2026"
+     "url": "https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026"
     }
    ]
   },
@@ -473,47 +440,31 @@ window.BPM_EDITION = {
    "sport": "Hockey",
    "type": "Game",
    "time": "Last night",
-   "title": "Kings 6, Sharks 3",
-   "what": "Celebrini and rookie Ivar Stenberg both have eight-game point streaks.",
+   "title": "Capitals 6, Kraken 3",
+   "what": "Rookie Cole Hutson scored twice and has an eight-game point streak.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Stenberg is a young name to watch.",
+   "effect": "bullish",
+   "effectText": "Hutson is a hot rookie name.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-recap-december-9-2026"
+     "url": "https://www.nhl.com/news/washington-capitals-seattle-kraken-game-recap-december-10-2026"
     }
    ]
   },
   {
    "sport": "Soccer",
    "type": "Game",
-   "time": "Wednesday",
-   "title": "Real Madrid 4, Arsenal 2",
-   "what": "Mbappe scored twice; Real are 6-0 and into the last 16.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Mbappe answered the fitness question.",
-   "links": [
-    {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/live/arsenal-vs-real-madrid-live-updates-score-goals-highlights-stats-champions-league-2026-27-december-9"
-    }
-   ]
-  },
-  {
-   "sport": "Soccer",
-   "type": "Game",
-   "time": "Wednesday",
-   "title": "Porto 2, Liverpool 1",
-   "what": "Two late goals at Anfield; Beier's stoppage-time winner sank Inter.",
+   "time": "Thursday",
+   "title": "Milan 3, Sunderland 0; Juventus go top",
+   "what": "Celtic won 3-2 in Cyprus; Palace drew 2-2 in Poland.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Wirtz has eight goals in nine games.",
+   "effectText": "European nights keep club names in view.",
    "links": [
     {
-     "label": "AFP",
-     "url": "https://www.afp.com/en/porto-fight-back-stun-liverpool-champions-league"
+     "label": "UEFA",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/"
     }
    ]
   },
@@ -521,40 +472,49 @@ window.BPM_EDITION = {
    "sport": "Golf",
    "type": "Tour",
    "time": "Today",
-   "title": "Q-School final stage begins",
-   "what": "Five PGA Tour cards on offer. Justin Thomas is out of the PNC with a back injury.",
+   "title": "Grant Thornton Invitational begins",
+   "what": "Lydia Ko teams with Blades Brown. John Pak shares the Q-School lead.",
    "cards": [],
    "effect": "neutral",
    "effectText": "Off-season golf rarely moves cards.",
    "links": [
     {
-     "label": "PGA Tour",
-     "url": "https://www.pgatour.com/korn-ferry-tour/tournaments/2026/pga-tour-q-school-presented-by-korn-ferry/R2026088/tee-times"
+     "label": "Golfweek",
+     "url": "https://www.galvnews.com/news_reuters/nation/lydia-ko-29-hopes-to-find-some-youthful-energy-with-grant-thornton-partner-blades-brown/article_590d0b39-219b-585b-9032-837b1f7cf2b1.html"
     },
     {
-     "label": "Field Level Media",
-     "url": "https://fieldlevelmedia.com/golf/"
+     "label": "Golf Channel",
+     "url": "https://www.golfchannel.com/pga-tour/news/john-pak-among-first-round-co-leaders-at-pga-tour-q-school-final-stage"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "Front office",
-   "time": "Wednesday",
-   "title": "Stephanie White's Fever future in question",
-   "what": "She interviewed with the Liberty; new GM Becky Bonner decides.",
+   "time": "Thursday",
+   "title": "Liberty hire James Wade",
+   "what": "Stephanie White appears set to stay with the Fever. Schedule out Monday.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Stability around Clark matters.",
+   "effect": "bullish",
+   "effectText": "Stability around Clark.",
    "links": [
     {
      "label": "CBS Sports",
-     "url": "https://scoutfly.cbsistatic.com/wnba/news/fever-stephanie-white-becky-bonner/"
+     "url": "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/"
     }
    ]
   }
  ],
  "sales": [
+  {
+   "title": "1999 Metal Universe Gem Masters #97 Derek Jeter 1/1",
+   "grade": "PSA 8",
+   "price": 634479,
+   "venue": "Lelands",
+   "date": "Dec 5",
+   "note": "Jeter record and top 1990s baseball card, per SCD",
+   "url": "https://sportscollectorsdigest.com/derek-jeter-gem-masters-card-sets-record-pete-rose-jersey-sells-for-six-figures-at-lelands"
+  },
   {
    "title": "Signed 1970 Topps Pete Maravich rookie",
    "grade": "",
@@ -581,51 +541,46 @@ window.BPM_EDITION = {
    "date": "Dec 6",
    "note": "Worn May 8, 1998, per CardWire",
    "url": "https://cardwire.com/article/goldin-100-results"
-  },
-  {
-   "title": "1999-00 Upper Deck MJ's Final Floor Autographs #FF2 Michael Jordan 1/1",
-   "grade": "PSA 6, auto 9",
-   "price": 1647000,
-   "venue": "Goldin",
-   "date": "Dec 6",
-   "note": "Per CardWire",
-   "url": "https://cardwire.com/article/goldin-100-results"
   }
  ],
  "watch": [
   {
-   "when": "Today",
-   "what": "MLB lockout talks resume; Merlin and Hoops release",
-   "why": "First bargaining since the lockout began"
+   "when": "Tonight 8 PM ET",
+   "what": "NBA Cup final: Spurs vs. Celtics",
+   "why": "Wembanyama and Harper are questionable"
   },
   {
-   "when": "Tonight 8:15 PM ET",
-   "what": "Vikings at Patriots",
-   "why": "DeVito starts with Maye out"
+   "when": "Sat Dec 12",
+   "what": "Goldin Sports Elite closes; Man City vs. Chelsea",
+   "why": "High-end sales and a big Premier League match"
   },
   {
-   "when": "Fri Dec 11",
-   "what": "NBA Cup final: Celtics vs. Spurs",
-   "why": "Wembanyama vs. Tatum"
+   "when": "Mon Dec 14",
+   "what": "WNBA 2027 schedule release",
+   "why": "First 50-game season"
   },
   {
-   "when": "Fri-Sun",
-   "what": "Philly Card Show in Oaks, Pa.",
-   "why": "Heritage shows a PSA 9 Wilt rookie before its Dec. 18-20 auction"
+   "when": "Tue Dec 15",
+   "what": "Best Buy card shops open",
+   "why": "Three stores with WeTheHobby"
   }
  ],
  "releases": [
   {
-   "date": "2026-12-10",
-   "name": "Topps Merlin UEFA Club Competitions"
+   "date": "2026-12-11",
+   "name": "Pokemon Mega Greninja ex League Battle Deck"
   },
   {
-   "date": "2026-12-10",
-   "name": "Topps Hoops Basketball"
+   "date": "2026-12-11",
+   "name": "One Piece Illustration Box Vol. 9"
   },
   {
    "date": "2026-12-16",
    "name": "Topps Black and White Baseball"
+  },
+  {
+   "date": "2026-12-16",
+   "name": "Panini Select WNBA Basketball"
   },
   {
    "date": "2026-12-17",
@@ -638,6 +593,10 @@ window.BPM_EDITION = {
   {
    "date": "2026-12-18",
    "name": "One Piece starter decks ST-37 and ST-38"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Panini Immaculate Football"
   }
  ],
  "releasesSource": {
@@ -647,6 +606,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 11,
+  "date": "2026-12-10",
+  "dateLabel": "Thu, Dec 10, 2026",
+  "headline": "A Babe Ruth rookie found in a basement, Chrome Update sells out on Topps.com, and Maye is out again tonight",
+  "tags": [
+   "Babe Ruth find",
+   "Chrome Update",
+   "Maye out"
+  ]
+ },
  {
   "number": 10,
   "date": "2026-12-09",

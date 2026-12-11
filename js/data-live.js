@@ -17,239 +17,285 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-10T05:17:00-05:00",
+ "updated": "2026-12-11T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-09",
-  "asOf": "2026-12-10T05:17:00-05:00",
+  "date": "2026-12-10",
+  "asOf": "2026-12-11T05:17:00-05:00",
   "items": [
    {
-    "league": "Champions League",
-    "away": "Real Madrid",
-    "awayScore": 4,
-    "home": "Arsenal",
-    "homeScore": 2,
+    "league": "NFL",
+    "away": "Minnesota Vikings",
+    "awayScore": 10,
+    "home": "New England Patriots",
+    "homeScore": 9,
     "status": "Final",
     "teams": [
-     "soc-real-madrid",
-     "soc-arsenal"
+     "nfl-minnesota-vikings",
+     "nfl-new-england-patriots"
     ],
-    "note": "Kylian Mbappe scored twice, Yan Diomande and Jude Bellingham also scored, and Real Madrid are the first team into the last 16. Viktor Gyokeres scored for Arsenal.",
+    "note": "Jacob Thomas interception with 47 seconds left.",
     "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401915367"
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873109"
    },
    {
-    "league": "Champions League",
-    "away": "Porto",
-    "awayScore": 2,
-    "home": "Liverpool",
+    "league": "NBA",
+    "away": "Denver Nuggets",
+    "awayScore": 117,
+    "home": "Golden State Warriors",
+    "homeScore": 142,
+    "status": "Final",
+    "teams": [
+     "nba-denver-nuggets",
+     "nba-golden-state-warriors"
+    ],
+    "note": "Lendeborg 25; Curry 23 with six 3s.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937114"
+   },
+   {
+    "league": "NBA",
+    "away": "Oklahoma City Thunder",
+    "awayScore": 123,
+    "home": "Phoenix Suns",
+    "homeScore": 104,
+    "status": "Final",
+    "teams": [
+     "nba-oklahoma-city-thunder",
+     "nba-phoenix-suns"
+    ],
+    "note": "SGA and Ajay Mitchell 25 each.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937113"
+   },
+   {
+    "league": "NBA",
+    "away": "Detroit Pistons",
+    "awayScore": 110,
+    "home": "Philadelphia 76ers",
+    "homeScore": 93,
+    "status": "Final",
+    "teams": [
+     "nba-detroit-pistons",
+     "nba-philadelphia-76ers"
+    ],
+    "note": "Daniss Jenkins 20.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401938680"
+   },
+   {
+    "league": "NHL",
+    "away": "Edmonton Oilers",
+    "awayScore": 3,
+    "home": "Buffalo Sabres",
     "homeScore": 1,
     "status": "Final",
     "teams": [
-     "soc-porto",
-     "soc-liverpool"
+     "nhl-edmonton-oilers",
+     "nhl-buffalo-sabres"
     ],
-    "note": "Florian Wirtz put Liverpool ahead before Porto scored twice in the last eight minutes.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-beat-arsenal-seal-last-16-place-2026-12-09/"
+    "note": "McDavid two goals and an assist.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026"
    },
    {
-    "league": "Champions League",
-    "away": "Inter Milan",
-    "awayScore": 1,
-    "home": "Borussia Dortmund",
+    "league": "NHL",
+    "away": "Pittsburgh Penguins",
+    "awayScore": 0,
+    "home": "Florida Panthers",
     "homeScore": 2,
     "status": "Final",
     "teams": [
-     "soc-inter-milan",
-     "soc-borussia-dortmund"
+     "nhl-pittsburgh-penguins",
+     "nhl-florida-panthers"
     ],
-    "note": "Maximilian Beier scored Dortmund's stoppage-time winner, per BBC Sport.",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.com/sport/football/live/cw808jljdgp2t"
-   },
-   {
-    "league": "Champions League",
-    "away": "PSV",
-    "awayScore": 1,
-    "home": "Atletico Madrid",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "soc-psv",
-     "soc-atl-tico-madrid"
-    ],
-    "note": "Atletico went ahead on a first-half penalty by Alex Grimaldo and PSV equalized through Pepi late on.",
-    "source": "Gazzetta dello Sport",
-    "url": "https://www.gazzetta.it/en/football/champions-league/09-12-2026/champions-league-arsenal-2-4-real-madrid-psv-1-1-atletico-madrid-liverpool-1-2-porto.shtml"
-   },
-   {
-    "league": "NHL",
-    "away": "Detroit Red Wings",
-    "awayScore": 1,
-    "home": "New Jersey Devils",
-    "homeScore": 7,
-    "status": "Final",
-    "teams": [
-     "nhl-detroit-red-wings",
-     "nhl-new-jersey-devils"
-    ],
-    "note": "Hischier hat trick; ninth straight Devils win.",
+    "note": "Markstrom 25 saves.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/detroit-red-wings-new-jersey-devils-game-recap-december-9-2026"
+    "url": "https://www.nhl.com/news/pittsburgh-penguins-florida-panthers-game-recap-december-10-2026"
    },
    {
     "league": "NHL",
-    "away": "Toronto Maple Leafs",
-    "awayScore": 0,
-    "home": "Dallas Stars",
+    "away": "Washington Capitals",
+    "awayScore": 6,
+    "home": "Seattle Kraken",
     "homeScore": 3,
     "status": "Final",
     "teams": [
-     "nhl-toronto-maple-leafs",
-     "nhl-dallas-stars"
+     "nhl-washington-capitals",
+     "nhl-seattle-kraken"
     ],
-    "note": "Oettinger 30 saves for his sixth shutout.",
+    "note": "Hutson and Jenner two goals each.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/toronto-maple-leafs-dallas-stars-game-recap-december-9-2026"
+    "url": "https://www.nhl.com/news/washington-capitals-seattle-kraken-game-recap-december-10-2026"
    },
    {
     "league": "NHL",
-    "away": "San Jose Sharks",
-    "awayScore": 3,
-    "home": "Los Angeles Kings",
-    "homeScore": 6,
+    "away": "Vegas Golden Knights",
+    "awayScore": 2,
+    "home": "Ottawa Senators",
+    "homeScore": 5,
     "status": "Final",
     "teams": [
-     "nhl-san-jose-sharks",
-     "nhl-los-angeles-kings"
+     "nhl-vegas-golden-knights",
+     "nhl-ottawa-senators"
     ],
-    "note": "Byfield and Laferriere scored twice each.",
+    "note": "Burakovsky scored the winner.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-recap-december-9-2026"
+    "url": "https://www.nhl.com/news/vegas-golden-knights-ottawa-senators-game-recap-december-10-2026"
    },
    {
-    "league": "NCAAB",
-    "away": "Michigan State",
-    "awayScore": 76,
-    "home": "Maryland",
-    "homeScore": 66,
+    "league": "Soccer",
+    "away": "Sunderland",
+    "awayScore": 0,
+    "home": "AC Milan",
+    "homeScore": 3,
     "status": "Final",
     "teams": [
-     "college-michigan-state"
+     "soc-sunderland",
+     "soc-ac-milan"
     ],
-    "note": "Jeremy Fears Jr. scored 23.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/college-basketball/gametracker/recap/NCAAB_20261209_MICHST@MD/"
+    "note": "Europa League Matchday 6.",
+    "source": "UEFA",
+    "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/"
    },
    {
-    "league": "NCAAB",
-    "away": "Utah State",
-    "awayScore": 95,
-    "home": "BYU",
-    "homeScore": 82,
+    "league": "Soccer",
+    "away": "Celtic",
+    "awayScore": 3,
+    "home": "Omonia",
+    "homeScore": 2,
     "status": "Final",
     "teams": [
-     "college-byu"
+     "soc-celtic"
     ],
-    "note": "Mason Falslev had 25, 13 and 8.",
+    "note": "Hogh penalty in the 89th minute.",
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/13622428/omonia-nicosia-2-3-celtic-kasper-hogh-is-hoops-hero-as-he-ends-goal-drought-to-keep-europa-league-hopes-alive"
+   },
+   {
+    "league": "Soccer",
+    "away": "Crystal Palace",
+    "awayScore": 2,
+    "home": "Jagiellonia",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-crystal-palace"
+    ],
+    "note": "Europa League Matchday 6.",
     "source": "ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401921743"
+    "url": "https://www.espn.com/soccer/match/_/gameId/401915496/crystal-palace-jagiellonia-bialystok"
+   },
+   {
+    "league": "Soccer",
+    "away": "Viktoria Plzen",
+    "awayScore": 3,
+    "home": "Bournemouth",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-bournemouth"
+    ],
+    "note": "First Bournemouth defeat in the league phase.",
+    "source": "UEFA",
+    "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 9",
-   "sport": "NHL",
-   "title": "Nico Hischier scores a hat trick as the Devils beat Detroit 7-1 for their ninth straight win",
+   "when": "Dec 11",
+   "sport": "NBA",
+   "title": "Nets send Michael Porter Jr. to New Orleans for Trey Murphy III and Jordan Poole in a deal with four picks",
    "teams": [
-    "nhl-new-jersey-devils",
-    "nhl-detroit-red-wings"
+    "nba-brooklyn-nets",
+    "nba-new-orleans-pelicans"
    ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/detroit-red-wings-new-jersey-devils-game-recap-december-9-2026",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade",
    "cardAngle": ""
   },
   {
-   "when": "Dec 9",
-   "sport": "NHL",
-   "title": "Jake Oettinger makes 30 saves for his NHL-leading sixth shutout as Dallas blanks Toronto 3-0",
+   "when": "Dec 10",
+   "sport": "NBA",
+   "title": "Wembanyama and Dylan Harper listed questionable for the NBA Cup final against Boston",
    "teams": [
-    "nhl-dallas-stars",
-    "nhl-toronto-maple-leafs"
+    "nba-san-antonio-spurs",
+    "nba-boston-celtics"
    ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/toronto-maple-leafs-dallas-stars-game-recap-december-9-2026",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/spurs-stars-wembanyama-harper-questionable-184609490.html",
    "cardAngle": ""
   },
   {
-   "when": "Dec 9",
-   "sport": "NHL",
-   "title": "Kings beat the Sharks 6-3; Celebrini and Ivar Stenberg extend point streaks to eight games",
-   "teams": [
-    "nhl-los-angeles-kings",
-    "nhl-san-jose-sharks"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-recap-december-9-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 9",
-   "sport": "College",
-   "title": "Jeremy Fears Jr. scores 23 as No. 4 Michigan State wins 76-66 at Maryland",
-   "teams": [
-    "college-michigan-state"
-   ],
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/college-basketball/gametracker/recap/NCAAB_20261209_MICHST@MD/",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 9",
-   "sport": "College",
-   "title": "No. 25 Utah State makes 16 straight shots and beats No. 19 BYU 95-82 for its first win in Provo since 2004",
-   "teams": [
-    "college-byu"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401921743",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 9",
-   "sport": "Soccer",
-   "title": "Mbappe scores twice as Real Madrid win 4-2 at Arsenal and clinch a Champions League last-16 bye",
-   "teams": [
-    "soc-real-madrid",
-    "soc-arsenal"
-   ],
-   "source": "NBC Sports",
-   "url": "https://www.nbcsports.com/soccer/live/arsenal-vs-real-madrid-live-updates-score-goals-highlights-stats-champions-league-2026-27-december-9",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 9",
-   "sport": "Soccer",
-   "title": "Porto score twice late to stun Liverpool 2-1 at Anfield; Beier wins it for Dortmund in stoppage time",
-   "teams": [
-    "soc-liverpool",
-    "soc-porto",
-    "soc-borussia-dortmund"
-   ],
-   "source": "AFP",
-   "url": "https://www.afp.com/en/porto-fight-back-stun-liverpool-champions-league",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 9",
+   "when": "Dec 10",
    "sport": "NFL",
-   "title": "Patriots rule out Drake Maye again; Tommy DeVito starts Thursday night against the Vikings",
+   "title": "Vikings beat the Patriots 10-9 after Jacob Thomas intercepts Tommy DeVito with 47 seconds left",
    "teams": [
+    "nfl-minnesota-vikings",
     "nfl-new-england-patriots"
    ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 10",
+   "sport": "NHL",
+   "title": "McDavid scores twice as Edmonton wins a sixth straight; he has 20 goals for an 11th straight season",
+   "teams": [
+    "nhl-edmonton-oilers",
+    "nhl-buffalo-sabres"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 10",
+   "sport": "NHL",
+   "title": "Rookie Cole Hutson scores twice and extends his point streak to eight as Washington beats Seattle 6-3",
+   "teams": [
+    "nhl-washington-capitals",
+    "nhl-seattle-kraken"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/washington-capitals-seattle-kraken-game-recap-december-10-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 10",
+   "sport": "NBA",
+   "title": "Rookie Yaxel Lendeborg scores 25 as the Warriors rout Denver 142-117",
+   "teams": [
+    "nba-golden-state-warriors",
+    "nba-denver-nuggets"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401937114",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 10",
+   "sport": "WNBA",
+   "title": "The Liberty hire James Wade as head coach; Stephanie White appears set to stay in Indiana",
+   "teams": [
+    "wnba-new-york-liberty",
+    "wnba-indiana-fever"
+   ],
    "source": "CBS Sports",
-   "url": "https://www.cbssports.com/fantasy/football/news/patriots-drake-maye-return-to-game-action-not-imminent/",
+   "url": "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 10",
+   "sport": "Soccer",
+   "title": "Juventus go top of the Europa League; Kasper Hogh wins it late for Celtic in Cyprus",
+   "teams": [
+    "soc-juventus",
+    "soc-celtic"
+   ],
+   "source": "UEFA",
+   "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/",
    "cardAngle": ""
   }
  ],

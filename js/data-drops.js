@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -147,7 +147,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Released Dec 9. Topps.com shows hobby and mega boxes sold out as of Dec 10.",
+   "dateNote": "Released Dec 9. WaxStat had hobby averaging $434.95 on Dec 11.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -2220,7 +2220,7 @@ window.BPM_DROPS = {
    "group": "TCG",
    "category": "Pokemon",
    "date": "2026-12-11",
-   "dateNote": "Releases Dec 11.",
+   "dateNote": "Releases today, Dec 11, per Game World.",
    "summary": "A ready-to-play 60-card deck built around Mega Greninja ex.",
    "formats": [
     {
@@ -2251,7 +2251,7 @@ window.BPM_DROPS = {
    "group": "TCG",
    "category": "One Piece",
    "date": "2026-12-11",
-   "dateNote": "US release Dec 11.",
+   "dateNote": "U.S. release today, Dec 11, per Bandai.",
    "summary": "An illustration box with OP17 and OP-18 booster packs and two promo cards.",
    "formats": [
     {
@@ -2573,6 +2573,91 @@ window.BPM_DROPS = {
     {
      "name": "Lava Cards",
      "url": "https://lava.cards/release-calendar/"
+    }
+   ]
+  },
+  {
+   "id": "panini-select-wnba-26",
+   "name": "2026 Panini Select WNBA Basketball",
+   "company": "Panini",
+   "group": "Panini",
+   "category": "WNBA",
+   "date": "2026-12-16",
+   "dateNote": "Hobby Dec 16 (estimated). Retail date not announced. Release dates can move.",
+   "summary": "Select comes to the WNBA with tiered base subsets and Prizm parallels. Azzi Fudd and Olivia Miles, the top two 2026 picks, lead the rookies. The full checklist is not out yet.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "",
+     "contents": "12 packs of 5 cards; 3 autographs or relics on average.",
+     "s": 0
+    },
+    {
+     "name": "Mega Box",
+     "price": "",
+     "contents": "6 packs of 10 cards.",
+     "s": 0
+    },
+    {
+     "name": "Blaster Box",
+     "price": "",
+     "contents": "6 packs of 5 cards.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [
+    "Azzi Fudd",
+    "Olivia Miles"
+   ],
+   "checklist": "https://www.checklistinsider.com/2026-panini-select-wnba-basketball",
+   "oddsUrl": "https://www.checklistinsider.com/2026-panini-select-wnba-basketball",
+   "sources": [
+    {
+     "name": "Checklist Insider",
+     "url": "https://www.checklistinsider.com/2026-panini-select-wnba-basketball"
+    },
+    {
+     "name": "Cardsmiths Breaks",
+     "url": "https://cardsmithsbreaks.com/full-checklist/2026-panini-select-wnba-basketball/"
+    }
+   ]
+  },
+  {
+   "id": "panini-immaculate-fb-26",
+   "name": "2026 Panini Immaculate Football",
+   "company": "Panini",
+   "group": "Panini",
+   "category": "Football",
+   "date": "2026-12-18",
+   "dateNote": "Dec 18 (estimated). Panini has not announced a box price. Release dates can move.",
+   "summary": "High-end autographs and memorabilia from college stars and legends. Not NFL-licensed this year; some cards carry college licensing. The full checklist is not out yet.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "",
+     "contents": "1 pack of 6 cards; 5 autographs or memorabilia cards and 1 base card or parallel on average. 6 boxes per case.",
+     "s": 0
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "https://www.checklistinsider.com/2026-panini-immaculate-collection-football",
+   "oddsUrl": "https://www.checklistinsider.com/2026-panini-immaculate-collection-football",
+   "sources": [
+    {
+     "name": "Checklist Insider",
+     "url": "https://www.checklistinsider.com/2026-panini-immaculate-collection-football"
+    },
+    {
+     "name": "Hammy Puller",
+     "url": "https://hammypuller.com/guides/2026-panini-immaculate-football"
+    },
+    {
+     "name": "Cardsmiths Breaks",
+     "url": "https://cardsmithsbreaks.com/full-checklist/2026-panini-immaculate-football/"
     }
    ]
   }
