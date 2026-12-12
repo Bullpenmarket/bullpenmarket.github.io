@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -147,7 +147,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Released Dec 9. WaxStat had hobby averaging $434.95 on Dec 11.",
+   "dateNote": "Released Dec 9. WaxStat had hobby averaging $419.95 on Dec 12.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -2220,7 +2220,7 @@ window.BPM_DROPS = {
    "group": "TCG",
    "category": "Pokemon",
    "date": "2026-12-11",
-   "dateNote": "Releases today, Dec 11, per Game World.",
+   "dateNote": "Released Dec 11, per Game World.",
    "summary": "A ready-to-play 60-card deck built around Mega Greninja ex.",
    "formats": [
     {
@@ -2251,7 +2251,7 @@ window.BPM_DROPS = {
    "group": "TCG",
    "category": "One Piece",
    "date": "2026-12-11",
-   "dateNote": "U.S. release today, Dec 11, per Bandai.",
+   "dateNote": "U.S. release Dec 11, per Bandai.",
    "summary": "An illustration box with OP17 and OP-18 booster packs and two promo cards.",
    "formats": [
     {

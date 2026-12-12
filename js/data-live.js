@@ -17,187 +17,98 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-11T05:17:00-05:00",
+ "updated": "2026-12-12T05:16:00-05:00",
  "scores": {
-  "date": "2026-12-10",
-  "asOf": "2026-12-11T05:17:00-05:00",
+  "date": "2026-12-11",
+  "asOf": "2026-12-12T05:16:00-05:00",
   "items": [
    {
-    "league": "NFL",
-    "away": "Minnesota Vikings",
-    "awayScore": 10,
-    "home": "New England Patriots",
-    "homeScore": 9,
-    "status": "Final",
-    "teams": [
-     "nfl-minnesota-vikings",
-     "nfl-new-england-patriots"
-    ],
-    "note": "Jacob Thomas interception with 47 seconds left.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873109"
-   },
-   {
     "league": "NBA",
-    "away": "Denver Nuggets",
-    "awayScore": 117,
-    "home": "Golden State Warriors",
-    "homeScore": 142,
+    "away": "San Antonio Spurs",
+    "awayScore": 84,
+    "home": "Boston Celtics",
+    "homeScore": 94,
     "status": "Final",
     "teams": [
-     "nba-denver-nuggets",
-     "nba-golden-state-warriors"
+     "nba-san-antonio-spurs",
+     "nba-boston-celtics"
     ],
-    "note": "Lendeborg 25; Curry 23 with six 3s.",
+    "note": "NBA Cup final in Indianapolis. Tatum named MVP.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401937114"
-   },
-   {
-    "league": "NBA",
-    "away": "Oklahoma City Thunder",
-    "awayScore": 123,
-    "home": "Phoenix Suns",
-    "homeScore": 104,
-    "status": "Final",
-    "teams": [
-     "nba-oklahoma-city-thunder",
-     "nba-phoenix-suns"
-    ],
-    "note": "SGA and Ajay Mitchell 25 each.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401937113"
-   },
-   {
-    "league": "NBA",
-    "away": "Detroit Pistons",
-    "awayScore": 110,
-    "home": "Philadelphia 76ers",
-    "homeScore": 93,
-    "status": "Final",
-    "teams": [
-     "nba-detroit-pistons",
-     "nba-philadelphia-76ers"
-    ],
-    "note": "Daniss Jenkins 20.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401938680"
+    "url": "https://www.espn.com/nba/game/_/gameId/401909456"
    },
    {
     "league": "NHL",
-    "away": "Edmonton Oilers",
-    "awayScore": 3,
-    "home": "Buffalo Sabres",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-buffalo-sabres"
-    ],
-    "note": "McDavid two goals and an assist.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Pittsburgh Penguins",
-    "awayScore": 0,
-    "home": "Florida Panthers",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-pittsburgh-penguins",
-     "nhl-florida-panthers"
-    ],
-    "note": "Markstrom 25 saves.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/pittsburgh-penguins-florida-panthers-game-recap-december-10-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Washington Capitals",
-    "awayScore": 6,
-    "home": "Seattle Kraken",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "nhl-washington-capitals",
-     "nhl-seattle-kraken"
-    ],
-    "note": "Hutson and Jenner two goals each.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/washington-capitals-seattle-kraken-game-recap-december-10-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Vegas Golden Knights",
+    "away": "Los Angeles Kings",
     "awayScore": 2,
-    "home": "Ottawa Senators",
+    "home": "San Jose Sharks",
     "homeScore": 5,
     "status": "Final",
     "teams": [
-     "nhl-vegas-golden-knights",
-     "nhl-ottawa-senators"
+     "nhl-los-angeles-kings",
+     "nhl-san-jose-sharks"
     ],
-    "note": "Burakovsky scored the winner.",
+    "note": "Celebrini three assists; Misa go-ahead goal.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/vegas-golden-knights-ottawa-senators-game-recap-december-10-2026"
+    "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "New York Islanders",
+    "awayScore": 2,
+    "home": "Carolina Hurricanes",
+    "homeScore": 3,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-new-york-islanders",
+     "nhl-carolina-hurricanes"
+    ],
+    "note": "Aho at 0:56 of overtime.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "New York Rangers",
+    "awayScore": 5,
+    "home": "Detroit Red Wings",
+    "homeScore": 4,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-new-york-rangers",
+     "nhl-detroit-red-wings"
+    ],
+    "note": "Cuylle twice, including the OT winner.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026"
    },
    {
     "league": "Soccer",
-    "away": "Sunderland",
-    "awayScore": 0,
-    "home": "AC Milan",
+    "away": "Hamburg",
+    "awayScore": 1,
+    "home": "Schalke",
     "homeScore": 3,
     "status": "Final",
     "teams": [
-     "soc-sunderland",
-     "soc-ac-milan"
+     "soc-hamburg"
     ],
-    "note": "Europa League Matchday 6.",
-    "source": "UEFA",
-    "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/"
+    "note": "Bundesliga Matchday 13.",
+    "source": "Bundesliga",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/hamburg-schalke-match-report-highlights-matchday-13-dzeko-karius-40377"
    },
    {
     "league": "Soccer",
-    "away": "Celtic",
-    "awayScore": 3,
-    "home": "Omonia",
-    "homeScore": 2,
+    "away": "Elche",
+    "awayScore": 0,
+    "home": "Sevilla",
+    "homeScore": 0,
     "status": "Final",
     "teams": [
-     "soc-celtic"
+     "soc-sevilla"
     ],
-    "note": "Hogh penalty in the 89th minute.",
-    "source": "Sky Sports",
-    "url": "https://www.skysports.com/football/news/13622428/omonia-nicosia-2-3-celtic-kasper-hogh-is-hoops-hero-as-he-ends-goal-drought-to-keep-europa-league-hopes-alive"
-   },
-   {
-    "league": "Soccer",
-    "away": "Crystal Palace",
-    "awayScore": 2,
-    "home": "Jagiellonia",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "soc-crystal-palace"
-    ],
-    "note": "Europa League Matchday 6.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401915496/crystal-palace-jagiellonia-bialystok"
-   },
-   {
-    "league": "Soccer",
-    "away": "Viktoria Plzen",
-    "awayScore": 3,
-    "home": "Bournemouth",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "soc-bournemouth"
-    ],
-    "note": "First Bournemouth defeat in the league phase.",
-    "source": "UEFA",
-    "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/"
+    "note": "Elche played with 10 men.",
+    "source": "Fox Sports",
+    "url": "https://www.foxsports.com/soccer/la-liga-elche-vs-sevilla-dec-11-2026-game-boxscore-909104"
    }
   ]
  },
@@ -205,97 +116,80 @@ window.BPM_LIVE = {
   {
    "when": "Dec 11",
    "sport": "NBA",
-   "title": "Nets send Michael Porter Jr. to New Orleans for Trey Murphy III and Jordan Poole in a deal with four picks",
+   "title": "Celtics beat the Spurs 94-84 for their first NBA Cup title; Paul George scores 15 in the fourth",
    "teams": [
-    "nba-brooklyn-nets",
-    "nba-new-orleans-pelicans"
+    "nba-boston-celtics",
+    "nba-san-antonio-spurs"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401909456",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 11",
+   "sport": "NBA",
+   "title": "Jayson Tatum is Cup MVP; Wembanyama plays through a knee bruise and sets a Cup scoring record",
+   "teams": [
+    "nba-boston-celtics",
+    "nba-san-antonio-spurs"
    ],
    "source": "NBA.com",
-   "url": "https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade",
+   "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp",
    "cardAngle": ""
   },
   {
-   "when": "Dec 10",
-   "sport": "NBA",
-   "title": "Wembanyama and Dylan Harper listed questionable for the NBA Cup final against Boston",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-boston-celtics"
-   ],
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nba/articles/spurs-stars-wembanyama-harper-questionable-184609490.html",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 10",
+   "when": "Dec 11",
    "sport": "NFL",
-   "title": "Vikings beat the Patriots 10-9 after Jacob Thomas intercepts Tommy DeVito with 47 seconds left",
+   "title": "Jahmyr Gibbs returns to practice and is questionable for Sunday against the Titans",
    "teams": [
-    "nfl-minnesota-vikings",
-    "nfl-new-england-patriots"
+    "nfl-detroit-lions"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+   "source": "AP",
+   "url": "https://apnews.com/article/jahmyr-gibbs-lions-titans-157fd6ea4dd41c7f11c246686041da64",
    "cardAngle": ""
   },
   {
-   "when": "Dec 10",
+   "when": "Dec 11",
    "sport": "NHL",
-   "title": "McDavid scores twice as Edmonton wins a sixth straight; he has 20 goals for an 11th straight season",
+   "title": "Celebrini and rookie Ivar Stenberg extend point streaks to nine as the Sharks beat the Kings 5-2",
    "teams": [
-    "nhl-edmonton-oilers",
-    "nhl-buffalo-sabres"
+    "nhl-san-jose-sharks",
+    "nhl-los-angeles-kings"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026",
+   "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 10",
+   "when": "Dec 11",
    "sport": "NHL",
-   "title": "Rookie Cole Hutson scores twice and extends his point streak to eight as Washington beats Seattle 6-3",
+   "title": "Aho scores 56 seconds into overtime as Carolina beats the Islanders",
    "teams": [
-    "nhl-washington-capitals",
-    "nhl-seattle-kraken"
+    "nhl-carolina-hurricanes",
+    "nhl-new-york-islanders"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/washington-capitals-seattle-kraken-game-recap-december-10-2026",
+   "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 10",
-   "sport": "NBA",
-   "title": "Rookie Yaxel Lendeborg scores 25 as the Warriors rout Denver 142-117",
-   "teams": [
-    "nba-golden-state-warriors",
-    "nba-denver-nuggets"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401937114",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 10",
+   "when": "Dec 11",
    "sport": "WNBA",
-   "title": "The Liberty hire James Wade as head coach; Stephanie White appears set to stay in Indiana",
-   "teams": [
-    "wnba-new-york-liberty",
-    "wnba-indiana-fever"
-   ],
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/wnba/news/liberty-james-wade-new-head-coach/",
+   "title": "Mark Tatum will be interim WNBA commissioner; a permanent pick is expected in early 2027",
+   "teams": [],
+   "source": "ESPN",
+   "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner",
    "cardAngle": ""
   },
   {
-   "when": "Dec 10",
+   "when": "Dec 11",
    "sport": "Soccer",
-   "title": "Juventus go top of the Europa League; Kasper Hogh wins it late for Celtic in Cyprus",
+   "title": "Schalke win 3-1 at Hamburg for their first win since September",
    "teams": [
-    "soc-juventus",
-    "soc-celtic"
+    "soc-hamburg"
    ],
-   "source": "UEFA",
-   "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/",
+   "source": "Bundesliga",
+   "url": "https://www.bundesliga.com/en/bundesliga/news/hamburg-schalke-match-report-highlights-matchday-13-dzeko-karius-40377",
    "cardAngle": ""
   }
  ],
