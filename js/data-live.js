@@ -17,179 +17,316 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-12T05:16:00-05:00",
+ "updated": "2026-12-13T05:18:00-05:00",
  "scores": {
-  "date": "2026-12-11",
-  "asOf": "2026-12-12T05:16:00-05:00",
+  "date": "2026-12-12",
+  "asOf": "2026-12-13T05:18:00-05:00",
   "items": [
    {
-    "league": "NBA",
-    "away": "San Antonio Spurs",
-    "awayScore": 84,
-    "home": "Boston Celtics",
-    "homeScore": 94,
+    "league": "College",
+    "away": "Navy",
+    "awayScore": 24,
+    "home": "Army",
+    "homeScore": 27,
     "status": "Final",
-    "teams": [
-     "nba-san-antonio-spurs",
-     "nba-boston-celtics"
-    ],
-    "note": "NBA Cup final in Indianapolis. Tatum named MVP.",
+    "teams": [],
+    "note": "127th meeting. Luter 188 rushing yards.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401909456"
+    "url": "https://www.espn.com/college-football/recap?gameId=401862844"
    },
    {
-    "league": "NHL",
-    "away": "Los Angeles Kings",
-    "awayScore": 2,
-    "home": "San Jose Sharks",
-    "homeScore": 5,
+    "league": "NBA",
+    "away": "New York Knicks",
+    "awayScore": 98,
+    "home": "Miami Heat",
+    "homeScore": 104,
     "status": "Final",
     "teams": [
-     "nhl-los-angeles-kings",
-     "nhl-san-jose-sharks"
+     "nba-new-york-knicks",
+     "nba-miami-heat"
     ],
-    "note": "Celebrini three assists; Misa go-ahead goal.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026"
+    "note": "Giannis 23, 16 and 7.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910094"
+   },
+   {
+    "league": "NBA",
+    "away": "Golden State Warriors",
+    "awayScore": 116,
+    "home": "Cleveland Cavaliers",
+    "homeScore": 106,
+    "status": "Final",
+    "teams": [
+     "nba-golden-state-warriors",
+     "nba-cleveland-cavaliers"
+    ],
+    "note": "Lendeborg 27; Curry 24.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910093"
+   },
+   {
+    "league": "NBA",
+    "away": "Atlanta Hawks",
+    "awayScore": 121,
+    "home": "Portland Trail Blazers",
+    "homeScore": 114,
+    "status": "Final",
+    "teams": [
+     "nba-atlanta-hawks",
+     "nba-portland-trail-blazers"
+    ],
+    "note": "Flemings 16 points, 17 assists.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910097"
+   },
+   {
+    "league": "NBA",
+    "away": "Denver Nuggets",
+    "awayScore": 137,
+    "home": "Utah Jazz",
+    "homeScore": 123,
+    "status": "Final",
+    "teams": [
+     "nba-denver-nuggets",
+     "nba-utah-jazz"
+    ],
+    "note": "Murray 31.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910096"
+   },
+   {
+    "league": "NBA",
+    "away": "Milwaukee Bucks",
+    "awayScore": 103,
+    "home": "Memphis Grizzlies",
+    "homeScore": 136,
+    "status": "Final",
+    "teams": [
+     "nba-milwaukee-bucks",
+     "nba-memphis-grizzlies"
+    ],
+    "note": "Spencer and Coward 25 each.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910090"
+   },
+   {
+    "league": "NBA",
+    "away": "Minnesota Timberwolves",
+    "awayScore": 131,
+    "home": "Phoenix Suns",
+    "homeScore": 119,
+    "status": "Final",
+    "teams": [
+     "nba-minnesota-timberwolves",
+     "nba-phoenix-suns"
+    ],
+    "note": "Hyland 28.",
+    "source": "ESPN",
+    "url": "https://africa.espn.com/nba/game/_/gameId/401910095"
    },
    {
     "league": "NHL",
-    "away": "New York Islanders",
-    "awayScore": 2,
-    "home": "Carolina Hurricanes",
-    "homeScore": 3,
+    "away": "Edmonton Oilers",
+    "awayScore": 1,
+    "home": "Ottawa Senators",
+    "homeScore": 0,
     "status": "Final/OT",
     "teams": [
-     "nhl-new-york-islanders",
-     "nhl-carolina-hurricanes"
+     "nhl-edmonton-oilers",
+     "nhl-ottawa-senators"
     ],
-    "note": "Aho at 0:56 of overtime.",
+    "note": "Nugent-Hopkins at 1:07 of OT.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026"
+    "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026"
    },
    {
     "league": "NHL",
-    "away": "New York Rangers",
-    "awayScore": 5,
-    "home": "Detroit Red Wings",
+    "away": "Vegas Golden Knights",
+    "awayScore": 3,
+    "home": "Toronto Maple Leafs",
     "homeScore": 4,
     "status": "Final/OT",
     "teams": [
-     "nhl-new-york-rangers",
-     "nhl-detroit-red-wings"
+     "nhl-vegas-golden-knights",
+     "nhl-toronto-maple-leafs"
     ],
-    "note": "Cuylle twice, including the OT winner.",
+    "note": "Tavares OT winner.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026"
+    "url": "https://www.nhl.com/news/vegas-golden-knights-toronto-maple-leafs-game-recap-december-12-2026"
    },
    {
-    "league": "Soccer",
-    "away": "Hamburg",
-    "awayScore": 1,
-    "home": "Schalke",
+    "league": "NHL",
+    "away": "New Jersey Devils",
+    "awayScore": 5,
+    "home": "Boston Bruins",
     "homeScore": 3,
     "status": "Final",
     "teams": [
-     "soc-hamburg"
+     "nhl-new-jersey-devils",
+     "nhl-boston-bruins"
     ],
-    "note": "Bundesliga Matchday 13.",
-    "source": "Bundesliga",
-    "url": "https://www.bundesliga.com/en/bundesliga/news/hamburg-schalke-match-report-highlights-matchday-13-dzeko-karius-40377"
+    "note": "Tenth straight win. Meier twice.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
    },
    {
-    "league": "Soccer",
-    "away": "Elche",
-    "awayScore": 0,
-    "home": "Sevilla",
+    "league": "NHL",
+    "away": "Washington Capitals",
+    "awayScore": 2,
+    "home": "Colorado Avalanche",
     "homeScore": 0,
     "status": "Final",
     "teams": [
-     "soc-sevilla"
+     "nhl-washington-capitals",
+     "nhl-colorado-avalanche"
     ],
-    "note": "Elche played with 10 men.",
-    "source": "Fox Sports",
-    "url": "https://www.foxsports.com/soccer/la-liga-elche-vs-sevilla-dec-11-2026-game-boxscore-909104"
+    "note": "Thompson 24 saves.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/washington-capitals-colorado-avalance-game-recap-december-12-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Florida Panthers",
+    "awayScore": 5,
+    "home": "Detroit Red Wings",
+    "homeScore": 4,
+    "status": "Final/SO",
+    "teams": [
+     "nhl-florida-panthers",
+     "nhl-detroit-red-wings"
+    ],
+    "note": "Lundell scored in the shootout.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/florida-panthers-detroit-red-wings-game-recap-december-12-2026"
+   },
+   {
+    "league": "Soccer",
+    "away": "Chelsea",
+    "awayScore": 3,
+    "home": "Manchester City",
+    "homeScore": 3,
+    "status": "Final",
+    "teams": [
+     "soc-chelsea",
+     "soc-manchester-city"
+    ],
+    "note": "Three goals in the last 15 minutes.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/match/_/gameId/401878742/chelsea-manchester-city"
+   },
+   {
+    "league": "Soccer",
+    "away": "Leeds United",
+    "awayScore": 0,
+    "home": "Liverpool",
+    "homeScore": 0,
+    "status": "Final",
+    "teams": [
+     "soc-leeds-united",
+     "soc-liverpool"
+    ],
+    "note": "Boos at Anfield.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/match/_/gameId/401878743/leeds-united-liverpool"
+   },
+   {
+    "league": "Soccer",
+    "away": "Barcelona",
+    "awayScore": 6,
+    "home": "Malaga",
+    "homeScore": 0,
+    "status": "Final",
+    "teams": [
+     "soc-barcelona"
+    ],
+    "note": "Tenth straight win.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 11",
-   "sport": "NBA",
-   "title": "Celtics beat the Spurs 94-84 for their first NBA Cup title; Paul George scores 15 in the fourth",
+   "when": "Dec 12",
+   "sport": "College",
+   "title": "Jeremiah Smith wins the Heisman Trophy, the first Ohio State wide receiver to do it",
    "teams": [
-    "nba-boston-celtics",
-    "nba-san-antonio-spurs"
+    "college-ohio-state"
+   ],
+   "source": "Heisman.com",
+   "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 12",
+   "sport": "NBA",
+   "title": "Giannis has 23, 16 and 7 as the Heat beat the Knicks on ABC",
+   "teams": [
+    "nba-miami-heat",
+    "nba-new-york-knicks"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909456",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910094",
    "cardAngle": ""
   },
   {
-   "when": "Dec 11",
+   "when": "Dec 12",
    "sport": "NBA",
-   "title": "Jayson Tatum is Cup MVP; Wembanyama plays through a knee bruise and sets a Cup scoring record",
+   "title": "Rookie Yaxel Lendeborg scores 27 as the Warriors win at Cleveland",
    "teams": [
-    "nba-boston-celtics",
-    "nba-san-antonio-spurs"
+    "nba-golden-state-warriors",
+    "nba-cleveland-cavaliers"
    ],
-   "source": "NBA.com",
-   "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 11",
-   "sport": "NFL",
-   "title": "Jahmyr Gibbs returns to practice and is questionable for Sunday against the Titans",
-   "teams": [
-    "nfl-detroit-lions"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/jahmyr-gibbs-lions-titans-157fd6ea4dd41c7f11c246686041da64",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 11",
-   "sport": "NHL",
-   "title": "Celebrini and rookie Ivar Stenberg extend point streaks to nine as the Sharks beat the Kings 5-2",
-   "teams": [
-    "nhl-san-jose-sharks",
-    "nhl-los-angeles-kings"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 11",
-   "sport": "NHL",
-   "title": "Aho scores 56 seconds into overtime as Carolina beats the Islanders",
-   "teams": [
-    "nhl-carolina-hurricanes",
-    "nhl-new-york-islanders"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 11",
-   "sport": "WNBA",
-   "title": "Mark Tatum will be interim WNBA commissioner; a permanent pick is expected in early 2027",
-   "teams": [],
    "source": "ESPN",
-   "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910093",
    "cardAngle": ""
   },
   {
-   "when": "Dec 11",
-   "sport": "Soccer",
-   "title": "Schalke win 3-1 at Hamburg for their first win since September",
+   "when": "Dec 12",
+   "sport": "NBA",
+   "title": "Rookie Kingston Flemings has 17 assists as the Hawks rally past Portland",
    "teams": [
-    "soc-hamburg"
+    "nba-atlanta-hawks",
+    "nba-portland-trail-blazers"
    ],
-   "source": "Bundesliga",
-   "url": "https://www.bundesliga.com/en/bundesliga/news/hamburg-schalke-match-report-highlights-matchday-13-dzeko-karius-40377",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910097",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 12",
+   "sport": "NHL",
+   "title": "Oilers win a seventh straight in overtime at Ottawa; McDavid point streak hits 11",
+   "teams": [
+    "nhl-edmonton-oilers",
+    "nhl-ottawa-senators"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 12",
+   "sport": "NHL",
+   "title": "Tavares wins it in overtime as the Leafs beat Vegas 4-3",
+   "teams": [
+    "nhl-toronto-maple-leafs",
+    "nhl-vegas-golden-knights"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/vegas-golden-knights-toronto-maple-leafs-game-recap-december-12-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 12",
+   "sport": "NHL",
+   "title": "Matthew Tkachuk leaves in the second period as Florida wins a shootout in Detroit",
+   "teams": [
+    "nhl-florida-panthers",
+    "nhl-detroit-red-wings"
+   ],
+   "source": "Panthers",
+   "url": "https://www.nhl.com/panthers/news/recap-panthers-top-red-wings-in-shootout",
    "cardAngle": ""
   }
  ],

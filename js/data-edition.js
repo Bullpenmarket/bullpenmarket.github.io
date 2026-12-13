@@ -1,243 +1,266 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 13,
- "date": "2026-12-12",
- "dateLabel": "Saturday, December 12, 2026",
- "readMinutes": 10,
- "headline": "Celtics win the NBA Cup, Tatum takes MVP, and Saturday brings Army-Navy, City-Chelsea and the Heisman",
- "dek": "Boston beat San Antonio 94-84 behind 15 fourth-quarter points from Paul George, and Jayson Tatum was named MVP. Wembanyama played and set a Cup scoring record. Today: Man City vs. Chelsea, Army vs. Navy, and the Heisman Trophy at 7 PM ET.",
+ "number": 14,
+ "date": "2026-12-13",
+ "dateLabel": "Sunday, December 13, 2026",
+ "readMinutes": 11,
+ "headline": "Jeremiah Smith wins the Heisman, Army beats Navy, City and Chelsea draw 3-3, and NFL Week 14 is here",
+ "dek": "Smith is the first Ohio State wide receiver to win the Heisman. Army won 27-24, Giannis beat the Knicks on ABC, and the Devils won a 10th straight. Today: NFL Week 14 with Bills at Packers on Sunday night, the Grant Thornton final round, and Real Madrid and Napoli-Milan in Europe.",
  "tonight": {
-  "label": "Saturday, Dec 12 · Today & tonight",
+  "label": "Sunday, Dec 13 · Today & tonight",
   "games": [
    {
     "league": "Soccer",
-    "game": "Liverpool vs. Leeds",
-    "start": "2026-12-12T10:00:00-05:00",
-    "time": "10:00 AM ET",
+    "game": "Arsenal vs. Bournemouth",
+    "start": "2026-12-13T09:00:00-05:00",
+    "time": "9:00 AM ET",
     "tv": "",
-    "stakes": "Premier League at Anfield.",
+    "stakes": "Premier League leaders at the Emirates.",
     "teams": [
-     "soc-liverpool",
-     "soc-leeds-united"
+     "soc-arsenal",
+     "soc-bournemouth"
     ],
-    "players": [
-     "Virgil van Dijk",
-     "Florian Wirtz",
-     "Alexander Isak"
-    ],
-    "angle": "Mac Allister and Barcola are suspended; Van Dijk is a doubt.",
+    "players": [],
+    "angle": "Liverpool's draw gives Arsenal a chance to stretch the lead.",
     "cards": [],
     "links": [
      {
-      "label": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-leeds-injuries-suspensions/"
+      "label": "The Athletic",
+      "url": "https://www.nytimes.com/athletic/football/premier-league/schedule/2026-12-13/"
      },
      {
-      "label": "The Standard",
-      "url": "https://www.standard.co.uk/sport/football/liverpool-fc-xi-vs-leeds-confirmed-team-news-predicted-lineup-injury-latest-premier-league-b1308586.html"
+      "label": "The Guardian",
+      "url": "https://www.theguardian.com/football/premierleague/fixtures/2026/Dec/13"
      }
     ]
    },
    {
-    "league": "Soccer",
-    "game": "Manchester City vs. Chelsea",
-    "start": "2026-12-12T12:30:00-05:00",
-    "time": "12:30 PM ET",
-    "tv": "NBC",
-    "stakes": "Maresca faces his old club.",
+    "league": "NFL",
+    "game": "Chiefs at Bengals",
+    "start": "2026-12-13T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "FOX",
+    "stakes": "Week 14.",
     "teams": [
-     "soc-manchester-city",
-     "soc-chelsea"
+     "nfl-kansas-city-chiefs",
+     "nfl-cincinnati-bengals"
     ],
     "players": [
-     "Erling Haaland",
-     "Cole Palmer"
+     "Joe Burrow"
     ],
-    "angle": "Chelsea are without Reece James and Joao Pedro.",
+    "angle": "ESPN reports Burrow will play.",
     "cards": [],
     "links": [
      {
-      "label": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50740391/manchester-city-vs-chelsea-team-news-injury-updates"
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/week-14-schedule-change"
      },
      {
-      "label": "The Standard",
-      "url": "https://uat-web.standard.co.uk/sport/football/man-city-xi-vs-chelsea-fc-predicted-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1308594.html"
+      "label": "ESPN",
+      "url": "https://www.espn.in/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active"
      }
     ]
    },
    {
-    "league": "Soccer",
-    "game": "Barcelona at Malaga",
-    "start": "2026-12-12T12:30:00-05:00",
-    "time": "12:30 PM ET",
-    "tv": "ESPN Deportes",
-    "stakes": "LaLiga leaders on the road.",
+    "league": "NFL",
+    "game": "Titans at Lions",
+    "start": "2026-12-13T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "FOX",
+    "stakes": "Week 14.",
     "teams": [
-     "soc-barcelona"
+     "nfl-tennessee-titans",
+     "nfl-detroit-lions"
     ],
     "players": [
-     "Raphinha"
+     "Jahmyr Gibbs"
     ],
-    "angle": "Barcelona beat City 2-1 in the Champions League on Tuesday.",
+    "angle": "Gibbs is questionable with an ankle sprain.",
     "cards": [],
     "links": [
      {
-      "label": "ESPN",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga"
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/week-14-schedule-change"
      },
      {
-      "label": "LiveScore",
-      "url": "https://www.livescore.com/en/news/football/laliga/mlaga-vs-barcelona-la-liga-preview-predictions-team-news-and-tv-info-everything-barca/"
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
      }
     ]
    },
    {
     "league": "Golf",
-    "game": "Grant Thornton Invitational, Round 2",
-    "start": "2026-12-12T14:00:00-05:00",
-    "time": "2:00 PM ET",
-    "tv": "Golf Channel, then NBC at 3 PM",
-    "stakes": "Alternate-shot round in Naples, Fla.",
+    "game": "Grant Thornton Invitational, final round",
+    "start": "2026-12-13T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "Golf Channel, then NBC at 2 PM",
+    "stakes": "Mixed-team event in Naples, Fla.",
     "teams": [
      "golf-pga-tour",
      "golf-lpga-tour"
     ],
     "players": [
-     "Nelly Korda",
-     "Lydia Ko",
-     "Blades Brown"
+     "Lottie Woad",
+     "Nelly Korda"
     ],
-    "angle": "Korda and Brennan are one shot back.",
+    "angle": "Woad and Fitzpatrick lead by three.",
     "cards": [],
     "links": [
      {
-      "label": "GOLF.com",
-      "url": "https://golf.com/news/2026-grant-thornton-invitational-saturday-round-2-groupings/"
+      "label": "Grant Thornton Invitational",
+      "url": "https://grantthorntoninvitational.com/tournament-info/schedule-of-events/"
      },
      {
-      "label": "Golf Channel",
-      "url": "https://www.golfchannel.com/pga-tour/news/grant-thornton-invitational-2026-round-2-tee-times-format-how-to-watch"
+      "label": "Zire Golf",
+      "url": "https://ziregolf.com/grant-thornton-invitational-round-2-leaderboard/"
      }
     ]
    },
    {
-    "league": "College",
-    "game": "Army vs. Navy",
-    "start": "2026-12-12T15:10:00-05:00",
-    "time": "3:10 PM ET",
-    "tv": "CBS",
-    "stakes": "The 127th meeting, at MetLife Stadium.",
-    "teams": [],
+    "league": "Soccer",
+    "game": "Napoli vs. AC Milan",
+    "start": "2026-12-13T14:45:00-05:00",
+    "time": "2:45 PM ET",
+    "tv": "Paramount+",
+    "stakes": "Serie A at the Maradona.",
+    "teams": [
+     "soc-napoli",
+     "soc-ac-milan"
+    ],
     "players": [],
-    "angle": "Navy goes for a third straight win.",
+    "angle": "The biggest Serie A game of the weekend.",
     "cards": [],
     "links": [
      {
-      "label": "Army-Navy Game",
-      "url": "https://army-navy-game.com/news/2026-army-navy-game-day-schedule/"
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/soccer/serie-a/schedule/20261213/"
+     },
+     {
+      "label": "Gazzetta",
+      "url": "https://www.gazzetta.it/en/football/italian-football/serie-a/13-12-2026/today-s-matches-serie-liga-premier-league-ligue-1-and-bundesliga-action.shtml"
      }
     ]
    },
    {
-    "league": "College",
-    "game": "Heisman Trophy ceremony",
-    "start": "2026-12-12T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "ABC",
-    "stakes": "College football's top award.",
+    "league": "Soccer",
+    "game": "Real Madrid vs. Osasuna",
+    "start": "2026-12-13T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "",
+    "stakes": "Real Madrid's last home game of the year.",
     "teams": [
-     "college-ohio-state",
-     "college-utah"
+     "soc-real-madrid"
     ],
     "players": [
-     "Jeremiah Smith",
-     "Devon Dampier",
-     "Gio Lopez",
-     "Darian Mensah"
+     "Vinicius Junior"
     ],
-    "angle": "Smith is listed at -2000.",
+    "angle": "Vinicius will start, per Managing Madrid.",
     "cards": [],
     "links": [
      {
-      "label": "SI",
-      "url": "https://www.si.com/fannation/college/cfb-hq/schedules/heisman-trophy-2026-ceremony-finalists-odds-time-tv-channel"
+      "label": "Real Madrid",
+      "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-madrid-osasuna-ultimo-partido-del-ano-en-el-bernabeu-13-12-2026"
+     },
+     {
+      "label": "Managing Madrid",
+      "url": "https://www.managingmadrid.com/116665/real-madrid-announce-squad-for-la-liga-match-against-osasuna"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Celtics at Nets",
+    "start": "2026-12-13T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "",
+    "stakes": "First of six NBA games today.",
+    "teams": [
+     "nba-boston-celtics",
+     "nba-brooklyn-nets"
+    ],
+    "players": [],
+    "angle": "Raptors at Thunder follows at 3:30 PM ET.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-houston-e489d6835d5a6baf424e684003938e40"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Giants at Seahawks",
+    "start": "2026-12-13T16:25:00-05:00",
+    "time": "4:25 PM ET",
+    "tv": "FOX",
+    "stakes": "Week 14 late window.",
+    "teams": [
+     "nfl-new-york-giants",
+     "nfl-seattle-seahawks"
+    ],
+    "players": [],
+    "angle": "A national late-afternoon game.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/week-14-schedule-change"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Oilers at Senators",
-    "start": "2026-12-12T19:00:00-05:00",
+    "game": "Ducks at Maple Leafs",
+    "start": "2026-12-13T19:00:00-05:00",
     "time": "7:00 PM ET",
-    "tv": "NHL Network",
-    "stakes": "Two division leaders.",
+    "tv": "Prime Video",
+    "stakes": "Second game in two nights for Toronto.",
     "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-ottawa-senators"
+     "nhl-anaheim-ducks",
+     "nhl-toronto-maple-leafs"
     ],
     "players": [
-     "Connor McDavid"
+     "John Tavares"
     ],
-    "angle": "Edmonton goes for a seventh straight win.",
+    "angle": "Tavares won Saturday's game in overtime.",
     "cards": [],
     "links": [
-     {
-      "label": "Edmonton Oilers",
-      "url": "https://www.nhl.com/oilers/news/preview-oilers-at-senators-12-01-26"
-     },
-     {
-      "label": "The Athletic",
-      "url": "https://www.nytimes.com/athletic/nhl/schedule/2026-12-12/"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Warriors at Cavaliers",
-    "start": "2026-12-12T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "",
-    "stakes": "Golden State on the road after a 142-117 win.",
-    "teams": [
-     "nba-golden-state-warriors",
-     "nba-cleveland-cavaliers"
-    ],
-    "players": [
-     "Stephen Curry",
-     "Yaxel Lendeborg"
-    ],
-    "angle": "Rookie Lendeborg scored 25 on Wednesday.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBA Calendar",
-      "url": "https://nbacalendar.com/schedule/2026-12-12/"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Knicks at Heat",
-    "start": "2026-12-12T20:30:00-05:00",
-    "time": "8:30 PM ET",
-    "tv": "ABC",
-    "stakes": "Saturday night national game.",
-    "teams": [
-     "nba-new-york-knicks",
-     "nba-miami-heat"
-    ],
-    "players": [],
-    "angle": "A big-market team in prime time.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBA Calendar",
-      "url": "https://nbacalendar.com/schedule/2026-12-12/"
-     },
      {
       "label": "DirecTV",
-      "url": "https://www.directv.com/insider/nba-games-on-tv-today/"
+      "url": "https://www.directv.com/insider/nhl-games-on-tv-today/"
+     },
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-houston-e489d6835d5a6baf424e684003938e40"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Bills at Packers",
+    "start": "2026-12-13T20:20:00-05:00",
+    "time": "8:20 PM ET",
+    "tv": "NBC",
+    "stakes": "Sunday Night Football at Lambeau.",
+    "teams": [
+     "nfl-buffalo-bills",
+     "nfl-green-bay-packers"
+    ],
+    "players": [
+     "Josh Allen",
+     "Jordan Love"
+    ],
+    "angle": "Buffalo is 10-2 and Green Bay 7-5.",
+    "cards": [],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://sportsfly.cbsistatic.com/nfl/news/packers-vs-bills-sunday-night-football-how-to-watch-preview-prediction/"
+     },
+     {
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-14"
      }
     ]
    }
@@ -245,36 +268,32 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Basketball",
-   "text": "Celtics 94, Spurs 84 for the NBA Cup. Tatum is MVP; Wembanyama had 30 and 14.",
+   "tag": "College",
+   "text": "Jeremiah Smith wins the Heisman, Ohio State's eighth.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401909456"
-    },
-    {
-     "label": "NBA.com",
-     "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp"
+     "label": "Heisman.com",
+     "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/"
     }
    ]
   },
   {
-   "tag": "College",
-   "text": "Heisman Trophy tonight at 7 PM ET on ABC. Jeremiah Smith is the heavy favorite.",
+   "tag": "Football",
+   "text": "NFL Week 14 today. Bills at Packers is the 8:20 PM ET Sunday night game.",
    "links": [
     {
-     "label": "SI",
-     "url": "https://www.si.com/fannation/college/cfb-hq/schedules/heisman-trophy-2026-ceremony-finalists-odds-time-tv-channel"
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/week-14-schedule-change"
     }
    ]
   },
   {
    "tag": "Auctions",
-   "text": "Goldin Sports Elite closes today.",
+   "text": "A PSA 8 Pikachu Illustrator sold for $1,687,500 at Heritage.",
    "links": [
     {
-     "label": "The Heirloom Index",
-     "url": "https://www.theheirloomindex.com/auction-calendar.html"
+     "label": "Collectibles News",
+     "url": "https://collectiblesnews.com/2026/12/12/rare-pokemon-pikachu-illustrator-card-sells-for-1-6875-million-at-heritage-auctions/"
     }
    ]
   }
@@ -327,191 +346,203 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Boston wins its first Cup",
-   "body": "Paul George scored 15 of his 22 in the fourth quarter and Tatum had 14 points, 18 rebounds and 7 assists.",
+   "title": "A Heisman for Jeremiah Smith",
+   "body": "He is the first Ohio State wide receiver to win it and is expected to be a top NFL draft pick.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "A national title-game win and an MVP trophy for Tatum.",
+   "effectText": "A permanent trophy line on his college cards before the draft.",
    "links": [
     {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/nba/news/celtics-take-nba-cup-championship-with-paul-george-outdueling-spurs-wembanyama-down-stretch"
+     "label": "Heisman.com",
+     "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/"
     },
     {
-     "label": "NBA.com",
-     "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp"
+     "label": "AP",
+     "url": "https://www.presstelegram.com/2026/12/12/ohio-states-jeremiah-smith-wins-heisman-trophy/"
     }
    ]
   },
   {
-   "title": "Wembanyama plays and sets a record",
-   "body": "He was questionable with a knee bruise but scored 30 with 14 rebounds and finished with a Cup-record 216 points.",
+   "title": "Giannis delivers on ABC",
+   "body": "He had 23 points, 16 rebounds and 7 assists as Miami beat the Knicks on national TV.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "The injury worry is gone; a final loss rarely dents his cards.",
+   "effect": "bullish",
+   "effectText": "A star in a new uniform playing well on national TV.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401909456"
-    },
-    {
-     "label": "NBA PR",
-     "url": "https://pr.nba.com/emirates-nba-cup-2026-championship-notes/"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910094"
     }
    ]
   },
   {
-   "title": "A Heisman night for Jeremiah Smith",
-   "body": "Smith led the country with 1,572 receiving yards and 20 touchdown catches and is listed at -2000.",
+   "title": "Tkachuk leaves, Kaprizov on IR",
+   "body": "Matthew Tkachuk left Florida's win in the second period, and Kirill Kaprizov is out 7-14 days.",
    "cards": [],
    "effect": "watch",
-   "effectText": "A win adds to demand for his college cards before the draft.",
+   "effectText": "Two star injuries to follow this week.",
    "links": [
     {
-     "label": "SI",
-     "url": "https://www.si.com/fannation/college/cfb-hq/schedules/heisman-trophy-2026-ceremony-finalists-odds-time-tv-channel"
+     "label": "Panthers",
+     "url": "https://www.nhl.com/panthers/news/recap-panthers-top-red-wings-in-shootout"
     },
     {
-     "label": "DirecTV",
-     "url": "https://www.directv.com/insider/heisman-trophy-winners/"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/minnesota-wild-place-forward-kirill-kaprizov-on-injured-reserve"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "Basketball",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Celtics 94, Spurs 84: Boston wins the NBA Cup",
-   "what": "George 22; White 19; Scheierman 14 and 10 off the bench.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Celtics names get a national spotlight.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401909456"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
+   "sport": "College",
    "type": "Award",
    "time": "Last night",
-   "title": "Tatum is Cup MVP",
-   "what": "17 of 20 media votes after 14 points, 18 rebounds and 7 assists.",
+   "title": "Jeremiah Smith wins the Heisman",
+   "what": "First Ohio State wide receiver to win it; Ohio State ties USC with eight.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "An MVP headline for Tatum.",
+   "effectText": "Adds to demand for his college cards.",
    "links": [
     {
-     "label": "NBA.com",
-     "url": "https://www.nba.com/news/jayson-tatum-2026-emirates-nba-cup-mvp"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Game",
-   "time": "Tonight",
-   "title": "Knicks at Heat on ABC",
-   "what": "8:30 PM ET. Warriors at Cavaliers tips at 8 PM ET.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "A Saturday night national window.",
-   "links": [
-    {
-     "label": "NBA Calendar",
-     "url": "https://nbacalendar.com/schedule/2026-12-12/"
+     "label": "Heisman.com",
+     "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/"
     }
    ]
   },
   {
    "sport": "Football",
-   "type": "Injury",
-   "time": "Friday",
-   "title": "Gibbs questionable against the Titans",
-   "what": "He returned to practice; Burrow and Higgins are good to go.",
+   "type": "Game",
+   "time": "Tonight",
+   "title": "Bills at Packers on Sunday Night Football",
+   "what": "8:20 PM ET on NBC. Burrow plays against the Chiefs at 1 PM ET; Gibbs is questionable.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Sunday status calls for two top names.",
+   "effectText": "Prime time for Josh Allen and late status calls for top names.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/jahmyr-gibbs-lions-titans-157fd6ea4dd41c7f11c246686041da64"
+     "label": "CBS Sports",
+     "url": "https://sportsfly.cbsistatic.com/nfl/news/packers-vs-bills-sunday-night-football-how-to-watch-preview-prediction/"
     },
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
+     "label": "ESPN",
+     "url": "https://www.espn.in/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Heat 104, Knicks 98",
+   "what": "Giannis 23, 16 and 7. The Knicks are 1-6 in their last seven.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Giannis on national TV.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910094"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Warriors 116, Cavaliers 106; Hawks rally in Portland",
+   "what": "Lendeborg 27 and 9 assists; Kingston Flemings 17 assists.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Two rookies with big nights.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910093"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910097"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "Thursday",
-   "title": "Players reject a 154-game season",
-   "what": "No movement on a salary cap. Next session is Dec. 17.",
-   "cards": [],
-   "effect": "bearish",
-   "effectText": "No end to the lockout in sight.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://www.theintelligencer.net/sports/top-sports/2026/12/players-reject-mlbs-proposal-to-shorten-season-in-first-meeting-since-lockout/"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Sharks 5, Kings 2",
-   "what": "Celebrini and rookie Stenberg both have nine-game point streaks.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "San Jose's young names keep producing.",
-   "links": [
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Hurricanes 3, Islanders 2 (OT)",
-   "what": "Aho scored 56 seconds into overtime.",
+   "time": "Saturday",
+   "title": "Lockout Day 11; Posey and Utley lead early Hall ballots",
+   "what": "Next bargaining session is Dec. 17. Hall results Jan. 19.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "The champs have won three straight.",
+   "effectText": "Hall of Fame news is the only baseball headline moving cards.",
+   "links": [
+    {
+     "label": "CBS Sports",
+     "url": "https://scoutfly.cbsistatic.com/mlb/news/mlb-rumors-lockout-twins-rockies-marlins-angels-cubs-pirates/"
+    },
+    {
+     "label": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/12/sports/sunday-baseball-notes/"
+    }
+   ]
+  },
+  {
+   "sport": "Hockey",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Oilers win a seventh straight; Devils win a 10th",
+   "what": "McDavid point streak at 11. Both Hughes brothers scored.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Two of the hottest teams in the league.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026"
+     "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026"
+    },
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
+    }
+   ]
+  },
+  {
+   "sport": "Hockey",
+   "type": "Injury",
+   "time": "Saturday",
+   "title": "Tkachuk leaves; Kaprizov on IR",
+   "what": "Kaprizov is expected to miss 7-14 days.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Follow both updates this week.",
+   "links": [
+    {
+     "label": "Panthers",
+     "url": "https://www.nhl.com/panthers/news/recap-panthers-top-red-wings-in-shootout"
+    },
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/minnesota-wild-place-forward-kirill-kaprizov-on-injured-reserve"
     }
    ]
   },
   {
    "sport": "Soccer",
    "type": "Game",
-   "time": "Today",
-   "title": "Man City vs. Chelsea; Barcelona at Malaga",
-   "what": "Both at 12:30 PM ET. Liverpool host Leeds at 10 AM ET without two suspended starters.",
+   "time": "Yesterday",
+   "title": "City 3, Chelsea 3; Barcelona win 6-0",
+   "what": "Palmer scored for Chelsea. Liverpool were held 0-0 by Leeds.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Haaland, Palmer and Barcelona carry the big soccer card markets.",
+   "effect": "neutral",
+   "effectText": "Barcelona names keep rolling; Liverpool cool off.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50740391/manchester-city-vs-chelsea-team-news-injury-updates"
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7852857/2026/12/12/man-city-chelsea-result-var-palmer-rogers-draw"
     },
     {
-     "label": "This Is Anfield",
-     "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-leeds-injuries-suspensions/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga"
     }
    ]
   },
@@ -519,47 +550,51 @@ window.BPM_EDITION = {
    "sport": "Golf",
    "type": "Tour",
    "time": "Today",
-   "title": "Grant Thornton Round 2",
-   "what": "Koivun/Romero and Bridgeman/Henseleit lead at 14 under; Korda/Brennan one back.",
+   "title": "Grant Thornton final round",
+   "what": "Woad and Fitzpatrick lead by three at 21 under. Golf Channel at 1 PM ET, NBC at 2 PM ET.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Korda is the top card name in the field.",
+   "effectText": "Woad and Korda are the top card names in the field.",
    "links": [
     {
-     "label": "Golf Magic",
-     "url": "https://www.golfmagic.com/tour/pga-tour/grant-thornton-invitational-r1-why-nelly-korda-began-somersault"
+     "label": "Zire Golf",
+     "url": "https://ziregolf.com/grant-thornton-invitational-round-2-leaderboard/"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "League",
-   "time": "Friday",
-   "title": "Mark Tatum to serve as interim commissioner",
-   "what": "Silver expects a permanent pick in early 2027.",
+   "time": "Saturday",
+   "title": "Fever face a call on Stephanie White",
+   "what": "She has one year left. Phoenix weighs re-signing Kelsey Plum.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Leadership news, not a card mover yet.",
+   "effectText": "Offseason moves shape 2027 card demand.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner"
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7855832/2026/12/12/indiana-fever-gm-stephanie-white-future"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/wnba/articles/mercury-faces-pressure-sign-kelsey-230500169.html"
     }
    ]
   },
   {
-   "sport": "College",
-   "type": "Award",
-   "time": "Tonight",
-   "title": "Heisman Trophy at 7 PM ET",
-   "what": "Smith, Dampier, Lopez and Mensah are the finalists.",
+   "sport": "Market",
+   "type": "Auction",
+   "time": "Friday",
+   "title": "Pikachu Illustrator PSA 8 sells at Heritage",
+   "what": "It sold for $1,687,500; three Illustrators brought $4.68 million in December.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Smith is the heavy favorite.",
+   "effect": "bullish",
+   "effectText": "Fresh high-end Pokemon comps.",
    "links": [
     {
-     "label": "SI",
-     "url": "https://www.si.com/fannation/college/cfb-hq/schedules/heisman-trophy-2026-ceremony-finalists-odds-time-tv-channel"
+     "label": "Collectibles News",
+     "url": "https://collectiblesnews.com/2026/12/12/rare-pokemon-pikachu-illustrator-card-sells-for-1-6875-million-at-heritage-auctions/"
     }
    ]
   }
@@ -604,24 +639,24 @@ window.BPM_EDITION = {
  ],
  "watch": [
   {
-   "when": "Tonight 7 PM ET",
-   "what": "Heisman Trophy ceremony",
-   "why": "Jeremiah Smith is a heavy favorite"
-  },
-  {
-   "when": "Sun Dec 13",
-   "what": "NFL Week 14; Packers at Bills Sunday night",
-   "why": "Gibbs and Garrett status decisions"
+   "when": "Today",
+   "what": "NFL Week 14; Bills at Packers Sunday night",
+   "why": "Gibbs and Burrow status, Allen in prime time"
   },
   {
    "when": "Mon Dec 14",
-   "what": "WNBA 2027 schedule release",
-   "why": "First 50-game season"
+   "what": "WNBA 2027 schedule release; Steelers at Jaguars",
+   "why": "Fever and Mercury dates set"
+  },
+  {
+   "when": "Wed Dec 16",
+   "what": "Panini Select WNBA and Topps Black and White Baseball",
+   "why": "New sealed product"
   },
   {
    "when": "Thu Dec 17",
-   "what": "MLB bargaining session; Fanatics Collect Premier closes",
-   "why": "Lockout talks and high-end comps"
+   "what": "MLB bargaining session",
+   "why": "Lockout talks resume"
   }
  ],
  "releases": [
@@ -657,6 +692,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 13,
+  "date": "2026-12-12",
+  "dateLabel": "Sat, Dec 12, 2026",
+  "headline": "Celtics win the NBA Cup, Tatum takes MVP, and Saturday brings Army-Navy, City-Chelsea and the Heisman",
+  "tags": [
+   "Smith Heisman",
+   "Army-Navy",
+   "City-Chelsea"
+  ]
+ },
  {
   "number": 12,
   "date": "2026-12-11",
