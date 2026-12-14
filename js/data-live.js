@@ -17,316 +17,309 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-13T05:18:00-05:00",
+ "updated": "2026-12-14T05:18:00-05:00",
  "scores": {
-  "date": "2026-12-12",
-  "asOf": "2026-12-13T05:18:00-05:00",
+  "date": "2026-12-13",
+  "asOf": "2026-12-14T05:18:00-05:00",
   "items": [
    {
-    "league": "College",
-    "away": "Navy",
-    "awayScore": 24,
-    "home": "Army",
+    "league": "NFL",
+    "away": "Buffalo Bills",
+    "awayScore": 40,
+    "home": "Green Bay Packers",
+    "homeScore": 37,
+    "status": "Final",
+    "teams": [
+     "nfl-buffalo-bills",
+     "nfl-green-bay-packers"
+    ],
+    "note": "Allen 5 total TDs; rallied from 17 down.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873122"
+   },
+   {
+    "league": "NFL",
+    "away": "Cleveland Browns",
+    "awayScore": 27,
+    "home": "Atlanta Falcons",
+    "homeScore": 13,
+    "status": "Final",
+    "teams": [
+     "nfl-cleveland-browns",
+     "nfl-atlanta-falcons"
+    ],
+    "note": "Sanders 30 of 33.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
+   },
+   {
+    "league": "NFL",
+    "away": "New York Giants",
+    "awayScore": 10,
+    "home": "Seattle Seahawks",
+    "homeScore": 38,
+    "status": "Final",
+    "teams": [
+     "nfl-new-york-giants",
+     "nfl-seattle-seahawks"
+    ],
+    "note": "Smith-Njigba 3 TDs.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
+   },
+   {
+    "league": "NFL",
+    "away": "Los Angeles Rams",
+    "awayScore": 12,
+    "home": "San Francisco 49ers",
     "homeScore": 27,
     "status": "Final",
-    "teams": [],
-    "note": "127th meeting. Luter 188 rushing yards.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/recap?gameId=401862844"
+    "teams": [
+     "nfl-los-angeles-rams",
+     "nfl-san-francisco-49ers"
+    ],
+    "note": "49ers clinch the NFC West.",
+    "source": "theScore",
+    "url": "https://beta.thescore.com/nfl/news/3682982/sunday-rundown-key-takeaways-from-week-14-s-biggest-games"
+   },
+   {
+    "league": "NFL",
+    "away": "Tampa Bay Buccaneers",
+    "awayScore": 33,
+    "home": "Baltimore Ravens",
+    "homeScore": 32,
+    "status": "Final",
+    "teams": [
+     "nfl-tampa-bay-buccaneers",
+     "nfl-baltimore-ravens"
+    ],
+    "note": "Mayfield to Otton as time expired.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
+   },
+   {
+    "league": "NFL",
+    "away": "Kansas City Chiefs",
+    "awayScore": 20,
+    "home": "Cincinnati Bengals",
+    "homeScore": 30,
+    "status": "Final",
+    "teams": [
+     "nfl-kansas-city-chiefs",
+     "nfl-cincinnati-bengals"
+    ],
+    "note": "Mahomes 2 INTs.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
    },
    {
     "league": "NBA",
-    "away": "New York Knicks",
-    "awayScore": 98,
-    "home": "Miami Heat",
-    "homeScore": 104,
-    "status": "Final",
-    "teams": [
-     "nba-new-york-knicks",
-     "nba-miami-heat"
-    ],
-    "note": "Giannis 23, 16 and 7.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910094"
-   },
-   {
-    "league": "NBA",
-    "away": "Golden State Warriors",
-    "awayScore": 116,
-    "home": "Cleveland Cavaliers",
-    "homeScore": 106,
-    "status": "Final",
-    "teams": [
-     "nba-golden-state-warriors",
-     "nba-cleveland-cavaliers"
-    ],
-    "note": "Lendeborg 27; Curry 24.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910093"
-   },
-   {
-    "league": "NBA",
-    "away": "Atlanta Hawks",
-    "awayScore": 121,
-    "home": "Portland Trail Blazers",
-    "homeScore": 114,
-    "status": "Final",
-    "teams": [
-     "nba-atlanta-hawks",
-     "nba-portland-trail-blazers"
-    ],
-    "note": "Flemings 16 points, 17 assists.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910097"
-   },
-   {
-    "league": "NBA",
-    "away": "Denver Nuggets",
-    "awayScore": 137,
-    "home": "Utah Jazz",
-    "homeScore": 123,
-    "status": "Final",
-    "teams": [
-     "nba-denver-nuggets",
-     "nba-utah-jazz"
-    ],
-    "note": "Murray 31.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910096"
-   },
-   {
-    "league": "NBA",
-    "away": "Milwaukee Bucks",
-    "awayScore": 103,
-    "home": "Memphis Grizzlies",
-    "homeScore": 136,
-    "status": "Final",
-    "teams": [
-     "nba-milwaukee-bucks",
-     "nba-memphis-grizzlies"
-    ],
-    "note": "Spencer and Coward 25 each.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910090"
-   },
-   {
-    "league": "NBA",
-    "away": "Minnesota Timberwolves",
-    "awayScore": 131,
-    "home": "Phoenix Suns",
-    "homeScore": 119,
-    "status": "Final",
-    "teams": [
-     "nba-minnesota-timberwolves",
-     "nba-phoenix-suns"
-    ],
-    "note": "Hyland 28.",
-    "source": "ESPN",
-    "url": "https://africa.espn.com/nba/game/_/gameId/401910095"
-   },
-   {
-    "league": "NHL",
-    "away": "Edmonton Oilers",
-    "awayScore": 1,
-    "home": "Ottawa Senators",
-    "homeScore": 0,
+    "away": "Los Angeles Clippers",
+    "awayScore": 106,
+    "home": "San Antonio Spurs",
+    "homeScore": 111,
     "status": "Final/OT",
     "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-ottawa-senators"
+     "nba-la-clippers",
+     "nba-san-antonio-spurs"
     ],
-    "note": "Nugent-Hopkins at 1:07 of OT.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026"
+    "note": "Wembanyama 46, 15 and 8.",
+    "source": "AP",
+    "url": "https://apnews.com/article/clippers-spurs-score-8b3bb818b8e7794ee010b50d215aec11"
+   },
+   {
+    "league": "NBA",
+    "away": "Boston Celtics",
+    "awayScore": 115,
+    "home": "Brooklyn Nets",
+    "homeScore": 105,
+    "status": "Final",
+    "teams": [
+     "nba-boston-celtics",
+     "nba-brooklyn-nets"
+    ],
+    "note": "Tatum 36 and 11 assists.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910098"
+   },
+   {
+    "league": "NBA",
+    "away": "Toronto Raptors",
+    "awayScore": 110,
+    "home": "Oklahoma City Thunder",
+    "homeScore": 116,
+    "status": "Final",
+    "teams": [
+     "nba-toronto-raptors",
+     "nba-oklahoma-city-thunder"
+    ],
+    "note": "Gilgeous-Alexander 32.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910099/raptors-thunder"
+   },
+   {
+    "league": "NBA",
+    "away": "Houston Rockets",
+    "awayScore": 107,
+    "home": "Chicago Bulls",
+    "homeScore": 115,
+    "status": "Final",
+    "teams": [
+     "nba-houston-rockets",
+     "nba-chicago-bulls"
+    ],
+    "note": "Ends Houston's 7-game win streak.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910101"
    },
    {
     "league": "NHL",
-    "away": "Vegas Golden Knights",
-    "awayScore": 3,
+    "away": "Anaheim Ducks",
+    "awayScore": 4,
     "home": "Toronto Maple Leafs",
-    "homeScore": 4,
-    "status": "Final/OT",
+    "homeScore": 3,
+    "status": "Final",
     "teams": [
-     "nhl-vegas-golden-knights",
+     "nhl-anaheim-ducks",
      "nhl-toronto-maple-leafs"
     ],
-    "note": "Tavares OT winner.",
+    "note": "Carlsson twice, including the winner.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/vegas-golden-knights-toronto-maple-leafs-game-recap-december-12-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "New Jersey Devils",
-    "awayScore": 5,
-    "home": "Boston Bruins",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "nhl-new-jersey-devils",
-     "nhl-boston-bruins"
-    ],
-    "note": "Tenth straight win. Meier twice.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Washington Capitals",
-    "awayScore": 2,
-    "home": "Colorado Avalanche",
-    "homeScore": 0,
-    "status": "Final",
-    "teams": [
-     "nhl-washington-capitals",
-     "nhl-colorado-avalanche"
-    ],
-    "note": "Thompson 24 saves.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/washington-capitals-colorado-avalance-game-recap-december-12-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Florida Panthers",
-    "awayScore": 5,
-    "home": "Detroit Red Wings",
-    "homeScore": 4,
-    "status": "Final/SO",
-    "teams": [
-     "nhl-florida-panthers",
-     "nhl-detroit-red-wings"
-    ],
-    "note": "Lundell scored in the shootout.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/florida-panthers-detroit-red-wings-game-recap-december-12-2026"
+    "url": "https://www.nhl.com/news/anaheim-ducks-toronto-maple-leafs-game-recap-december-13-2026"
    },
    {
     "league": "Soccer",
-    "away": "Chelsea",
-    "awayScore": 3,
-    "home": "Manchester City",
-    "homeScore": 3,
+    "away": "Arsenal",
+    "awayScore": 4,
+    "home": "Bournemouth",
+    "homeScore": 1,
     "status": "Final",
     "teams": [
-     "soc-chelsea",
-     "soc-manchester-city"
+     "soc-arsenal",
+     "soc-bournemouth"
     ],
-    "note": "Three goals in the last 15 minutes.",
+    "note": "Odegaard twice. Six points clear.",
     "source": "ESPN",
-    "url": "https://global.espn.com/football/match/_/gameId/401878742/chelsea-manchester-city"
+    "url": "https://global.espn.com/football/match/_/gameId/401878746/afc-bournemouth-arsenal"
    },
    {
     "league": "Soccer",
-    "away": "Leeds United",
+    "away": "Manchester United",
+    "awayScore": 1,
+    "home": "Crystal Palace",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-manchester-united",
+     "soc-crystal-palace"
+    ],
+    "note": "Mateta twice.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/match/_/gameId/401879207/manchester-united-crystal-palace"
+   },
+   {
+    "league": "Soccer",
+    "away": "AC Milan",
+    "awayScore": 1,
+    "home": "Napoli",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-ac-milan",
+     "soc-napoli"
+    ],
+    "note": "Pulisic and McTominay.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401875028"
+   },
+   {
+    "league": "Soccer",
+    "away": "Osasuna",
     "awayScore": 0,
-    "home": "Liverpool",
-    "homeScore": 0,
+    "home": "Real Madrid",
+    "homeScore": 5,
     "status": "Final",
     "teams": [
-     "soc-leeds-united",
-     "soc-liverpool"
+     "soc-real-madrid"
     ],
-    "note": "Boos at Anfield.",
+    "note": "Five different scorers.",
     "source": "ESPN",
-    "url": "https://global.espn.com/football/match/_/gameId/401878743/leeds-united-liverpool"
+    "url": "https://www.espn.com/soccer/match/_/gameId/401882769/osasuna-real-madrid"
    },
    {
     "league": "Soccer",
-    "away": "Barcelona",
-    "awayScore": 6,
-    "home": "Malaga",
-    "homeScore": 0,
+    "away": "Bayern Munich",
+    "awayScore": 1,
+    "home": "Hoffenheim",
+    "homeScore": 3,
     "status": "Final",
     "teams": [
-     "soc-barcelona"
+     "soc-bayern-munich"
     ],
-    "note": "Tenth straight win.",
+    "note": "Bayern's first league loss.",
     "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga"
+    "url": "https://www.espn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 12",
-   "sport": "College",
-   "title": "Jeremiah Smith wins the Heisman Trophy, the first Ohio State wide receiver to do it",
+   "when": "Dec 13",
+   "sport": "NFL",
+   "title": "Josh Allen accounts for five touchdowns as Buffalo rallies from 17 down to win 40-37 at Green Bay",
    "teams": [
-    "college-ohio-state"
-   ],
-   "source": "Heisman.com",
-   "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 12",
-   "sport": "NBA",
-   "title": "Giannis has 23, 16 and 7 as the Heat beat the Knicks on ABC",
-   "teams": [
-    "nba-miami-heat",
-    "nba-new-york-knicks"
+    "nfl-buffalo-bills",
+    "nfl-green-bay-packers"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910094",
+   "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
    "cardAngle": ""
   },
   {
-   "when": "Dec 12",
-   "sport": "NBA",
-   "title": "Rookie Yaxel Lendeborg scores 27 as the Warriors win at Cleveland",
+   "when": "Dec 13",
+   "sport": "NFL",
+   "title": "Allen passes Jim Kelly for the most regular-season touchdown passes in Bills history",
    "teams": [
-    "nba-golden-state-warriors",
-    "nba-cleveland-cavaliers"
+    "nfl-buffalo-bills"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910093",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-updates-weather-223025890.html",
    "cardAngle": ""
   },
   {
-   "when": "Dec 12",
+   "when": "Dec 13",
    "sport": "NBA",
-   "title": "Rookie Kingston Flemings has 17 assists as the Hawks rally past Portland",
+   "title": "Wembanyama scores 46 as the Spurs erase a 24-point deficit and win in overtime",
    "teams": [
-    "nba-atlanta-hawks",
-    "nba-portland-trail-blazers"
+    "nba-san-antonio-spurs",
+    "nba-la-clippers"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910097",
+   "source": "AP",
+   "url": "https://apnews.com/article/clippers-spurs-score-8b3bb818b8e7794ee010b50d215aec11",
    "cardAngle": ""
   },
   {
-   "when": "Dec 12",
+   "when": "Dec 13",
    "sport": "NHL",
-   "title": "Oilers win a seventh straight in overtime at Ottawa; McDavid point streak hits 11",
+   "title": "Carlsson scores twice as the Ducks beat Toronto; McKenna scores again",
    "teams": [
-    "nhl-edmonton-oilers",
-    "nhl-ottawa-senators"
+    "nhl-anaheim-ducks",
+    "nhl-toronto-maple-leafs"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026",
+   "url": "https://www.nhl.com/news/anaheim-ducks-toronto-maple-leafs-game-recap-december-13-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 12",
-   "sport": "NHL",
-   "title": "Tavares wins it in overtime as the Leafs beat Vegas 4-3",
+   "when": "Dec 13",
+   "sport": "NBA",
+   "title": "The Bulls snap Houston's seven-game win streak",
    "teams": [
-    "nhl-toronto-maple-leafs",
-    "nhl-vegas-golden-knights"
+    "nba-chicago-bulls",
+    "nba-houston-rockets"
    ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/vegas-golden-knights-toronto-maple-leafs-game-recap-december-12-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 12",
-   "sport": "NHL",
-   "title": "Matthew Tkachuk leaves in the second period as Florida wins a shootout in Detroit",
-   "teams": [
-    "nhl-florida-panthers",
-    "nhl-detroit-red-wings"
-   ],
-   "source": "Panthers",
-   "url": "https://www.nhl.com/panthers/news/recap-panthers-top-red-wings-in-shootout",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910101",
    "cardAngle": ""
   }
  ],

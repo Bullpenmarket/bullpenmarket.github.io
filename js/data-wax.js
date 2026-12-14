@@ -1,15 +1,15 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "watch": [
   {
    "product": "2026 Topps Chrome Update Baseball Hobby",
    "drop": "topps-chrome-update-26",
    "base": 240,
    "baseLabel": "Topps presale",
-   "now": 419.95,
+   "now": 418.28,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-hobby-box"
@@ -33,9 +33,9 @@ window.BPM_WAX = {
    "drop": "",
    "base": 2000,
    "baseLabel": "Topps raffle",
-   "now": 3949.95,
+   "now": 3799.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-13",
+   "asOf": "2026-12-14",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2025-26-topps-five-star-basketball-hobby-box"

@@ -1,266 +1,216 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 14,
- "date": "2026-12-13",
- "dateLabel": "Sunday, December 13, 2026",
- "readMinutes": 11,
- "headline": "Jeremiah Smith wins the Heisman, Army beats Navy, City and Chelsea draw 3-3, and NFL Week 14 is here",
- "dek": "Smith is the first Ohio State wide receiver to win the Heisman. Army won 27-24, Giannis beat the Knicks on ABC, and the Devils won a 10th straight. Today: NFL Week 14 with Bills at Packers on Sunday night, the Grant Thornton final round, and Real Madrid and Napoli-Milan in Europe.",
+ "number": 15,
+ "date": "2026-12-14",
+ "dateLabel": "Monday, December 14, 2026",
+ "readMinutes": 12,
+ "headline": "Josh Allen rallies Buffalo past Green Bay, Wembanyama scores 46, and Arsenal go six points clear",
+ "dek": "Allen accounted for five touchdowns and broke Jim Kelly's franchise record. Shedeur Sanders went 30 of 33, the 49ers clinched the NFC West, and Bayern lost for the first time in the Bundesliga. Tonight: Steelers at Jaguars, Knicks at Rockets, and Hull vs. Spurs.",
  "tonight": {
-  "label": "Sunday, Dec 13 · Today & tonight",
+  "label": "Monday, Dec 14 · Today & tonight",
   "games": [
    {
-    "league": "Soccer",
-    "game": "Arsenal vs. Bournemouth",
-    "start": "2026-12-13T09:00:00-05:00",
-    "time": "9:00 AM ET",
-    "tv": "",
-    "stakes": "Premier League leaders at the Emirates.",
+    "league": "NHL",
+    "game": "Sabres at Senators",
+    "start": "2026-12-14T14:00:00-05:00",
+    "time": "2:00 PM ET",
+    "tv": "NHL Network",
+    "stakes": "An afternoon game in Ottawa.",
     "teams": [
-     "soc-arsenal",
-     "soc-bournemouth"
+     "nhl-buffalo-sabres",
+     "nhl-ottawa-senators"
     ],
     "players": [],
-    "angle": "Liverpool's draw gives Arsenal a chance to stretch the lead.",
+    "angle": "The first puck drop of the day.",
     "cards": [],
     "links": [
      {
-      "label": "The Athletic",
-      "url": "https://www.nytimes.com/athletic/football/premier-league/schedule/2026-12-13/"
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/nhl-nationally-televised-games-for-week-of-december-14-2026"
      },
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
+     }
+    ]
+   },
+   {
+    "league": "Soccer",
+    "game": "Juventus vs. Monza",
+    "start": "2026-12-14T14:45:00-05:00",
+    "time": "2:45 PM ET",
+    "tv": "",
+    "stakes": "Serie A.",
+    "teams": [
+     "soc-juventus"
+    ],
+    "players": [],
+    "angle": "Juventus close out the Serie A weekend.",
+    "cards": [],
+    "links": [
      {
       "label": "The Guardian",
-      "url": "https://www.theguardian.com/football/premierleague/fixtures/2026/Dec/13"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Chiefs at Bengals",
-    "start": "2026-12-13T13:00:00-05:00",
-    "time": "1:00 PM ET",
-    "tv": "FOX",
-    "stakes": "Week 14.",
-    "teams": [
-     "nfl-kansas-city-chiefs",
-     "nfl-cincinnati-bengals"
-    ],
-    "players": [
-     "Joe Burrow"
-    ],
-    "angle": "ESPN reports Burrow will play.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/news/week-14-schedule-change"
-     },
-     {
-      "label": "ESPN",
-      "url": "https://www.espn.in/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Titans at Lions",
-    "start": "2026-12-13T13:00:00-05:00",
-    "time": "1:00 PM ET",
-    "tv": "FOX",
-    "stakes": "Week 14.",
-    "teams": [
-     "nfl-tennessee-titans",
-     "nfl-detroit-lions"
-    ],
-    "players": [
-     "Jahmyr Gibbs"
-    ],
-    "angle": "Gibbs is questionable with an ankle sprain.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/news/week-14-schedule-change"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/"
-     }
-    ]
-   },
-   {
-    "league": "Golf",
-    "game": "Grant Thornton Invitational, final round",
-    "start": "2026-12-13T13:00:00-05:00",
-    "time": "1:00 PM ET",
-    "tv": "Golf Channel, then NBC at 2 PM",
-    "stakes": "Mixed-team event in Naples, Fla.",
-    "teams": [
-     "golf-pga-tour",
-     "golf-lpga-tour"
-    ],
-    "players": [
-     "Lottie Woad",
-     "Nelly Korda"
-    ],
-    "angle": "Woad and Fitzpatrick lead by three.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Grant Thornton Invitational",
-      "url": "https://grantthorntoninvitational.com/tournament-info/schedule-of-events/"
-     },
-     {
-      "label": "Zire Golf",
-      "url": "https://ziregolf.com/grant-thornton-invitational-round-2-leaderboard/"
+      "url": "https://www.theguardian.com/football/fixtures/2026/Dec/14"
      }
     ]
    },
    {
     "league": "Soccer",
-    "game": "Napoli vs. AC Milan",
-    "start": "2026-12-13T14:45:00-05:00",
-    "time": "2:45 PM ET",
-    "tv": "Paramount+",
-    "stakes": "Serie A at the Maradona.",
-    "teams": [
-     "soc-napoli",
-     "soc-ac-milan"
-    ],
-    "players": [],
-    "angle": "The biggest Serie A game of the weekend.",
-    "cards": [],
-    "links": [
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/soccer/serie-a/schedule/20261213/"
-     },
-     {
-      "label": "Gazzetta",
-      "url": "https://www.gazzetta.it/en/football/italian-football/serie-a/13-12-2026/today-s-matches-serie-liga-premier-league-ligue-1-and-bundesliga-action.shtml"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Real Madrid vs. Osasuna",
-    "start": "2026-12-13T15:00:00-05:00",
+    "game": "Hull City vs. Tottenham",
+    "start": "2026-12-14T15:00:00-05:00",
     "time": "3:00 PM ET",
     "tv": "",
-    "stakes": "Real Madrid's last home game of the year.",
+    "stakes": "Premier League Monday night game.",
     "teams": [
-     "soc-real-madrid"
+     "soc-hull-city",
+     "soc-tottenham-hotspur"
     ],
-    "players": [
-     "Vinicius Junior"
-    ],
-    "angle": "Vinicius will start, per Managing Madrid.",
+    "players": [],
+    "angle": "The last Premier League game of the weekend.",
     "cards": [],
     "links": [
      {
-      "label": "Real Madrid",
-      "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-madrid-osasuna-ultimo-partido-del-ano-en-el-bernabeu-13-12-2026"
-     },
-     {
-      "label": "Managing Madrid",
-      "url": "https://www.managingmadrid.com/116665/real-madrid-announce-squad-for-la-liga-match-against-osasuna"
+      "label": "The Guardian",
+      "url": "https://www.theguardian.com/football/fixtures/2026/Dec/14"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Celtics at Nets",
-    "start": "2026-12-13T15:00:00-05:00",
-    "time": "3:00 PM ET",
+    "game": "Wizards at Celtics",
+    "start": "2026-12-14T19:30:00-05:00",
+    "time": "7:30 PM ET",
     "tv": "",
-    "stakes": "First of six NBA games today.",
+    "stakes": "Boston's first home game since the Cup title.",
     "teams": [
-     "nba-boston-celtics",
-     "nba-brooklyn-nets"
+     "nba-boston-celtics"
     ],
-    "players": [],
-    "angle": "Raptors at Thunder follows at 3:30 PM ET.",
+    "players": [
+     "Jayson Tatum"
+    ],
+    "angle": "Tatum scored 36 on Sunday.",
     "cards": [],
     "links": [
      {
       "label": "AP",
-      "url": "https://apnews.com/article/general-news-houston-e489d6835d5a6baf424e684003938e40"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Giants at Seahawks",
-    "start": "2026-12-13T16:25:00-05:00",
-    "time": "4:25 PM ET",
-    "tv": "FOX",
-    "stakes": "Week 14 late window.",
-    "teams": [
-     "nfl-new-york-giants",
-     "nfl-seattle-seahawks"
-    ],
-    "players": [],
-    "angle": "A national late-afternoon game.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/news/week-14-schedule-change"
+      "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Ducks at Maple Leafs",
-    "start": "2026-12-13T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "Prime Video",
-    "stakes": "Second game in two nights for Toronto.",
+    "game": "Oilers at Canadiens",
+    "start": "2026-12-14T19:30:00-05:00",
+    "time": "7:30 PM ET",
+    "tv": "",
+    "stakes": "Edmonton has won seven straight.",
     "teams": [
-     "nhl-anaheim-ducks",
-     "nhl-toronto-maple-leafs"
+     "nhl-edmonton-oilers",
+     "nhl-montreal-canadiens"
     ],
     "players": [
-     "John Tavares"
+     "Connor McDavid"
     ],
-    "angle": "Tavares won Saturday's game in overtime.",
+    "angle": "McDavid in Montreal.",
     "cards": [],
     "links": [
      {
-      "label": "DirecTV",
-      "url": "https://www.directv.com/insider/nhl-games-on-tv-today/"
-     },
-     {
       "label": "AP",
-      "url": "https://apnews.com/article/general-news-houston-e489d6835d5a6baf424e684003938e40"
+      "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
      }
     ]
    },
    {
     "league": "NFL",
-    "game": "Bills at Packers",
-    "start": "2026-12-13T20:20:00-05:00",
-    "time": "8:20 PM ET",
-    "tv": "NBC",
-    "stakes": "Sunday Night Football at Lambeau.",
+    "game": "Steelers at Jaguars",
+    "start": "2026-12-14T20:15:00-05:00",
+    "time": "8:15 PM ET",
+    "tv": "ESPN",
+    "stakes": "Monday Night Football closes Week 14.",
     "teams": [
-     "nfl-buffalo-bills",
-     "nfl-green-bay-packers"
+     "nfl-pittsburgh-steelers",
+     "nfl-jacksonville-jaguars"
     ],
-    "players": [
-     "Josh Allen",
-     "Jordan Love"
-    ],
-    "angle": "Buffalo is 10-2 and Green Bay 7-5.",
+    "players": [],
+    "angle": "Check the Steelers injury report before kickoff.",
     "cards": [],
     "links": [
      {
-      "label": "CBS Sports",
-      "url": "https://sportsfly.cbsistatic.com/nfl/news/packers-vs-bills-sunday-night-football-how-to-watch-preview-prediction/"
+      "label": "Steelers.com",
+      "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
      },
      {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-14"
+      "label": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-jaguars-week-14-220956006.html"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Knicks at Rockets",
+    "start": "2026-12-14T20:30:00-05:00",
+    "time": "8:30 PM ET",
+    "tv": "",
+    "stakes": "Houston just had its seven-game streak snapped.",
+    "teams": [
+     "nba-new-york-knicks",
+     "nba-houston-rockets"
+    ],
+    "players": [
+     "Kevin Durant"
+    ],
+    "angle": "Durant scored 26 in Chicago.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
+     },
+     {
+      "label": "The Athletic",
+      "url": "https://www.nytimes.com/athletic/nba/schedule/2026-12-14/"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Mammoth at Avalanche",
+    "start": "2026-12-14T21:00:00-05:00",
+    "time": "9:00 PM ET",
+    "tv": "",
+    "stakes": "A Central Division game in Denver.",
+    "teams": [
+     "nhl-utah-mammoth",
+     "nhl-colorado-avalanche"
+    ],
+    "players": [],
+    "angle": "A late hockey game.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Pelicans at Lakers",
+    "start": "2026-12-14T22:00:00-05:00",
+    "time": "10:00 PM ET",
+    "tv": "NBA TV",
+    "stakes": "The late game.",
+    "teams": [
+     "nba-new-orleans-pelicans",
+     "nba-los-angeles-lakers"
+    ],
+    "players": [],
+    "angle": "New Orleans won in Sacramento on Sunday.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
      }
     ]
    }
@@ -268,32 +218,32 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "College",
-   "text": "Jeremiah Smith wins the Heisman, Ohio State's eighth.",
-   "links": [
-    {
-     "label": "Heisman.com",
-     "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/"
-    }
-   ]
-  },
-  {
    "tag": "Football",
-   "text": "NFL Week 14 today. Bills at Packers is the 8:20 PM ET Sunday night game.",
+   "text": "Bills 40, Packers 37. Allen now has 240 regular-season touchdown passes, a Bills record.",
    "links": [
     {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/week-14-schedule-change"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-updates-weather-223025890.html"
     }
    ]
   },
   {
-   "tag": "Auctions",
-   "text": "A PSA 8 Pikachu Illustrator sold for $1,687,500 at Heritage.",
+   "tag": "Basketball",
+   "text": "Wembanyama had 46, 15 and 8 in a 24-point comeback win over the Clippers.",
+   "links": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/clippers-spurs-score-8b3bb818b8e7794ee010b50d215aec11"
+    }
+   ]
+  },
+  {
+   "tag": "TCG",
+   "text": "A 1st Edition Mewtwo PSA 10 sold for a record $109,384 at Alt.",
    "links": [
     {
      "label": "Collectibles News",
-     "url": "https://collectiblesnews.com/2026/12/12/rare-pokemon-pikachu-illustrator-card-sells-for-1-6875-million-at-heritage-auctions/"
+     "url": "https://collectiblesnews.com/2026/12/13/1999-pokemon-first-edition-base-set-mewtwo-card-sells-for-record-109384-at-alt/"
     }
    ]
   }
@@ -346,67 +296,91 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "A Heisman for Jeremiah Smith",
-   "body": "He is the first Ohio State wide receiver to win it and is expected to be a top NFL draft pick.",
+   "title": "Allen's record night",
+   "body": "Five touchdowns, a 17-point comeback at Lambeau and a franchise passing record. Buffalo is 11-2.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "A permanent trophy line on his college cards before the draft.",
-   "links": [
-    {
-     "label": "Heisman.com",
-     "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/"
-    },
-    {
-     "label": "AP",
-     "url": "https://www.presstelegram.com/2026/12/12/ohio-states-jeremiah-smith-wins-heisman-trophy/"
-    }
-   ]
-  },
-  {
-   "title": "Giannis delivers on ABC",
-   "body": "He had 23 points, 16 rebounds and 7 assists as Miami beat the Knicks on national TV.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "A star in a new uniform playing well on national TV.",
+   "effectText": "Prime-time moments like this keep Allen among the top quarterback names.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910094"
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873122"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-updates-weather-223025890.html"
     }
    ]
   },
   {
-   "title": "Tkachuk leaves, Kaprizov on IR",
-   "body": "Matthew Tkachuk left Florida's win in the second period, and Kirill Kaprizov is out 7-14 days.",
+   "title": "Rookie quarterbacks and receivers deliver",
+   "body": "Shedeur Sanders completed 30 of 33, and Jaxon Smith-Njigba caught three touchdowns.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Two star injuries to follow this week.",
+   "effect": "bullish",
+   "effectText": "Young names with big box scores draw buyers.",
    "links": [
     {
-     "label": "Panthers",
-     "url": "https://www.nhl.com/panthers/news/recap-panthers-top-red-wings-in-shootout"
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
+    }
+   ]
+  },
+  {
+   "title": "Big clubs stumble in Europe",
+   "body": "Bayern lost for the first time in the Bundesliga, and Manchester United sit just above last place.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Losing streaks at big clubs can cool their players' cards.",
+   "links": [
+    {
+     "label": "Bundesliga",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410"
     },
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/minnesota-wild-place-forward-kirill-kaprizov-on-injured-reserve"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/man-uniteds-relegation-fears-deepen-after-defeat-bottom-club-palace-2026-12-13/"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "College",
-   "type": "Award",
+   "sport": "Football",
+   "type": "Game",
    "time": "Last night",
-   "title": "Jeremiah Smith wins the Heisman",
-   "what": "First Ohio State wide receiver to win it; Ohio State ties USC with eight.",
+   "title": "Bills 40, Packers 37",
+   "what": "Allen 5 total touchdowns, including the winning sneak with 21 seconds left.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Adds to demand for his college cards.",
+   "effectText": "A record night for one of the hobby's top quarterbacks.",
    "links": [
     {
-     "label": "Heisman.com",
-     "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873122"
+    },
+    {
+     "label": "Buffalo Bills",
+     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Game",
+   "time": "Sunday",
+   "title": "Sanders 30 of 33; Smith-Njigba 3 TDs; 49ers clinch",
+   "what": "Browns 27-13 over Atlanta. Seattle 38-10 over the Giants. San Francisco 12-1.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Young names with standout games.",
+   "links": [
+    {
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
+    },
+    {
+     "label": "theScore",
+     "url": "https://beta.thescore.com/nfl/news/3682982/sunday-rundown-key-takeaways-from-week-14-s-biggest-games"
     }
    ]
   },
@@ -414,19 +388,19 @@ window.BPM_EDITION = {
    "sport": "Football",
    "type": "Game",
    "time": "Tonight",
-   "title": "Bills at Packers on Sunday Night Football",
-   "what": "8:20 PM ET on NBC. Burrow plays against the Chiefs at 1 PM ET; Gibbs is questionable.",
+   "title": "Steelers at Jaguars on Monday Night Football",
+   "what": "8:15 PM ET on ESPN.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Prime time for Josh Allen and late status calls for top names.",
+   "effectText": "The last game of Week 14.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://sportsfly.cbsistatic.com/nfl/news/packers-vs-bills-sunday-night-football-how-to-watch-preview-prediction/"
+     "label": "Steelers.com",
+     "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
     },
     {
-     "label": "ESPN",
-     "url": "https://www.espn.in/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active"
+     "label": "AP",
+     "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
     }
    ]
   },
@@ -434,55 +408,55 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Heat 104, Knicks 98",
-   "what": "Giannis 23, 16 and 7. The Knicks are 1-6 in their last seven.",
+   "title": "Spurs 111, Clippers 106 (OT)",
+   "what": "Wembanyama 46, 15 and 8 after a 24-point deficit.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Giannis on national TV.",
+   "effectText": "The top modern basketball name keeps producing.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910094"
+     "label": "AP",
+     "url": "https://apnews.com/article/clippers-spurs-score-8b3bb818b8e7794ee010b50d215aec11"
+    },
+    {
+     "label": "Sports Illustrated",
+     "url": "https://www.si.com/nba/spurs/onsi/wemby-s-huge-game-gillespie-s-breakout-fuel-spurs-ot-comeback-win-over-clippers"
     }
    ]
   },
   {
    "sport": "Basketball",
    "type": "Game",
-   "time": "Last night",
-   "title": "Warriors 116, Cavaliers 106; Hawks rally in Portland",
-   "what": "Lendeborg 27 and 9 assists; Kingston Flemings 17 assists.",
+   "time": "Sunday",
+   "title": "Tatum scores 20 in a quarter; Bulls stop Houston",
+   "what": "Celtics 115-105 at Brooklyn. Chicago ends the Rockets' seven-game streak.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "Two rookies with big nights.",
+   "effect": "neutral",
+   "effectText": "The Cup champions stay hot.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910093"
+     "url": "https://www.espn.com/nba/recap?gameId=401910098"
     },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910097"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910101"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "Saturday",
-   "title": "Lockout Day 11; Posey and Utley lead early Hall ballots",
-   "what": "Next bargaining session is Dec. 17. Hall results Jan. 19.",
+   "time": "Sunday",
+   "title": "Lockout Day 13; lawmakers press MLB",
+   "what": "House Democrats want answers by Dec. 23. Next session is Thursday.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Hall of Fame news is the only baseball headline moving cards.",
+   "effectText": "Prospects and vintage carry baseball cards for now.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://scoutfly.cbsistatic.com/mlb/news/mlb-rumors-lockout-twins-rockies-marlins-angels-cubs-pirates/"
-    },
-    {
-     "label": "The Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/12/12/sports/sunday-baseball-notes/"
+     "label": "Yahoo Sports",
+     "url": "https://www.yahoo.com/mlb/articles/congress-presses-mlb-ny-yankees-153900691.html"
     }
    ]
   },
@@ -490,111 +464,111 @@ window.BPM_EDITION = {
    "sport": "Hockey",
    "type": "Game",
    "time": "Last night",
-   "title": "Oilers win a seventh straight; Devils win a 10th",
-   "what": "McDavid point streak at 11. Both Hughes brothers scored.",
+   "title": "Ducks 4, Maple Leafs 3",
+   "what": "Carlsson twice. McKenna has points in seven straight games. Gauthier's 28th.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Two of the hottest teams in the league.",
+   "effectText": "McKenna and Gauthier are names to watch.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026"
-    },
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Injury",
-   "time": "Saturday",
-   "title": "Tkachuk leaves; Kaprizov on IR",
-   "what": "Kaprizov is expected to miss 7-14 days.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Follow both updates this week.",
-   "links": [
-    {
-     "label": "Panthers",
-     "url": "https://www.nhl.com/panthers/news/recap-panthers-top-red-wings-in-shootout"
-    },
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/minnesota-wild-place-forward-kirill-kaprizov-on-injured-reserve"
+     "url": "https://www.nhl.com/news/anaheim-ducks-toronto-maple-leafs-game-recap-december-13-2026"
     }
    ]
   },
   {
    "sport": "Soccer",
    "type": "Game",
-   "time": "Yesterday",
-   "title": "City 3, Chelsea 3; Barcelona win 6-0",
-   "what": "Palmer scored for Chelsea. Liverpool were held 0-0 by Leeds.",
+   "time": "Sunday",
+   "title": "Arsenal 4, Bournemouth 1; Palace beat United",
+   "what": "Odegaard twice; Arsenal lead by six. United just above last place.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Barcelona names keep rolling; Liverpool cool off.",
+   "effectText": "Arsenal back on track; United slide.",
    "links": [
     {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7852857/2026/12/12/man-city-chelsea-result-var-palmer-rogers-draw"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/"
     },
     {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/man-uniteds-relegation-fears-deepen-after-defeat-bottom-club-palace-2026-12-13/"
+    }
+   ]
+  },
+  {
+   "sport": "Soccer",
+   "type": "Game",
+   "time": "Sunday",
+   "title": "Madrid 5-0, Napoli-Milan 1-1, Bayern lose",
+   "what": "Pulisic scored in Naples. Hoffenheim beat Bayern 3-1.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Pulisic stays in the headlines.",
+   "links": [
+    {
      "label": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401882770/barcelona-malaga"
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875028"
+    },
+    {
+     "label": "Bundesliga",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410"
     }
    ]
   },
   {
    "sport": "Golf",
    "type": "Tour",
-   "time": "Today",
-   "title": "Grant Thornton final round",
-   "what": "Woad and Fitzpatrick lead by three at 21 under. Golf Channel at 1 PM ET, NBC at 2 PM ET.",
+   "time": "Sunday",
+   "title": "Woad and Fitzpatrick win the Grant Thornton",
+   "what": "28 under ties the tournament record. Hoey is Q-School medalist.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Woad and Korda are the top card names in the field.",
+   "effectText": "Woad is a name women's golf collectors follow.",
    "links": [
     {
-     "label": "Zire Golf",
-     "url": "https://ziregolf.com/grant-thornton-invitational-round-2-leaderboard/"
+     "label": "Grant Thornton Invitational",
+     "url": "https://grantthorntoninvitational.com/media/news/final-round-notes-12-13-2026/"
+    },
+    {
+     "label": "PGA Tour",
+     "url": "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "League",
-   "time": "Saturday",
-   "title": "Fever face a call on Stephanie White",
-   "what": "She has one year left. Phoenix weighs re-signing Kelsey Plum.",
+   "time": "Today",
+   "title": "2027 WNBA schedule released",
+   "what": "50 games; season expected May 7 to no later than Oct. 24.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Offseason moves shape 2027 card demand.",
+   "effectText": "Sets the dates for Fever and other national TV games.",
    "links": [
     {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7855832/2026/12/12/indiana-fever-gm-stephanie-white-future"
-    },
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/wnba/articles/mercury-faces-pressure-sign-kelsey-230500169.html"
+     "label": "WTHR",
+     "url": "https://www.wthr.com/article/sports/wnba/2027-wnba-schedule-to-released-dec-14-2026/531-954f7474-c2a6-4015-92dd-5f6129b7e330"
     }
    ]
   },
   {
    "sport": "Market",
    "type": "Auction",
-   "time": "Friday",
-   "title": "Pikachu Illustrator PSA 8 sells at Heritage",
-   "what": "It sold for $1,687,500; three Illustrators brought $4.68 million in December.",
+   "time": "Sunday",
+   "title": "Record Mewtwo and Steelix sales at Alt",
+   "what": "Mewtwo PSA 10 at $109,384; Steelix ex PSA 10 at $63,300.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Fresh high-end Pokemon comps.",
+   "effectText": "Fresh vintage Pokemon comps.",
    "links": [
     {
      "label": "Collectibles News",
-     "url": "https://collectiblesnews.com/2026/12/12/rare-pokemon-pikachu-illustrator-card-sells-for-1-6875-million-at-heritage-auctions/"
+     "url": "https://collectiblesnews.com/2026/12/13/1999-pokemon-first-edition-base-set-mewtwo-card-sells-for-record-109384-at-alt/"
+    },
+    {
+     "label": "Collectibles News",
+     "url": "https://collectiblesnews.com/2026/12/13/rare-2005-pokemon-ex-unseen-forces-steelix-ex-card-sells-for-record-63300-at-alt/"
     }
    ]
   }
@@ -640,17 +614,17 @@ window.BPM_EDITION = {
  "watch": [
   {
    "when": "Today",
-   "what": "NFL Week 14; Bills at Packers Sunday night",
-   "why": "Gibbs and Burrow status, Allen in prime time"
+   "what": "WNBA 2027 schedule; Magic Commander ban list; Stadium Club pre-orders",
+   "why": "Schedule dates, Magic singles and a new baseball release"
   },
   {
-   "when": "Mon Dec 14",
-   "what": "WNBA 2027 schedule release; Steelers at Jaguars",
-   "why": "Fever and Mercury dates set"
+   "when": "Tue Dec 15",
+   "what": "Carabao Cup quarterfinals begin",
+   "why": "Manchester City vs. Bradford"
   },
   {
    "when": "Wed Dec 16",
-   "what": "Panini Select WNBA and Topps Black and White Baseball",
+   "what": "Panini Select WNBA, Donruss Basketball, Topps Black and White Baseball",
    "why": "New sealed product"
   },
   {
@@ -692,6 +666,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 14,
+  "date": "2026-12-13",
+  "dateLabel": "Sun, Dec 13, 2026",
+  "headline": "Jeremiah Smith wins the Heisman, Army beats Navy, City and Chelsea draw 3-3, and NFL Week 14 is here",
+  "tags": [
+   "Smith Heisman",
+   "Army-Navy",
+   "NFL Week 14"
+  ]
+ },
  {
   "number": 13,
   "date": "2026-12-12",

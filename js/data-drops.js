@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -147,7 +147,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Released Dec 9. WaxStat had hobby averaging $419.95 on Dec 13.",
+   "dateNote": "Released Dec 9. WaxStat had hobby averaging $418.28 on Dec 14.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -2658,6 +2658,51 @@ window.BPM_DROPS = {
     {
      "name": "Cardsmiths Breaks",
      "url": "https://cardsmithsbreaks.com/full-checklist/2026-panini-immaculate-football/"
+    }
+   ]
+  },
+  {
+   "id": "topps-stadium-club-bb-26",
+   "name": "2026 Topps Stadium Club Baseball",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Baseball",
+   "date": "2027-01-13",
+   "dateNote": "Jan 13, 2027, per Topps' release calendar. Pre-orders open Dec 14 at 12 PM ET on Topps.com. Topps has not published box contents or prices. Dates can move.",
+   "summary": "Photo-driven base set of 300 cards with 75 rookies, plus Chrome and design variations, 13 insert sets and 9 autograph sets, including a new Road to 3,000 set pairing Clayton Kershaw with his catchers.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "",
+     "contents": "Not published yet. The 2025 hobby box had 16 packs of 8 cards and 1 autograph; Topps has not said whether 2026 matches.",
+     "s": 0
+    }
+   ],
+   "chase": [
+    "Road to 3,000 Autographs (Kershaw with a catcher)",
+    "Cosigners dual autographs",
+    "Beam Team",
+    "Base Card Autographs (179 cards, 81 rookies)"
+   ],
+   "odds": [],
+   "names": [
+    "Munetaka Murakami",
+    "Kevin McGonigle",
+    "Roman Anthony",
+    "Jac Caglianone",
+    "Shohei Ohtani",
+    "Paul Skenes"
+   ],
+   "checklist": "https://chronicsportscards.com/blogs/the-chronicle/2026-topps-stadium-club-baseball",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Chronic Cards",
+     "url": "https://chronicsportscards.com/blogs/the-chronicle/2026-topps-stadium-club-baseball"
+    },
+    {
+     "name": "RotoWire",
+     "url": "https://web9.rotowire.com/article/sports-card-release-dates-151045"
     }
    ]
   }

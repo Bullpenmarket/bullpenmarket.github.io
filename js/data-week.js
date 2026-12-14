@@ -1,7 +1,113 @@
 /* Card & Player of the Week. Updated weekly (Mondays) — see ops/DAILY.md. */
 window.BPM_WEEK = {
- "week": "Week of Dec 7, 2026",
+ "week": "Week of Dec 14, 2026",
  "picks": [
+  {
+   "type": "Card of the Week",
+   "title": "2018 Panini Prizm Josh Allen Rookie",
+   "player": "Josh Allen",
+   "team": "nfl-buffalo-bills",
+   "teamName": "Buffalo Bills",
+   "league": "NFL",
+   "why": [
+    "Allen accounted for five touchdowns, four passing and the winning 1-yard sneak, as Buffalo beat Green Bay 40-37, per Yahoo Sports.",
+    "He passed Jim Kelly for the most regular-season touchdown passes in Bills history and now has 240.",
+    "Buffalo is 11-2 and holds the AFC's top seed going into the final month, per Yahoo Sports."
+   ],
+   "risk": "Veteran quarterback rookie cards are a mature market; one big game rarely moves them for long. A playoff run matters more than a single record.",
+   "stats": [
+    [
+     "Line",
+     "28-34, 256 yds, 4 TD; 49 rush yds, 1 TD"
+    ],
+    [
+     "Result",
+     "40-37 at GB"
+    ],
+    [
+     "Record",
+     "11-2"
+    ]
+   ],
+   "links": [
+    {
+     "label": "eBay sold: Allen Prizm RC",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=2018+Panini+Prizm+Josh+Allen+rookie&LH_Sold=1&LH_Complete=1"
+    },
+    {
+     "label": "Card Search",
+     "url": "search.html?q=Josh+Allen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-updates-weather-223025890.html"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873122"
+    },
+    {
+     "name": "Buffalo Bills",
+     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+    }
+   ]
+  },
+  {
+   "type": "Player of the Week",
+   "title": "Victor Wembanyama",
+   "player": "Victor Wembanyama",
+   "team": "nba-san-antonio-spurs",
+   "teamName": "San Antonio Spurs",
+   "league": "NBA",
+   "why": [
+    "Scored 46 points with 15 rebounds and 8 assists in a 111-106 overtime win over the Clippers, per AP.",
+    "San Antonio came back from 24 points down in the first half, two days after losing the NBA Cup final, per AP.",
+    "Rookie Ja'Kobi Gillespie and Carter Bryant helped close it, per Sports Illustrated and Reuters."
+   ],
+   "risk": "Wembanyama cards already trade at the top of the modern market, so gains from one game can be small and short-lived.",
+   "stats": [
+    [
+     "Points",
+     "46"
+    ],
+    [
+     "Rebounds",
+     "15"
+    ],
+    [
+     "Assists",
+     "8"
+    ]
+   ],
+   "links": [
+    {
+     "label": "eBay sold: Wembanyama Prizm RC",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=2023-24+Panini+Prizm+Victor+Wembanyama+rookie&LH_Sold=1&LH_Complete=1"
+    },
+    {
+     "label": "Card Search",
+     "url": "search.html?q=Victor+Wembanyama"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/clippers-spurs-score-8b3bb818b8e7794ee010b50d215aec11"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://reuters.com/sports/basketball/spurs-make-largest-comeback-their-season-top-clippers-ot--flm-2026-12-14/"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://www.si.com/nba/spurs/onsi/wemby-s-huge-game-gillespie-s-breakout-fuel-spurs-ot-comeback-win-over-clippers"
+    }
+   ]
+  }
+ ],
+ "past": [
   {
    "type": "Card of the Week",
    "title": "2005 Japanese PLAY Promo Gold Star Espeon #025",
@@ -48,7 +154,8 @@ window.BPM_WEEK = {
      "name": "Pricing Culture",
      "url": "https://pricingculture.com/auctions/results"
     }
-   ]
+   ],
+   "week": "Week of Dec 7, 2026"
   },
   {
    "type": "Player of the Week",
@@ -100,10 +207,9 @@ window.BPM_WEEK = {
      "name": "NBC Sports Chicago",
      "url": "https://www.nbcchicago.com/news/sports/nfl/steelers-texans-score-mason-rudolph-stroud/4025618/?amp"
     }
-   ]
-  }
- ],
- "past": [
+   ],
+   "week": "Week of Dec 7, 2026"
+  },
   {
    "type": "Card of the Week",
    "title": "2026 Topps Chrome Fernando Mendoza Rookie",
