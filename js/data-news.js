@@ -1,408 +1,320 @@
 /* News feed. Updated daily; see ops/DAILY.md. Every item links to its sources. */
 window.BPM_NEWS = {
- "updated": "2026-12-14",
- "window": "Dec 13 games & news",
+ "updated": "2026-12-15",
+ "window": "Dec 14 games & news",
  "items": [
   {
-   "id": "nbuf-1214",
-   "date": "2026-12-14",
+   "id": "njax-1215",
+   "date": "2026-12-15",
    "league": "NFL",
    "teams": [
-    "nfl-buffalo-bills",
-    "nfl-green-bay-packers"
+    "nfl-jacksonville-jaguars",
+    "nfl-pittsburgh-steelers"
    ],
    "players": [
-    "Josh Allen",
-    "Jordan Love"
+    "Trevor Lawrence",
+    "Bhayshul Tuten",
+    "J.K. Dobbins",
+    "Mason Rudolph"
    ],
-   "headline": "Josh Allen accounts for five touchdowns as the Bills rally from 17 down to beat the Packers 40-37",
-   "dek": "His 1-yard sneak with 21 seconds left finished a run of touchdowns on Buffalo's last five drives.",
+   "headline": "Jaguars beat the Steelers 27-9 in the rain and close in on a second straight AFC South title",
+   "dek": "Bhayshul Tuten scored in his return and J.K. Dobbins scored in his Jacksonville debut.",
    "body": [
-    "Allen threw four touchdowns, ran for another and passed Jim Kelly for the most regular-season touchdown passes in Bills history, per Yahoo Sports. He now has 240.",
-    "Buffalo is 11-2 and holds the AFC's top seed; Green Bay fell to 7-6, per Yahoo Sports. Jordan Love threw for 282 yards and three touchdowns."
+    "Tuten and Dobbins combined for 126 rushing yards against the league's top-ranked run defense, and Trevor Lawrence threw a late touchdown to Jakobi Meyers, per AP. Jacksonville is 9-4 and can clinch the division with a win at Houston on Sunday.",
+    "Pittsburgh fell to 8-5, lost its hold on first place in the AFC North and saw its six-game Monday night win streak end. Mason Rudolph threw for 231 yards without a touchdown in his third start since replacing Aaron Rodgers."
    ],
-   "cardAngle": "A franchise record and a prime-time comeback keep Allen among the top quarterback names in the hobby.",
+   "cardAngle": "A rookie back producing in December gives Tuten cards a reason to be watched; the Steelers' quarterback picture stays cloudy.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/8ca651296c01484289d4bc68b15f26da"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873123"
+    },
+    {
+     "name": "Steelers.com",
+     "url": "https://www.steelers.com/news/steelers-fall-to-jaguars-27-9"
+    }
+   ]
+  },
+  {
+   "id": "ndal-1215",
+   "date": "2026-12-15",
+   "league": "NBA",
+   "teams": [
+    "nba-dallas-mavericks",
+    "nba-milwaukee-bucks",
+    "nba-memphis-grizzlies",
+    "nba-golden-state-warriors"
+   ],
+   "players": [
+    "Cooper Flagg",
+    "Cedric Coward",
+    "Stephen Curry"
+   ],
+   "headline": "Cooper Flagg has 35 points and 11 assists, and Cedric Coward outduels Stephen Curry with a career-high 44",
+   "dek": "Dallas beat Milwaukee 119-104 and Memphis beat Golden State 135-129.",
+   "body": [
+    "Flagg added seven rebounds as the Mavericks outscored the Bucks 71-52 in the second half, per ESPN and Reuters.",
+    "Coward, in his second season, went 16 of 26 and topped his old career high by 16 points. Curry scored 40 with eight 3-pointers, per NBA.com and ESPN."
+   ],
+   "cardAngle": "Flagg is the top rookie-card name in basketball, and a 44-point night puts Coward on collectors' lists.",
    "watch": [],
    "sources": [
     {
      "name": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873122"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-updates-weather-223025890.html"
-    },
-    {
-     "name": "Buffalo Bills",
-     "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
-    }
-   ]
-  },
-  {
-   "id": "ncle-1214",
-   "date": "2026-12-14",
-   "league": "NFL",
-   "teams": [
-    "nfl-cleveland-browns",
-    "nfl-atlanta-falcons"
-   ],
-   "players": [
-    "Shedeur Sanders"
-   ],
-   "headline": "Shedeur Sanders completes 30 of 33 passes as the Browns beat Atlanta 27-13",
-   "dek": "It is the third-highest completion rate in NFL history in a game with at least 30 attempts, per NFL.com.",
-   "body": [
-    "Sanders completed his first 16 passes, per theScore, and Cleveland has scored 27 in back-to-back weeks for the first time since 2023, per NFL.com.",
-    "He is the first Browns quarterback since Baker Mayfield in 2020 with 200 yards, a touchdown and no interceptions in back-to-back wins."
-   ],
-   "cardAngle": "Three starts in, Sanders keeps giving collectors reasons to chase his rookie cards.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NFL.com",
-     "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
-    },
-    {
-     "name": "theScore",
-     "url": "https://beta.thescore.com/nfl/news/3682982/sunday-rundown-key-takeaways-from-week-14-s-biggest-games"
-    }
-   ]
-  },
-  {
-   "id": "nsea-1214",
-   "date": "2026-12-14",
-   "league": "NFL",
-   "teams": [
-    "nfl-seattle-seahawks",
-    "nfl-new-york-giants",
-    "nfl-san-francisco-49ers",
-    "nfl-los-angeles-rams"
-   ],
-   "players": [
-    "Jaxon Smith-Njigba",
-    "Sam Darnold",
-    "Christian McCaffrey"
-   ],
-   "headline": "Jaxon Smith-Njigba scores three times and Sam Darnold posts a perfect passer rating in Seattle's 38-10 win; the 49ers clinch the NFC West",
-   "dek": "San Francisco beat the Rams 27-12 to become the first team into the playoffs.",
-   "body": [
-    "Smith-Njigba had career highs of 133 yards and three touchdowns against man coverage, and Darnold's five touchdown passes tied the Seahawks' record, per NFL.com.",
-    "The 49ers are 12-1, per theScore. McCaffrey's touchdown streak ended at 11 games, per NFL.com."
-   ],
-   "cardAngle": "Smith-Njigba is one of the hottest young receivers in the hobby. A clinched division keeps 49ers names in the spotlight into January.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NFL.com",
-     "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
-    },
-    {
-     "name": "theScore",
-     "url": "https://beta.thescore.com/nfl/news/3682982/sunday-rundown-key-takeaways-from-week-14-s-biggest-games"
-    }
-   ]
-  },
-  {
-   "id": "nnflrest-1214",
-   "date": "2026-12-14",
-   "league": "NFL",
-   "teams": [
-    "nfl-tampa-bay-buccaneers",
-    "nfl-baltimore-ravens",
-    "nfl-cincinnati-bengals",
-    "nfl-kansas-city-chiefs",
-    "nfl-carolina-panthers",
-    "nfl-new-orleans-saints",
-    "nfl-denver-broncos",
-    "nfl-new-york-jets",
-    "nfl-indianapolis-colts",
-    "nfl-philadelphia-eagles"
-   ],
-   "players": [
-    "Baker Mayfield",
-    "Patrick Mahomes",
-    "Bo Nix",
-    "Chuba Hubbard"
-   ],
-   "headline": "Mayfield beats Baltimore on the final play, Bengals top the Chiefs, and Carolina scores 52",
-   "dek": "Bo Nix won it at the buzzer in New York and the Colts shut out the Eagles 27-0.",
-   "body": [
-    "Mayfield threw four touchdowns, the last to Cade Otton as time expired in a 33-32 win, per NFL.com. Mahomes threw two interceptions for a second straight game in Cincinnati's 30-20 win.",
-    "Chuba Hubbard ran for 176 yards in Carolina's 52-35 win over New Orleans, which tied the Panthers' franchise record for points. Nix led his league-best sixth fourth-quarter comeback of the season in Denver's 24-22 win, per NFL.com."
-   ],
-   "cardAngle": "A second rough week for Mahomes is worth watching for Chiefs cards; Nix keeps adding late-game moments.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NFL.com",
-     "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
-    },
-    {
-     "name": "NBC Boston",
-     "url": "https://www.nbcboston.com/news/sports/nfl/nfl-week-14-winners-losers-browns-chiefs-bengals-commanders-49ers-rams/4063716/?os&ref=app"
-    },
-    {
-     "name": "Democrat and Chronicle",
-     "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/13/nfl-playoff-picture-afc-nfc-standings-seeds-week-14-scores/93223226007/"
-    }
-   ]
-  },
-  {
-   "id": "nmnf-1214",
-   "date": "2026-12-14",
-   "league": "NFL",
-   "teams": [
-    "nfl-pittsburgh-steelers",
-    "nfl-jacksonville-jaguars"
-   ],
-   "players": [],
-   "headline": "Steelers at Jaguars closes Week 14 on Monday Night Football at 8:15 PM ET on ESPN",
-   "dek": "The game is at EverBank Stadium.",
-   "body": [
-    "Pittsburgh's injury report is on Steelers.com, and Steelers Wire has the full preview on Yahoo Sports. AP has the full Monday schedule."
-   ],
-   "cardAngle": "The last game of the week for fantasy and card watchers.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Steelers.com",
-     "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-jaguars-week-14-220956006.html"
-    },
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
-    }
-   ]
-  },
-  {
-   "id": "nsas-1214",
-   "date": "2026-12-14",
-   "league": "NBA",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-la-clippers"
-   ],
-   "players": [
-    "Victor Wembanyama"
-   ],
-   "headline": "Victor Wembanyama scores 46 as the Spurs erase a 24-point deficit and beat the Clippers in overtime",
-   "dek": "He added 15 rebounds and 8 assists two days after the NBA Cup final loss.",
-   "body": [
-    "San Antonio won 111-106, per AP, and Carter Bryant hit the late 3-pointer in overtime, per Reuters. Rookie Ja'Kobi Gillespie had a breakout night, per Sports Illustrated."
-   ],
-   "cardAngle": "Wembanyama is the top modern basketball card name, and 46 points keeps his rookie cards in demand.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/clippers-spurs-score-8b3bb818b8e7794ee010b50d215aec11"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910109"
     },
     {
      "name": "Reuters",
-     "url": "https://reuters.com/sports/basketball/spurs-make-largest-comeback-their-season-top-clippers-ot--flm-2026-12-14/"
+     "url": "https://reuters.com/sports/basketball/mavs-dominate-second-half-take-down-bucks--flm-2026-12-15/?outputType=chromeless"
     },
     {
-     "name": "Sports Illustrated",
-     "url": "https://www.si.com/nba/spurs/onsi/wemby-s-huge-game-gillespie-s-breakout-fuel-spurs-ot-comeback-win-over-clippers"
+     "name": "NBA.com",
+     "url": "https://www.nba.com/news/cedric-coward-stephen-curry-40-point-games"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.in/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors"
     }
    ]
   },
   {
-   "id": "nbos-1214",
-   "date": "2026-12-14",
-   "league": "NBA",
-   "teams": [
-    "nba-boston-celtics",
-    "nba-brooklyn-nets",
-    "nba-oklahoma-city-thunder",
-    "nba-toronto-raptors"
-   ],
-   "players": [
-    "Jayson Tatum",
-    "Shai Gilgeous-Alexander"
-   ],
-   "headline": "NBA Cup MVP Jayson Tatum scores 20 of his 36 in the third quarter as Boston beats Brooklyn; Shai Gilgeous-Alexander has 32 in an Oklahoma City win",
-   "dek": "Tatum made all five of his 3-pointers in that quarter and finished with 11 assists.",
-   "body": [
-    "The Celtics won 115-105 for a fifth straight regular-season win, per ESPN. The Celtics say only Ben Gordon had matched his 20-point, 5-for-5, five-assist quarter.",
-    "The Thunder rallied in the fourth quarter to beat Toronto 116-110, per ESPN."
-   ],
-   "cardAngle": "Cup champions and a reigning MVP keep two of the biggest basketball card names busy.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910098"
-    },
-    {
-     "name": "Boston Celtics",
-     "url": "https://www.nba.com/celtics/news/game-recap-keys-20261213-bosbkn"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910099/raptors-thunder"
-    }
-   ]
-  },
-  {
-   "id": "nchi-1214",
-   "date": "2026-12-14",
-   "league": "NBA",
-   "teams": [
-    "nba-chicago-bulls",
-    "nba-houston-rockets",
-    "nba-indiana-pacers",
-    "nba-detroit-pistons",
-    "nba-new-orleans-pelicans",
-    "nba-sacramento-kings"
-   ],
-   "players": [
-    "Matas Buzelis",
-    "Amen Thompson",
-    "Kevin Durant"
-   ],
-   "headline": "The Bulls snap Houston's seven-game win streak 115-107; Indiana and New Orleans also win",
-   "dek": "Houston made 5 of 29 3-pointers.",
-   "body": [
-    "Jordan Hawkins scored 19 and Matas Buzelis 18, and Chicago's bench outscored Houston's 52-20, per ESPN. Amen Thompson scored 31 and Kevin Durant 26.",
-    "The Pacers beat Detroit 122-108 and the Pelicans beat Sacramento 122-110, per GMA News."
-   ],
-   "cardAngle": "Houston hosts the Knicks tonight.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910101"
-    },
-    {
-     "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/sports/basketball/1012561/nba-scores-today-spurs-vs-clippers-rockets-vs-bulls-and-other-games/story/?just_in"
-    }
-   ]
-  },
-  {
-   "id": "nnbamon-1214",
-   "date": "2026-12-14",
+   "id": "nnyk-1215",
+   "date": "2026-12-15",
    "league": "NBA",
    "teams": [
     "nba-new-york-knicks",
     "nba-houston-rockets",
-    "nba-new-orleans-pelicans",
-    "nba-los-angeles-lakers",
-    "nba-boston-celtics",
-    "nba-detroit-pistons"
+    "nba-san-antonio-spurs"
    ],
-   "players": [],
-   "headline": "Eleven NBA games tonight, led by Knicks at Rockets and Pelicans at Lakers",
-   "dek": "Three games tip at 7 PM ET, including Nets at Pistons.",
+   "players": [
+    "Mikal Bridges",
+    "Kevin Durant",
+    "Amen Thompson"
+   ],
+   "headline": "Mikal Bridges scores a season-high 30 as the Knicks beat the Rockets 113-107",
+   "dek": "Kevin Durant scored 27 for Houston, and Amen Thompson had 26 and 17 rebounds.",
    "body": [
-    "Knicks at Rockets starts at 8:30 PM ET and Pelicans at Lakers at 10 PM ET on NBA TV, per AP. The Athletic has the full slate."
+    "Houston played without Alperen Sengun, per ESPN and AP.",
+    "The NBA's Christmas Day slate opens with Spurs at Knicks at noon ET, a 2026 Finals rematch, per NBA.com."
    ],
-   "cardAngle": "A full Monday slate.",
+   "cardAngle": "Christmas is the biggest regular-season stage for basketball cards.",
    "watch": [],
    "sources": [
     {
-     "name": "AP",
-     "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910111/knicks-rockets"
     },
     {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/nba/schedule/2026-12-14/"
+     "name": "AP",
+     "url": "https://www.goskagit.com/sports/ap/mikal-bridges-scores-season-best-30-points-as-the-knicks-beat-the-rockets-113-107/article_6773db06-9273-5df9-9ee9-8fe376b8e0b4.html"
+    },
+    {
+     "name": "NBA.com",
+     "url": "https://www.nba.com/news/starting-5-december-14-2026"
     }
    ]
   },
   {
-   "id": "ntor-1214",
-   "date": "2026-12-14",
-   "league": "NHL",
+   "id": "nlal-1215",
+   "date": "2026-12-15",
+   "league": "NBA",
    "teams": [
-    "nhl-anaheim-ducks",
-    "nhl-toronto-maple-leafs"
+    "nba-los-angeles-lakers",
+    "nba-new-orleans-pelicans"
    ],
    "players": [
-    "Leo Carlsson",
-    "Cutter Gauthier",
-    "Gavin McKenna"
+    "Austin Reaves",
+    "Luka Doncic"
    ],
-   "headline": "Leo Carlsson scores twice, including the winner, as the Ducks beat Toronto 4-3; Gavin McKenna scores again",
-   "dek": "Cutter Gauthier scored his 28th goal of the season.",
+   "headline": "Austin Reaves scores 31 with 10 assists as the Lakers beat New Orleans without Luka Doncic",
+   "dek": "Doncic, out with a right calf bruise, hopes to play Wednesday at Minnesota.",
    "body": [
-    "McKenna has a point in each of his last seven games, per NHL.com. Toronto is 1-3-1 in its last five and Ben Danford got his first NHL point on his debut, per ESPN."
+    "The Lakers won 111-103 and are 19-6, per ESPN. The Pelicans have lost 11 straight to Los Angeles.",
+    "Doncic practiced in a limited way Sunday and is set to travel on the three-game road trip, coach JJ Redick told the Los Angeles Times."
    ],
-   "cardAngle": "McKenna and Gauthier are two of the hockey names collectors are watching most right now; CardWire looked at Gauthier's rookie card after his record month.",
+   "cardAngle": "Doncic is the league's scoring leader; his return date matters for his cards.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910114"
+    },
+    {
+     "name": "Los Angeles Times",
+     "url": "https://www.latimes.com/sports/lakers/story/2026-12-14/lakers-luka-doncic-injury-new-orleans-pelicans"
+    }
+   ]
+  },
+  {
+   "id": "nnbarest-1215",
+   "date": "2026-12-15",
+   "league": "NBA",
+   "teams": [
+    "nba-orlando-magic",
+    "nba-philadelphia-76ers",
+    "nba-boston-celtics",
+    "nba-washington-wizards",
+    "nba-miami-heat",
+    "nba-chicago-bulls",
+    "nba-phoenix-suns",
+    "nba-atlanta-hawks",
+    "nba-brooklyn-nets",
+    "nba-detroit-pistons"
+   ],
+   "players": [
+    "Bam Adebayo",
+    "Devin Booker"
+   ],
+   "headline": "Orlando routs Philadelphia 133-101, Boston wins by 31, and Bam Adebayo scores 30 for Miami",
+   "dek": "Eleven NBA games were played Monday.",
+   "body": [
+    "Jalen Suggs scored 26 for the Magic, and Boston beat Washington 134-103. Miami held off Chicago 125-120, per NBAScope.",
+    "Devin Booker scored 33 in Phoenix's 124-106 win over Atlanta. Brooklyn beat Detroit 108-106, and Charlotte and Minnesota also won."
+   ],
+   "cardAngle": "A full night of box scores across the league.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NBAScope",
+     "url": "https://nbascope.com/news/nba-results-2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "nnbatue-1215",
+   "date": "2026-12-15",
+   "league": "NBA",
+   "teams": [
+    "nba-san-antonio-spurs",
+    "nba-cleveland-cavaliers",
+    "nba-denver-nuggets",
+    "nba-portland-trail-blazers"
+   ],
+   "players": [
+    "Victor Wembanyama"
+   ],
+   "headline": "Two NBA games tonight: Spurs at Cavaliers and Nuggets at Trail Blazers, both on NBC and Peacock",
+   "dek": "San Antonio is 21-5.",
+   "body": [
+    "Spurs at Cavaliers tips at 8 PM ET and Nuggets at Trail Blazers at 11 PM ET, per AP and The Athletic."
+   ],
+   "cardAngle": "Wembanyama scored 46 on Sunday.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/sports-tv-e285404b3796e0fb644cc6a4ed487073"
+    },
+    {
+     "name": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/nba/schedule/2026-12-15/"
+    }
+   ]
+  },
+  {
+   "id": "nmtl-1215",
+   "date": "2026-12-15",
+   "league": "NHL",
+   "teams": [
+    "nhl-montreal-canadiens",
+    "nhl-edmonton-oilers"
+   ],
+   "players": [
+    "Connor McDavid",
+    "Juraj Slafkovsky"
+   ],
+   "headline": "Canadiens beat Edmonton 4-1 and end the Oilers' seven-game win streak",
+   "dek": "Connor McDavid scored his 22nd goal.",
+   "body": [
+    "Montreal's Juraj Slafkovsky had a goal and an assist, per NHL.com. Edmonton is 24-8-4, per Reuters."
+   ],
+   "cardAngle": "McDavid stays at the top of the hockey card market even in a loss.",
    "watch": [],
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/anaheim-ducks-toronto-maple-leafs-game-recap-december-13-2026"
+     "url": "https://www.nhl.com/news/edmonton-oilers-montreal-canadiens-game-recap-december-14-2026"
     },
     {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nhl/recap/_/gameId/401892924"
-    },
-    {
-     "name": "CardWire",
-     "url": "https://cardwire.com/wire"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/nhl-roundup-dylan-larkin-canadiens-end-oilers-winning-streak--flm-2026-12-15/?outputType=chromeless"
     }
    ]
   },
   {
-   "id": "nnhl-1214",
-   "date": "2026-12-14",
+   "id": "nuta-1215",
+   "date": "2026-12-15",
    "league": "NHL",
    "teams": [
-    "nhl-carolina-hurricanes",
-    "nhl-boston-bruins",
-    "nhl-tampa-bay-lightning",
-    "nhl-st-louis-blues",
-    "nhl-new-york-rangers",
-    "nhl-columbus-blue-jackets"
-   ],
-   "players": [],
-   "headline": "Carolina wins a fourth straight; Tampa Bay routs St. Louis 7-2",
-   "dek": "The Hurricanes beat Boston 4-1 to reach 25-4-3.",
-   "body": [
-    "Logan Stankoven ended a 12-game goal drought, and the Rangers edged Columbus 2-1, per Flashscore."
-   ],
-   "cardAngle": "The Hurricanes are the top team in the league.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Flashscore",
-     "url": "https://www.flashscore.info/news/nhl-roundup-december-13-2026/WOdBsSl4/"
-    }
-   ]
-  },
-  {
-   "id": "nnhlmon-1214",
-   "date": "2026-12-14",
-   "league": "NHL",
-   "teams": [
-    "nhl-buffalo-sabres",
-    "nhl-ottawa-senators",
-    "nhl-edmonton-oilers",
-    "nhl-montreal-canadiens",
     "nhl-utah-mammoth",
-    "nhl-colorado-avalanche"
+    "nhl-colorado-avalanche",
+    "nhl-philadelphia-flyers",
+    "nhl-florida-panthers",
+    "nhl-buffalo-sabres",
+    "nhl-ottawa-senators"
    ],
    "players": [
-    "Connor McDavid"
+    "Dylan Guenther",
+    "Matvei Michkov"
    ],
-   "headline": "Oilers at Canadiens and Mammoth at Avalanche headline five NHL games today",
-   "dek": "Sabres at Senators starts at 2 PM ET.",
+   "headline": "Utah wins its 100th game in franchise history in overtime at Colorado; Philadelphia wins an eight-round shootout",
+   "dek": "Dylan Guenther scored 1:39 into overtime for a 3-2 win.",
    "body": [
-    "Edmonton visits Montreal at 7:30 PM ET, per AP. NHL.com lists the week's national TV games."
+    "Brent Burns tied Ray Bourque at 1,612 games, and Colorado has lost three straight, per NHL.com. The teams meet again at the Winter Classic on Dec. 31.",
+    "Matvei Michkov had a goal and an assist and Sean Couturier won it for the Flyers 4-3 after a blown 3-0 lead, per NHL.com. Buffalo rallied past Ottawa 4-3 in overtime."
    ],
-   "cardAngle": "McDavid's Oilers have won seven straight.",
+   "cardAngle": "Michkov is one of the young hockey names collectors follow.",
    "watch": [],
    "sources": [
     {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-game-recap-december-14-2026"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/florida-panthers-philadelphia-flyers-game-recap-december-14-2026"
+    },
+    {
+     "name": "CFJC Today",
+     "url": "https://cfjctoday.com/2026/12/14/nhl-roundup-helenius-scores-in-overtime-as-sabres-rally-for-4-3-win-over-senators/"
+    }
+   ]
+  },
+  {
+   "id": "nnhltue-1215",
+   "date": "2026-12-15",
+   "league": "NHL",
+   "teams": [
+    "nhl-florida-panthers",
+    "nhl-boston-bruins",
+    "nhl-new-york-rangers",
+    "nhl-new-jersey-devils",
+    "nhl-toronto-maple-leafs",
+    "nhl-minnesota-wild",
+    "nhl-washington-capitals",
+    "nhl-dallas-stars"
+   ],
+   "players": [],
+   "headline": "Eleven NHL games tonight, with Panthers at Bruins and Capitals at Stars on TNT",
+   "dek": "Five games start at 7 PM ET.",
+   "body": [
+    "Rangers at Devils and Lightning at Penguins are among the 7 PM games, and Maple Leafs at Wild starts at 8 PM ET, per NHL.com and AP."
+   ],
+   "cardAngle": "A full hockey night.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/schedule/2026-12-15"
+    },
+    {
      "name": "AP",
-     "url": "https://apnews.com/article/general-news-74787d14ce22731702c7ef30f8069a6f"
+     "url": "https://apnews.com/f21989d256521bdba1b7663388e0866e"
     },
     {
      "name": "NHL.com",
@@ -411,233 +323,190 @@ window.BPM_NEWS = {
    ]
   },
   {
-   "id": "nmlb-1214",
-   "date": "2026-12-14",
+   "id": "nmlb-1215",
+   "date": "2026-12-15",
    "league": "MLB",
    "teams": [
-    "mlb-boston-red-sox",
-    "mlb-los-angeles-dodgers"
+    "mlb-san-francisco-giants",
+    "mlb-new-york-yankees",
+    "mlb-athletics"
    ],
-   "players": [
-    "Mookie Betts"
-   ],
-   "headline": "Day 13 of the lockout: lawmakers press MLB for answers and Mookie Betts says he is praying for a 2027 season",
-   "dek": "The next bargaining session is Thursday.",
+   "players": [],
+   "headline": "Lockout Day 14: MLB and the union meet again Thursday with no movement on a salary cap",
+   "dek": "The players rejected a 154-game proposal at the first session on Dec. 10.",
    "body": [
-    "House Democrats sent Rob Manfred a letter asking for answers by Dec. 23, per Yahoo Sports and Over the Monster.",
-    "The Red Sox signed Alexis Diaz to a minor-league deal, per Yahoo Sports."
+    "MLB's plan would add a cap and a payroll floor starting in 2028, per AP. Union head Bruce Meyer said owners can be fined for speaking to him, a claim MLB has not confirmed, per EssentiallySports.",
+    "Only minor-league moves are allowed: the Giants sent two minor leaguers to the Yankees for international bonus money, per NBC Sports Bay Area."
    ],
-   "cardAngle": "With trades and big signings frozen, prospects and vintage carry baseball cards for now.",
+   "cardAngle": "With the majors frozen, prospects and vintage carry baseball cards.",
    "watch": [],
    "sources": [
     {
-     "name": "Yahoo Sports",
-     "url": "https://www.yahoo.com/mlb/articles/congress-presses-mlb-ny-yankees-153900691.html"
+     "name": "AP",
+     "url": "https://www.dlnnews.com/editorial/39456"
     },
     {
-     "name": "Over the Monster",
-     "url": "https://www.overthemonster.com/mlb-news/112230/congress-has-entered-the-lockout-negotiations-thats-a-good-thing-for-baseball-fans-and-players"
+     "name": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/mlb-baseball-news-mlbpa-raises-questions-about-mlbs-tactics-amid-lockout-about-owners-silence/"
     },
     {
-     "name": "Yahoo Sports",
-     "url": "https://www.yahoo.com/mlb/articles/mookie-betts-praying-2027-season-184954289.html"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mlb/articles/boston-red-sox-sign-star-205033510.html"
+     "name": "NBC Sports Bay Area",
+     "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/new-york-yankees-minor-league-trade/1988530/?os=android"
     }
    ]
   },
   {
-   "id": "nars-1214",
-   "date": "2026-12-14",
-   "league": "Soccer",
-   "teams": [
-    "soc-arsenal",
-    "soc-bournemouth",
-    "soc-brighton",
-    "soc-everton"
-   ],
-   "players": [
-    "Martin Odegaard"
-   ],
-   "headline": "Odegaard scores twice as Arsenal beat Bournemouth 4-1 and go six points clear",
-   "dek": "The win ended a six-game winless run, per Reuters.",
-   "body": [
-    "Kai Havertz also scored from the penalty spot, per ESPN. Manchester City are second, and Brighton climbed to third after beating Everton 2-1."
-   ],
-   "cardAngle": "The Premier League leaders are back on track, a good sign for Arsenal names.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://global.espn.com/football/match/_/gameId/401878746/afc-bournemouth-arsenal"
-    }
-   ]
-  },
-  {
-   "id": "nman-1214",
-   "date": "2026-12-14",
-   "league": "Soccer",
-   "teams": [
-    "soc-manchester-united",
-    "soc-crystal-palace"
-   ],
-   "players": [
-    "Bryan Mbeumo"
-   ],
-   "headline": "Manchester United lose 2-1 at bottom club Crystal Palace and sit just above last place",
-   "dek": "Jean-Philippe Mateta scored twice.",
-   "body": [
-    "United are level with Palace on 11 points and stay out of last only on goal difference, per Reuters."
-   ],
-   "cardAngle": "A relegation fight would weigh on one of the biggest club card markets.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/soccer/man-uniteds-relegation-fears-deepen-after-defeat-bottom-club-palace-2026-12-13/"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://global.espn.com/football/match/_/gameId/401879207/manchester-united-crystal-palace"
-    }
-   ]
-  },
-  {
-   "id": "neur-1214",
-   "date": "2026-12-14",
-   "league": "Soccer",
-   "teams": [
-    "soc-real-madrid",
-    "soc-napoli",
-    "soc-ac-milan",
-    "soc-bayern-munich"
-   ],
-   "players": [
-    "Vinicius Junior",
-    "Kylian Mbappe",
-    "Christian Pulisic",
-    "Kevin De Bruyne"
-   ],
-   "headline": "Real Madrid beat Osasuna 5-0, Napoli and Milan draw 1-1, and Bayern lose for the first time in the Bundesliga",
-   "dek": "Hoffenheim beat Bayern 3-1.",
-   "body": [
-    "Mbappe, Vinicius and Arda Guler were among Madrid's scorers, per Real Madrid. Pulisic scored for Milan and Scott McTominay replied off a De Bruyne assist, per ESPN.",
-    "Adam Hlozek scored twice for Hoffenheim, per the Bundesliga. Bayern are four points behind leaders Dortmund, per ESPN."
-   ],
-   "cardAngle": "Pulisic scoring in Naples keeps the top American soccer card name in the headlines.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Real Madrid",
-     "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401875028"
-    },
-    {
-     "name": "Bundesliga",
-     "url": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401884707/bayern-munich-tsg-hoffenheim"
-    }
-   ]
-  },
-  {
-   "id": "nsocmon-1214",
-   "date": "2026-12-14",
+   "id": "nhul-1215",
+   "date": "2026-12-15",
    "league": "Soccer",
    "teams": [
     "soc-hull-city",
-    "soc-tottenham-hotspur",
-    "soc-juventus"
+    "soc-tottenham-hotspur"
    ],
    "players": [],
-   "headline": "Hull City host Tottenham in the Premier League at 3 PM ET; Juventus play Monza earlier",
-   "dek": "Juventus vs. Monza starts at 2:45 PM ET.",
+   "headline": "Newly promoted Hull City beat Tottenham 2-0 and move into the Premier League top six",
+   "dek": "Both goals came in the first 21 minutes.",
    "body": [
-    "The Guardian lists today's fixtures, including Atalanta vs. Genoa at 12:30 PM ET."
+    "A Kinsky own goal and an Oli McBurnie penalty did it, per ESPN and The Guardian. Hull climbed to sixth, per Reuters."
    ],
-   "cardAngle": "A quieter Monday in Europe.",
+   "cardAngle": "Another rough night for one of England's bigger club markets.",
    "watch": [],
    "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/football/fixtures/2026/Dec/14"
-    }
-   ]
-  },
-  {
-   "id": "ngt-1214",
-   "date": "2026-12-14",
-   "league": "Golf",
-   "teams": [
-    "golf-pga-tour",
-    "golf-lpga-tour"
-   ],
-   "players": [
-    "Lottie Woad",
-    "Nelly Korda"
-   ],
-   "headline": "Lottie Woad and Alex Fitzpatrick win the Grant Thornton at 28 under, tying the tournament record",
-   "dek": "They birdied five of the last six holes to win by two.",
-   "body": [
-    "Esther Henseleit and Jacob Bridgeman were second at 26 under, per the tournament's final-round notes. Nelly Korda and Michael Brennan tied for fourth."
-   ],
-   "cardAngle": "Woad is one of the names women's golf collectors follow.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Grant Thornton Invitational",
-     "url": "https://grantthorntoninvitational.com/media/news/final-round-notes-12-13-2026/"
-    },
-    {
-     "name": "Golfweek",
-     "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/grant-thornton-invitational-2026-scores-final-round-leaderboard/93218590007/"
-    }
-   ]
-  },
-  {
-   "id": "nqs-1214",
-   "date": "2026-12-14",
-   "league": "Golf",
-   "teams": [
-    "golf-pga-tour",
-    "golf-dp-world-tour"
-   ],
-   "players": [
-    "Rico Hoey"
-   ],
-   "headline": "Rico Hoey is Q-School medalist; Julien Sale eagles the last hole to win in Mauritius",
-   "dek": "Five players earned 2027 PGA Tour cards.",
-   "body": [
-    "Hoey, Adrien Dumont de Chassart, Matthew Watkins, Thomas Ponder and Greyson Sigg earned cards, per the PGA Tour.",
-    "Sale won his first DP World Tour title at 20 under, per Reuters."
-   ],
-   "cardAngle": "Q-School rarely moves cards.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "PGA Tour",
-     "url": "https://www.pgatour.com/article/news/latest/2026/12/13/meet-the-five-2027-pga-tour-members-q-school-dyes-valley-course-sawgrass-country-club"
-    },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/sports/golf/frances-sale-claims-first-tour-victory-with-last-hole-heroics-2026-12-13/"
+     "url": "https://www.reuters.com/sports/soccer/hull-climb-into-premier-league-top-six-after-win-over-tottenham-2026-12-14/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://global.espn.com/football/match/_/gameId/401879205/tottenham-hotspur-hull-city"
     }
    ]
   },
   {
-   "id": "nwsch-1214",
-   "date": "2026-12-14",
+   "id": "njuv-1215",
+   "date": "2026-12-15",
+   "league": "Soccer",
+   "teams": [
+    "soc-juventus"
+   ],
+   "players": [
+    "Kenan Yildiz"
+   ],
+   "headline": "Monza beat Juventus 2-1 in Turin with two late goals",
+   "dek": "A Federico Gatti own goal in the 87th minute decided it.",
+   "body": [
+    "Nick Woltemade put Juventus ahead before Monza replied in the 77th and 87th minutes, per ESPN. Juventus are seventh, and Kenan Yildiz returned from injury, per Juventus."
+   ],
+   "cardAngle": "Juventus' slide is worth watching for Serie A card buyers.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401874783/monza-juventus"
+    },
+    {
+     "name": "Juventus",
+     "url": "https://www.juventus.com/en/news/articles/bianconeri-beaten-by-monza-at-the-allianz-stadium"
+    }
+   ]
+  },
+  {
+   "id": "nmci-1215",
+   "date": "2026-12-15",
+   "league": "Soccer",
+   "teams": [
+    "soc-manchester-city"
+   ],
+   "players": [],
+   "headline": "Manchester City host Bradford City in the Carabao Cup quarterfinals at 3 PM ET",
+   "dek": "It is on Paramount+ in the U.S.",
+   "body": [
+    "Palace vs. Sunderland and Liverpool vs. Bournemouth follow on Wednesday, per The Guardian and CBS Sports."
+   ],
+   "cardAngle": "The only European soccer on today's slate.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401932185/bradford-city-manchester-city"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/soccer/news/where-to-watch-carabao-cup-games-live-stream-tv-kickoff-time-storylines-as-man-city-host-bradford-city/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/football/carabao-cup/fixtures"
+    }
+   ]
+  },
+  {
+   "id": "nliv-1215",
+   "date": "2026-12-15",
+   "league": "Golf",
+   "teams": [
+    "golf-liv-golf",
+    "golf-pga-tour"
+   ],
+   "players": [
+    "Dustin Johnson",
+    "Bryson DeChambeau"
+   ],
+   "headline": "Former LIV players file more than 200 million dollars in claims in the league's bankruptcy, led by Dustin Johnson",
+   "dek": "Johnson is seeking 42.8 million dollars.",
+   "body": [
+    "Talor Gooch filed a 25 million dollar claim, and DeChambeau and Tyrrell Hatton also filed eight-figure claims, per Yahoo Sports. LIV is in the liquidation phase, per Golf Channel."
+   ],
+   "cardAngle": "Where former LIV stars play next affects their golf card markets.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Golf Channel",
+     "url": "https://www.golfchannel.com/news/news/liv-golf-bankruptcy-sees-dustin-johnson-talor-gooch-file-claims-for-unpaid-wages"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/golf/articles/dustin-johnson-seeks-42-8-162642200.html"
+    }
+   ]
+  },
+  {
+   "id": "nmas-1215",
+   "date": "2026-12-15",
+   "league": "Golf",
+   "teams": [
+    "golf-the-masters",
+    "golf-pga-tour"
+   ],
+   "players": [
+    "David Puig",
+    "Marco Penge"
+   ],
+   "headline": "David Puig and Marco Penge among 11 players added to the 2027 Masters through the final world ranking",
+   "dek": "The PNC Championship in Orlando closes the PGA Tour calendar this week.",
+   "body": [
+    "Puig, who won the Nedbank Golf Challenge, will make his first Masters start, per Golf Channel. Today's Golfer has the PNC field."
+   ],
+   "cardAngle": "A first Masters invite puts new names in front of golf collectors.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Golf Channel",
+     "url": "https://www.golfchannel.com/pga-tour/news/david-puig-and-marco-penge-among-11-players-added-to-2027-masters-through-world-ranking"
+    },
+    {
+     "name": "Today's Golfer",
+     "url": "https://www.todays-golfer.com/news-and-events/tour-news/"
+    }
+   ]
+  },
+  {
+   "id": "nfev-1215",
+   "date": "2026-12-15",
    "league": "WNBA",
    "teams": [
     "wnba-indiana-fever"
@@ -645,72 +514,163 @@ window.BPM_NEWS = {
    "players": [
     "Caitlin Clark"
    ],
-   "headline": "The WNBA releases its 2027 schedule today",
-   "dek": "Teams will play 50 games.",
+   "headline": "The Indiana Fever fire coach Stephanie White after two seasons",
+   "dek": "Caitlin Clark will have her third head coach in four seasons.",
    "body": [
-    "The season is expected to run from May 7 to no later than Oct. 24, per WTHR and Yahoo Sports."
+    "New general manager Becky Bonner announced it less than a week after her hire, and the assistants will not return, per AP and the Guardian. The search starts now, per Sports Business Journal."
    ],
-   "cardAngle": "Opening-week matchups and national TV dates shape when WNBA cards get attention.",
+   "cardAngle": "Clark is the biggest name in women's cards, and the hire will draw attention.",
    "watch": [],
    "sources": [
     {
-     "name": "WTHR",
-     "url": "https://www.wthr.com/article/sports/wnba/2027-wnba-schedule-to-released-dec-14-2026/531-954f7474-c2a6-4015-92dd-5f6129b7e330"
+     "name": "AP",
+     "url": "https://www.idahopress.com/sports/national/fever-will-start-over-with-a-clean-slate-after-announcing-the-firing-of-coach-stephanie/article_d3e0c034-c9c7-5638-9983-519eedbc7d63.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/14/indiana-fever-fire-stephanie-white-after-tumultuous-season"
+    },
+    {
+     "name": "Sports Business Journal",
+     "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/14/fever-part-ways-with-coach-stephanie-white-less-than-a-week-after-gm-hire/"
+    }
+   ]
+  },
+  {
+   "id": "nwsch-1215",
+   "date": "2026-12-15",
+   "league": "WNBA",
+   "teams": [
+    "wnba-indiana-fever",
+    "wnba-atlanta-dream",
+    "wnba-golden-state-valkyries",
+    "wnba-dallas-wings",
+    "wnba-new-york-liberty"
+   ],
+   "players": [
+    "Caitlin Clark",
+    "Angel Reese",
+    "Paige Bueckers"
+   ],
+   "headline": "The 2027 WNBA schedule is out: the season opens May 7 and Clark meets Reese on May 8",
+   "dek": "Teams play 50 games, and the Houston Comets return on opening night against the Liberty.",
+   "body": [
+    "Fever at Dream is at 1 PM ET on May 8, and Clark and Reese meet four times, per CBS Sports. Paige Bueckers and Dallas visit Golden State on its ring night, per WNBA.com.",
+    "The All-Star Game is July 31 and the Finals start Oct. 8, per Yahoo Sports."
+   ],
+   "cardAngle": "Opening-weekend matchups set the first big dates for WNBA cards.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "WNBA.com",
+     "url": "https://www.wnba.com/news/2027-schedule-release"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/wnba/news/2027-wnba-schedule-released-angel-reese-caitlin-clark-finals-rematch/"
     },
     {
      "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/wnba/articles/wnba-news-2027-season-set-210006598.html"
+     "url": "https://sports.yahoo.com/wnba/breaking-news/article/wnba-2027-schedule-release-caitlin-clark-and-angel-reese-to-meet-on-opening-weekend--and-other-takeaways-200512720.html"
     }
    ]
   },
   {
-   "id": "nmew-1214",
-   "date": "2026-12-14",
-   "league": "Market",
-   "teams": [],
-   "players": [],
-   "headline": "A 1999 1st Edition Mewtwo PSA 10 sells for a record $109,384 at Alt",
-   "dek": "A 2005 EX Unseen Forces Steelix ex PSA 10 also set a record at $63,300.",
-   "body": [
-    "Both results were reported by Collectibles News. Magic's Commander banned and restricted update is due today, per GameUnc."
-   ],
-   "cardAngle": "Vintage Pokemon keeps setting new comps, and a ban list can move Magic singles fast.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Collectibles News",
-     "url": "https://collectiblesnews.com/2026/12/13/1999-pokemon-first-edition-base-set-mewtwo-card-sells-for-record-109384-at-alt/"
-    },
-    {
-     "name": "Collectibles News",
-     "url": "https://collectiblesnews.com/2026/12/13/rare-2005-pokemon-ex-unseen-forces-steelix-ex-card-sells-for-record-63300-at-alt/"
-    },
-    {
-     "name": "GameUnc",
-     "url": "https://www.gameunc.com/cards/card-week-ahead-commander-bans-monday-lugia-tuesday-night-gta-vi-cards/"
-    }
-   ]
-  },
-  {
-   "id": "nscb-1214",
-   "date": "2026-12-14",
+   "id": "nsales-1215",
+   "date": "2026-12-15",
    "league": "Market",
    "teams": [],
    "players": [
-    "Munetaka Murakami",
-    "Kevin McGonigle"
+    "Tom Brady",
+    "Shohei Ohtani"
    ],
-   "headline": "2026 Topps Stadium Club Baseball pre-orders open today at noon ET; it releases Jan. 13",
-   "dek": "The checklist has 300 base cards with 75 rookies.",
+   "headline": "A Tom Brady Contenders Championship Ticket auto sells for $396,500 and an Ohtani Red Refractor for $719,800 at Goldin",
+   "dek": "The Brady card was a PSA 6 numbered to 100.",
    "body": [
-    "Box contents and prices are not published yet, per Chronic Cards. Murakami appears in 14 checklist sections, the most of any rookie."
+    "It is the third copy to sell publicly since July, per The Collectibles Exchange. The 2018 Bowman Chrome Red Refractor Ohtani, numbered to 5 and graded BGS 9.5, sold on Dec. 12, per RazMania."
    ],
-   "cardAngle": "The first baseball release of the new year.",
+   "cardAngle": "Top-end football and baseball rookies keep finding buyers.",
    "watch": [],
    "sources": [
     {
-     "name": "Chronic Cards",
-     "url": "https://chronicsportscards.com/blogs/the-chronicle/2026-topps-stadium-club-baseball"
+     "name": "The Collectibles Exchange",
+     "url": "https://thecollectiblesexchange.com/news/tom-brady-contenders-championship-ticket-rookie-auto-sells-for-us-396-500-at-gol"
+    },
+    {
+     "name": "RazMania",
+     "url": "https://razmania.com/trading-card/ohtani-bowman-chrome-red-refractor-719800-goldin/"
+    }
+   ]
+  },
+  {
+   "id": "ndunk-1215",
+   "date": "2026-12-15",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "The 2027 NBA dunk contest winner will get a one-of-one Topps card valued at about $1 million; Best Buy opens card shops today",
+   "dek": "The winner can keep or sell the card.",
+   "body": [
+    "The contest is Feb. 20 in Phoenix, per RazMania, citing ESPN. Best Buy and WeTheHobby open card shops today in Torrance, Kissimmee and Willow Grove, Pa., per Best Buy."
+   ],
+   "cardAngle": "More mainstream retail and big-event cards bring new buyers into the hobby.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "RazMania",
+     "url": "https://razmania.com/trading-card/the-raz-report-december-14-2026/"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://corporate.bestbuy.com/2026/best-buy-partners-with-wethehobby/"
+    }
+   ]
+  },
+  {
+   "id": "nmtg-1215",
+   "date": "2026-12-15",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "Magic unbans Griselbrand and Sylvan Primordial in Commander",
+   "dek": "No new cards were banned.",
+   "body": [
+    "Both cards were also added to the Game Changers list, per ICv2. The next Commander update is March 8, per Wizards of the Coast."
+   ],
+   "cardAngle": "Unbans can lift prices on those cards fast.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Wizards of the Coast",
+     "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026"
+    },
+    {
+     "name": "ICv2",
+     "url": "https://icv2.com/articles/news/view/64102/two-powerhouse-magic-the-gathering-commander-cards-unbanned"
+    }
+   ]
+  },
+  {
+   "id": "ndrops-1215",
+   "date": "2026-12-15",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "2026 Bowman Draft pre-orders open today on Topps.com; Topps Black and White, Donruss Basketball and Select WNBA hit tomorrow",
+   "dek": "Bowman Draft is set for Jan. 13; Topps has not posted a price.",
+   "body": [
+    "The Topps release calendar lists Jan. 13, per Card Core and ShopCardHub. RotoWire lists Wednesday's releases."
+   ],
+   "cardAngle": "Bowman Draft is the first-Bowman chase for the 2026 draft class.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Card Core",
+     "url": "https://www.cardcore.xyz/tag/hobby-news/"
+    },
+    {
+     "name": "ShopCardHub",
+     "url": "https://www.shopcardhub.com/bowman-draft-2026"
     },
     {
      "name": "RotoWire",

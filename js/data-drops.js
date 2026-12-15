@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -147,7 +147,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Released Dec 9. WaxStat had hobby averaging $418.28 on Dec 14.",
+   "dateNote": "Released Dec 9. WaxStat had hobby averaging $413.28 on Dec 15.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -2703,6 +2703,46 @@ window.BPM_DROPS = {
     {
      "name": "RotoWire",
      "url": "https://web9.rotowire.com/article/sports-card-release-dates-151045"
+    }
+   ]
+  },
+  {
+   "id": "bowman-draft-bb-26",
+   "name": "2026 Bowman Draft Baseball",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Baseball",
+   "date": "2027-01-13",
+   "dateNote": "Jan 13, 2027, per Topps' release calendar as reported by Card Core and ShopCardHub. Pre-orders open Dec 15 on Topps.com. Some retailers list Jan 14. Topps has not published box contents or prices. Dates can move.",
+   "summary": "The first Bowman cards for the 2026 MLB Draft class, with paper and Chrome prospect cards and Chrome prospect autographs.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "",
+     "contents": "Not published yet. The 2025 hobby box had 12 packs and 3 autographs; Topps has not said whether 2026 matches.",
+     "s": 0
+    }
+   ],
+   "chase": [
+    "Chrome Prospect Autographs",
+    "1st Bowman Chrome refractor parallels"
+   ],
+   "odds": [],
+   "names": [],
+   "checklist": "https://www.checklistinsider.com/2026-bowman-draft-baseball",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Card Core",
+     "url": "https://www.cardcore.xyz/tag/hobby-news/"
+    },
+    {
+     "name": "ShopCardHub",
+     "url": "https://www.shopcardhub.com/bowman-draft-2026"
+    },
+    {
+     "name": "Checklist Insider",
+     "url": "https://www.checklistinsider.com/2026-bowman-draft-baseball"
     }
    ]
   }
