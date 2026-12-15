@@ -26,6 +26,23 @@
       <p class="lede">Search sports cards, TCG and non-sport cards. Tap a card for its last 3 sales, a price graph and Add to my vault.</p>
     </div></section>
     <section class="section tight" style="border-top:0;padding-top:0"><div class="wrap">
+      <div class="panel cert-panel" id="cert">
+        <div class="cert-head"><p class="kicker">Free for everyone</p><h2>Verify a Graded Card</h2>
+        <p class="note">Type the cert number from the slab label and pick the grading company. We send you to that company's own verification page. Bullpen Market doesn't store or check the number.</p></div>
+        <form class="cert-form" id="cert-form" autocomplete="off">
+          <select class="select input" id="cert-co" aria-label="Grading company">
+            <option value="psa">PSA</option>
+            <option value="bgs">Beckett (BGS, BVG, BCCG)</option>
+            <option value="cgc">CGC</option>
+            <option value="sgc">SGC</option>
+            <option value="tag">TAG</option>
+          </select>
+          <input class="input" id="cert-n" type="text" inputmode="text" placeholder="Cert number, e.g. 12345678" aria-label="Cert number" maxlength="16" required>
+          <button class="btn primary" type="submit">Verify</button>
+        </form>
+        <p class="note" id="cert-hint" role="status"></p>
+        <p class="note cert-fine">A matching record shows the grading company graded a card under that number. It can't prove the slab in front of you is genuine, since fake slabs can copy real numbers. Always check that the card, set, year, grade and label match the record.</p>
+      </div>
       <div class="panel soon" id="need-login" hidden><h2>Sign in to search cards</h2><p class="muted" style="margin-bottom:16px">Card Search, price graphs and live vault values are free for members.</p><a class="btn primary" href="account.html?next=search.html">Sign in or join free</a></div>
       <div id="cs-ui" hidden>
         <form class="cs-form" id="cs-form" role="search" autocomplete="off">
@@ -63,5 +80,6 @@
   <script src="js/app.js"></script>
   <script src="js/cardview.js"></script>
   <script src="js/search.js"></script>
+  <script src="js/certlookup.js"></script>
 </body>
 </html>

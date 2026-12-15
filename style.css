@@ -1069,3 +1069,10 @@ svg[data-hover]:focus-visible { box-shadow: 0 0 0 2px var(--gold, #E8B23A); bord
 
 /* Squeezed Card Hedge photos (see js/app.js): show them at true card shape */
 img.img-fix { aspect-ratio: 5 / 7; object-fit: fill !important; }
+
+/* Verify a graded card (search.html) */
+.cert-panel { padding: 18px; margin-bottom: 18px; }
+.cert-head h2 { margin: 2px 0 6px; }
+.cert-form { display: grid; grid-template-columns: minmax(160px, 240px) minmax(0, 1fr) auto; gap: 10px; margin: 12px 0 6px; }
+.cert-fine { margin-top: 8px; font-size: 12px; }
+@media (max-width: 640px) { .cert-form { grid-template-columns: 1fr; } }
