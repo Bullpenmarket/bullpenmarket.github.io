@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
   $('#sales tbody').innerHTML = ED.sales.map((s) => `<tr><td><a href="${s.url}" ${ext}><b>${esc(s.title)}</b></a><span class="sub">${esc([s.grade, s.date, s.note].filter(Boolean).join(' · '))}</span></td><td class="muted">${esc(s.venue)}</td><td class="num ${s.down ? 'down' : ''}">${moneyFull(s.price)}</td></tr>`).join('');
 
   // Watch + releases
-  $('#watch').innerHTML = ED.watch.map((w) => `<li><span class="when">${esc(w.when)}</span><span>${esc(w.what)}<span class="why2">${esc(w.why)}</span></span></li>`).join('');
+  $('#watch').innerHTML = ED.watch.map((w) => `<li><span class="when">${esc(w.when)}${w.time ? `<span class="when-time">${esc(w.time)}</span>` : ''}</span><span>${esc(w.what)}<span class="why2">${esc(w.why)}</span></span></li>`).join('');
   const mon = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short' }).toUpperCase();
   const day = (d) => new Date(d + 'T12:00:00').getDate();
   $('#releases').innerHTML = ED.releases.map((r) => `<li><span class="rel-date">${mon(r.date)}<b>${day(r.date)}</b></span><span>${esc(r.name)}</span>${r.hot ? '<span class="chip outline-gold">Big one</span>' : '<span></span>'}</li>`).join('');

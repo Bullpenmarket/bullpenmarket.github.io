@@ -1083,3 +1083,5 @@ img.img-fix { aspect-ratio: 5 / 7; object-fit: fill !important; }
 .movers-extra > .panel[hidden] { display: none; }
 @media (max-width: 1080px) { .movers-grid { grid-template-columns: 1fr; } .movers-extra { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .movers-extra { grid-template-columns: 1fr; } }
+
+.watch-list .when-time { display: block; margin-top: 3px; color: var(--chalk); font-weight: 600; white-space: nowrap; }

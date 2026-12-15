@@ -582,8 +582,14 @@ window.BPM_EDITION = {
  "watch": [
   {
    "when": "Today",
-   "what": "Bowman Draft pre-orders; Best Buy card shops open; Man City vs. Bradford",
-   "why": "New product, new retail and the Carabao Cup"
+   "time": "3:00 PM ET",
+   "what": "Manchester City vs. Bradford City",
+   "why": "Carabao Cup quarterfinal on Paramount+"
+  },
+  {
+   "when": "Today",
+   "what": "Bowman Draft pre-orders; Best Buy card shops open",
+   "why": "New product and new retail"
   },
   {
    "when": "Wed Dec 16",
