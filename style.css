@@ -1085,3 +1085,4 @@ img.img-fix { aspect-ratio: 5 / 7; object-fit: fill !important; }
 @media (max-width: 640px) { .movers-extra { grid-template-columns: 1fr; } }
 
 .watch-list .when-time { display: block; margin-top: 3px; color: var(--chalk); font-weight: 600; white-space: nowrap; }
+.drop-nocl { align-self: center; }

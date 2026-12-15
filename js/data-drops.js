@@ -111,7 +111,7 @@ window.BPM_DROPS = {
     "KC Concepcion",
     "Makai Lemon"
    ],
-   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-football/",
+   "checklist": "https://opg.beckett.com/football/2026/topps-chrome",
    "oddsUrl": "https://slabdigest.com/guides/2026-topps-chrome-football/",
    "sources": [
     {
@@ -138,7 +138,9 @@ window.BPM_DROPS = {
      "name": "WaxStat",
      "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"
     }
-   ]
+   ],
+   "altChecklist": "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-football/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "topps-chrome-update-26",
@@ -244,7 +246,7 @@ window.BPM_DROPS = {
     "Sal Stewart",
     "Chase DeLauter"
    ],
-   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-update-series-baseball/",
+   "checklist": "https://opg.beckett.com/sets/2026%20Topps%20Chrome%20Update",
    "oddsUrl": "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-update-series-baseball/",
    "sources": [
     {
@@ -279,7 +281,9 @@ window.BPM_DROPS = {
      "name": "Topps",
      "url": "https://www.topps.com/products/2026-topps-chrome-update-series-baseball-jumbo-box"
     }
-   ]
+   ],
+   "altChecklist": "https://cardsmithsbreaks.com/full-checklist/2026-topps-chrome-update-series-baseball/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "bowman-u-sig-fb-26",
@@ -520,7 +524,7 @@ window.BPM_DROPS = {
     "Jeremiah Fears",
     "Egor Dëmin"
    ],
-   "checklist": "https://cardsmithsbreaks.com/full-checklist/2025-26-topps-stadium-club-basketball/",
+   "checklist": "https://opg.beckett.com/sets/2025-26%20Stadium%20Club",
    "oddsUrl": "https://cardsmithsbreaks.com/full-checklist/2025-26-topps-stadium-club-basketball/",
    "sources": [
     {
@@ -535,7 +539,9 @@ window.BPM_DROPS = {
      "name": "WaxStat",
      "url": "https://www.waxstat.com/boxes/2025-26-topps-stadium-club-basketball-members-only-box"
     }
-   ]
+   ],
+   "altChecklist": "https://cardsmithsbreaks.com/full-checklist/2025-26-topps-stadium-club-basketball/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "topps-cosmic-chrome-26",
@@ -634,7 +640,7 @@ window.BPM_DROPS = {
     "Munetaka Murakami",
     "Sal Stewart"
    ],
-   "checklist": "https://setchecklists.com/2026-topps-cosmic-chrome-baseball/",
+   "checklist": "https://opg.beckett.com/baseball/2026/topps-cosmic-chrome",
    "oddsUrl": "https://grumpydadcards.com/checklists/2026-topps-cosmic-chrome-baseball/",
    "sources": [
     {
@@ -653,7 +659,9 @@ window.BPM_DROPS = {
      "name": "SetChecklists",
      "url": "https://setchecklists.com/2026-topps-cosmic-chrome-baseball/"
     }
-   ]
+   ],
+   "altChecklist": "https://setchecklists.com/2026-topps-cosmic-chrome-baseball/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "panini-donruss-bk-2627",
@@ -854,7 +862,7 @@ window.BPM_DROPS = {
     }
    ],
    "names": [],
-   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-panini-crown-royale-wnba/",
+   "checklist": "https://opg.beckett.com/sets/2026%20Crown%20Royale%20WNBA",
    "oddsUrl": "https://cardsmithsbreaks.com/full-checklist/2026-panini-crown-royale-wnba/",
    "sources": [
     {
@@ -873,7 +881,9 @@ window.BPM_DROPS = {
      "name": "CardWire",
      "url": "https://cardwire.com/wire/2026-12-02"
     }
-   ]
+   ],
+   "altChecklist": "https://cardsmithsbreaks.com/full-checklist/2026-panini-crown-royale-wnba/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "panini-nt-wc-2526",
@@ -1098,7 +1108,7 @@ window.BPM_DROPS = {
     "David Reinbacher",
     "Carter Yakemchuk"
    ],
-   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-27-upper-deck-black-diamond-hockey/",
+   "checklist": "https://opg.beckett.com/sets/2026-27%20Black%20Diamond",
    "oddsUrl": "https://cardsmithsbreaks.com/full-checklist/2026-27-upper-deck-black-diamond-hockey/",
    "sources": [
     {
@@ -1113,7 +1123,9 @@ window.BPM_DROPS = {
      "name": "Checklist Center",
      "url": "https://www.checklistcenter.com/2026-27-upper-deck-black-diamond-hockey-card-checklist/"
     }
-   ]
+   ],
+   "altChecklist": "https://cardsmithsbreaks.com/full-checklist/2026-27-upper-deck-black-diamond-hockey/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "ud-tableau-2526",
@@ -1206,7 +1218,7 @@ window.BPM_DROPS = {
     "Zeev Buium",
     "Axel Sandin-Pellikka"
    ],
-   "checklist": "https://upperdeck.com/checklist/2025-26-tableau-checklist/",
+   "checklist": "https://opg.beckett.com/sets/2025-26%20Upper%20Deck%20Tableau",
    "oddsUrl": "https://www.rookiedesk.com/blog/2025-26-upper-deck-tableau-hockey-checklist",
    "sources": [
     {
@@ -1225,7 +1237,9 @@ window.BPM_DROPS = {
      "name": "Cardsmiths Breaks",
      "url": "https://cardsmithsbreaks.com/full-checklist/2025-26-upper-deck-tableau-hockey/"
     }
-   ]
+   ],
+   "altChecklist": "https://upperdeck.com/checklist/2025-26-tableau-checklist/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "pokemon-delta-reign",
@@ -1331,7 +1345,7 @@ window.BPM_DROPS = {
     "Kommo-o",
     "Delibird"
    ],
-   "checklist": "https://www.poke-life.com/sets/delta-reign/card-list/",
+   "checklist": "https://opg.beckett.com/sets/2026%20Pokemon%20TCG%20Mega%20Evolution%20Delta%20Reign",
    "oddsUrl": "https://www.poke-life.com/sets/delta-reign/card-list/",
    "sources": [
     {
@@ -1342,7 +1356,9 @@ window.BPM_DROPS = {
      "name": "Poke-Life",
      "url": "https://www.poke-life.com/sets/delta-reign/card-list/"
     }
-   ]
+   ],
+   "altChecklist": "https://www.poke-life.com/sets/delta-reign/card-list/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "mtg-star-trek",
@@ -1873,7 +1889,7 @@ window.BPM_DROPS = {
     "Olivia Moultrie",
     "Croix Bethune"
    ],
-   "checklist": "https://app.thecollectornation.com/releases/2026-panini-prizm-black-nwsl-soccer-guide",
+   "checklist": "https://opg.beckett.com/sets/2026%20Panini%20Prizm%20Black%20NWSL",
    "oddsUrl": "",
    "sources": [
     {
@@ -1888,7 +1904,9 @@ window.BPM_DROPS = {
      "name": "Panini America",
      "url": "https://www.paniniamerica.net/2026-panini-prizm-black-nwsl-trading-card-box-hobby.html"
     }
-   ]
+   ],
+   "altChecklist": "https://app.thecollectornation.com/releases/2026-panini-prizm-black-nwsl-soccer-guide",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "panini-gta-vi",
@@ -1983,7 +2001,7 @@ window.BPM_DROPS = {
    "chase": [],
    "odds": [],
    "names": [],
-   "checklist": "",
+   "checklist": "https://opg.beckett.com/sets/2026%20Topps%20Museum%20Collection",
    "oddsUrl": "",
    "sources": [
     {
@@ -1994,7 +2012,8 @@ window.BPM_DROPS = {
      "name": "CardWire",
      "url": "https://cardwire.com/calendar/sports/topps"
     }
-   ]
+   ],
+   "checklistSrc": "Beckett"
   },
   {
    "id": "topps-t205-26",
@@ -2086,7 +2105,7 @@ window.BPM_DROPS = {
    "chase": [],
    "odds": [],
    "names": [],
-   "checklist": "",
+   "checklist": "https://opg.beckett.com/sets/2026%20Topps%20Star%20Wars%20Masterwork",
    "oddsUrl": "",
    "sources": [
     {
@@ -2097,7 +2116,8 @@ window.BPM_DROPS = {
      "name": "CardWire",
      "url": "https://cardwire.com/calendar/sports/topps"
     }
-   ]
+   ],
+   "checklistSrc": "Beckett"
   },
   {
    "id": "topps-chrome-marvel-studios-26",
@@ -2168,7 +2188,7 @@ window.BPM_DROPS = {
     "Thor",
     "The Thing"
    ],
-   "checklist": "",
+   "checklist": "https://opg.beckett.com/sets/2026%20Topps%20Chrome%20Marvel%20Studios",
    "oddsUrl": "",
    "sources": [
     {
@@ -2179,7 +2199,8 @@ window.BPM_DROPS = {
      "name": "Versatile Collectibles",
      "url": "https://www.versatilecollectibles.com/blogs/news/2026-12-02-topps-chrome-marvel-studios"
     }
-   ]
+   ],
+   "checklistSrc": "Beckett"
   },
   {
    "id": "pokemon-30th-ex-tin",
@@ -2293,14 +2314,15 @@ window.BPM_DROPS = {
    "chase": [],
    "odds": [],
    "names": [],
-   "checklist": "",
+   "checklist": "https://opg.beckett.com/sets/2026%20Yu-Gi-Oh!%20TCG%20Glorious%20Victors",
    "oddsUrl": "",
    "sources": [
     {
      "name": "TapDrawRoll",
      "url": "https://tapdrawroll.com/tabletop-releases-this-month/"
     }
-   ]
+   ],
+   "checklistSrc": "Beckett"
   },
   {
    "id": "panini-prizm-disney-ff-26",
@@ -2376,7 +2398,7 @@ window.BPM_DROPS = {
     "Ursula",
     "Jafar"
    ],
-   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-disney-friends-and-foes/",
+   "checklist": "https://opg.beckett.com/sets/2026%20Panini%20Prizm%20Disney%20Friends%20and%20Foes",
    "oddsUrl": "",
    "sources": [
     {
@@ -2403,7 +2425,9 @@ window.BPM_DROPS = {
      "name": "Card Culture",
      "url": "https://cardculture.com/pages/buying-top-10"
     }
-   ]
+   ],
+   "altChecklist": "https://cardsmithsbreaks.com/full-checklist/2026-panini-prizm-disney-friends-and-foes/",
+   "checklistSrc": "Beckett"
   },
   {
    "id": "topps-royalty-wwe-26",
@@ -2425,7 +2449,7 @@ window.BPM_DROPS = {
    "chase": [],
    "odds": [],
    "names": [],
-   "checklist": "",
+   "checklist": "https://opg.beckett.com/sets/2026%20Topps%20Royalty%20WWE",
    "oddsUrl": "",
    "sources": [
     {
@@ -2436,7 +2460,8 @@ window.BPM_DROPS = {
      "name": "Topps",
      "url": "https://launches.topps.com/en-US/launch/2026-topps-royalty-wwe-hobby-box"
     }
-   ]
+   ],
+   "checklistSrc": "Beckett"
   },
   {
    "id": "topps-bw-bb-26",
@@ -2563,7 +2588,7 @@ window.BPM_DROPS = {
    "chase": [],
    "odds": [],
    "names": [],
-   "checklist": "",
+   "checklist": "https://opg.beckett.com/sets/2025-26%20The%20Cup",
    "oddsUrl": "",
    "sources": [
     {
@@ -2574,7 +2599,8 @@ window.BPM_DROPS = {
      "name": "Lava Cards",
      "url": "https://lava.cards/release-calendar/"
     }
-   ]
+   ],
+   "checklistSrc": "Beckett"
   },
   {
    "id": "panini-select-wnba-26",
@@ -2679,10 +2705,26 @@ window.BPM_DROPS = {
     }
    ],
    "chase": [
-    "Road to 3,000 Autographs (Kershaw with a catcher)",
-    "Cosigners dual autographs",
-    "Beam Team",
-    "Base Card Autographs (179 cards, 81 rookies)"
+    {
+     "card": "Road to 3,000 Autographs",
+     "detail": "14 cards, each pairing Clayton Kershaw with one catcher.",
+     "s": 0
+    },
+    {
+     "card": "Cosigners",
+     "detail": "18 dual autographs, two players each.",
+     "s": 0
+    },
+    {
+     "card": "Beam Team",
+     "detail": "20-card insert.",
+     "s": 0
+    },
+    {
+     "card": "Base Card Autographs",
+     "detail": "179 cards, 81 of them rookies.",
+     "s": 0
+    }
    ],
    "odds": [],
    "names": [
@@ -2724,8 +2766,11 @@ window.BPM_DROPS = {
     }
    ],
    "chase": [
-    "Chrome Prospect Autographs",
-    "1st Bowman Chrome refractor parallels"
+    {
+     "card": "Chrome Prospect Autographs",
+     "detail": "A new autograph series; many signers are 1st Bowman players. Parallels not announced yet.",
+     "s": 2
+    }
    ],
    "odds": [],
    "names": [],

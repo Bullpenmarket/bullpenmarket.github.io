@@ -33,12 +33,12 @@ document.addEventListener('DOMContentLoaded', () => {
     render();
   }
 
-  const sup = (p, i) => `<a class="src-ref" href="${esc(p.sources[i].url)}" ${ext} title="${esc(p.sources[i].name)}">${i + 1}</a>`;
+  const sup = (p, i) => (p.sources && p.sources[i]) ? `<a class="src-ref" href="${esc(p.sources[i].url)}" ${ext} title="${esc(p.sources[i].name)}">${i + 1}</a>` : '';
 
   function card(p) {
     const n = daysTo(p.date);
     const status = n > 0 ? `<span class="chip outline-gold">Drops in ${n} day${n === 1 ? '' : 's'}</span>` : `<span class="chip">Out now</span>`;
-    const chase = p.chase.map((c) => `<li><div class="ch-main"><b>${esc(c.card)}</b><span class="muted">${esc(c.detail)}${sup(p, c.s)}</span></div></li>`).join('');
+    const chase = (p.chase || []).map((c) => (typeof c === 'string' ? { card: c, detail: '' } : c)).map((c) => `<li><div class="ch-main"><b>${esc(c.card)}</b><span class="muted">${esc(c.detail)}${sup(p, c.s)}</span></div></li>`).join('');
     const formats = p.formats.length ? `<table class="drop-table"><thead><tr><th scope="col">Format</th><th scope="col">Price</th><th scope="col">What's inside</th></tr></thead><tbody>${p.formats.map((f) => `<tr><td><b>${esc(f.name)}</b></td><td class="mono">${esc(f.price || 'n.a.')}</td><td>${esc(f.contents || 'n.a.')}${sup(p, f.s)}</td></tr>`).join('')}</tbody></table>` : '<p class="note">Formats not announced yet.</p>';
     const odds = p.odds.length ? `<ul class="odds-list" role="list">${p.odds.map((o) => `<li><span>${esc(o.item)}</span><span class="mono">${esc(o.odds)}${sup(p, o.s)}</span></li>`).join('')}</ul>` : '<p class="note">Pack odds have not been published yet.</p>';
     return `<article class="panel drop" id="${p.id}">
@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="drop-block"><h4>Formats</h4>${formats}</div>
         <div class="drop-block"><h4>Key odds</h4>${odds}</div>
       </details>
-      <div class="drop-actions"><a class="btn primary" href="${esc(p.checklist)}" ${ext}>Full checklist ${icon('out')}</a>${p.oddsUrl && p.oddsUrl !== p.checklist ? `<a class="btn" href="${esc(p.oddsUrl)}" ${ext}>Pack odds ${icon('out')}</a>` : ''}<a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=${enc(p.name + ' box sealed')}&LH_BIN=1" ${ext}>Sealed prices ${icon('out')}</a></div>
+      <div class="drop-actions">${p.checklist ? `<a class="btn primary" href="${esc(p.checklist)}" ${ext}>${p.checklistSrc === 'Beckett' ? 'Beckett checklist' : 'Full checklist'} ${icon('out')}</a>` : `<span class="note drop-nocl">Checklist not posted yet</span>`}${p.altChecklist && p.altChecklist !== p.oddsUrl ? `<a class="btn" href="${esc(p.altChecklist)}" ${ext}>More checklist details ${icon('out')}</a>` : ''}${p.oddsUrl && p.oddsUrl !== p.checklist ? `<a class="btn" href="${esc(p.oddsUrl)}" ${ext}>Pack odds ${icon('out')}</a>` : ''}<a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=${enc(p.name + ' box sealed')}&LH_BIN=1" ${ext}>Sealed prices ${icon('out')}</a></div>
       <p class="drop-src">Sources: ${p.sources.map((s, i) => `<a href="${esc(s.url)}" ${ext}>${i + 1}. ${esc(s.name)}</a>`).join(' ')}</p>
     </article>`;
   }
