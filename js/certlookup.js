@@ -10,7 +10,19 @@
     sgc: { name: 'SGC', re: /^([0-9]{7}|[0-9]{7}-[0-9]{3}|[0-9]{10})$/, fmt: 'SGC black labels use 7 digits; green and white labels use 11 characters, like 1234567-001.', url: function () { return 'https://gosgc.com/cert-code-lookup'; }, direct: false }
   };
   function showFmt() { hint.textContent = G[co.value].fmt; }
+  function norm(q) { return String(q || '').toUpperCase().replace(/\s+/g, '').replace(/^(CERT|#|NO\.?)+/, ''); }
+  function looks(q) { var n = norm(q); return /^[0-9]{7,13}$/.test(n) || /^[A-Z][0-9]{7}$/.test(n) || /^[0-9]{7}-[0-9]{3}$/.test(n); }
+  function fill(q) {
+    var n = norm(q); inp.value = n;
+    var guess = /^[A-Z][0-9]{7}$/.test(n) ? 'tag' : /^[0-9]{7}-[0-9]{3}$/.test(n) ? 'sgc' : /^[0-9]{8,9}$/.test(n) ? 'psa' : '';
+    if (guess) co.value = guess;
+    hint.textContent = 'That looks like a cert number. ' + (guess ? 'We picked ' + G[guess].name + ' from its format. Change it if the slab is from another company, then press Verify.' : 'Pick the grading company on the slab, then press Verify.');
+    var box = document.getElementById('cert'); if (box) box.scrollIntoView({ block: 'start' });
+    co.focus({ preventScroll: true });
+  }
+  window.BPM_CERT = { looks: looks, fill: fill };
   co.addEventListener('change', showFmt); showFmt();
+  var sq = new URLSearchParams(location.search).get('q'); if (sq && looks(sq)) fill(sq);
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var g = G[co.value], n = (inp.value || '').toUpperCase().replace(/\s+/g, '');

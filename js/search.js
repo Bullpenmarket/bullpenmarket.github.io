@@ -50,7 +50,7 @@
   }
   window.BPM_AUTH.onReady(async (auth) => {
     A = auth;
-    if (!A.enabled || !A.client || !A.session) { const sq = new URLSearchParams(location.search).get('q'); if (sq) $('#need-login a').href = 'account.html?next=' + encodeURIComponent('search.html?q=' + encodeURIComponent(sq.slice(0, 120))); $('#need-login').hidden = false; return; }
+    if (!A.enabled || !A.client || !A.session) { const sq = new URLSearchParams(location.search).get('q'); if (sq && !(window.BPM_CERT && window.BPM_CERT.looks(sq))) $('#need-login a').href = 'account.html?next=' + encodeURIComponent('search.html?q=' + encodeURIComponent(sq.slice(0, 120))); $('#need-login').hidden = false; return; }
     $('#cs-ui').hidden = false;
     loadSaved();
     A.cards('categories').then((r) => {
@@ -58,7 +58,7 @@
       $('#cs-cat').innerHTML = '<option value="">All categories</option>' + Object.entries(groups).map(([g, l]) => `<optgroup label="${esc(g)}">${l.map((n) => `<option>${esc(n)}</option>`).join('')}</optgroup>`).join('');
       const pc = new URLSearchParams(location.search).get('cat'); if (pc) $('#cs-cat').value = pc;
     });
-    $('#cs-form').addEventListener('submit', (e) => { e.preventDefault(); run(false); });
+    $('#cs-form').addEventListener('submit', (e) => { e.preventDefault(); const v = $('#cs-q').value; if (window.BPM_CERT && window.BPM_CERT.looks(v)) { window.BPM_CERT.fill(v); return; } run(false); });
     $('#cs-more').addEventListener('click', () => { page++; run(true); });
     const rerun = () => { if ($('#cs-q').value.trim().length >= 2) run(false); };
     $('#cs-sort').addEventListener('change', rerun);
@@ -82,7 +82,7 @@
     });
     document.addEventListener('bpm:item-saved', loadSaved);
     const q = new URLSearchParams(location.search).get('q');
-    if (q) { $('#cs-q').value = q; run(false); }
+    if (q && !(window.BPM_CERT && window.BPM_CERT.looks(q))) { $('#cs-q').value = q; run(false); }
     if (new URLSearchParams(location.search).get('link')) $('#cs-status').insertAdjacentHTML('beforebegin', '<p class="note"><b>Linking a vault card.</b> Pick the exact card and grade, then tap “Link this card to your vault item.”</p>');
   });
 })();
