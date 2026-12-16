@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -149,7 +149,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Released Dec 9. WaxStat had hobby averaging $413.28 on Dec 15.",
+   "dateNote": "Released Dec 9. WaxStat had hobby averaging $413.28 on Dec 16.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -670,7 +670,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Basketball",
    "date": "2026-12-16",
-   "dateNote": "Scheduled. Release dates can move.",
+   "dateNote": "Releases today, Dec 16, per Midwest Cards and HobbyCardIndex. Release dates can move.",
    "summary": "Donruss basketball with Optic and Elite cards mixed into every box and about three autographs per Hobby box. The full checklist is not out yet.",
    "formats": [
     {
@@ -2469,34 +2469,51 @@ window.BPM_DROPS = {
    "company": "Topps",
    "group": "Topps",
    "category": "Baseball",
-   "date": "2026-12-16",
-   "dateNote": "Dec 16, confirmed by Topps per CardWire.",
+   "date": "2026-12-23",
+   "dateNote": "Moved from Dec 16 to Dec 23 on the Topps release calendar, per Breaking Analytics, Steel City Collectibles and Cardsmiths. Dates can move.",
    "summary": "A black-and-white themed baseball release in hobby and hobby lite formats.",
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "",
-     "contents": "",
-     "s": 0
+     "price": "$349.99 (Topps presale)",
+     "contents": "10 packs of 8 cards, 1 autograph and 5 numbered parallels per box.",
+     "s": 1
     },
     {
      "name": "Hobby Lite Box",
-     "price": "",
-     "contents": "",
-     "s": 0
+     "price": "$79.99 (Topps)",
+     "contents": "3 packs of 8 cards, with 3 Film Strip parallels and 1 Vintage Vantage insert exclusive to this box.",
+     "s": 2
     }
    ],
    "chase": [],
    "odds": [],
    "names": [],
-   "checklist": "",
+   "checklist": "https://cardsmithsbreaks.com/full-checklist/2026-topps-black-and-white-baseball/",
    "oddsUrl": "",
    "sources": [
     {
-     "name": "CardWire",
-     "url": "https://cardwire.com/calendar"
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-black-and-white-baseball/"
+    },
+    {
+     "name": "Topps",
+     "url": "https://launches.topps.com/en-US/launch/2026-topps-black-and-white-baseball-hobby-box-case-pre-order"
+    },
+    {
+     "name": "Topps",
+     "url": "https://www.topps.com/products/2026-topps-black-and-white-baseball-hobby-lite-box"
+    },
+    {
+     "name": "Steel City Collectibles",
+     "url": "https://www.steelcitycollectibles.com/i/2026-topps-black-and-white-baseball-hobby-box"
+    },
+    {
+     "name": "Cardsmiths",
+     "url": "https://cardsmithsbreaks.com/full-checklist/2026-topps-black-and-white-baseball/"
     }
-   ]
+   ],
+   "checklistSrc": "Cardsmiths"
   },
   {
    "id": "op-st37-st38",
@@ -2609,7 +2626,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "WNBA",
    "date": "2026-12-16",
-   "dateNote": "Hobby Dec 16 (estimated). Retail date not announced. Release dates can move.",
+   "dateNote": "Hobby listed for today, Dec 16, per Midwest Cards. Retail date not announced. Release dates can move.",
    "summary": "Select comes to the WNBA with tiered base subsets and Prizm parallels. Azzi Fudd and Olivia Miles, the top two 2026 picks, lead the rookies. The full checklist is not out yet.",
    "formats": [
     {
