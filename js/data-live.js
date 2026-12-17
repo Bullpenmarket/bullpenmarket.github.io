@@ -17,314 +17,337 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-16T05:18:00-05:00",
+ "updated": "2026-12-17T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-15",
-  "asOf": "2026-12-16T05:18:00-05:00",
+  "date": "2026-12-16",
+  "asOf": "2026-12-17T05:17:00-05:00",
   "items": [
    {
     "league": "NBA",
-    "away": "San Antonio Spurs",
-    "awayScore": 117,
-    "home": "Cleveland Cavaliers",
-    "homeScore": 113,
+    "away": "Los Angeles Lakers",
+    "awayScore": 121,
+    "home": "Minnesota Timberwolves",
+    "homeScore": 118,
     "status": "Final",
     "teams": [
-     "nba-san-antonio-spurs",
-     "nba-cleveland-cavaliers"
+     "nba-los-angeles-lakers",
+     "nba-minnesota-timberwolves"
     ],
-    "note": "Wembanyama 39 and 12; Castle 23 and 14.",
+    "note": "Doncic 42 (31 in the 1st); Reaves 35 and 10.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910115"
+    "url": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves"
    },
    {
     "league": "NBA",
-    "away": "Denver Nuggets",
-    "awayScore": 120,
-    "home": "Portland Trail Blazers",
-    "homeScore": 111,
+    "away": "Dallas Mavericks",
+    "awayScore": 124,
+    "home": "Brooklyn Nets",
+    "homeScore": 118,
     "status": "Final",
     "teams": [
-     "nba-denver-nuggets",
-     "nba-portland-trail-blazers"
+     "nba-dallas-mavericks",
+     "nba-brooklyn-nets"
     ],
-    "note": "Jokic 30, ejected late with Morant.",
-    "source": "AP",
-    "url": "https://apnews.com/article/nuggets-trail-blazers-score-jokic-morant-d81cb567a15a2d48d89b95d5821fd4e2"
+    "note": "Flagg 35 and a career-high 13 assists.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910122"
+   },
+   {
+    "league": "NBA",
+    "away": "San Antonio Spurs",
+    "awayScore": 106,
+    "home": "Toronto Raptors",
+    "homeScore": 93,
+    "status": "Final",
+    "teams": [
+     "nba-san-antonio-spurs",
+     "nba-toronto-raptors"
+    ],
+    "note": "Wembanyama 26, 16 and 8 blocks.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910123"
+   },
+   {
+    "league": "NBA",
+    "away": "Washington Wizards",
+    "awayScore": 114,
+    "home": "Boston Celtics",
+    "homeScore": 119,
+    "status": "Final",
+    "teams": [
+     "nba-washington-wizards",
+     "nba-boston-celtics"
+    ],
+    "note": "Tatum 36; Davis 31 and 19.",
+    "source": "GMA News",
+    "url": "https://www.gmanetwork.com/news/sports/basketball/1012937/nba-scores-today-lakers-vs-wolves-celtics-vs-wizards-and-other-games/story/?just_in"
+   },
+   {
+    "league": "NBA",
+    "away": "Phoenix Suns",
+    "awayScore": 120,
+    "home": "Detroit Pistons",
+    "homeScore": 108,
+    "status": "Final",
+    "teams": [
+     "nba-phoenix-suns",
+     "nba-detroit-pistons"
+    ],
+    "note": "",
+    "source": "Fox Sports",
+    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
+   },
+   {
+    "league": "NBA",
+    "away": "Cleveland Cavaliers",
+    "awayScore": 130,
+    "home": "Orlando Magic",
+    "homeScore": 112,
+    "status": "Final",
+    "teams": [
+     "nba-cleveland-cavaliers",
+     "nba-orlando-magic"
+    ],
+    "note": "",
+    "source": "Fox Sports",
+    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
+   },
+   {
+    "league": "NBA",
+    "away": "New York Knicks",
+    "awayScore": 114,
+    "home": "New Orleans Pelicans",
+    "homeScore": 113,
+    "status": "Final",
+    "teams": [
+     "nba-new-york-knicks",
+     "nba-new-orleans-pelicans"
+    ],
+    "note": "",
+    "source": "Fox Sports",
+    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
+   },
+   {
+    "league": "NBA",
+    "away": "Sacramento Kings",
+    "awayScore": 102,
+    "home": "Oklahoma City Thunder",
+    "homeScore": 113,
+    "status": "Final",
+    "teams": [
+     "nba-sacramento-kings",
+     "nba-oklahoma-city-thunder"
+    ],
+    "note": "",
+    "source": "Fox Sports",
+    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
+   },
+   {
+    "league": "NHL",
+    "away": "San Jose Sharks",
+    "awayScore": 4,
+    "home": "Vegas Golden Knights",
+    "homeScore": 3,
+    "status": "Final/SO",
+    "teams": [
+     "nhl-san-jose-sharks",
+     "nhl-vegas-golden-knights"
+    ],
+    "note": "Celebrini and Stenberg score in the shootout.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026"
    },
    {
     "league": "NHL",
     "away": "New York Rangers",
-    "awayScore": 3,
-    "home": "New Jersey Devils",
-    "homeScore": 2,
+    "awayScore": 2,
+    "home": "Philadelphia Flyers",
+    "homeScore": 4,
     "status": "Final",
     "teams": [
      "nhl-new-york-rangers",
-     "nhl-new-jersey-devils"
+     "nhl-philadelphia-flyers"
     ],
-    "note": "Zibanejad with 12.5 seconds left.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Florida Panthers",
-    "awayScore": 3,
-    "home": "Boston Bruins",
-    "homeScore": 4,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-florida-panthers",
-     "nhl-boston-bruins"
-    ],
-    "note": "Peterka with 3 seconds left in OT.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Washington Capitals",
-    "awayScore": 3,
-    "home": "Dallas Stars",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "nhl-washington-capitals",
-     "nhl-dallas-stars"
-    ],
-    "note": "Hutson 10-game point streak; Ovechkin scores.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl/cole-hutson-pushes-point-streak-10-games-caps-stop-stars--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Carolina Hurricanes",
-    "awayScore": 8,
-    "home": "Columbus Blue Jackets",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-carolina-hurricanes",
-     "nhl-columbus-blue-jackets"
-    ],
-    "note": "Blake 2 goals, 2 assists.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Buffalo Sabres",
-    "awayScore": 4,
-    "home": "Calgary Flames",
-    "homeScore": 3,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-buffalo-sabres",
-     "nhl-calgary-flames"
-    ],
-    "note": "Tage Thompson in OT.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Minnesota Wild",
-    "awayScore": 3,
-    "home": "Toronto Maple Leafs",
-    "homeScore": 2,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-minnesota-wild",
-     "nhl-toronto-maple-leafs"
-    ],
-    "note": "Coleman in OT.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
+    "note": "Michkov scores; Lafreniere twice for NYR.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026"
    },
    {
     "league": "NHL",
     "away": "New York Islanders",
     "awayScore": 3,
-    "home": "Utah Mammoth",
-    "homeScore": 2,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-new-york-islanders",
-     "nhl-utah-mammoth"
-    ],
-    "note": "Horvat twice; Schaefer 2 assists.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Winnipeg Jets",
-    "awayScore": 2,
-    "home": "St. Louis Blues",
-    "homeScore": 1,
-    "status": "Final/SO",
-    "teams": [
-     "nhl-winnipeg-jets",
-     "nhl-st-louis-blues"
-    ],
-    "note": "Decided in a shootout.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Seattle Kraken",
-    "awayScore": 8,
-    "home": "Nashville Predators",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-seattle-kraken",
-     "nhl-nashville-predators"
-    ],
-    "note": "Eight goals for Seattle.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Pittsburgh Penguins",
-    "awayScore": 6,
-    "home": "Tampa Bay Lightning",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-pittsburgh-penguins",
-     "nhl-tampa-bay-lightning"
-    ],
-    "note": "Crosby and Malkin 2 assists each.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "NHL",
-    "away": "Detroit Red Wings",
-    "awayScore": 3,
-    "home": "Los Angeles Kings",
-    "homeScore": 0,
-    "status": "Final",
-    "teams": [
-     "nhl-detroit-red-wings",
-     "nhl-los-angeles-kings"
-    ],
-    "note": "Postava's first career shutout.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/"
-   },
-   {
-    "league": "Soccer",
-    "away": "Bradford City",
-    "awayScore": 0,
-    "home": "Manchester City",
+    "home": "Colorado Avalanche",
     "homeScore": 5,
     "status": "Final",
     "teams": [
-     "soc-manchester-city"
+     "nhl-new-york-islanders",
+     "nhl-colorado-avalanche"
     ],
-    "note": "Cherki 1 goal, 3 assists. Carabao Cup QF.",
+    "note": "Roy hat trick; Makar 3 assists in game 500.",
     "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401932185/bradford-city-manchester-city"
+    "url": "https://www.espn.com/nhl/recap?gameId=401892943"
+   },
+   {
+    "league": "NHL",
+    "away": "Vancouver Canucks",
+    "awayScore": 2,
+    "home": "Anaheim Ducks",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [
+     "nhl-vancouver-canucks",
+     "nhl-anaheim-ducks"
+    ],
+    "note": "Gauthier's NHL-leading 29th.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026"
    },
    {
     "league": "Soccer",
-    "away": "Barcelona",
-    "awayScore": 3,
-    "home": "Real Zaragoza",
+    "away": "Bournemouth",
+    "awayScore": 2,
+    "home": "Liverpool",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [
+     "soc-liverpool",
+     "soc-bournemouth"
+    ],
+    "note": "Munoz twice. Carabao Cup QF.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
+   },
+   {
+    "league": "Soccer",
+    "away": "Sunderland",
+    "awayScore": 0,
+    "home": "Crystal Palace",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-crystal-palace",
+     "soc-sunderland"
+    ],
+    "note": "Timber 42'. Carabao Cup QF.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal-palace"
+   },
+   {
+    "league": "Soccer",
+    "away": "Paris Saint-Germain",
+    "awayScore": 2,
+    "home": "Mamelodi Sundowns",
     "homeScore": 0,
     "status": "Final",
     "teams": [
-     "soc-barcelona"
+     "soc-paris-saint-germain"
     ],
-    "note": "Jesus twice; Cancelo 3 assists, then sent off.",
+    "note": "Ferran Torres, Ndjantou. Intercontinental Cup final.",
     "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401938080/barcelona-real-zaragoza"
+    "url": "https://www.espn.com/soccer/match/_/gameId/401931554"
+   },
+   {
+    "league": "Soccer",
+    "away": "Fiorentina",
+    "awayScore": 1,
+    "home": "Napoli",
+    "homeScore": 1,
+    "status": "Final/PK",
+    "teams": [
+     "soc-napoli",
+     "soc-fiorentina"
+    ],
+    "note": "Fiorentina win on penalties. Coppa Italia.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401912251/fiorentina-napoli"
+   },
+   {
+    "league": "Soccer",
+    "away": "Atletico Madrid",
+    "awayScore": 5,
+    "home": "Arosa",
+    "homeScore": 0,
+    "status": "Final",
+    "teams": [
+     "soc-atl-tico-madrid"
+    ],
+    "note": "Ortiz scores four. Copa del Rey.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/sport/football/live/cqz0k5lpgn73t"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 15",
+   "when": "Dec 16",
    "sport": "NBA",
-   "title": "Wembanyama scores 39, with 19 in the fourth, as the Spurs rally past Cleveland",
+   "title": "Doncic returns with 42, including 31 in the first quarter, as the Lakers win",
    "teams": [
-    "nba-san-antonio-spurs",
-    "nba-cleveland-cavaliers"
-   ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/basketball/victor-wembanyama-dominates-spurs-comeback-win-against-cavaliers--flm-2026-12-16/?outputType=chromeless",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 15",
-   "sport": "NBA",
-   "title": "Jokic and Ja Morant ejected after a late scuffle in Denver's win at Portland",
-   "teams": [
-    "nba-denver-nuggets",
-    "nba-portland-trail-blazers"
+    "nba-los-angeles-lakers",
+    "nba-minnesota-timberwolves"
    ],
    "source": "AP",
-   "url": "https://apnews.com/article/nuggets-trail-blazers-score-jokic-morant-d81cb567a15a2d48d89b95d5821fd4e2",
+   "url": "https://www.cbsnews.com/losangeles/news/lakers-hold-off-timberwolves-121-118-with-luka-doncics-42-points-and-tough-late-defense/",
    "cardAngle": ""
   },
   {
-   "when": "Dec 15",
+   "when": "Dec 16",
+   "sport": "NBA",
+   "title": "Flagg scores 35 with a career-high 13 assists in Dallas' win at Brooklyn",
+   "teams": [
+    "nba-dallas-mavericks",
+    "nba-brooklyn-nets"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910122",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 16",
+   "sport": "NBA",
+   "title": "Wembanyama has 26, 16 and 8 blocks as the Spurs win a sixth straight",
+   "teams": [
+    "nba-san-antonio-spurs",
+    "nba-toronto-raptors"
+   ],
+   "source": "AP",
+   "url": "https://www.goskagit.com/sports/ap/wembanyama-scores-26-torontos-barnes-leaves-with-right-leg-injury-as-spurs-beat-raptors-106/article_bf52f935-0dae-5a6b-82be-a18c1f6de8bc.html",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 16",
    "sport": "NHL",
-   "title": "Rookie Cole Hutson extends his point streak to 10 games as Washington wins again",
+   "title": "Celebrini and Stenberg set an NHL first with matching 11-game point streaks",
    "teams": [
-    "nhl-washington-capitals",
-    "nhl-dallas-stars"
+    "nhl-san-jose-sharks",
+    "nhl-vegas-golden-knights"
    ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/nhl/cole-hutson-pushes-point-streak-10-games-caps-stop-stars--flm-2026-12-16/",
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 15",
+   "when": "Dec 16",
    "sport": "NHL",
-   "title": "Zibanejad scores with 12.5 seconds left to end the Devils' 10-game win streak",
+   "title": "Gauthier scores his NHL-leading 29th as Anaheim beats Vancouver",
    "teams": [
-    "nhl-new-york-rangers",
-    "nhl-new-jersey-devils"
+    "nhl-anaheim-ducks",
+    "nhl-vancouver-canucks"
    ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/nhl-roundup-mika-zibanejad-scores-late-rangers-snap-devils-win-streak--flm-2026-12-16/",
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 15",
-   "sport": "Soccer",
-   "title": "Cherki scores and assists three as Man City rout Bradford 5-0",
+   "when": "Dec 16",
+   "sport": "Golf",
+   "title": "Team Scheffler beats Team McIlroy 8-2 in the Golf Channel Games",
    "teams": [
-    "soc-manchester-city"
+    "golf-scottie-scheffler",
+    "golf-rory-mcilroy"
    ],
-   "source": "BBC",
-   "url": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 15",
-   "sport": "Soccer",
-   "title": "Messi wins MLS MVP for a record third straight year",
-   "teams": [
-    "soc-inter-miami"
-   ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/soccer/messi-wins-major-league-soccer-mvp-third-time-2026-12-15/",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 15",
-   "sport": "Market",
-   "title": "Heritage's trading card game auction sets an all-time record",
-   "teams": [],
-   "source": "Heritage Auctions",
-   "url": "https://www.ha.com/heritage-auctions-press-releases-and-news/heritage-trading-card-games-auction-draws-all-time-high-of-15.32-million.s?releaseId=5609",
+   "source": "Golf Channel",
+   "url": "https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy",
    "cardAngle": ""
   }
  ],

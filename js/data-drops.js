@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -149,7 +149,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-09",
-   "dateNote": "Released Dec 9. WaxStat had hobby averaging $413.28 on Dec 16.",
+   "dateNote": "Released Dec 9. WaxStat had hobby averaging $421.62 on Dec 17.",
    "summary": "The chromium version of Update Series closes out the baseball year with a 200-card set, rookie autos and one-of-one Rookie Debut Patch Autographs.",
    "formats": [
     {
@@ -670,7 +670,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Basketball",
    "date": "2026-12-16",
-   "dateNote": "Releases today, Dec 16, per Midwest Cards and HobbyCardIndex. Release dates can move.",
+   "dateNote": "Released Dec 16, per Midwest Cards and HobbyCardIndex.",
    "summary": "Donruss basketball with Optic and Elite cards mixed into every box and about three autographs per Hobby box. The full checklist is not out yet.",
    "formats": [
     {
@@ -2626,7 +2626,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "WNBA",
    "date": "2026-12-16",
-   "dateNote": "Hobby listed for today, Dec 16, per Midwest Cards. Retail date not announced. Release dates can move.",
+   "dateNote": "Hobby listed for Dec 16, per Midwest Cards. Retail date not announced.",
    "summary": "Select comes to the WNBA with tiered base subsets and Prizm parallels. Azzi Fudd and Olivia Miles, the top two 2026 picks, lead the rookies. The full checklist is not out yet.",
    "formats": [
     {
