@@ -1,237 +1,231 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 18,
- "date": "2026-12-17",
- "dateLabel": "Thursday, December 17, 2026",
+ "number": 19,
+ "date": "2026-12-18",
+ "dateLabel": "Friday, December 18, 2026",
  "readMinutes": 12,
- "headline": "Doncic returns with 42, Flagg dishes 13 assists, and Celebrini and Stenberg make NHL history",
- "dek": "Doncic scored 31 in the first quarter of his return, Flagg posted 35 and 13, and the Sharks' young duo set a point-streak first. Liverpool and Palace reached the Carabao Cup semifinals, PSG won another trophy, MLB talks resume today, and Topps Stadium Club Football moved to Dec. 23.",
+ "headline": "Immaculate Football and GTA VI cards drop, Heritage opens bidding, and Purdy, Flagg and McDavid deliver",
+ "dek": "Three new releases land today and Heritage's winter sale starts extended bidding tonight. Purdy's 49ers went 13-1, Flagg posted his first triple-double in a loss, McDavid ran his streak to 13, and Everton drew Manchester City in the Carabao Cup semifinals. MLB talks broke for the holidays with no movement.",
  "tonight": {
-  "label": "Thursday, Dec 17 · Today & tonight",
+  "label": "Friday, Dec 18 · Today & tonight",
   "games": [
    {
     "league": "Soccer",
-    "game": "Fleetwood vs. Everton",
-    "start": "2026-12-17T15:00:00-05:00",
-    "time": "3:00 PM ET",
+    "game": "Frosinone vs. Lazio",
+    "start": "2026-12-18T12:30:00-05:00",
+    "time": "12:30 PM ET",
     "tv": "Paramount+",
-    "stakes": "Carabao Cup quarterfinal; the semifinal draw follows.",
+    "stakes": "Serie A leaders Lazio visit sixth-place Frosinone.",
     "teams": [
-     "soc-everton"
+     "soc-lazio"
     ],
     "players": [],
-    "angle": "Everton visit a League Two side for the last semifinal spot.",
+    "angle": "First place in Italy is on the line every week.",
     "cards": [],
     "links": [
      {
-      "label": "Paramount+",
-      "url": "https://www.paramountplus.com/sneak-peak/fleetwood-town-vs-everton-carabao-cup-quarterfinal-2026-how-to-watch/"
+      "label": "BBC",
+      "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t"
      },
      {
-      "label": "ESPN",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401932186/everton-fleetwood-town"
+      "label": "futnsoccer",
+      "url": "https://futnsoccer.com/2026/12/17/where-to-watch-frosinone-vs-lazio/"
      }
     ]
    },
    {
     "league": "Soccer",
-    "game": "Real Avila vs. Real Madrid",
-    "start": "2026-12-17T15:00:00-05:00",
-    "time": "3:00 PM ET",
+    "game": "Bayern Munich vs. Werder Bremen",
+    "start": "2026-12-18T14:30:00-05:00",
+    "time": "2:30 PM ET",
     "tv": "",
-    "stakes": "Copa del Rey round of 32, single leg.",
+    "stakes": "Bayern have lost two straight for the first time since May 2024.",
     "teams": [
-     "soc-real-madrid"
+     "soc-bayern-munich"
     ],
     "players": [],
-    "angle": "Real Madrid begin their cup run at a fourth-tier club.",
+    "angle": "Bayern are one of Europe's biggest card markets.",
     "cards": [],
     "links": [
      {
-      "label": "Real Madrid",
-      "url": "https://www.realmadrid.com/en-US/football/games/copa-del-rey/real-avila-real-madrid/17-12-2026"
+      "label": "Fubo",
+      "url": "https://www.fubo.tv/news/soccer/bundesliga/fc-bayern-munich-vs-werder-bremen-where-to-watch-december-18-2026/"
      },
      {
-      "label": "Matchday Faithful",
-      "url": "https://matchdayfaithful.com/matches/real-avila-vs-real-madrid-2026-12-17/"
+      "label": "Bavarian Football Works",
+      "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/162759/bundesliga-matchday-preview-bayern-munich-vs-werder-bremen"
      }
     ]
    },
    {
-    "league": "NBA",
-    "game": "Mavericks at 76ers",
-    "start": "2026-12-17T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "NBA TV",
-    "stakes": "Dallas has won three straight.",
+    "league": "Soccer",
+    "game": "Lecce vs. Inter",
+    "start": "2026-12-18T14:45:00-05:00",
+    "time": "2:45 PM ET",
+    "tv": "",
+    "stakes": "Second-place Inter are winless in three.",
     "teams": [
-     "nba-dallas-mavericks",
-     "nba-philadelphia-76ers"
+     "soc-inter-milan"
     ],
-    "players": [
-     "Cooper Flagg"
-    ],
-    "angle": "Flagg had 35 and 13 assists last night.",
+    "players": [],
+    "angle": "Inter need a result to keep pace with Lazio.",
     "cards": [],
     "links": [
      {
-      "label": "Fox Sports",
-      "url": "https://www.foxsports.com/nba/schedule?date=2026-12-17"
+      "label": "Goal",
+      "url": "https://www.goal.com/en/news/lecce-inter-milan-serie-a-preview/bltc8a7bd9372c604a9"
      },
      {
+      "label": "Yahoo Sports",
+      "url": "https://ca.sports.yahoo.com/news/lecce-vs-inter-milan-match-060100770.html"
+     }
+    ]
+   },
+   {
+    "league": "College",
+    "game": "Cincinnati vs. Alabama (Gasparilla Bowl)",
+    "start": "2026-12-18T14:30:00-05:00",
+    "time": "2:30 PM ET",
+    "tv": "ESPN",
+    "stakes": "No. 13 Alabama in a bowl game in Tampa.",
+    "teams": [],
+    "players": [],
+    "angle": "Alabama always has future pros on the field.",
+    "cards": [],
+    "links": [
+     {
       "label": "AP",
-      "url": "https://apnews.com/article/general-news-c0810a68fae06520cd02b46f47a2e055"
+      "url": "https://apnews.com/article/football-television-college-sports-college-football-e50d766ca21c527427f1eb2893191e37"
+     },
+     {
+      "label": "NCAA.com",
+      "url": "https://www.ncaa.com/news/football/article/college-football-tv-schedule-game-times-preview"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Red Wings at Capitals",
-    "start": "2026-12-17T19:00:00-05:00",
+    "game": "Red Wings at Flyers",
+    "start": "2026-12-18T19:00:00-05:00",
     "time": "7:00 PM ET",
-    "tv": "ESPN+",
-    "stakes": "Washington has won five straight.",
+    "tv": "",
+    "stakes": "Detroit plays the second night of a back-to-back after winning in Washington.",
     "teams": [
      "nhl-detroit-red-wings",
-     "nhl-washington-capitals"
+     "nhl-philadelphia-flyers"
     ],
     "players": [
-     "Cole Hutson"
+     "Matvei Michkov"
     ],
-    "angle": "Hutson brings a 10-game point streak.",
+    "angle": "Michkov is one of the young names hockey collectors follow.",
     "cards": [],
     "links": [
      {
       "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-17"
-     },
-     {
-      "label": "Real Time Sports",
-      "url": "https://www.realtimesportsapi.com/schedules/nhl/2026-12-17"
+      "url": "https://www.nhl.com/schedule/2026-12-18"
      }
     ]
    },
    {
-    "league": "NHL",
-    "game": "Blues at Bruins",
-    "start": "2026-12-17T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "ESPN+",
-    "stakes": "Boston won in overtime Tuesday.",
-    "teams": [
-     "nhl-st-louis-blues",
-     "nhl-boston-bruins"
-    ],
-    "players": [],
-    "angle": "An Original Six home crowd.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-17"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Maple Leafs at Devils",
-    "start": "2026-12-17T19:30:00-05:00",
-    "time": "7:30 PM ET",
-    "tv": "ESPN+/Hulu",
-    "stakes": "New Jersey saw its 10-game win streak end Tuesday.",
-    "teams": [
-     "nhl-toronto-maple-leafs",
-     "nhl-new-jersey-devils"
-    ],
-    "players": [],
-    "angle": "Two big hockey markets.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-17"
-     },
-     {
-      "label": "Real Time Sports",
-      "url": "https://www.realtimesportsapi.com/schedules/nhl/2026-12-17"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Stars at Oilers",
-    "start": "2026-12-17T20:00:00-05:00",
+    "league": "College",
+    "game": "Indiana at BYU (CFP first round)",
+    "start": "2026-12-18T20:00:00-05:00",
     "time": "8:00 PM ET",
-    "tv": "ESPN+",
-    "stakes": "A Western Conference matchup.",
-    "teams": [
-     "nhl-dallas-stars",
-     "nhl-edmonton-oilers"
-    ],
-    "players": [
-     "Connor McDavid"
-    ],
-    "angle": "McDavid is hockey's top modern card.",
+    "tv": "ESPN",
+    "stakes": "Defending champion Indiana opens on the road; BYU's first Playoff game.",
+    "teams": [],
+    "players": [],
+    "angle": "Playoff stages are where future rookies get noticed.",
     "cards": [],
     "links": [
      {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-17"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "49ers at Chargers",
-    "start": "2026-12-17T20:15:00-05:00",
-    "time": "8:15 PM ET",
-    "tv": "Prime Video",
-    "stakes": "12-1 San Francisco at 2-11 Los Angeles.",
-    "teams": [
-     "nfl-san-francisco-49ers",
-     "nfl-los-angeles-chargers"
-    ],
-    "players": [
-     "Mike Evans",
-     "Deebo Samuel"
-    ],
-    "angle": "Evans and Samuel are questionable.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+      "label": "College Football Playoff",
+      "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-iu-at-byu"
      },
      {
-      "label": "49ers",
-      "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
+      "label": "ESPN",
+      "url": "https://www.espn.com/college-football/preview/_/gameId/401874295"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Hawks at Nuggets",
-    "start": "2026-12-17T21:00:00-05:00",
-    "time": "9:00 PM ET",
+    "game": "Lakers at Timberwolves",
+    "start": "2026-12-18T20:00:00-05:00",
+    "time": "8:00 PM ET",
     "tv": "",
-    "stakes": "Denver won at Portland on Tuesday.",
+    "stakes": "A rematch two days after Los Angeles won 121-118.",
     "teams": [
-     "nba-atlanta-hawks",
-     "nba-denver-nuggets"
+     "nba-los-angeles-lakers",
+     "nba-minnesota-timberwolves"
     ],
     "players": [
-     "Nikola Jokic"
+     "Luka Doncic"
     ],
-    "angle": "Jokic was ejected late in Tuesday's game.",
+    "angle": "Doncic (calf) is questionable after scoring 42.",
     "cards": [],
     "links": [
      {
-      "label": "Fox Sports",
-      "url": "https://www.foxsports.com/nba/schedule?date=2026-12-17"
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/basketball/timberwolves-ready-rematch-with-luka-doncic-lakers--flm-2026-12-18/"
      },
      {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-c0810a68fae06520cd02b46f47a2e055"
+      "label": "ESPN",
+      "url": "https://www.espn.com/nba/preview/_/gameId/401910142"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Bulls at Spurs",
+    "start": "2026-12-18T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "",
+    "stakes": "San Antonio (23-5) goes for a seventh straight win.",
+    "teams": [
+     "nba-chicago-bulls",
+     "nba-san-antonio-spurs"
+    ],
+    "players": [
+     "Victor Wembanyama"
+    ],
+    "angle": "Wembanyama leads the team with the NBA's best record.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/basketball/spurs-bring-leagues-best-record-into-clash-vs-trending-bulls--flm-2026-12-18/"
+     },
+     {
+      "label": "RealGM",
+      "url": "https://basketball.realgm.com/nba/preview/2026-12-18/Chicago-at-San-Antonio/530906"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Hurricanes at Avalanche",
+    "start": "2026-12-18T21:00:00-05:00",
+    "time": "9:00 PM ET",
+    "tv": "",
+    "stakes": "Carolina was shut out in Utah last night.",
+    "teams": [
+     "nhl-carolina-hurricanes",
+     "nhl-colorado-avalanche"
+    ],
+    "players": [
+     "Cale Makar"
+    ],
+    "angle": "Carolina had won five straight before the loss in Utah.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/schedule/2026-12-18"
+     },
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026"
      }
     ]
    }
@@ -239,36 +233,36 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Basketball",
-   "text": "Lakers 121, Timberwolves 118. Doncic 42, with 31 in the first quarter.",
+   "tag": "Market",
+   "text": "Out today: Panini Immaculate Football (12 PM ET), Panini GTA VI cards and One Piece ST-37/ST-38.",
+   "links": [
+    {
+     "label": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-panini-immaculate-collection-football/"
+    },
+    {
+     "label": "CardWire",
+     "url": "https://cardwire.com/calendar/card-games/one-piece/st-37-st-38"
+    }
+   ]
+  },
+  {
+   "tag": "Football",
+   "text": "49ers 31, Chargers 21. Purdy has a career-high 32 touchdown passes.",
    "links": [
     {
      "label": "AP",
-     "url": "https://www.cbsnews.com/losangeles/news/lakers-hold-off-timberwolves-121-118-with-luka-doncics-42-points-and-tough-late-defense/"
+     "url": "https://apnews.com/article/49ers-chargers-score-597c099a9f71ecc859075f88662e8f6a"
     }
    ]
   },
   {
-   "tag": "Hockey",
-   "text": "Celebrini and Stenberg: first teammates 20 or younger with matching 11-game point streaks.",
+   "tag": "College",
+   "text": "The College Football Playoff opens tonight: Indiana at BYU, 8 PM ET on ESPN.",
    "links": [
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026"
-    }
-   ]
-  },
-  {
-   "tag": "Baseball",
-   "text": "MLB and the union meet today; Fanatics expects fewer 2027 Topps baseball sets if the lockout drags.",
-   "links": [
-    {
-     "label": "MLB.com",
-     "url": "https://www.mlb.com/news/mlb-mlbpa-meeting"
-    },
-    {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7864598/2026/12/15/topps-baseball-cards-mlb-lockout-fanatics/"
+     "label": "College Football Playoff",
+     "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-iu-at-byu"
     }
    ]
   }
@@ -321,71 +315,79 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Stars back on the floor",
-   "body": "Doncic returned from a calf bruise and scored 42, and Flagg had 35 with 13 assists on the same night.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Big nights from the top names keep basketball demand strong.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910122"
-    }
-   ]
-  },
-  {
-   "title": "A young hockey pair makes history",
-   "body": "Celebrini and Stenberg each have points in 11 straight games, a first for teammates 20 or younger.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Two of hockey's top young card names, rising together.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://abcnews.com/Sports/wireStory/celebrini-stenberg-cap-big-night-shootout-goals-lift-138997452"
-    }
-   ]
-  },
-  {
-   "title": "The lockout reaches the card aisle",
-   "body": "Fanatics said no draft would mean no 2027 Bowman Draft, and Chrome Update would be unlikely without a season.",
+   "title": "A big release day across three markets",
+   "body": "Immaculate Football arrives without NFL licensing for the first time, Panini's GTA VI set hits shops, and Bandai's One Piece decks are out.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Less new product could put more focus on current rookies and prospects.",
+   "effectText": "Early breaks will set the tone for each product.",
    "links": [
     {
-     "label": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7864598/2026/12/15/topps-baseball-cards-mlb-lockout-fanatics/"
+     "label": "Checklist Insider",
+     "url": "https://www.checklistinsider.com/2026-panini-immaculate-collection-football"
     },
     {
-     "label": "Baseball America",
-     "url": "https://www.baseballamerica.com/stories/what-a-prolonged-mlb-lockout-could-mean-for-baseball-card-collectors/"
+     "label": "IGN",
+     "url": "https://sea.ign.com/grand-theft-auto-vi-rumored-title/253491/gta-6-trading-card-preorders-open-december-18-with-limited-stock-coming-to-ign-store"
+    },
+    {
+     "label": "CardWire",
+     "url": "https://cardwire.com/calendar/card-games/one-piece/st-37-st-38"
+    }
+   ]
+  },
+  {
+   "title": "Heritage's last big sports sale of the year",
+   "body": "Extended bidding starts at 10 PM CT tonight and runs through Dec. 20, with bids already past 20.9 million dollars.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "A read on high-end demand heading into 2027.",
+   "links": [
+    {
+     "label": "Heritage Auctions",
+     "url": "https://sports.ha.com/c/auction-home.zx?saleNo=50089"
+    },
+    {
+     "label": "Heritage Auctions",
+     "url": "https://www.ha.com/heritage-auctions-schedule.s"
+    }
+   ]
+  },
+  {
+   "title": "Baseball's labor fight pauses for the holidays",
+   "body": "The two sides met again with no salary cap talks and are expected to resume after New Year's.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "The longer it runs, the more 2027 baseball products are at risk.",
+   "links": [
+    {
+     "label": "MLB.com",
+     "url": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout"
+    },
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-salary-cap-transactions-sports-betting/"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "Basketball",
+   "sport": "Football",
    "type": "Game",
    "time": "Last night",
-   "title": "Lakers 121, Timberwolves 118",
-   "what": "Doncic 42 in his return, 31 in the first quarter. Reaves 35 and 10. Lakers are 20-6.",
+   "title": "49ers 31, Chargers 21",
+   "what": "Purdy 24 of 33 for 327 yards and 3 TDs. San Francisco is 13-1. Burrow was limited and Lawrence missed practice ahead of the weekend.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "A record night for one of the hobby's biggest names.",
+   "effectText": "The MVP favorite keeps rolling.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves"
+     "label": "AP",
+     "url": "https://apnews.com/article/49ers-chargers-score-597c099a9f71ecc859075f88662e8f6a"
     },
     {
-     "label": "AP",
-     "url": "https://www.cbsnews.com/losangeles/news/lakers-hold-off-timberwolves-121-118-with-luka-doncics-42-points-and-tough-late-defense/"
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17"
     }
    ]
   },
@@ -393,19 +395,19 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Mavericks 124, Nets 118",
-   "what": "Flagg 35 points, 7 rebounds and a career-high 13 assists. He plays tonight at Philadelphia.",
+   "title": "76ers 111, Mavericks 108",
+   "what": "Flagg's first triple-double: 19 points, 13 rebounds, 13 assists. Maxey 31, Embiid 30.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "The top rookie keeps producing.",
+   "effectText": "A milestone night for the top rookie.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910122"
+     "label": "AP",
+     "url": "https://apnews.com/d251be6ca0938853866a8c4b727542a3"
     },
     {
      "label": "NBA.com",
-     "url": "https://www.nba.com/nets/game/0022600373-mavericks-vs-nets-brooklyn-ny-12-16-2026"
+     "url": "https://www.nba.com/mavs/game/0022600382-mavericks-vs-sixers-philadelphia-pa-12-17-2026"
     }
    ]
   },
@@ -413,19 +415,19 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Spurs 106, Raptors 93",
-   "what": "Wembanyama 26, 16 and 8 blocks; sixth straight win. Barnes left with a right leg injury but avoided a knee injury.",
+   "title": "Hawks 122, Nuggets 115; Blazers 108, Pacers 100",
+   "what": "Atlanta came back from 19 down; rookie Kingston Flemings scored 19. Tonight: Lakers at Wolves (Doncic questionable) and Bulls at Spurs.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Watch Barnes' status.",
+   "effect": "neutral",
+   "effectText": "Doncic and Wembanyama play tonight.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910123"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910132"
     },
     {
-     "label": "The Canadian Press",
-     "url": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/wembanyama-dominant-as-spurs-top-raptors-106-93-barnes-avoids-knee-injury/"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/timberwolves-ready-rematch-with-luka-doncic-lakers--flm-2026-12-18/"
     }
    ]
   },
@@ -433,179 +435,183 @@ window.BPM_EDITION = {
    "sport": "Hockey",
    "type": "Game",
    "time": "Last night",
-   "title": "Sharks 4, Golden Knights 3 (SO)",
-   "what": "Celebrini and Stenberg extend point streaks to 11 and both score in the shootout.",
+   "title": "Oilers 5, Stars 1",
+   "what": "McDavid two goals and an assist, a 13-game point streak. Draisaitl has an NHL-best 31 goals.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Young Sharks are heating up.",
+   "effectText": "Hockey's top two modern names are hot.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892945/sharks-golden-knights"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Flyers beat Rangers; Gauthier scores his 29th",
-   "what": "Michkov scored in a 4-2 Flyers win. Gauthier leads the NHL in goals. Roy had a hat trick for Colorado.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Four NHL games on Wednesday.",
-   "links": [
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026"
-    },
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026"
-    }
-   ]
-  },
-  {
-   "sport": "Soccer",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Liverpool and Palace reach the Carabao Cup semifinals",
-   "what": "Liverpool 4, Bournemouth 2; Palace 1, Sunderland 0. Fleetwood vs. Everton is today, then the draw.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Young Liverpool players got the spotlight.",
-   "links": [
-    {
-     "label": "The Guardian",
-     "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule"
-    }
-   ]
-  },
-  {
-   "sport": "Soccer",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "PSG keep the Intercontinental Cup; Napoli out of the Coppa Italia",
-   "what": "PSG beat Sundowns 2-0. Fiorentina won on penalties after a late brawl in Naples.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "A fifth 2026 trophy for PSG.",
-   "links": [
-    {
-     "label": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/live/crz9d77wkvyxt"
-    },
-    {
-     "label": "Sky Sports",
-     "url": "https://www.skysports.com/football/napoli-vs-fiorentina/6290592901971124232"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Tonight",
-   "title": "49ers at Chargers, 8:15 PM ET on Prime Video",
-   "what": "Lenoir out; Mike Evans and Deebo Samuel questionable. Fresno State won the San Juan Bowl 38-7 last night.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Thursday night opens Week 15.",
-   "links": [
-    {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+     "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026"
     },
     {
      "label": "AP",
-     "url": "https://www.newsday.com/sports/college/college-football/san-juan-bowl-south-alabama-fresno-state-score-u95504"
+     "url": "https://apnews.com/article/oilers-stars-score-d94b460bf040424ef09bbe391b4585d1"
+    }
+   ]
+  },
+  {
+   "sport": "Hockey",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Hutson's streak ends; Devils, Blues and Utah win",
+   "what": "Detroit beat Washington 4-1. Devils 2, Leafs 1. Blues 5, Bruins 3. Mammoth 1, Hurricanes 0.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Hutson had 17 points in 10 games.",
+   "links": [
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-recap-december-17-2026"
+    },
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/toronto-maple-leafs-new-jersey-devils-game-recap-december-17-2026"
+    }
+   ]
+  },
+  {
+   "sport": "Soccer",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Everton 4-0 at Fleetwood; semifinal draw set",
+   "what": "Barry scored twice. Semifinals: Everton vs. Manchester City, Liverpool vs. Crystal Palace.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Everton's first semifinal in 10 years.",
+   "links": [
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/football/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton"
+    }
+   ]
+  },
+  {
+   "sport": "Soccer",
+   "type": "Game",
+   "time": "Today",
+   "title": "Madrid advance; Lazio, Bayern and Inter play today",
+   "what": "Vinicius scored in a 3-1 win at Real Avila. Brighton reached the Conference League last 16. Lazio, Bayern and Inter play this afternoon.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "A busy European Friday.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t"
+    },
+    {
+     "label": "Fubo",
+     "url": "https://www.fubo.tv/news/soccer/bundesliga/fc-bayern-munich-vs-werder-bremen-where-to-watch-december-18-2026/"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "Today",
-   "title": "Bargaining resumes; Skenes says extension not off the table",
-   "what": "The salary cap is still the main dispute. Skenes clarified his Forbes comments on The Pat McAfee Show.",
+   "time": "Yesterday",
+   "title": "No movement in MLB talks; break until after New Year's",
+   "what": "Only transactions and sports betting came up. The union rejected a free-agent quiet period.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Skenes headlines move baseball's top young card.",
+   "effectText": "Baseball product plans hang on a deal.",
    "links": [
     {
      "label": "MLB.com",
-     "url": "https://www.mlb.com/news/mlb-mlbpa-meeting"
+     "url": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout"
     },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board"
+     "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement"
     }
    ]
   },
   {
    "sport": "Golf",
    "type": "Event",
-   "time": "Last night",
-   "title": "Team Scheffler 8, Team McIlroy 2",
-   "what": "Scheffler won the captains' challenge for a second straight Golf Channel Games title.",
+   "time": "This weekend",
+   "title": "Koepka makes his PNC Championship debut; Woods family sits out",
+   "what": "The 36-hole family event is Dec. 19-20. McIlroy will co-design Spain's 2031 Ryder Cup course.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Golf's two biggest card names, head to head.",
+   "effectText": "A quiet golf week.",
    "links": [
     {
-     "label": "Golf Channel",
-     "url": "https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy"
+     "label": "Golf Magic",
+     "url": "https://www.golfmagic.com/tour/pga-tour/pnc-championship-confirms-20-team-line-tiger-woods-and-charlie-sit-out"
     },
     {
-     "label": "Golf Magic",
-     "url": "https://www.golfmagic.com/tour/pga-tour/golf-channel-games-results-team-mcilroy-takes-team-scheffler-under-lights"
+     "label": "The Quadrilateral",
+     "url": "https://quadrilateral.substack.com/p/majors-news-and-notes-december-17"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "League",
-   "time": "Wednesday",
-   "title": "James Wade introduced by the Liberty; Unrivaled moving to Santa Monica",
-   "what": "Wade promised an aggressive style. Unrivaled moves west in 2028.",
+   "time": "Yesterday",
+   "title": "Senate resolution for the champion Valkyries is blocked",
+   "what": "Sen. Ted Cruz objected to Sen. Adam Schiff's resolution.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "The 2027 picture keeps taking shape.",
+   "effectText": "The champions stay in the news.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/13db69a829318348f47ca8e70a4373f9"
+     "label": "CNN",
+     "url": "https://us.cnn.com/2026/12/17/politics/ted-cruz-blocks-golden-state-valkyries-resolution-adam-schiff"
     },
     {
-     "label": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/wnba/2026/12/16/unrivaled-relocation-miami-santa-monica-2028/93261019007/"
+     "label": "San Francisco Chronicle",
+     "url": "https://www.sfchronicle.com/politics/article/ted-cruz-valkyries-resolution-22586362.php"
     }
    ]
   },
   {
    "sport": "Market",
    "type": "Release",
-   "time": "This week",
-   "title": "Stadium Club Football moves to Dec. 23; Heritage winter auction Dec. 18-20",
-   "what": "Topps' page lists Dec. 23. Heritage bids had passed 19.4 million dollars.",
+   "time": "Today",
+   "title": "Immaculate Football, GTA VI and One Piece ST-37/ST-38 out today",
+   "what": "Immaculate is listed for 12 PM ET. IGN Store opens GTA VI hobby at 9 AM PT.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Two big end-of-year hobby dates.",
+   "effect": "watch",
+   "effectText": "Football, non-sport and TCG on one day.",
    "links": [
     {
-     "label": "Topps",
-     "url": "https://www.topps.com/products/2026-topps-stadium-club-football-value-box"
+     "label": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-panini-immaculate-collection-football/"
     },
     {
+     "label": "IGN",
+     "url": "https://sea.ign.com/grand-theft-auto-vi-rumored-title/253491/gta-6-trading-card-preorders-open-december-18-with-limited-stock-coming-to-ign-store"
+    }
+   ]
+  },
+  {
+   "sport": "Market",
+   "type": "Auction",
+   "time": "Tonight",
+   "title": "Heritage winter auction opens extended bidding; 79 debut patches found",
+   "what": "Heritage bids passed 20.9 million dollars. Three more Chrome Update debut patches turned up Dec. 17.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "High-end and Chrome Update chase news.",
+   "links": [
+    {
      "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/heritage-auctions-schedule.s"
+     "url": "https://www.ha.com/heritage-auctions-schedule.s"
+    },
+    {
+     "label": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/2026/12/18/mlb-debut-patch-recap-december-17-2026/"
     }
    ]
   }
@@ -652,25 +658,25 @@ window.BPM_EDITION = {
   {
    "when": "Today",
    "time": "12:00 PM ET",
-   "what": "MLB bargaining session",
-   "why": "Second session since the lockout began"
+   "what": "Panini Immaculate Football release",
+   "why": "First Immaculate Football without NFL licensing"
   },
   {
    "when": "Today",
-   "time": "3:00 PM ET",
-   "what": "Fleetwood vs. Everton, then the Carabao Cup semifinal draw",
-   "why": "Last quarterfinal, on Paramount+"
+   "time": "8:00 PM ET",
+   "what": "Indiana at BYU, College Football Playoff first round",
+   "why": "Defending champion opens on the road"
   },
   {
    "when": "Today",
-   "time": "8:15 PM ET",
-   "what": "49ers at Chargers",
-   "why": "Thursday Night Football on Prime Video"
+   "time": "10:00 PM CT",
+   "what": "Heritage Winter Sports auction extended bidding begins",
+   "why": "Runs through Dec. 20"
   },
   {
-   "when": "Fri Dec 18",
-   "what": "Immaculate Football, Panini GTA VI, One Piece ST-37/38; Heritage winter auction opens",
-   "why": "High-end football, non-sport and TCG releases"
+   "when": "Sat-Sun Dec 19-20",
+   "what": "PNC Championship",
+   "why": "Koepka and Korda play with their fathers"
   },
   {
    "when": "Wed Dec 23",
@@ -711,6 +717,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 18,
+  "date": "2026-12-17",
+  "dateLabel": "Thu, Dec 17, 2026",
+  "headline": "Doncic returns with 42, Flagg dishes 13 assists, and Celebrini and Stenberg make NHL history",
+  "tags": [
+   "Doncic 42",
+   "Celebrini-Stenberg",
+   "Stadium Club moved"
+  ]
+ },
  {
   "number": 17,
   "date": "2026-12-16",

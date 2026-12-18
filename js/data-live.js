@@ -17,337 +17,316 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-17T05:17:00-05:00",
+ "updated": "2026-12-18T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-16",
-  "asOf": "2026-12-17T05:17:00-05:00",
+  "date": "2026-12-17",
+  "asOf": "2026-12-18T05:17:00-05:00",
   "items": [
    {
-    "league": "NBA",
-    "away": "Los Angeles Lakers",
-    "awayScore": 121,
-    "home": "Minnesota Timberwolves",
-    "homeScore": 118,
+    "league": "NFL",
+    "away": "San Francisco 49ers",
+    "awayScore": 31,
+    "home": "Los Angeles Chargers",
+    "homeScore": 21,
     "status": "Final",
     "teams": [
-     "nba-los-angeles-lakers",
-     "nba-minnesota-timberwolves"
+     "nfl-san-francisco-49ers",
+     "nfl-los-angeles-chargers"
     ],
-    "note": "Doncic 42 (31 in the 1st); Reaves 35 and 10.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves"
+    "note": "Purdy 3 TD passes; 49ers 13-1.",
+    "source": "AP",
+    "url": "https://apnews.com/article/49ers-chargers-score-597c099a9f71ecc859075f88662e8f6a"
    },
    {
     "league": "NBA",
     "away": "Dallas Mavericks",
-    "awayScore": 124,
-    "home": "Brooklyn Nets",
-    "homeScore": 118,
+    "awayScore": 108,
+    "home": "Philadelphia 76ers",
+    "homeScore": 111,
     "status": "Final",
     "teams": [
      "nba-dallas-mavericks",
-     "nba-brooklyn-nets"
+     "nba-philadelphia-76ers"
     ],
-    "note": "Flagg 35 and a career-high 13 assists.",
+    "note": "Flagg 19, 13 and 13; Maxey 31, Embiid 30.",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/mavs/game/0022600382-mavericks-vs-sixers-philadelphia-pa-12-17-2026"
+   },
+   {
+    "league": "NBA",
+    "away": "Portland Trail Blazers",
+    "awayScore": 108,
+    "home": "Indiana Pacers",
+    "homeScore": 100,
+    "status": "Final",
+    "teams": [
+     "nba-portland-trail-blazers",
+     "nba-indiana-pacers"
+    ],
+    "note": "Morant 21 and 13.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910122"
+    "url": "https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers"
    },
    {
     "league": "NBA",
-    "away": "San Antonio Spurs",
-    "awayScore": 106,
-    "home": "Toronto Raptors",
-    "homeScore": 93,
+    "away": "Atlanta Hawks",
+    "awayScore": 122,
+    "home": "Denver Nuggets",
+    "homeScore": 115,
     "status": "Final",
     "teams": [
-     "nba-san-antonio-spurs",
-     "nba-toronto-raptors"
+     "nba-atlanta-hawks",
+     "nba-denver-nuggets"
     ],
-    "note": "Wembanyama 26, 16 and 8 blocks.",
+    "note": "Alexander-Walker 32; Hawks rally from 19 down.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910123"
-   },
-   {
-    "league": "NBA",
-    "away": "Washington Wizards",
-    "awayScore": 114,
-    "home": "Boston Celtics",
-    "homeScore": 119,
-    "status": "Final",
-    "teams": [
-     "nba-washington-wizards",
-     "nba-boston-celtics"
-    ],
-    "note": "Tatum 36; Davis 31 and 19.",
-    "source": "GMA News",
-    "url": "https://www.gmanetwork.com/news/sports/basketball/1012937/nba-scores-today-lakers-vs-wolves-celtics-vs-wizards-and-other-games/story/?just_in"
-   },
-   {
-    "league": "NBA",
-    "away": "Phoenix Suns",
-    "awayScore": 120,
-    "home": "Detroit Pistons",
-    "homeScore": 108,
-    "status": "Final",
-    "teams": [
-     "nba-phoenix-suns",
-     "nba-detroit-pistons"
-    ],
-    "note": "",
-    "source": "Fox Sports",
-    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
-   },
-   {
-    "league": "NBA",
-    "away": "Cleveland Cavaliers",
-    "awayScore": 130,
-    "home": "Orlando Magic",
-    "homeScore": 112,
-    "status": "Final",
-    "teams": [
-     "nba-cleveland-cavaliers",
-     "nba-orlando-magic"
-    ],
-    "note": "",
-    "source": "Fox Sports",
-    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
-   },
-   {
-    "league": "NBA",
-    "away": "New York Knicks",
-    "awayScore": 114,
-    "home": "New Orleans Pelicans",
-    "homeScore": 113,
-    "status": "Final",
-    "teams": [
-     "nba-new-york-knicks",
-     "nba-new-orleans-pelicans"
-    ],
-    "note": "",
-    "source": "Fox Sports",
-    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
-   },
-   {
-    "league": "NBA",
-    "away": "Sacramento Kings",
-    "awayScore": 102,
-    "home": "Oklahoma City Thunder",
-    "homeScore": 113,
-    "status": "Final",
-    "teams": [
-     "nba-sacramento-kings",
-     "nba-oklahoma-city-thunder"
-    ],
-    "note": "",
-    "source": "Fox Sports",
-    "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910132"
    },
    {
     "league": "NHL",
-    "away": "San Jose Sharks",
-    "awayScore": 4,
-    "home": "Vegas Golden Knights",
-    "homeScore": 3,
-    "status": "Final/SO",
-    "teams": [
-     "nhl-san-jose-sharks",
-     "nhl-vegas-golden-knights"
-    ],
-    "note": "Celebrini and Stenberg score in the shootout.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "New York Rangers",
-    "awayScore": 2,
-    "home": "Philadelphia Flyers",
-    "homeScore": 4,
-    "status": "Final",
-    "teams": [
-     "nhl-new-york-rangers",
-     "nhl-philadelphia-flyers"
-    ],
-    "note": "Michkov scores; Lafreniere twice for NYR.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "New York Islanders",
-    "awayScore": 3,
-    "home": "Colorado Avalanche",
+    "away": "Dallas Stars",
+    "awayScore": 1,
+    "home": "Edmonton Oilers",
     "homeScore": 5,
     "status": "Final",
     "teams": [
-     "nhl-new-york-islanders",
-     "nhl-colorado-avalanche"
+     "nhl-dallas-stars",
+     "nhl-edmonton-oilers"
     ],
-    "note": "Roy hat trick; Makar 3 assists in game 500.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/recap?gameId=401892943"
+    "note": "McDavid 2G 1A, 13-game point streak.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026"
    },
    {
     "league": "NHL",
-    "away": "Vancouver Canucks",
-    "awayScore": 2,
-    "home": "Anaheim Ducks",
-    "homeScore": 4,
+    "away": "Detroit Red Wings",
+    "awayScore": 4,
+    "home": "Washington Capitals",
+    "homeScore": 1,
     "status": "Final",
     "teams": [
-     "nhl-vancouver-canucks",
-     "nhl-anaheim-ducks"
+     "nhl-detroit-red-wings",
+     "nhl-washington-capitals"
     ],
-    "note": "Gauthier's NHL-leading 29th.",
+    "note": "Postava 23 saves; Hutson streak ends.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026"
+    "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-recap-december-17-2026"
    },
    {
-    "league": "Soccer",
-    "away": "Bournemouth",
-    "awayScore": 2,
-    "home": "Liverpool",
-    "homeScore": 4,
-    "status": "Final",
-    "teams": [
-     "soc-liverpool",
-     "soc-bournemouth"
-    ],
-    "note": "Munoz twice. Carabao Cup QF.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
-   },
-   {
-    "league": "Soccer",
-    "away": "Sunderland",
-    "awayScore": 0,
-    "home": "Crystal Palace",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "soc-crystal-palace",
-     "soc-sunderland"
-    ],
-    "note": "Timber 42'. Carabao Cup QF.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal-palace"
-   },
-   {
-    "league": "Soccer",
-    "away": "Paris Saint-Germain",
-    "awayScore": 2,
-    "home": "Mamelodi Sundowns",
-    "homeScore": 0,
-    "status": "Final",
-    "teams": [
-     "soc-paris-saint-germain"
-    ],
-    "note": "Ferran Torres, Ndjantou. Intercontinental Cup final.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401931554"
-   },
-   {
-    "league": "Soccer",
-    "away": "Fiorentina",
+    "league": "NHL",
+    "away": "Toronto Maple Leafs",
     "awayScore": 1,
-    "home": "Napoli",
-    "homeScore": 1,
-    "status": "Final/PK",
+    "home": "New Jersey Devils",
+    "homeScore": 2,
+    "status": "Final",
     "teams": [
-     "soc-napoli",
-     "soc-fiorentina"
+     "nhl-toronto-maple-leafs",
+     "nhl-new-jersey-devils"
     ],
-    "note": "Fiorentina win on penalties. Coppa Italia.",
+    "note": "Hellebuyck 20 saves.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/toronto-maple-leafs-new-jersey-devils-game-recap-december-17-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "St. Louis Blues",
+    "awayScore": 5,
+    "home": "Boston Bruins",
+    "homeScore": 3,
+    "status": "Final",
+    "teams": [
+     "nhl-st-louis-blues",
+     "nhl-boston-bruins"
+    ],
+    "note": "McTavish twice.",
     "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401912251/fiorentina-napoli"
+    "url": "https://www.espn.com/nhl/recap/_/gameId/401892946"
+   },
+   {
+    "league": "NHL",
+    "away": "Carolina Hurricanes",
+    "awayScore": 0,
+    "home": "Utah Mammoth",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "nhl-carolina-hurricanes",
+     "nhl-utah-mammoth"
+    ],
+    "note": "Vejmelka 29 saves.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Los Angeles Kings",
+    "awayScore": 3,
+    "home": "Pittsburgh Penguins",
+    "homeScore": 2,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-los-angeles-kings",
+     "nhl-pittsburgh-penguins"
+    ],
+    "note": "Haula in OT.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/los-angeles-kings-pittsburgh-penguins-game-recap-december-17-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Calgary Flames",
+    "awayScore": 3,
+    "home": "Tampa Bay Lightning",
+    "homeScore": 4,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-calgary-flames",
+     "nhl-tampa-bay-lightning"
+    ],
+    "note": "Girgensons in OT.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/calgary-flames-tampa-bay-lightning-game-recap-december-17-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Seattle Kraken",
+    "awayScore": 3,
+    "home": "Columbus Blue Jackets",
+    "homeScore": 4,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-seattle-kraken",
+     "nhl-columbus-blue-jackets"
+    ],
+    "note": "Knies in OT.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/game/_/gameId/401892951"
    },
    {
     "league": "Soccer",
-    "away": "Atletico Madrid",
-    "awayScore": 5,
-    "home": "Arosa",
+    "away": "Everton",
+    "awayScore": 4,
+    "home": "Fleetwood Town",
     "homeScore": 0,
     "status": "Final",
     "teams": [
-     "soc-atl-tico-madrid"
+     "soc-everton"
     ],
-    "note": "Ortiz scores four. Copa del Rey.",
-    "source": "BBC",
-    "url": "https://www.bbc.com/sport/football/live/cqz0k5lpgn73t"
+    "note": "Barry twice. Carabao Cup QF.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
+   },
+   {
+    "league": "Soccer",
+    "away": "Real Madrid",
+    "awayScore": 3,
+    "home": "Real Avila",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-real-madrid"
+    ],
+    "note": "Dumfries, Espi, Vinicius. Copa del Rey.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila"
+   },
+   {
+    "league": "Soccer",
+    "away": "Brighton",
+    "awayScore": 1,
+    "home": "Panathinaikos",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-brighton"
+    ],
+    "note": "Brighton reach the Conference League last 16.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401915616/brighton-hove-albion-panathinaikos"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 16",
-   "sport": "NBA",
-   "title": "Doncic returns with 42, including 31 in the first quarter, as the Lakers win",
+   "when": "Dec 17",
+   "sport": "NFL",
+   "title": "Purdy throws 3 touchdowns as the 49ers beat the Chargers 31-21 to go 13-1",
    "teams": [
-    "nba-los-angeles-lakers",
-    "nba-minnesota-timberwolves"
+    "nfl-san-francisco-49ers",
+    "nfl-los-angeles-chargers"
    ],
    "source": "AP",
-   "url": "https://www.cbsnews.com/losangeles/news/lakers-hold-off-timberwolves-121-118-with-luka-doncics-42-points-and-tough-late-defense/",
+   "url": "https://apnews.com/article/49ers-chargers-score-597c099a9f71ecc859075f88662e8f6a",
    "cardAngle": ""
   },
   {
-   "when": "Dec 16",
+   "when": "Dec 17",
    "sport": "NBA",
-   "title": "Flagg scores 35 with a career-high 13 assists in Dallas' win at Brooklyn",
+   "title": "Flagg gets his first career triple-double, but the 76ers win 111-108",
    "teams": [
     "nba-dallas-mavericks",
-    "nba-brooklyn-nets"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910122",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 16",
-   "sport": "NBA",
-   "title": "Wembanyama has 26, 16 and 8 blocks as the Spurs win a sixth straight",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-toronto-raptors"
+    "nba-philadelphia-76ers"
    ],
    "source": "AP",
-   "url": "https://www.goskagit.com/sports/ap/wembanyama-scores-26-torontos-barnes-leaves-with-right-leg-injury-as-spurs-beat-raptors-106/article_bf52f935-0dae-5a6b-82be-a18c1f6de8bc.html",
+   "url": "https://apnews.com/d251be6ca0938853866a8c4b727542a3",
    "cardAngle": ""
   },
   {
-   "when": "Dec 16",
+   "when": "Dec 17",
    "sport": "NHL",
-   "title": "Celebrini and Stenberg set an NHL first with matching 11-game point streaks",
+   "title": "McDavid extends his point streak to 13 as the Oilers beat Dallas 5-1",
    "teams": [
-    "nhl-san-jose-sharks",
-    "nhl-vegas-golden-knights"
+    "nhl-edmonton-oilers",
+    "nhl-dallas-stars"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026",
+   "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 16",
+   "when": "Dec 17",
    "sport": "NHL",
-   "title": "Gauthier scores his NHL-leading 29th as Anaheim beats Vancouver",
+   "title": "Hutson's 10-game point streak ends as Detroit beats Washington",
    "teams": [
-    "nhl-anaheim-ducks",
-    "nhl-vancouver-canucks"
+    "nhl-washington-capitals",
+    "nhl-detroit-red-wings"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026",
+   "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-recap-december-17-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 16",
-   "sport": "Golf",
-   "title": "Team Scheffler beats Team McIlroy 8-2 in the Golf Channel Games",
+   "when": "Dec 17",
+   "sport": "Soccer",
+   "title": "Everton reach the Carabao Cup semifinals and draw Manchester City; Liverpool get Palace",
    "teams": [
-    "golf-scottie-scheffler",
-    "golf-rory-mcilroy"
+    "soc-everton",
+    "soc-manchester-city",
+    "soc-liverpool",
+    "soc-crystal-palace"
    ],
-   "source": "Golf Channel",
-   "url": "https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy",
+   "source": "ESPN",
+   "url": "https://www.espn.com/football/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 17",
+   "sport": "Soccer",
+   "title": "Vinicius scores as Real Madrid win 3-1 at Real Avila in the Copa del Rey",
+   "teams": [
+    "soc-real-madrid"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 17",
+   "sport": "MLB",
+   "title": "MLB and the union meet with no movement on the salary cap; talks resume after New Year's",
+   "teams": [],
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-salary-cap-transactions-sports-betting/",
    "cardAngle": ""
   }
  ],

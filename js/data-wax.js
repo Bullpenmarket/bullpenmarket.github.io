@@ -1,6 +1,6 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "watch": [
   {
    "product": "2026 Topps Chrome Update Baseball Hobby",
@@ -33,9 +33,9 @@ window.BPM_WAX = {
    "drop": "",
    "base": 2000,
    "baseLabel": "Topps raffle",
-   "now": 3799.95,
+   "now": 3749.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-17",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2025-26-topps-five-star-basketball-hobby-box"
@@ -98,9 +98,9 @@ window.BPM_WAX = {
    "drop": "topps-chrome-fb-26",
    "base": 650,
    "baseLabel": "Presale (approx.)",
-   "now": 522.45,
+   "now": 502.45,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-07",
+   "asOf": "2026-12-17",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"
@@ -163,9 +163,9 @@ window.BPM_WAX = {
    "drop": "bowman-u-sig-fb-26",
    "base": 380,
    "baseLabel": "Topps presale",
-   "now": 473.28,
+   "now": 449.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-15",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-bowman-university-signature-football-hobby-box"

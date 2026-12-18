@@ -1,677 +1,659 @@
 /* News feed. Updated daily; see ops/DAILY.md. Every item links to its sources. */
 window.BPM_NEWS = {
- "updated": "2026-12-17",
- "window": "Dec 16 games & news",
+ "updated": "2026-12-18",
+ "window": "Dec 17 games & news",
  "items": [
   {
-   "id": "nlal-1217",
-   "date": "2026-12-17",
-   "league": "NBA",
-   "teams": [
-    "nba-los-angeles-lakers",
-    "nba-minnesota-timberwolves"
-   ],
-   "players": [
-    "Luka Doncic",
-    "Austin Reaves"
-   ],
-   "headline": "Luka Doncic returns with 42 points, 31 in the first quarter, as the Lakers hold off Minnesota 121-118",
-   "dek": "The 31 points were a career high for any quarter and a Lakers record.",
-   "body": [
-    "Doncic is the sixth player in NBA history with 31 or more points in a quarter, per AP. Austin Reaves added 35 points and 10 assists, and the Lakers are 20-6, per ESPN and the Press-Enterprise."
-   ],
-   "cardAngle": "A big return night keeps Doncic among the most watched names in basketball cards.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves"
-    },
-    {
-     "name": "AP",
-     "url": "https://www.cbsnews.com/losangeles/news/lakers-hold-off-timberwolves-121-118-with-luka-doncics-42-points-and-tough-late-defense/"
-    },
-    {
-     "name": "Press-Enterprise",
-     "url": "https://www.pressenterprise.com/2026/12/16/lakers-hold-off-timberwolves-behind-doncic-reaves-and-late-defense/"
-    }
-   ]
-  },
-  {
-   "id": "ndal-1217",
-   "date": "2026-12-17",
-   "league": "NBA",
-   "teams": [
-    "nba-dallas-mavericks",
-    "nba-brooklyn-nets",
-    "nba-philadelphia-76ers"
-   ],
-   "players": [
-    "Cooper Flagg"
-   ],
-   "headline": "Cooper Flagg scores 35 with a career-high 13 assists as Dallas beats Brooklyn 124-118",
-   "dek": "He made 18 of 20 free throws. It is the Mavericks' third straight win.",
-   "body": [
-    "Flagg had 35 points, 7 rebounds and 13 assists, per the NBA.com box score and ESPN. Dallas plays again tonight at Philadelphia at 7 PM ET on NBA TV."
-   ],
-   "cardAngle": "Flagg is the top rookie name in basketball, and he plays again tonight.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910122"
-    },
-    {
-     "name": "NBA.com",
-     "url": "https://www.nba.com/nets/game/0022600373-mavericks-vs-nets-brooklyn-ny-12-16-2026"
-    }
-   ]
-  },
-  {
-   "id": "nsas-1217",
-   "date": "2026-12-17",
-   "league": "NBA",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-toronto-raptors"
-   ],
-   "players": [
-    "Victor Wembanyama",
-    "Stephon Castle",
-    "Scottie Barnes"
-   ],
-   "headline": "Wembanyama has 26 points, 16 rebounds and 8 blocks as the Spurs win a sixth straight, 106-93 at Toronto",
-   "dek": "San Antonio is 23-5. Scottie Barnes left with a right leg injury.",
-   "body": [
-    "Stephon Castle scored 21, per ESPN. Barnes avoided a knee injury, per The Canadian Press."
-   ],
-   "cardAngle": "Wembanyama keeps stacking big nights; Barnes' status is the one to watch in Toronto.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910123"
-    },
-    {
-     "name": "AP",
-     "url": "https://www.goskagit.com/sports/ap/wembanyama-scores-26-torontos-barnes-leaves-with-right-leg-injury-as-spurs-beat-raptors-106/article_bf52f935-0dae-5a6b-82be-a18c1f6de8bc.html"
-    },
-    {
-     "name": "The Canadian Press",
-     "url": "https://lethbridgeherald.com/sports/national-sports/2026/12/16/wembanyama-dominant-as-spurs-top-raptors-106-93-barnes-avoids-knee-injury/"
-    }
-   ]
-  },
-  {
-   "id": "nnba-1217",
-   "date": "2026-12-17",
-   "league": "NBA",
-   "teams": [
-    "nba-boston-celtics",
-    "nba-washington-wizards",
-    "nba-atlanta-hawks",
-    "nba-denver-nuggets"
-   ],
-   "players": [
-    "Jayson Tatum",
-    "Nikola Jokic"
-   ],
-   "headline": "Tatum scores 36 in Boston's 119-114 win over Washington; 13 games were played Wednesday",
-   "dek": "It was Boston's 14th straight win over the Wizards.",
-   "body": [
-    "Anthony Davis had 31 points and 19 rebounds for Washington, per GMA News. Charlotte, Phoenix, Cleveland, Indiana, New Orleans, Memphis, Oklahoma City, Chicago and Houston also won, per Fox Sports.",
-    "Tonight is a light night: three games, including Hawks at Nuggets at 9 PM ET, per AP."
-   ],
-   "cardAngle": "A full slate of results; tonight's spotlight is Flagg and Jokic.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/sports/basketball/1012937/nba-scores-today-lakers-vs-wolves-celtics-vs-wizards-and-other-games/story/?just_in"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/scoreboard"
-    },
-    {
-     "name": "Fox Sports",
-     "url": "https://www.foxsports.com/nba/schedule?date=2026-12-16"
-    },
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/general-news-c0810a68fae06520cd02b46f47a2e055"
-    }
-   ]
-  },
-  {
-   "id": "nsjs-1217",
-   "date": "2026-12-17",
-   "league": "NHL",
-   "teams": [
-    "nhl-san-jose-sharks",
-    "nhl-vegas-golden-knights"
-   ],
-   "players": [
-    "Macklin Celebrini",
-    "Ivar Stenberg"
-   ],
-   "headline": "Celebrini and Stenberg become the first teammates age 20 or younger with simultaneous 11-game point streaks",
-   "dek": "Both scored in the shootout as the Sharks beat Vegas 4-3.",
-   "body": [
-    "Celebrini has 20 points during his streak, and San Jose has won three straight for the first time this season, per NHL.com. AP reported the record."
-   ],
-   "cardAngle": "Two of the hottest young names in hockey cards made history together.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026"
-    },
-    {
-     "name": "AP",
-     "url": "https://abcnews.com/Sports/wireStory/celebrini-stenberg-cap-big-night-shootout-goals-lift-138997452"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892945/sharks-golden-knights"
-    }
-   ]
-  },
-  {
-   "id": "nphi-1217",
-   "date": "2026-12-17",
-   "league": "NHL",
-   "teams": [
-    "nhl-philadelphia-flyers",
-    "nhl-new-york-rangers"
-   ],
-   "players": [
-    "Matvei Michkov",
-    "Denver Barkey"
-   ],
-   "headline": "Michkov scores early as the Flyers beat the Rangers 4-2 for a third straight win",
-   "dek": "Denver Barkey had a goal and an assist; Joseph Woll made 24 saves.",
-   "body": [
-    "Alexis Lafreniere scored twice in the third period for New York, per NHL.com and AP via ESPN."
-   ],
-   "cardAngle": "Michkov is one of the young names hockey collectors follow.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nhl/recap/_/gameId/401892942"
-    }
-   ]
-  },
-  {
-   "id": "nnhl-1217",
-   "date": "2026-12-17",
-   "league": "NHL",
-   "teams": [
-    "nhl-colorado-avalanche",
-    "nhl-new-york-islanders",
-    "nhl-anaheim-ducks",
-    "nhl-vancouver-canucks"
-   ],
-   "players": [
-    "Cale Makar",
-    "Cutter Gauthier",
-    "Beckett Sennecke"
-   ],
-   "headline": "Nicolas Roy gets his first hat trick, Makar has three assists in his 500th game, and Gauthier scores his NHL-leading 29th",
-   "dek": "Colorado beat the Islanders 5-3; Anaheim beat Vancouver 4-2.",
-   "body": [
-    "Gauthier has scored in four straight games, and Beckett Sennecke had a goal and an assist, per NHL.com and ESPN.",
-    "Eight games tonight, including Red Wings at Capitals at 7 PM ET and Stars at Oilers at 8 PM ET, per NHL.com."
-   ],
-   "cardAngle": "Gauthier's goal pace keeps him in the hockey card spotlight.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nhl/recap?gameId=401892943"
-    },
-    {
-     "name": "Avalanche",
-     "url": "https://www.nhl.com/avalanche/news/game-recap-12-16-26"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/vancouver-canucks-anaheim-ducks-game-recap-december-16-2026"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/schedule/2026-12-17"
-    }
-   ]
-  },
-  {
-   "id": "nliv-1217",
-   "date": "2026-12-17",
-   "league": "Soccer",
-   "teams": [
-    "soc-liverpool",
-    "soc-bournemouth",
-    "soc-crystal-palace",
-    "soc-sunderland"
-   ],
-   "players": [],
-   "headline": "Liverpool's youngsters beat Bournemouth 4-2 and Crystal Palace edge Sunderland to reach the Carabao Cup semifinals",
-   "dek": "Munoz scored twice; Palace won 1-0 on Quinten Timber's goal.",
-   "body": [
-    "McConnell scored his first senior goal and added an assist, and Nyoni scored a solo goal, per The Guardian and Reuters. It is Palace's first League Cup semifinal since 2012, per Sky Sports.",
-    "The semifinal draw follows Fleetwood vs. Everton today, per ESPN."
-   ],
-   "cardAngle": "Young Liverpool names getting minutes draw early collector interest.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/soccer/liverpool-youngsters-shine-league-cup-win-over-bournemouth-palace-also-advance-2026-12-16/?outputType=chromeless"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule"
-    }
-   ]
-  },
-  {
-   "id": "npsg-1217",
-   "date": "2026-12-17",
-   "league": "Soccer",
-   "teams": [
-    "soc-paris-saint-germain"
-   ],
-   "players": [
-    "Ferran Torres"
-   ],
-   "headline": "PSG beat Mamelodi Sundowns 2-0 to keep the FIFA Intercontinental Cup",
-   "dek": "Ferran Torres and Quentin Ndjantou scored.",
-   "body": [
-    "It is PSG's fifth trophy of 2026, and they are 18 unbeaten, per beIN Sports and the BBC."
-   ],
-   "cardAngle": "Another trophy adds to a strong year for PSG players' cards.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/live/crz9d77wkvyxt"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401931554"
-    },
-    {
-     "name": "beIN Sports",
-     "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/paris-saint-germain-2-0-mamelodi-sundowns-ferran-and-ndjantou-seal-second-intercontinental-cup-triumph-2026-12-16?2I=Pl"
-    }
-   ]
-  },
-  {
-   "id": "nnap-1217",
-   "date": "2026-12-17",
-   "league": "Soccer",
-   "teams": [
-    "soc-napoli",
-    "soc-fiorentina"
-   ],
-   "players": [
-    "Scott McTominay"
-   ],
-   "headline": "Fiorentina knock Napoli out of the Coppa Italia on penalties after a late brawl",
-   "dek": "The match finished 1-1; McTominay and Viery were sent off.",
-   "body": [
-    "Fiorentina won the shootout in sudden death, per Yahoo Sports and Sky Sports."
-   ],
-   "cardAngle": "An early cup exit for one of Italy's biggest club markets.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401912251/fiorentina-napoli"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/soccer/articles/coppa-italia-napoli-1-1-221600302.html"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/napoli-vs-fiorentina/6290592901971124232"
-    }
-   ]
-  },
-  {
-   "id": "natm-1217",
-   "date": "2026-12-17",
-   "league": "Soccer",
-   "teams": [
-    "soc-atl-tico-madrid",
-    "soc-bayern-munich",
-    "soc-barcelona"
-   ],
-   "players": [
-    "Arnau Ortiz"
-   ],
-   "headline": "Arnau Ortiz scores four as Atletico win 5-0 at Arosa; Bayern beat Barcelona 4-2 in the Women's Champions League",
-   "dek": "Ortiz had never scored for Atletico's senior team.",
-   "body": [
-    "Atletico reached the Copa del Rey last 16, per beIN Sports and the BBC. Bayern, Chelsea, OL Lyonnes and Barcelona finished in the top four, per AP and UEFA."
-   ],
-   "cardAngle": "Breakout nights for young players start conversations in soccer cards.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "beIN Sports",
-     "url": "https://www.beinsports.com/en-us/soccer/copa-del-rey/articles/arosa-0-5-atletico-madrid-ortiz-scores-four-in-crushing-copa-del-rey-victory-2026-12-16?8F=lM"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.com/sport/football/live/cqz0k5lpgn73t"
-    },
-    {
-     "name": "AP",
-     "url": "https://apnews.com/edfd06f1d89de6612e0cbe80fc41e2a9"
-    },
-    {
-     "name": "UEFA",
-     "url": "https://www.uefa.com/womenschampionsleague/news/02ac-2252d8ef3661-bf5d35ab527f-1000--uefa-women-s-champions-league-matchday-6-highlights-and-r/"
-    }
-   ]
-  },
-  {
-   "id": "nsocT-1217",
-   "date": "2026-12-17",
-   "league": "Soccer",
-   "teams": [
-    "soc-everton",
-    "soc-real-madrid",
-    "soc-brighton"
-   ],
-   "players": [],
-   "headline": "Today: Fleetwood vs. Everton and Real Avila vs. Real Madrid at 3 PM ET; the Conference League wraps its league phase",
-   "dek": "Fleetwood vs. Everton is the last Carabao Cup quarterfinal, on Paramount+.",
-   "body": [
-    "Real Madrid open their Copa del Rey run at fourth-tier Real Avila, per Real Madrid and Matchday Faithful. Panathinaikos vs. Brighton is among 18 Conference League games at 3 PM ET, per Fox Sports."
-   ],
-   "cardAngle": "A busy European afternoon before the U.S. slate.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Paramount+",
-     "url": "https://www.paramountplus.com/sneak-peak/fleetwood-town-vs-everton-carabao-cup-quarterfinal-2026-how-to-watch/"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401932186/everton-fleetwood-town"
-    },
-    {
-     "name": "Real Madrid",
-     "url": "https://www.realmadrid.com/en-US/football/games/copa-del-rey/real-avila-real-madrid/17-12-2026"
-    },
-    {
-     "name": "Fox Sports",
-     "url": "https://www.foxsports.com/soccer/europa-conference-league/schedule?date=2026-12-17"
-    }
-   ]
-  },
-  {
-   "id": "nnfl-1217",
-   "date": "2026-12-17",
+   "id": "nsf-1218",
+   "date": "2026-12-18",
    "league": "NFL",
    "teams": [
     "nfl-san-francisco-49ers",
     "nfl-los-angeles-chargers"
    ],
    "players": [
-    "Mike Evans",
-    "Deebo Samuel"
+    "Brock Purdy",
+    "Christian McCaffrey",
+    "George Kittle"
    ],
-   "headline": "49ers at Chargers opens Week 15 tonight at 8:15 PM ET on Prime Video; Lenoir is out, Evans and Samuel questionable",
-   "dek": "San Francisco is 12-1 and the Chargers are 2-11.",
+   "headline": "Brock Purdy throws 3 touchdowns as the 49ers beat the Chargers 31-21 to go 13-1",
+   "dek": "San Francisco scored touchdowns on its first three drives.",
    "body": [
-    "Cornerback Deommodore Lenoir is out with a knee injury, per the 49ers. Chargers running back Kimani Vidal and linebacker Daiyan Henley are out, per NFL.com."
+    "Purdy went 24 of 33 for 327 yards and now has a career-high 32 touchdown passes, per AP. He threw an interception and lost a fumble, but the Chargers fell to 2-12, per NBC Bay Area and Pro Football Talk."
    ],
-   "cardAngle": "Thursday night gives football collectors the first look at Week 15.",
+   "cardAngle": "Purdy is the MVP favorite, per AP, and that keeps him in the football card conversation.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/49ers-chargers-score-597c099a9f71ecc859075f88662e8f6a"
+    },
+    {
+     "name": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/sports/nfl/san-francisco-49ers/live-updates-score-highlights-los-angeles-chargers/4191347/"
+    },
+    {
+     "name": "Pro Football Talk",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-roll-to-31-21-win-over-chargers"
+    }
+   ]
+  },
+  {
+   "id": "nnfli-1218",
+   "date": "2026-12-18",
+   "league": "NFL",
+   "teams": [
+    "nfl-cincinnati-bengals",
+    "nfl-jacksonville-jaguars",
+    "nfl-buffalo-bills",
+    "nfl-chicago-bears",
+    "nfl-philadelphia-eagles",
+    "nfl-seattle-seahawks"
+   ],
+   "players": [
+    "Joe Burrow",
+    "Trevor Lawrence"
+   ],
+   "headline": "Week 15 injuries: Joe Burrow limited with a ribs injury, Trevor Lawrence not seen at practice, Dallas Goedert out Saturday",
+   "dek": "Bears at Bills and Seahawks at Eagles are Saturday games.",
+   "body": [
+    "Burrow was limited Thursday with a ribs injury, and Lawrence (concussion) was not seen at practice, per NFL.com. Buffalo's Greg Rousseau is questionable for Chicago. The Eagles ruled out tight end Dallas Goedert and three others for Seattle, per NBC Sports Philadelphia."
+   ],
+   "cardAngle": "Quarterback health is the football news to watch before the weekend.",
    "watch": [],
    "sources": [
     {
      "name": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17"
     },
     {
-     "name": "49ers",
-     "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://sportsfly.cbsistatic.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/"
+     "name": "NBC Sports Philadelphia",
+     "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-update-drew-kendall-dallas-goedert-riq-woolen-seahawks/775044/"
     }
    ]
   },
   {
-   "id": "ncfb-1217",
-   "date": "2026-12-17",
-   "league": "College",
-   "teams": [],
+   "id": "ndal-1218",
+   "date": "2026-12-18",
+   "league": "NBA",
+   "teams": [
+    "nba-dallas-mavericks",
+    "nba-philadelphia-76ers"
+   ],
    "players": [
-    "Khristian Martin"
+    "Cooper Flagg",
+    "Tyrese Maxey",
+    "Joel Embiid",
+    "LeBron James"
    ],
-   "headline": "Fresno State beats South Alabama 38-7 in the first bowl game played in Puerto Rico",
-   "dek": "Khristian Martin threw two touchdown passes and ran for another.",
+   "headline": "Cooper Flagg gets his first career triple-double, but the 76ers win 111-108",
+   "dek": "Flagg had 19 points, 13 rebounds and 13 assists.",
    "body": [
-    "Bryson Donelson ran for 95 yards, and Dylan Hampsten had three of Fresno State's five sacks, per AP and Fresno State."
+    "Tyrese Maxey scored 31 and Joel Embiid 30 as Philadelphia snapped a four-game skid, per AP. LeBron James added 21 points, per NBC Sports Philadelphia. Flagg turns 20 on Monday, per AP."
    ],
-   "cardAngle": "Bowl season is underway.",
+   "cardAngle": "A first triple-double is a milestone for the top rookie name in basketball.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/d251be6ca0938853866a8c4b727542a3"
+    },
+    {
+     "name": "NBA.com",
+     "url": "https://www.nba.com/mavs/game/0022600382-mavericks-vs-sixers-philadelphia-pa-12-17-2026"
+    },
+    {
+     "name": "NBC Sports Philadelphia",
+     "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-mavericks-observations/775031/"
+    }
+   ]
+  },
+  {
+   "id": "natl-1218",
+   "date": "2026-12-18",
+   "league": "NBA",
+   "teams": [
+    "nba-atlanta-hawks",
+    "nba-denver-nuggets",
+    "nba-portland-trail-blazers",
+    "nba-indiana-pacers"
+   ],
+   "players": [
+    "Nickeil Alexander-Walker",
+    "Kingston Flemings",
+    "Nikola Jokic",
+    "Ja Morant"
+   ],
+   "headline": "Hawks rally from 19 down to beat Denver 122-115; rookie Kingston Flemings scores 19",
+   "dek": "Nickeil Alexander-Walker had 32. Jokic had 29, 10 rebounds and 9 assists but tied a career high with 10 turnovers.",
+   "body": [
+    "Jamal Murray scored 33 for the short-handed Nuggets, per AP via CBS Sports and ESPN. In Indianapolis, Portland beat the Pacers 108-100 to end a four-game skid; Ja Morant had 21 points and 13 assists, per ESPN and NBA.com."
+   ],
+   "cardAngle": "Flemings is a rookie name to keep an eye on in Atlanta.",
    "watch": [],
    "sources": [
     {
      "name": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401932016"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910132"
     },
     {
-     "name": "AP",
-     "url": "https://www.newsday.com/sports/college/college-football/san-juan-bowl-south-alabama-fresno-state-score-u95504"
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nickeil-alexander-walker-leads-hawks-19-point-comeback-over-nuggets/"
     },
     {
-     "name": "Fresno State",
-     "url": "https://gobulldogs.com/news/2026/12/16/football-bulldogs-roll-past-south-alabama-to-win-transperfect-san-juan-bowl"
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers"
+    },
+    {
+     "name": "NBA.com",
+     "url": "https://www.nba.com/pacers/game/0022600381-blazers-vs-pacers-indianapolis-in-12-17-2026"
     }
    ]
   },
   {
-   "id": "nmlb-1217",
-   "date": "2026-12-17",
-   "league": "MLB",
+   "id": "nnbat-1218",
+   "date": "2026-12-18",
+   "league": "NBA",
    "teams": [
-    "mlb-pittsburgh-pirates"
+    "nba-los-angeles-lakers",
+    "nba-minnesota-timberwolves",
+    "nba-san-antonio-spurs",
+    "nba-chicago-bulls"
    ],
    "players": [
-    "Paul Skenes"
+    "Luka Doncic",
+    "Victor Wembanyama"
    ],
-   "headline": "MLB and the players meet today in New York; Paul Skenes says an extension with Pittsburgh is not off the table",
-   "dek": "It is the second bargaining session since the lockout began.",
+   "headline": "Tonight: Lakers at Timberwolves again, with Doncic questionable; Wembanyama and the Spurs go for seven straight",
+   "dek": "Twelve NBA games are on Friday's schedule.",
    "body": [
-    "The salary cap remains the main dispute, per MLB.com and Newsday. Skenes told The Pat McAfee Show he has not ruled out a long-term deal, after a Forbes interview, per ESPN and the Post-Gazette."
+    "Doncic (calf) is listed as questionable two days after his 42-point return, per Reuters. San Antonio is 23-5, the NBA's best record, and hosts Chicago at 8 PM ET, per Reuters and RealGM. AP lists the full slate."
    ],
-   "cardAngle": "Skenes is one of the biggest names in baseball cards, and his future is a headline all winter.",
+   "cardAngle": "Two of the hobby's biggest basketball names play at 8 PM ET.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/timberwolves-ready-rematch-with-luka-doncic-lakers--flm-2026-12-18/"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401910142"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/spurs-bring-leagues-best-record-into-clash-vs-trending-bulls--flm-2026-12-18/"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/general-news-a2be25a64e90999da364bedc76346233"
+    }
+   ]
+  },
+  {
+   "id": "nedm-1218",
+   "date": "2026-12-18",
+   "league": "NHL",
+   "teams": [
+    "nhl-edmonton-oilers",
+    "nhl-dallas-stars"
+   ],
+   "players": [
+    "Connor McDavid",
+    "Leon Draisaitl"
+   ],
+   "headline": "McDavid stretches his point streak to 13 games as the Oilers rout Dallas 5-1",
+   "dek": "McDavid had two goals and an assist; Draisaitl had two goals and two assists.",
+   "body": [
+    "McDavid has 23 points during the streak and 17 straight home games with a point, per NHL.com. Draisaitl's NHL-best 31st goal makes nine straight seasons with at least 30, per AP. Edmonton has won eight of nine."
+   ],
+   "cardAngle": "Hockey's two biggest modern card names are both rolling.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/oilers-stars-score-d94b460bf040424ef09bbe391b4585d1"
+    }
+   ]
+  },
+  {
+   "id": "nwsh-1218",
+   "date": "2026-12-18",
+   "league": "NHL",
+   "teams": [
+    "nhl-washington-capitals",
+    "nhl-detroit-red-wings"
+   ],
+   "players": [
+    "Cole Hutson"
+   ],
+   "headline": "Cole Hutson's 10-game point streak ends as Detroit beats Washington 4-1",
+   "dek": "Michal Postava made 23 saves to end the Capitals' five-game win streak.",
+   "body": [
+    "The rookie defenseman had 17 points (9 goals, 8 assists) during the streak, per NHL.com. Alex DeBrincat scored 1:18 into the game, per the Journal Gazette."
+   ],
+   "cardAngle": "Streaks end; Hutson is still one of the top rookie names in hockey.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-recap-december-17-2026"
+    },
+    {
+     "name": "Journal Gazette",
+     "url": "https://www.journalgazette.net/sports/professional/nhl/red-wings-end-capitals-5-game-win-streak/article_f159a56d-dc97-5418-a4ab-536fc29708b8.html"
+    }
+   ]
+  },
+  {
+   "id": "nnhl-1218",
+   "date": "2026-12-18",
+   "league": "NHL",
+   "teams": [
+    "nhl-new-jersey-devils",
+    "nhl-toronto-maple-leafs",
+    "nhl-st-louis-blues",
+    "nhl-boston-bruins",
+    "nhl-utah-mammoth",
+    "nhl-carolina-hurricanes",
+    "nhl-colorado-avalanche"
+   ],
+   "players": [
+    "Connor Hellebuyck",
+    "Mason McTavish"
+   ],
+   "headline": "Devils bounce back 2-1, McTavish scores twice for St. Louis, and Utah shuts out Carolina 1-0",
+   "dek": "Three games went to overtime: Kings, Lightning and Blue Jackets all won.",
+   "body": [
+    "Connor Hellebuyck made 20 saves for New Jersey, per NHL.com and ESPN. The Blues won 5-3 in Boston to end a four-game skid. Karel Vejmelka had his career-high fourth shutout, per NHL.com.",
+    "Eight games tonight, including Hurricanes at Avalanche at 9 PM ET, per NHL.com."
+   ],
+   "cardAngle": "A busy Thursday with eight games.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/toronto-maple-leafs-new-jersey-devils-game-recap-december-17-2026"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nhl/recap/_/gameId/401892946"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/los-angeles-kings-pittsburgh-penguins-game-recap-december-17-2026"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/calgary-flames-tampa-bay-lightning-game-recap-december-17-2026"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/schedule/2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "neve-1218",
+   "date": "2026-12-18",
+   "league": "Soccer",
+   "teams": [
+    "soc-everton",
+    "soc-manchester-city",
+    "soc-liverpool",
+    "soc-crystal-palace"
+   ],
+   "players": [
+    "Thierno Barry"
+   ],
+   "headline": "Everton beat Fleetwood 4-0 and draw Manchester City in the Carabao Cup semifinals; Liverpool get Crystal Palace",
+   "dek": "Thierno Barry scored twice as Everton reached their first semifinal in 10 years.",
+   "body": [
+    "League Two Fleetwood's run ended at Highbury Stadium, per The Guardian and ESPN. Holders Manchester City face Everton, and record 10-time winners Liverpool play Palace over two legs, per ESPN and USA Today."
+   ],
+   "cardAngle": "Cup runs put Premier League names in front of new collectors.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.ph/football/match/_/gameId/401932186/everton-fleetwood-town"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/football/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/sports/soccer/2026/12/17/carabao-cup-draw-efl-liverpool-man-city/93280640007/"
+    }
+   ]
+  },
+  {
+   "id": "nrma-1218",
+   "date": "2026-12-18",
+   "league": "Soccer",
+   "teams": [
+    "soc-real-madrid"
+   ],
+   "players": [
+    "Vinicius Junior"
+   ],
+   "headline": "Vinicius scores as Real Madrid beat fourth-tier Real Avila 3-1 in the Copa del Rey",
+   "dek": "Dumfries and Carlos Espi also scored. Madrid are in the last 16.",
+   "body": [
+    "Vinicius has four goals in six matches, per ESPN. Real Madrid's own report lists Dumfries, Espi and Vinicius as the scorers."
+   ],
+   "cardAngle": "Vinicius is one of soccer's most collected names.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila"
+    },
+    {
+     "name": "Real Madrid",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-avila-real-madrid-dieciseisavos-de-final-copa-del-rey-17-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "nbrh-1218",
+   "date": "2026-12-18",
+   "league": "Soccer",
+   "teams": [
+    "soc-brighton",
+    "soc-monaco"
+   ],
+   "players": [],
+   "headline": "Brighton reach the Conference League last 16 by one point after a 1-1 draw at Panathinaikos",
+   "dek": "Monaco finished top of the league phase.",
+   "body": [
+    "Charalampos Kostoulas scored for Brighton and Facundo Pellistri equalized, per The Guardian and ESPN."
+   ],
+   "cardAngle": "A Premier League club is still alive in Europe's third competition.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401915616/brighton-hove-albion-panathinaikos"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/football/match/2026/dec/17/panathinaikos-v-brightonfootball"
+    }
+   ]
+  },
+  {
+   "id": "nsoct-1218",
+   "date": "2026-12-18",
+   "league": "Soccer",
+   "teams": [
+    "soc-lazio",
+    "soc-bayern-munich",
+    "soc-inter-milan"
+   ],
+   "players": [],
+   "headline": "Today in Europe: leaders Lazio at Frosinone, Bayern vs. Werder Bremen, and Inter at Lecce",
+   "dek": "Bayern are on their first losing streak since May 2024.",
+   "body": [
+    "Frosinone vs. Lazio kicks off at 12:30 PM ET with Lazio first in Serie A, per the BBC and futnsoccer. Bayern host Bremen at 2:30 PM ET after two straight losses, per Fubo and Bavarian Football Works. Inter, winless in three, visit Lecce at 2:45 PM ET, per Goal and Yahoo Sports."
+   ],
+   "cardAngle": "Three of Europe's biggest club card markets play this afternoon.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t"
+    },
+    {
+     "name": "Fubo",
+     "url": "https://www.fubo.tv/news/soccer/bundesliga/fc-bayern-munich-vs-werder-bremen-where-to-watch-december-18-2026/"
+    },
+    {
+     "name": "Bavarian Football Works",
+     "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/162759/bundesliga-matchday-preview-bayern-munich-vs-werder-bremen"
+    },
+    {
+     "name": "Goal",
+     "url": "https://www.goal.com/en/news/lecce-inter-milan-serie-a-preview/bltc8a7bd9372c604a9"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://ca.sports.yahoo.com/news/lecce-vs-inter-milan-match-060100770.html"
+    }
+   ]
+  },
+  {
+   "id": "nmlb-1218",
+   "date": "2026-12-18",
+   "league": "MLB",
+   "teams": [],
+   "players": [],
+   "headline": "MLB and the players meet again with no movement on the salary cap; talks break until after New Year's",
+   "dek": "Only non-core issues such as transactions and sports betting were discussed.",
+   "body": [
+    "It was the second session since the lockout began Dec. 2, per MLB.com. The union rejected MLB's free-agent quiet period proposal, per CBS Sports, citing ESPN. Talks are expected to resume after New Year's, per CBS Sports and ESPN."
+   ],
+   "cardAngle": "A long lockout could mean fewer 2027 baseball products, as Fanatics said this week.",
    "watch": [],
    "sources": [
     {
      "name": "MLB.com",
-     "url": "https://www.mlb.com/news/mlb-mlbpa-meeting"
-    },
-    {
-     "name": "Newsday",
-     "url": "https://www.newsday.com/beta/app/sports/baseball/yankees/yankees-aaron-boone-mlb-lockout-cjcug21n"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board"
-    },
-    {
-     "name": "Post-Gazette",
-     "url": "https://www.post-gazette.com/sports/pirates/paul-skenes-free-agency-comments-GOIAQPVC5JFQTEFJNSKXCXN2OQ/?itc_content=bc_eoa"
-    }
-   ]
-  },
-  {
-   "id": "ntop-1217",
-   "date": "2026-12-17",
-   "league": "Market",
-   "teams": [],
-   "players": [],
-   "headline": "Fanatics says Topps will put out fewer 2027 baseball products if the lockout runs long",
-   "dek": "No draft would mean no 2027 Bowman Draft, Fanatics Collectibles CEO Mike Mahan said.",
-   "body": [
-    "Mahan said no international signings would mean no Bowman Chrome, and Chrome Update would be unlikely without a season, per The Athletic and Baseball America."
-   ],
-   "cardAngle": "Less new baseball product could shift attention to existing rookies and prospects.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "The Athletic",
-     "url": "https://www.nytimes.com/athletic/7864598/2026/12/15/topps-baseball-cards-mlb-lockout-fanatics/"
-    },
-    {
-     "name": "Baseball America",
-     "url": "https://www.baseballamerica.com/stories/what-a-prolonged-mlb-lockout-could-mean-for-baseball-card-collectors/"
-    },
-    {
-     "name": "RazMania",
-     "url": "https://razmania.com/trading-card/topps-fewer-2027-baseball-sets-lockout/"
-    }
-   ]
-  },
-  {
-   "id": "ngolf-1217",
-   "date": "2026-12-17",
-   "league": "Golf",
-   "teams": [
-    "golf-scottie-scheffler",
-    "golf-rory-mcilroy",
-    "golf-pga-tour"
-   ],
-   "players": [
-    "Scottie Scheffler",
-    "Rory McIlroy"
-   ],
-   "headline": "Team Scheffler beats Team McIlroy 8-2 to win the Golf Channel Games again",
-   "dek": "Scheffler won the three-point captains' challenge to seal it.",
-   "body": [
-    "It was the second straight win for Scheffler's team, per Golf Channel and Golf Magic."
-   ],
-   "cardAngle": "Golf's two biggest card names went head to head in prime time.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Golf Channel",
-     "url": "https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy"
-    },
-    {
-     "name": "Golf Magic",
-     "url": "https://www.golfmagic.com/tour/pga-tour/golf-channel-games-results-team-mcilroy-takes-team-scheffler-under-lights"
-    }
-   ]
-  },
-  {
-   "id": "nlib-1217",
-   "date": "2026-12-17",
-   "league": "WNBA",
-   "teams": [
-    "wnba-new-york-liberty",
-    "wnba-indiana-fever"
-   ],
-   "players": [
-    "Breanna Stewart",
-    "Caitlin Clark"
-   ],
-   "headline": "James Wade is introduced as Liberty coach; Unrivaled will move to Santa Monica in 2028",
-   "dek": "Wade promised a 'hunters' mindset.",
-   "body": [
-    "Breanna Stewart attended the news conference, per AP and the New York Daily News. Unrivaled will play at Barker Hangar starting in 2028, per USA Today. Aliyah Boston spoke emotionally about the Fever's decision on Stephanie White, per CBS Sports."
-   ],
-   "cardAngle": "Coaching changes set the stage for the 2027 WNBA season.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://apnews.com/13db69a829318348f47ca8e70a4373f9"
-    },
-    {
-     "name": "New York Daily News",
-     "url": "https://www.nydailynews.com/2026/12/16/james-wade-jonathan-kolb-liberty-wnba-coach/"
-    },
-    {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/wnba/2026/12/16/unrivaled-relocation-miami-santa-monica-2028/93261019007/"
+     "url": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout"
     },
     {
      "name": "CBS Sports",
-     "url": "https://www.cbssports.com/wnba/news/aliyah-boston-reaction-fever-fire-coach-stephanie-white/"
+     "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-salary-cap-transactions-sports-betting/"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement"
     }
    ]
   },
   {
-   "id": "nmkt-1217",
-   "date": "2026-12-17",
+   "id": "ndp-1218",
+   "date": "2026-12-18",
    "league": "Market",
    "teams": [],
    "players": [],
-   "headline": "Heritage's winter sports auction runs Dec. 18-20; four more Chrome Update debut patches were found",
-   "dek": "Bids in the Heritage sale had passed 19.4 million dollars.",
+   "headline": "Three more Topps Chrome Update debut patches are found; 79 of 197 are now out",
+   "dek": "Zach Cole, Jesus Rodriguez and C.J. Stubbs were found Dec. 17.",
    "body": [
-    "The Heritage figure is from its auction calendar. Tatsuya Imai was among the debut patches found Dec. 16, and 76 of 197 have now been found, per Breaking Analytics."
+    "Sung-Mun Song's card is the highest price paid so far for a 2026 Topps Chrome Update card, and 28 of 30 clubs have had at least one patch found, per Breaking Analytics. The Yankees and Cubs have none yet."
    ],
-   "cardAngle": "The Heritage sale is the big end-of-year test for high-end sports cards.",
+   "cardAngle": "The debut patch hunt is still driving Chrome Update breaks.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/2026/12/18/mlb-debut-patch-recap-december-17-2026/"
+    }
+   ]
+  },
+  {
+   "id": "npnc-1218",
+   "date": "2026-12-18",
+   "league": "Golf",
+   "teams": [
+    "golf-pga-tour",
+    "golf-nelly-korda",
+    "golf-tiger-woods"
+   ],
+   "players": [
+    "Brooks Koepka",
+    "Nelly Korda"
+   ],
+   "headline": "Brooks Koepka makes his PNC Championship debut this weekend; Tiger and Charlie Woods sit out",
+   "dek": "The 36-hole family event is Dec. 19-20 in Orlando.",
+   "body": [
+    "Koepka plays with his father, Bob, after his return to the PGA Tour, and Nelly Korda plays with her father, Petr, per Golf Magic. Today is the pro-am, per the PNC Championship."
+   ],
+   "cardAngle": "A light golf weekend, but Korda and Koepka draw attention.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Golf Magic",
+     "url": "https://www.golfmagic.com/tour/pga-tour/pnc-championship-confirms-20-team-line-tiger-woods-and-charlie-sit-out"
+    },
+    {
+     "name": "PNC Championship",
+     "url": "https://www.pncchampionship.com/schedule-of-events/"
+    }
+   ]
+  },
+  {
+   "id": "nrc-1218",
+   "date": "2026-12-18",
+   "league": "Golf",
+   "teams": [
+    "golf-ryder-cup",
+    "golf-rory-mcilroy"
+   ],
+   "players": [
+    "Rory McIlroy"
+   ],
+   "headline": "McIlroy and Gil Hanse will design a new course in Spain for the 2031 Ryder Cup",
+   "dek": "The course at Camiral is scheduled to open in late 2029.",
+   "body": [
+    "The IOC also left golf off its list of sports recommended for automatic inclusion at the 2032 Brisbane Games, per The Quadrilateral."
+   ],
+   "cardAngle": "Long-range news for golf, not a short-term market mover.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "The Quadrilateral",
+     "url": "https://quadrilateral.substack.com/p/majors-news-and-notes-december-17"
+    }
+   ]
+  },
+  {
+   "id": "nval-1218",
+   "date": "2026-12-18",
+   "league": "WNBA",
+   "teams": [
+    "wnba-golden-state-valkyries"
+   ],
+   "players": [],
+   "headline": "A Senate resolution honoring the champion Golden State Valkyries is blocked",
+   "dek": "Sen. Ted Cruz objected to the resolution from Sen. Adam Schiff.",
+   "body": [
+    "Cruz asked Schiff to remove passages about diversity and individual players, and Schiff refused, per CNN, the San Francisco Chronicle and the San Francisco Standard. The Valkyries won the title in their second season."
+   ],
+   "cardAngle": "The champions stay in the headlines in the offseason.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://us.cnn.com/2026/12/17/politics/ted-cruz-blocks-golden-state-valkyries-resolution-adam-schiff"
+    },
+    {
+     "name": "San Francisco Chronicle",
+     "url": "https://www.sfchronicle.com/politics/article/ted-cruz-valkyries-resolution-22586362.php"
+    },
+    {
+     "name": "San Francisco Standard",
+     "url": "https://sfstandard.com/2026/12/17/ted-cruz-valkyrires-resolution-adam-schiff-blocked/"
+    }
+   ]
+  },
+  {
+   "id": "ncfp-1218",
+   "date": "2026-12-18",
+   "league": "College",
+   "teams": [],
+   "players": [],
+   "headline": "The College Football Playoff opens tonight: defending champion Indiana at BYU, 8 PM ET on ESPN",
+   "dek": "It is BYU's first Playoff game. Alabama plays Cincinnati in the Gasparilla Bowl at 2:30 PM ET.",
+   "body": [
+    "Indiana won the Big Ten but is the No. 9 seed, per ESPN and the CFP. The Boca Raton Bowl (UConn vs. Florida Atlantic) is at 11 AM ET, per AP and NCAA.com."
+   ],
+   "cardAngle": "Playoff games are where future football rookies get noticed.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "College Football Playoff",
+     "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-iu-at-byu"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-football/preview/_/gameId/401874295"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/football-television-college-sports-college-football-e50d766ca21c527427f1eb2893191e37"
+    },
+    {
+     "name": "NCAA.com",
+     "url": "https://www.ncaa.com/news/football/article/college-football-tv-schedule-game-times-preview"
+    }
+   ]
+  },
+  {
+   "id": "nmkt-1218",
+   "date": "2026-12-18",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "Heritage's Winter Sports Catalog Auction opens extended bidding tonight; bids pass 20.9 million dollars",
+   "dek": "Extended bidding begins at 10 PM CT Friday and runs through Dec. 20.",
+   "body": [
+    "The sale also includes photos, programs, sports art and championship belts, per Heritage. The bid total is from Heritage's auction calendar."
+   ],
+   "cardAngle": "The year's last big sports auction is a test for high-end demand.",
    "watch": [],
    "sources": [
     {
      "name": "Heritage Auctions",
-     "url": "https://sports.ha.com/heritage-auctions-schedule.s"
+     "url": "https://sports.ha.com/c/auction-home.zx?saleNo=50089"
     },
     {
-     "name": "Breaking Analytics",
-     "url": "https://www.breakinganalytics.com/2026/12/17/mlb-debut-patch-recap-december-16-2026/"
+     "name": "Heritage Auctions",
+     "url": "https://www.ha.com/heritage-auctions-schedule.s"
     }
    ]
   },
   {
-   "id": "ndrops-1217",
-   "date": "2026-12-17",
+   "id": "ndrops-1218",
+   "date": "2026-12-18",
    "league": "Market",
    "teams": [],
    "players": [],
-   "headline": "Topps Stadium Club Football now lists Dec. 23; Immaculate Football and One Piece decks arrive Friday",
-   "dek": "Topps' own product page shows Dec. 23 and the box is sold out there.",
+   "headline": "Out today: Panini Immaculate Football, Panini GTA VI cards and One Piece starter decks ST-37 and ST-38",
+   "dek": "Immaculate Football is listed for 12 PM ET.",
    "body": [
-    "Some calendars still show Dec. 17, but Topps lists Dec. 23, per Topps, Card Core and Chronic Sports Cards."
+    "Checklist Insider says this is the first Immaculate Football without NFL licensing, and Breaking Analytics lists the noon ET time. IGN Store opens a limited GTA VI hobby allocation at 9 AM PT, per IGN. Bandai confirmed the One Piece decks for Dec. 18, per CardWire."
    ],
-   "cardAngle": "Football's photography set lands right before Christmas.",
+   "cardAngle": "A football, a non-sport and a TCG release on the same day.",
    "watch": [],
    "sources": [
     {
-     "name": "Topps",
-     "url": "https://www.topps.com/products/2026-topps-stadium-club-football-value-box"
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-panini-immaculate-collection-football/"
     },
     {
-     "name": "Card Core",
-     "url": "https://www.cardcore.xyz/stadium-club-football-release-date/"
+     "name": "Checklist Insider",
+     "url": "https://www.checklistinsider.com/2026-panini-immaculate-collection-football"
     },
     {
-     "name": "Chronic Sports Cards",
-     "url": "https://chronicsportscards.com/blogs/the-chronicle/2026-topps-stadium-club-football"
+     "name": "IGN",
+     "url": "https://sea.ign.com/grand-theft-auto-vi-rumored-title/253491/gta-6-trading-card-preorders-open-december-18-with-limited-stock-coming-to-ign-store"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/card-games/one-piece/st-37-st-38"
     }
    ]
   }
