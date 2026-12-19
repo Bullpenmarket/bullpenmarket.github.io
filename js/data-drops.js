@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -1915,7 +1915,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Entertainment",
    "date": "2026-12-18",
-   "dateNote": "Out Dec 18. IGN Store opens a limited hobby allocation at 9 AM PT, per IGN.",
+   "dateNote": "Released Dec 18.",
    "summary": "Panini's GTA VI set uses fictional sports characters from the game, with Legend Gold 1/1s and Elite autographs. It's a crossover product that could pull new buyers into the hobby.",
    "formats": [
     {
@@ -2522,7 +2522,7 @@ window.BPM_DROPS = {
    "group": "TCG",
    "category": "One Piece",
    "date": "2026-12-18",
-   "dateNote": "Out Dec 18, confirmed by Bandai, per CardWire.",
+   "dateNote": "Released Dec 18, confirmed by Bandai, per CardWire.",
    "summary": "Two starter decks: The Desert Princess and the Pirates (ST-37, Red/Blue, Straw Hats and Alabasta) and Baroque Works (ST-38).",
    "formats": [
     {
@@ -2674,7 +2674,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Football",
    "date": "2026-12-18",
-   "dateNote": "Dec 18 at 12 PM ET, per Breaking Analytics. Checklist Insider says it is the first Immaculate Football without NFL licensing. Panini has not announced a box price.",
+   "dateNote": "Released Dec 18. Checklist Center lists an approximate price of about $600 per hobby box; Panini did not announce one.",
    "summary": "High-end autographs and memorabilia from college stars and legends. Not NFL-licensed this year; some cards carry college licensing. The full checklist is not out yet.",
    "formats": [
     {
