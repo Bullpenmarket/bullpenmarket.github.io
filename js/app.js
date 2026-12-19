@@ -241,7 +241,7 @@
     ].filter(Boolean).join(' · ');
     box.innerHTML = `<div class="mine-box">
       <div class="mine-head"><div><div class="dd-title" style="margin:0">In your portfolio</div>
-        <p class="note" style="margin:4px 0 0">${esc(facts)}${gain != null ? ` · <span class="${dir(gain)}">${gain > 0 ? '+' : gain < 0 ? '−' : ''}${Math.abs(gain).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}% vs. paid</span>` : ''}${it.qty > 1 && c.value ? ' · Worth ' + money(c.value * it.qty) : ''}</p></div>
+        <p class="note" style="margin:4px 0 0">${esc(facts)}${gain != null ? ` · <span class="${dir(gain)}">${gain > 0 ? 'Up ' : gain < 0 ? 'Down ' : 'Even, '}${Math.abs(gain).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}% at today’s market price</span>` : ''}${it.qty > 1 && c.value ? ' · Worth ' + money(c.value * it.qty) : ''}</p></div>
         ${editing ? '' : '<button class="btn" type="button" data-mine-edit style="min-height:36px;padding:6px 12px">Edit</button>'}</div>
       ${editing ? `<form class="form mine-form" data-mine-form autocomplete="off">
         <div class="row2">

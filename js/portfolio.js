@@ -8,6 +8,8 @@
 
   const STATUS = { own: 'Own', buying: 'Buying', watching: 'Watching' };
   const pctv = (a, b) => (a != null && b ? ((a - b) / b) * 100 : null);
+  // Paid column: the price the member entered, then the up/down % from that price to today's market (or their own) value.
+  const paidRows = (cost, now, basis) => `<span>Paid</span><span class="mono">${moneyFull(Number(cost))}</span><span title="Change from what you paid to ${basis === 'market price' ? 'today’s market price' : 'the value you entered'}">${basis === 'market price' ? 'Change' : 'Vs. your value'}</span>${pctTxt(pctv(now, Number(cost)))}`;
   const pctTxt = (v) => (v == null ? '—' : `<span class="${v > 0.05 ? 'up' : v < -0.05 ? 'down' : ''}">${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%</span>`);
   const day = (d) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '');
   const sampleChip = (p) => (p && p.source === 'sample' ? ' <span class="chip" style="font-size:9px;padding:1px 5px">Sample</span>' : '');
@@ -49,10 +51,10 @@
       <div><div class="lbl">Saved</div><div class="v">${items.length}<span class="muted" style="font-size:.9rem"> / ${A.isPro() ? '∞' : LIMIT}</span></div></div>
       <div><div class="lbl">Cards owned</div><div class="v">${own.reduce((s, i) => s + i.qty, 0)}</div></div>
       <div><div class="lbl">Market value</div><div class="v">${ownPriced.length ? money(value) : '—'}</div></div>
-      <div><div class="lbl">Gain vs. paid</div><div class="v">${gain == null ? '—' : pctTxt(gain)}</div></div>`;
+      <div><div class="lbl">Change from paid</div><div class="v">${gain == null ? '—' : pctTxt(gain)}</div></div>`;
     const anySample = Object.values(P).some((p) => p.source === 'sample');
     $('#pf-note').innerHTML = [
-      'Values are the average of each card’s last 3 recorded sales. Tap a card for the sales and a price graph. “Saved” compares today’s value to the value on the day you saved the card.',
+      'Values are the average of each card’s last 3 recorded sales. Tap a card for the sales and a price graph. “Paid” is the price you entered, and “Change” is how much today’s market price is up or down from it. Cards without a paid price show “Since saved,” the change from the value on the day you saved the card.',
       manualN ? `Market value includes ${manualN} card${manualN === 1 ? '' : 's'} at the value you entered (marked Your value).` : '',
       ownPriced.length < own.length ? `Market value counts ${ownPriced.length} of ${own.length} owned cards. For cards we don’t track, tap Edit and enter your own value.` : '',
       anySample ? 'Cards marked Sample show preview numbers, not real sales, until live market values are loaded.' : '',
@@ -71,7 +73,6 @@
         `<span class="chip" style="font-size:10px;padding:2px 6px">${isCard ? STATUS[i.status] : 'Player'}</span>`,
         i.grade && !String(i.title).includes(i.grade) ? esc(i.grade) : '',
         i.qty > 1 ? '×' + i.qty : '',
-        i.cost ? 'paid ' + moneyFull(i.cost) : '',
         i.target_price ? 'target ' + moneyFull(i.target_price) : '',
         i.notes ? esc(i.notes) : '',
       ].filter(Boolean).join(' · ');
@@ -82,7 +83,7 @@
         const s0 = (p.sales || [])[0];
         priceCol = `<b class="mono">${moneyFull(p.value)}</b>${p.thin ? ' <span class="chip outline-gold" style="font-size:9px;padding:1px 5px">Thin market</span>' : ''}
           <span class="sub">Avg of last ${(p.sales || []).length || 3} sales${s0 ? ' · newest ' + day(s0.date) : ''}</span>`;
-        chgCol = (vsPaid != null || since != null) ? `<div class="chg-grid"><span>${vsPaid != null ? 'Paid' : 'Saved'}</span>${pctTxt(vsPaid != null ? vsPaid : since)}</div>` : '';
+        chgCol = vsPaid != null ? `<div class="chg-grid">${paidRows(i.cost, p.value, 'market price')}</div>` : since != null ? `<div class="chg-grid"><span>Since saved</span>${pctTxt(since)}</div>` : '';
       } else if (isCard && isCh(i)) {
         priceCol = `<span class="muted" style="font-size:var(--text-sm)">${p ? 'No recorded sales at this grade yet' : 'Updating price…'}</span>`;
         chgCol = '';
@@ -93,12 +94,12 @@
           <span class="sub">${p.last_sale ? `Last sale ${moneyFull(p.last_sale)}${p.last_sale_venue ? ' · ' + esc(p.last_sale_venue) : ''}${p.last_sale_date ? ' · ' + day(p.last_sale_date) : ''}` : 'No recent sale'}</span>`;
         chgCol = `<div class="chg-grid">
           <span>7D</span>${pctTxt(p.chg_7d)}<span>30D</span>${pctTxt(p.chg_30d)}
-          <span>${vsPaid != null ? 'Paid' : 'Saved'}</span>${pctTxt(vsPaid != null ? vsPaid : since)}</div>`;
+          ${vsPaid != null ? paidRows(i.cost, p.value, 'market price') : `<span>Since saved</span>${pctTxt(since)}`}</div>`;
       } else if (isCard && i.my_value != null) {
         const vsPaid = i.cost ? pctv(Number(i.my_value), Number(i.cost)) : null;
         priceCol = `<b class="mono">${moneyFull(Number(i.my_value))}</b>${youChip}
           <span class="sub">${i.my_value_at ? 'Set ' + new Date(i.my_value_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ' · ' : ''}Check: ${checkLinks(i)}</span>`;
-        chgCol = vsPaid != null ? `<div class="chg-grid"><span>Paid</span>${pctTxt(vsPaid)}</div>` : '';
+        chgCol = vsPaid != null ? `<div class="chg-grid">${paidRows(i.cost, Number(i.my_value), 'your value')}</div>` : '';
       } else if (isCard) {
         priceCol = `<span class="muted" style="font-size:var(--text-sm)">Not tracked yet · tap Edit to add your value</span><span class="sub">Check: ${checkLinks(i)}</span>`;
         chgCol = '';
