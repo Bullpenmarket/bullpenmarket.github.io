@@ -1,265 +1,263 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 20,
- "date": "2026-12-19",
- "dateLabel": "Saturday, December 19, 2026",
+ "number": 21,
+ "date": "2026-12-20",
+ "dateLabel": "Sunday, December 20, 2026",
  "readMinutes": 12,
- "headline": "Beckett halts gold Mega grading, Topps outsells Panini 21 to 1 in new football, and BYU knocks out the champs",
- "dek": "A fourth grader paused the English gold Megas, a sealed first-edition Pokemon box brought $1,375,000 at Heritage, and Topps and Bowman are running away with 2026 football sales. On the field, BYU ended Indiana's title defense, Doncic scored 42 again, and the Bulls snapped the Spurs' streak. MLB talks are off until January.",
+ "headline": "A record Star Wars set at Goldin, Flagg drops 48, and McDavid hits 1,300",
+ "dek": "Goldin's pop culture auction closed at $18 million with a record $1,250,500 Star Wars set, and Heritage's winter sports sale closes tonight past $26.8 million. On the field, Cooper Flagg scored 48, Connor McDavid won it in overtime for his 1,300th point, Josh Allen clinched the AFC East, and Arch Manning threw 3 touchdowns in the Playoff.",
  "tonight": {
-  "label": "Saturday, Dec 19 · Today & tonight",
+  "label": "Sunday, Dec 20 · Today & tonight",
   "games": [
    {
-    "league": "College",
-    "game": "Iowa at Tennessee (CFP first round)",
-    "start": "2026-12-19T12:00:00-05:00",
-    "time": "12:00 PM ET",
-    "tv": "ABC/ESPN",
-    "stakes": "The first of three Playoff games today.",
-    "teams": [],
-    "players": [],
-    "angle": "Playoff stages are where future rookies get noticed.",
-    "cards": [],
-    "links": [
-     {
-      "label": "College Football Playoff",
-      "url": "https://collegefootballplayoff.com/sports/schedule"
-     },
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/iowa-tennessee-cfp-preview-313b29770880dc662239e16ad8ff2dfc"
-     }
-    ]
-   },
-   {
     "league": "Soccer",
-    "game": "Liverpool vs. Tottenham",
-    "start": "2026-12-19T12:30:00-05:00",
-    "time": "12:30 PM ET",
-    "tv": "NBC",
-    "stakes": "Fourth-place Liverpool have not lost at home to Spurs since 2011.",
+    "game": "Arsenal vs. Manchester United",
+    "start": "2026-12-20T11:30:00-05:00",
+    "time": "11:30 AM ET",
+    "tv": "",
+    "stakes": "Arsenal try to restore a six-point lead at the top.",
     "teams": [
-     "soc-liverpool",
-     "soc-tottenham-hotspur"
+     "soc-arsenal",
+     "soc-manchester-united"
     ],
     "players": [],
     "angle": "Two of England's biggest club card markets.",
     "cards": [],
     "links": [
      {
-      "label": "Compare TV",
-      "url": "https://www.comparetv.com/how-to-watch/premier-league/liverpool-vs-tottenham-hotspur/"
+      "label": "The Guardian",
+      "url": "https://www.theguardian.com/football/fixtures/2026/Dec/20"
      },
      {
       "label": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/soccer/articles/liverpool-vs-tottenham-hotspur-match-050000634.html"
+      "url": "https://sports.yahoo.com/soccer/articles/arsenal-v-manchester-united-match-090000664.html"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Jaguars at Texans",
+    "start": "2026-12-20T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "",
+    "stakes": "Quinn Ewers starts for Jacksonville.",
+    "teams": [
+     "nfl-jacksonville-jaguars",
+     "nfl-houston-texans"
+    ],
+    "players": [
+     "Quinn Ewers"
+    ],
+    "angle": "A young quarterback gets a start.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-15"
+     },
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Ravens at Steelers",
+    "start": "2026-12-20T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "",
+    "stakes": "AFC North rivals meet.",
+    "teams": [
+     "nfl-baltimore-ravens",
+     "nfl-pittsburgh-steelers"
+    ],
+    "players": [],
+    "angle": "One of the early afternoon's marquee games.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-15"
+     },
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
      }
     ]
    },
    {
     "league": "Soccer",
-    "game": "RB Leipzig vs. Borussia Dortmund",
-    "start": "2026-12-19T12:30:00-05:00",
-    "time": "12:30 PM ET",
+    "game": "Atalanta vs. Napoli",
+    "start": "2026-12-20T14:45:00-05:00",
+    "time": "2:45 PM ET",
     "tv": "",
-    "stakes": "The Bundesliga's best attack against its best defense; Dortmund lead Bayern by a point.",
+    "stakes": "Napoli arrive with injury problems.",
     "teams": [
-     "soc-rb-leipzig",
-     "soc-borussia-dortmund"
+     "soc-atalanta",
+     "soc-napoli"
     ],
     "players": [],
-    "angle": "Germany's title race before the winter break.",
+    "angle": "Serie A's late Sunday game.",
     "cards": [],
     "links": [
      {
-      "label": "Sofascore",
-      "url": "https://www.sofascore.com/news/rb-leipzig-vs-borussia-dortmund-can-the-bundesligas-best-attack-break-down-its-best-defence"
+      "label": "The Guardian",
+      "url": "https://www.theguardian.com/football/fixtures/2026/Dec/20"
      },
      {
       "label": "Yahoo Sports",
-      "url": "https://ca.sports.yahoo.com/news/rb-leipzig-vs-borussia-dortmund-062700664.html"
+      "url": "https://ca.sports.yahoo.com/news/serie-preview-atalanta-vs-napoli-060000925.html"
+     }
+    ]
+   },
+   {
+    "league": "Soccer",
+    "game": "Deportivo La Coruna vs. Real Madrid",
+    "start": "2026-12-20T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "",
+    "stakes": "Real Madrid trail Barcelona by 11 points.",
+    "teams": [
+     "soc-deportivo-la-coru-a",
+     "soc-real-madrid"
+    ],
+    "players": [],
+    "angle": "Real Madrid are one of soccer's biggest card markets.",
+    "cards": [],
+    "links": [
+     {
+      "label": "The Guardian",
+      "url": "https://www.theguardian.com/football/fixtures/2026/Dec/20"
+     },
+     {
+      "label": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/deportivo-coruna-vs-real-madrid-061600320.html"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Cowboys at Rams",
+    "start": "2026-12-20T16:25:00-05:00",
+    "time": "4:25 PM ET",
+    "tv": "CBS",
+    "stakes": "The late national window.",
+    "teams": [
+     "nfl-dallas-cowboys",
+     "nfl-los-angeles-rams"
+    ],
+    "players": [],
+    "angle": "Two big football card markets.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-15"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Mammoth at Oilers",
-    "start": "2026-12-19T15:30:00-05:00",
-    "time": "3:30 PM ET",
+    "game": "Ducks at Oilers",
+    "start": "2026-12-20T19:00:00-05:00",
+    "time": "7:00 PM ET",
     "tv": "",
-    "stakes": "McDavid is two points shy of 80 this season and 1,300 for his career.",
+    "stakes": "McDavid brings a 14-game point streak.",
     "teams": [
-     "nhl-utah-mammoth",
+     "nhl-anaheim-ducks",
      "nhl-edmonton-oilers"
     ],
     "players": [
      "Connor McDavid"
     ],
-    "angle": "A milestone watch for hockey's top card name.",
+    "angle": "Hockey's top card name is on a run.",
     "cards": [],
     "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-19-2026"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Seahawks at Eagles",
-    "start": "2026-12-19T17:00:00-05:00",
-    "time": "5:00 PM ET",
-    "tv": "FOX",
-    "stakes": "Seattle (8-5) visits Philadelphia (4-9).",
-    "teams": [
-     "nfl-seattle-seahawks",
-     "nfl-philadelphia-eagles"
-    ],
-    "players": [],
-    "angle": "Seattle is chasing a playoff spot.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-saturday"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261219_SEA@PHI/"
-     }
-    ]
-   },
-   {
-    "league": "College",
-    "game": "Texas Tech at Miami (CFP first round)",
-    "start": "2026-12-19T19:30:00-05:00",
-    "time": "7:30 PM ET",
-    "tv": "TNT/TBS/truTV",
-    "stakes": "QB Thomas Castellanos was cleared to play after the NCAA was denied a stay.",
-    "teams": [],
-    "players": [
-     "Thomas Castellanos"
-    ],
-    "angle": "Prime-time Playoff football.",
-    "cards": [],
-    "links": [
-     {
-      "label": "College Football Playoff",
-      "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia"
-     },
      {
       "label": "AP",
-      "url": "https://apnews.com/article/thomas-castellanos-eligibility-ncaa-cfp-1cf544426a09f33434d47bfc041747bc"
+      "url": "https://apnews.com/0edf6d58e988d201fc339a89276c63bf"
+     },
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Bulls at Mavericks",
-    "start": "2026-12-19T20:00:00-05:00",
-    "time": "8:00 PM ET",
+    "game": "Spurs at Pelicans",
+    "start": "2026-12-20T19:00:00-05:00",
+    "time": "7:00 PM ET",
     "tv": "",
-    "stakes": "Chicago goes for a fifth straight road win a night after beating the Spurs.",
+    "stakes": "West-leading San Antonio (23-6) visits New Orleans (8-21).",
     "teams": [
-     "nba-chicago-bulls",
-     "nba-dallas-mavericks"
+     "nba-san-antonio-spurs",
+     "nba-new-orleans-pelicans"
     ],
     "players": [
-     "Cooper Flagg"
+     "Victor Wembanyama"
     ],
-    "angle": "Flagg is coming off his first triple-double.",
+    "angle": "Wembanyama is one of the hobby's biggest names.",
     "cards": [],
     "links": [
      {
-      "label": "ABC7 Chicago",
-      "url": "https://abc7chicago.com/post/chicago-takes-dallas-seeks-5th-straight-road-win/20177859/"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261219/"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Bears at Bills",
-    "start": "2026-12-19T20:20:00-05:00",
-    "time": "8:20 PM ET",
-    "tv": "CBS",
-    "stakes": "Two 11-2 teams meet in Buffalo.",
-    "teams": [
-     "nfl-chicago-bears",
-     "nfl-buffalo-bills"
-    ],
-    "players": [
-     "Caleb Williams",
-     "Josh Allen"
-    ],
-    "angle": "Two of football's biggest quarterback card names.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-saturday"
-     },
-     {
-      "label": "Democrat and Chronicle",
-      "url": "https://www.democratandchronicle.com/story/sports/football/nfl/2026/12/19/nfl-games-today-saturday-december-19-2026-schedule/93298377007/"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Lakers at Nuggets",
-    "start": "2026-12-19T21:00:00-05:00",
-    "time": "9:00 PM ET",
-    "tv": "NBA TV",
-    "stakes": "Los Angeles (21-6) plays the second night of a back-to-back.",
-    "teams": [
-     "nba-los-angeles-lakers",
-     "nba-denver-nuggets"
-    ],
-    "players": [
-     "Luka Doncic",
-     "Nikola Jokic"
-    ],
-    "angle": "Doncic and Jokic, two of basketball's top names.",
-    "cards": [],
-    "links": [
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/luka-doncic-los-angeles-lakers-denver-nuggets-minnesota-timberwolves-c8f2c5e0bc32408ba68bb6e2731ea988"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261219/"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Sharks at Canucks",
-    "start": "2026-12-19T22:00:00-05:00",
-    "time": "10:00 PM ET",
-    "tv": "",
-    "stakes": "San Jose brings a three-game win streak to Vancouver.",
-    "teams": [
-     "nhl-san-jose-sharks",
-     "nhl-vancouver-canucks"
-    ],
-    "players": [
-     "Macklin Celebrini"
-    ],
-    "angle": "Celebrini is one of hockey's top young card names.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/gamecenter/sjs-vs-van/2026/12/19/2026020575"
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/basketball/victor-wembanyama-spurs-present-tough-test-slumping-pelicans--flm-2026-12-20/"
      },
      {
       "label": "ESPN",
-      "url": "https://www.espn.com/nhl/game/_/gameId/401892969/sharks-canucks"
+      "url": "https://www.espn.com/nba/preview/_/gameId/401910155"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Pistons at Celtics",
+    "start": "2026-12-20T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "",
+    "stakes": "Boston brings an eight-game win streak.",
+    "teams": [
+     "nba-detroit-pistons",
+     "nba-boston-celtics"
+    ],
+    "players": [
+     "Jayson Tatum"
+    ],
+    "angle": "Tatum is one of basketball's top card names.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP",
+      "url": "https://apnews.com/0edf6d58e988d201fc339a89276c63bf"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Lions at Vikings",
+    "start": "2026-12-20T20:20:00-05:00",
+    "time": "8:20 PM ET",
+    "tv": "NBC/Peacock",
+    "stakes": "Two 10-3 NFC North teams; Minnesota is favored by 4.5.",
+    "teams": [
+     "nfl-detroit-lions",
+     "nfl-minnesota-vikings"
+    ],
+    "players": [
+     "Jared Goff"
+    ],
+    "angle": "The NFC North race in prime time.",
+    "cards": [],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261220_DET@MIN/"
+     },
+     {
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-15"
      }
     ]
    }
@@ -268,43 +266,43 @@ window.BPM_EDITION = {
  "quick": [
   {
    "tag": "Market",
-   "text": "Beckett joins PSA, TAG and CGC in halting English gold Mega grading. PSA has 12,390 10s out of 68,564 graded.",
+   "text": "Goldin's fall pop culture auction: $18 million, led by a $1,250,500 1977 Topps Star Wars set. Heritage closes tonight.",
    "links": [
     {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-18-beckett-joins-the-halt-on-english-gold-megas-with-12-390-psa-10s-graded"
+     "label": "Auction Report",
+     "url": "https://www.auctionreport.com/goldins-fall-pop-culture-elite-auction-closes-with-18-million-in-sales/"
     },
     {
-     "label": "Sole Retriever",
-     "url": "https://www.soleretriever.com/news/articles/beckett-joins-psa-and-cgc-in-halting-submissions-for-pokemon-mega-hyper-rare-gold-cards"
+     "label": "Heritage Auctions",
+     "url": "https://www.ha.com/heritage-auctions-schedule.s?view"
     }
    ]
   },
   {
-   "tag": "College",
-   "text": "BYU 31, Indiana 21. Three more Playoff games today, starting with Iowa at Tennessee at noon ET.",
+   "tag": "Basketball",
+   "text": "Flagg 48 in his last game as a teen; Lakers win at Denver without Doncic.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874295"
+     "url": "https://www.espn.com/nba/recap?gameId=401910147"
     },
     {
-     "label": "College Football Playoff",
-     "url": "https://collegefootballplayoff.com/sports/schedule"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910148"
     }
    ]
   },
   {
    "tag": "Football",
-   "text": "Bears at Bills, both 11-2, at 8:20 PM ET. Lawrence is out Sunday.",
+   "text": "Bills clinch the AFC East. Lions at Vikings, both 10-3, at 8:20 PM ET.",
    "links": [
     {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-saturday"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873126"
     },
     {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars"
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261220_DET@MIN/"
     }
    ]
   }
@@ -357,49 +355,49 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Another grader pulls back on the gold Megas",
-   "body": "Beckett joined PSA, TAG and CGC. Fewer than one in five PSA-graded copies came back a 10.",
+   "title": "Non-sport and TCG at the top of the auction board",
+   "body": "A Star Wars set, a Japanese Pokemon promo, a Magic set and a One Piece 1/1 all sold for six or seven figures at Goldin.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Graded supply is frozen for now.",
+   "effect": "bullish",
+   "effectText": "High-end collectors are spending beyond sports.",
    "links": [
     {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-18-beckett-joins-the-halt-on-english-gold-megas-with-12-390-psa-10s-graded"
-    },
-    {
-     "label": "Sole Retriever",
-     "url": "https://www.soleretriever.com/news/articles/beckett-joins-psa-and-cgc-in-halting-submissions-for-pokemon-mega-hyper-rare-gold-cards"
+     "label": "Auction Report",
+     "url": "https://www.auctionreport.com/goldins-fall-pop-culture-elite-auction-closes-with-18-million-in-sales/"
     }
    ]
   },
   {
-   "title": "Topps and Bowman take over new football",
-   "body": "Topps and Bowman outsold Panini about 21 to 1 in 2026 football sets, while Panini still leads on 2025 sets.",
+   "title": "Flagg keeps setting teen records",
+   "body": "48 points, his fourth 40-point game, the most by an NBA teenager. He turns 20 on Monday.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "The license change is showing up in sales.",
+   "effect": "bullish",
+   "effectText": "The top rookie name keeps producing.",
    "links": [
     {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-18"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910147"
+    },
+    {
+     "label": "Mavs Moneyball",
+     "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64702/mavericks-vs-bulls-recap-cooper-flagg-does-it-all-for-dallas-in-128-107-win-over-chicago"
     }
    ]
   },
   {
-   "title": "No MLB draft, no 2027 Bowman Draft",
-   "body": "Fanatics says a canceled draft means no 2027 edition. Lockout talks are on hold until January.",
+   "title": "McDavid milestones and star injuries",
+   "body": "McDavid reached 1,300 points and 80 this season. Rantanen and Seguin are out or doubtful for Dallas today.",
    "cards": [],
-   "effect": "bearish",
-   "effectText": "Prospect products are at risk if the lockout runs long.",
+   "effect": "watch",
+   "effectText": "Hockey headlines move week to week.",
    "links": [
     {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-18"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026"
     },
     {
-     "label": "Deseret News",
-     "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-19-2026"
     }
    ]
   }
@@ -407,38 +405,30 @@ window.BPM_EDITION = {
  "news": [
   {
    "sport": "Market",
-   "type": "Grading",
-   "time": "Yesterday",
-   "title": "Beckett halts English gold Mega grading; sealed Base Set box sells for $1,375,000",
-   "what": "PSA has 12,390 10s out of 68,564 graded. The Heritage box sold Dec. 11.",
+   "type": "Auction",
+   "time": "This week",
+   "title": "Goldin's fall pop culture auction totals $18 million",
+   "what": "A 1977 Topps Star Wars PSA master set sold for $1,250,500, a record for a Star Wars set. A Japanese Gourgeist promo PSA 10 sold for $884,500.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "A big week for Pokemon headlines.",
+   "effect": "bullish",
+   "effectText": "Non-sport is posting record prices.",
    "links": [
     {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-18-beckett-joins-the-halt-on-english-gold-megas-with-12-390-psa-10s-graded"
-    },
-    {
-     "label": "Heritage Auctions",
-     "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/o/7460-36167.s"
+     "label": "Auction Report",
+     "url": "https://www.auctionreport.com/goldins-fall-pop-culture-elite-auction-closes-with-18-million-in-sales/"
     }
    ]
   },
   {
    "sport": "Market",
-   "type": "Sales",
-   "time": "Yesterday",
-   "title": "Topps and Bowman outsell Panini about 21 to 1 in 2026 football",
-   "what": "Panini still leads in 2025 sets: $5.2 million against $3.3 million over 30 days. Heritage's winter auction runs through Dec. 20.",
+   "type": "Auction",
+   "time": "Today",
+   "title": "Heritage Winter Sports auction closes tonight",
+   "what": "Bids were at $26,833,336 this morning.",
    "cards": [],
    "effect": "watch",
-   "effectText": "The new football order is clear.",
+   "effectText": "A big sports close before the holidays.",
    "links": [
-    {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-18"
-    },
     {
      "label": "Heritage Auctions",
      "url": "https://www.ha.com/heritage-auctions-schedule.s?view"
@@ -449,39 +439,39 @@ window.BPM_EDITION = {
    "sport": "Football",
    "type": "Game",
    "time": "Last night",
-   "title": "BYU 31, Indiana 21; Alabama and UConn win bowls",
-   "what": "Bachmeier 3 TDs and a 100-yard pick-six. Alabama 37, Cincinnati 27. Castellanos is cleared for tonight at Miami.",
+   "title": "Iowa, Texas and Miami win Playoff games",
+   "what": "Iowa 25, Tennessee 24. Manning threw 3 TDs in Texas's 44-18 win. Miami beat Texas Tech 35-33 in 2OT.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "The defending champs are out.",
+   "effect": "bullish",
+   "effectText": "Manning keeps his spotlight.",
    "links": [
     {
      "label": "AP",
-     "url": "https://apnews.com/17e5ebedd1fcde209b1bab7397bddee1"
+     "url": "https://apnews.com/article/boise-state-texas-football-score-25c2bb38336acdc2bcd573ca5bbee86f"
     },
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/thomas-castellanos-eligibility-ncaa-cfp-1cf544426a09f33434d47bfc041747bc"
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot"
     }
    ]
   },
   {
    "sport": "Football",
-   "type": "Injury",
-   "time": "Yesterday",
-   "title": "Lawrence out Sunday; Bears at Bills tonight",
-   "what": "Quinn Ewers starts for Jacksonville. Seahawks at Eagles is at 5 PM ET, Bears at Bills at 8:20 PM ET.",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Bills 34, Bears 28; Seahawks 25, Eagles 17",
+   "what": "Allen threw 4 TDs and Buffalo clinched the AFC East. Williams threw for a career-high 391 yards. Joe Milton hurt his ankle.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Williams and Allen in prime time.",
+   "effectText": "Allen keeps adding milestones.",
    "links": [
     {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873126"
     },
     {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-saturday"
+     "label": "The Athletic",
+     "url": "https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways"
     }
    ]
   },
@@ -489,103 +479,87 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Lakers 131, Timberwolves 116; Bulls 111, Spurs 107",
-   "what": "Doncic 42 and Reaves 35. Wembanyama had 28, 13 and 5 blocks as San Antonio's six-game streak ended.",
+   "title": "Flagg 48 as Dallas beats Chicago; Lakers win at Denver",
+   "what": "Flagg tied LeBron with 20 thirty-point games as a teen. Reaves had 27 with Doncic held out.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Doncic is back to full speed.",
+   "effectText": "Flagg is the story of the night.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910142"
+     "url": "https://www.espn.com/nba/recap?gameId=401910147"
     },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910144"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Celtics win 8th straight; Wizards edge Knicks",
-   "what": "Tatum 35 and 11 with 28 team threes. Dybantsa 18 as Washington won 108-105.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Tatum and Dybantsa both delivered.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910136"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910135"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Blackhawks win in Germany; Hurricanes and Islanders win in OT",
-   "what": "Chicago 5, Ottawa 1 in Dusseldorf. Makar tied it late before Gostisbehere's OT winner. Sabres won a record 4th straight in OT.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "A busy hockey Friday.",
-   "links": [
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026"
-    },
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/carolina-hurricanes-colorado-avalanche-game-recap-december-18-2026"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/canadiens-sabres-score-d7597e6374d32c7d3821bab71da1a5b3"
+     "url": "https://www.espn.com/nba/recap?gameId=401910148"
     }
    ]
   },
   {
    "sport": "Hockey",
    "type": "Milestone",
-   "time": "Today",
-   "title": "McDavid two points shy of 80 and 1,300",
-   "what": "Mammoth at Oilers at 3:30 PM ET. Nine NHL games today.",
+   "time": "Last night",
+   "title": "McDavid OT winner for point 1,300",
+   "what": "He has 80 points in 38 games and a 14-game point streak. His 54 OT points are an NHL record.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Milestones keep McDavid in the spotlight.",
+   "effectText": "McDavid keeps rewriting the book.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-19-2026"
+     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/recap?gameId=401892963"
+    }
+   ]
+  },
+  {
+   "sport": "Hockey",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Celebrini streak at 12; Tkachuk returns; Devils roll",
+   "what": "Sharks 2, Canucks 1. Panthers 4, Flames 1. Devils have won 12 of 13. Rantanen is doubtful today.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Young stars keep producing.",
+   "links": [
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026"
+    },
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/calgary-flames-florida-panthers-game-recap-december-19-2026"
+    },
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-19-2026"
     }
    ]
   },
   {
    "sport": "Soccer",
    "type": "Game",
-   "time": "Last night",
-   "title": "Lazio 6-2, Inter 5-1, Bayern 2-0",
-   "what": "Rovella and Barella both scored twice. Bayern are one point behind Dortmund. Today: Liverpool vs. Spurs and Leipzig vs. Dortmund.",
+   "time": "Yesterday",
+   "title": "Liverpool 2-1 Spurs, Barcelona 3-0, Juventus win at Roma",
+   "what": "Gakpo twice; Haaland first to 15 Premier League goals; Raphinha twice; Leipzig beat Dortmund 2-0.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Big clubs scored freely.",
+   "effectText": "Big clubs and big names delivered.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone"
+     "url": "https://global.espn.com/football/match/_/gameId/401879200/tottenham-hotspur-liverpool"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/raphinha-double-helps-10-man-barca-beat-sociedad-go-11-points-clear-2026-12-19/"
     },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich"
-    },
-    {
-     "label": "Compare TV",
-     "url": "https://www.comparetv.com/how-to-watch/premier-league/liverpool-vs-tottenham-hotspur/"
+     "url": "https://www.espn.com/soccer/match/_/gameId/401884699"
     }
    ]
   },
@@ -593,19 +567,19 @@ window.BPM_EDITION = {
    "sport": "Baseball",
    "type": "League",
    "time": "Yesterday",
-   "title": "No salary cap deal; talks off until January",
-   "what": "Fanatics says no draft means no 2027 Bowman Draft. Blue Jays prospect Jose Melo suspended 56 games.",
+   "title": "MLB ends special Pride Night uniforms; lockout continues",
+   "what": "The change came in a Manfred memo. Talks are on hold until January.",
    "cards": [],
    "effect": "bearish",
-   "effectText": "Baseball product plans hang on a deal.",
+   "effectText": "Baseball products wait on a deal.",
    "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/"
+    },
     {
      "label": "Deseret News",
      "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/"
-    },
-    {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-18"
     }
    ]
   },
@@ -613,39 +587,39 @@ window.BPM_EDITION = {
    "sport": "Golf",
    "type": "Event",
    "time": "Today",
-   "title": "PNC Championship first round",
-   "what": "20 teams in a 36-hole scramble. Kuchar defends with his son; Korda and Koepka play with their fathers.",
+   "title": "Team Duval leads the PNC by one after a 58",
+   "what": "Final group off at 11:22 AM ET; Peacock from 11:30 AM ET.",
    "cards": [],
    "effect": "neutral",
    "effectText": "A quiet golf weekend.",
    "links": [
     {
-     "label": "Golf Channel",
-     "url": "https://www.golfchannel.com/pga-tour-champions/news/pnc-championship-2026-round-1-tee-times-groupings"
+     "label": "PGA Tour",
+     "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/12/19/pnc-championship-round-1-recap-2026-team-koepka-daly-korda-kuchar-ritz-carlton-golf-club"
     },
     {
-     "label": "Golf Magic",
-     "url": "https://www.golfmagic.com/tour/pga-tour/pnc-championship-first-round-tee-times"
+     "label": "Golf Channel",
+     "url": "https://www.golfchannel.com/pga-tour/news/pnc-championship-2026-final-round-tee-times-how-to-watch-sunday-scramble"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "League",
-   "time": "This week",
-   "title": "A'ja Wilson on the next commissioner",
-   "what": "Wilson wants someone trustworthy and transparent and said a former player could fit.",
+   "time": "Yesterday",
+   "title": "A'ja Wilson and Bam Adebayo engaged and expecting",
+   "what": "Her agent declined to comment on the 2027 season. The Senate passed the Valkyries resolution.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Leadership is the offseason story.",
+   "effect": "watch",
+   "effectText": "Wilson's 2027 status is the question.",
    "links": [
     {
-     "label": "Sports Business Journal",
-     "url": "https://www.sportsbusinessjournal.com/tags/womens-sports/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged"
     },
     {
-     "label": "NBC Los Angeles",
-     "url": "https://www.nbclosangeles.com/wnba/sen-ted-cruz-blocks-wnba-championship-resolution-advancing-dei/3984391/"
+     "label": "CBS News Bay Area",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/senate-resolution-golden-state-valkyries-passes/"
     }
    ]
   }
@@ -691,24 +665,24 @@ window.BPM_EDITION = {
  "watch": [
   {
    "when": "Today",
-   "time": "12:00 PM ET",
-   "what": "Iowa at Tennessee, CFP first round",
-   "why": "First of three Playoff games today"
+   "time": "11:30 AM ET",
+   "what": "Arsenal vs. Manchester United",
+   "why": "Arsenal try to restore a six-point lead"
   },
   {
    "when": "Today",
    "time": "8:20 PM ET",
-   "what": "Bears at Bills",
-   "why": "Two 11-2 teams; Caleb Williams vs. Josh Allen"
+   "what": "Lions at Vikings",
+   "why": "Two 10-3 teams in the NFC North"
   },
   {
-   "when": "Sun Dec 20",
+   "when": "Tonight",
    "what": "Heritage Winter Sports auction closes",
-   "why": "Bids past $21.8 million"
+   "why": "Bids past $26.8 million"
   },
   {
    "when": "Wed Dec 23",
-   "what": "Topps Stadium Club Football, Topps Black and White Baseball and Topps Chrome Marvel Studios",
+   "what": "Topps Chrome Marvel Studios and more",
    "why": "Next release day"
   }
  ],
@@ -733,6 +707,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 20,
+  "date": "2026-12-19",
+  "dateLabel": "Sat, Dec 19, 2026",
+  "headline": "Beckett halts gold Mega grading, Topps outsells Panini 21 to 1 in new football, and BYU knocks out the champs",
+  "tags": [
+   "Gold Mega halt",
+   "BYU upset",
+   "Topps 21 to 1"
+  ]
+ },
  {
   "number": 19,
   "date": "2026-12-18",

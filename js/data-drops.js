@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2674,7 +2674,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Football",
    "date": "2026-12-18",
-   "dateNote": "Released Dec 18. Checklist Center lists an approximate price of about $600 per hobby box; Panini did not announce one.",
+   "dateNote": "Released Dec 18. WaxStat shows an average market price of $649.95 per hobby box as of Dec 16; Panini did not announce a price.",
    "summary": "High-end autographs and memorabilia from college stars and legends. Not NFL-licensed this year; some cards carry college licensing. The full checklist is not out yet.",
    "formats": [
     {

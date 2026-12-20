@@ -17,354 +17,440 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-19T05:16:00-05:00",
+ "updated": "2026-12-20T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-18",
-  "asOf": "2026-12-19T05:16:00-05:00",
+  "date": "2026-12-19",
+  "asOf": "2026-12-20T05:17:00-05:00",
   "items": [
    {
-    "league": "College",
-    "away": "Indiana",
-    "awayScore": 21,
-    "home": "BYU",
-    "homeScore": 31,
-    "status": "Final",
-    "teams": [],
-    "note": "Bachmeier 3 TD; 100-yard pick-six. CFP first round.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/game/_/gameId/401874295"
-   },
-   {
-    "league": "NBA",
-    "away": "Los Angeles Lakers",
-    "awayScore": 131,
-    "home": "Minnesota Timberwolves",
-    "homeScore": 116,
+    "league": "NFL",
+    "away": "Chicago Bears",
+    "awayScore": 28,
+    "home": "Buffalo Bills",
+    "homeScore": 34,
     "status": "Final",
     "teams": [
-     "nba-los-angeles-lakers",
-     "nba-minnesota-timberwolves"
+     "nfl-chicago-bears",
+     "nfl-buffalo-bills"
     ],
-    "note": "Doncic 42, Reaves 35.",
+    "note": "Allen 4 TD; Bills clinch AFC East.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910142"
+    "url": "https://www.espn.com/nfl/recap?gameId=401873126"
+   },
+   {
+    "league": "NFL",
+    "away": "Seattle Seahawks",
+    "awayScore": 25,
+    "home": "Philadelphia Eagles",
+    "homeScore": 17,
+    "status": "Final",
+    "teams": [
+     "nfl-seattle-seahawks",
+     "nfl-philadelphia-eagles"
+    ],
+    "note": "Darnold 2 TD; Milton hurt.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873125"
+   },
+   {
+    "league": "College",
+    "away": "Iowa",
+    "awayScore": 25,
+    "home": "Tennessee",
+    "homeScore": 24,
+    "status": "Final",
+    "teams": [],
+    "note": "CFP first round.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee"
+   },
+   {
+    "league": "College",
+    "away": "Boise State",
+    "awayScore": 18,
+    "home": "Texas",
+    "homeScore": 44,
+    "status": "Final",
+    "teams": [],
+    "note": "Manning 3 TD to Wingo.",
+    "source": "AP",
+    "url": "https://apnews.com/article/boise-state-texas-football-score-25c2bb38336acdc2bcd573ca5bbee86f"
+   },
+   {
+    "league": "College",
+    "away": "Texas Tech",
+    "awayScore": 33,
+    "home": "Miami",
+    "homeScore": 35,
+    "status": "Final/2OT",
+    "teams": [],
+    "note": "Mensah wins it in 2OT.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/recap/_/gameId/401874298"
    },
    {
     "league": "NBA",
     "away": "Chicago Bulls",
-    "awayScore": 111,
-    "home": "San Antonio Spurs",
-    "homeScore": 107,
+    "awayScore": 107,
+    "home": "Dallas Mavericks",
+    "homeScore": 128,
     "status": "Final",
     "teams": [
      "nba-chicago-bulls",
-     "nba-san-antonio-spurs"
+     "nba-dallas-mavericks"
     ],
-    "note": "Powell 24; Wembanyama 28, 13 and 5 blocks.",
+    "note": "Flagg 48.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910144"
+    "url": "https://www.espn.com/nba/recap?gameId=401910147"
    },
    {
     "league": "NBA",
-    "away": "Utah Jazz",
-    "awayScore": 129,
-    "home": "Boston Celtics",
-    "homeScore": 144,
+    "away": "Los Angeles Lakers",
+    "awayScore": 114,
+    "home": "Denver Nuggets",
+    "homeScore": 106,
     "status": "Final",
     "teams": [
-     "nba-utah-jazz",
-     "nba-boston-celtics"
+     "nba-los-angeles-lakers",
+     "nba-denver-nuggets"
     ],
-    "note": "Tatum 35 and 11; 28 threes.",
+    "note": "Reaves 27; Doncic out.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910136"
+    "url": "https://www.espn.com/nba/recap?gameId=401910148"
    },
    {
     "league": "NBA",
-    "away": "New York Knicks",
-    "awayScore": 105,
-    "home": "Washington Wizards",
-    "homeScore": 108,
+    "away": "Orlando Magic",
+    "awayScore": 91,
+    "home": "Atlanta Hawks",
+    "homeScore": 99,
     "status": "Final",
     "teams": [
-     "nba-new-york-knicks",
-     "nba-washington-wizards"
+     "nba-orlando-magic",
+     "nba-atlanta-hawks"
     ],
-    "note": "Dybantsa 18.",
+    "note": "Alexander-Walker 24.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910135"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910146"
    },
    {
     "league": "NBA",
-    "away": "Oklahoma City Thunder",
-    "awayScore": 109,
+    "away": "Portland Trail Blazers",
+    "awayScore": 119,
     "home": "Charlotte Hornets",
-    "homeScore": 121,
-    "status": "Final",
+    "homeScore": 108,
+    "status": "Final/OT",
     "teams": [
-     "nba-oklahoma-city-thunder",
+     "nba-portland-trail-blazers",
      "nba-charlotte-hornets"
     ],
-    "note": "Allen 28; 23 threes.",
+    "note": "Overtime.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910133"
-   },
-   {
-    "league": "NBA",
-    "away": "Golden State Warriors",
-    "awayScore": 112,
-    "home": "Toronto Raptors",
-    "homeScore": 115,
-    "status": "Final",
-    "teams": [
-     "nba-golden-state-warriors",
-     "nba-toronto-raptors"
-    ],
-    "note": "Quickley 30.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910139"
+    "url": "https://www.espn.com.co/basquetbol/nba/resultados/_/fecha/20261219"
    },
    {
     "league": "NHL",
-    "away": "Carolina Hurricanes",
-    "awayScore": 4,
-    "home": "Colorado Avalanche",
+    "away": "Utah Mammoth",
+    "awayScore": 2,
+    "home": "Edmonton Oilers",
     "homeScore": 3,
     "status": "Final/OT",
     "teams": [
-     "nhl-carolina-hurricanes",
-     "nhl-colorado-avalanche"
+     "nhl-utah-mammoth",
+     "nhl-edmonton-oilers"
     ],
-    "note": "Gostisbehere in OT.",
+    "note": "McDavid OT winner, point 1,300.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/carolina-hurricanes-colorado-avalanche-game-recap-december-18-2026"
+    "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026"
    },
    {
     "league": "NHL",
-    "away": "New York Islanders",
-    "awayScore": 3,
-    "home": "Vegas Golden Knights",
-    "homeScore": 2,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-new-york-islanders",
-     "nhl-vegas-golden-knights"
-    ],
-    "note": "Barzal in OT.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-york-islanders-vegas-golden-knights-game-recap-december-18-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Chicago Blackhawks",
-    "awayScore": 5,
-    "home": "Ottawa Senators",
+    "away": "San Jose Sharks",
+    "awayScore": 2,
+    "home": "Vancouver Canucks",
     "homeScore": 1,
     "status": "Final",
     "teams": [
-     "nhl-chicago-blackhawks",
-     "nhl-ottawa-senators"
+     "nhl-san-jose-sharks",
+     "nhl-vancouver-canucks"
     ],
-    "note": "Moore twice. In Dusseldorf.",
+    "note": "Celebrini streak at 12.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026"
+    "url": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Tampa Bay Lightning",
+    "awayScore": 5,
+    "home": "Toronto Maple Leafs",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "nhl-tampa-bay-lightning",
+     "nhl-toronto-maple-leafs"
+    ],
+    "note": "Hedman 2G.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/tampa-bay-lightning-toronto-maple-leafs-game-recap-december-19-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Boston Bruins",
+    "awayScore": 2,
+    "home": "New Jersey Devils",
+    "homeScore": 5,
+    "status": "Final",
+    "teams": [
+     "nhl-boston-bruins",
+     "nhl-new-jersey-devils"
+    ],
+    "note": "Gritsyuk 1G 2A.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/boston-bruins-new-jersey-devils-game-recap-december-19-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Dallas Stars",
+    "awayScore": 2,
+    "home": "Winnipeg Jets",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [
+     "nhl-dallas-stars",
+     "nhl-winnipeg-jets"
+    ],
+    "note": "Rantanen hurt.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/dallas-stars-winnipeg-jets-game-recap-december-19-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "St. Louis Blues",
+    "awayScore": 5,
+    "home": "Washington Capitals",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "nhl-st-louis-blues",
+     "nhl-washington-capitals"
+    ],
+    "note": "Holloway go-ahead goal.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/st-louis-blues-washington-capitals-game-recap-december-19-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Calgary Flames",
+    "awayScore": 1,
+    "home": "Florida Panthers",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [
+     "nhl-calgary-flames",
+     "nhl-florida-panthers"
+    ],
+    "note": "Tkachuk 1G 1A in return.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/calgary-flames-florida-panthers-game-recap-december-19-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Los Angeles Kings",
+    "awayScore": 5,
+    "home": "Columbus Blue Jackets",
+    "homeScore": 6,
+    "status": "Final/SO",
+    "teams": [
+     "nhl-los-angeles-kings",
+     "nhl-columbus-blue-jackets"
+    ],
+    "note": "Nichushkin 4A; Laferriere hat trick.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/los-angeles-kings-columbus-blue-jackets-game-recap-december-19-2026"
    },
    {
     "league": "NHL",
     "away": "Montreal Canadiens",
-    "awayScore": 3,
-    "home": "Buffalo Sabres",
-    "homeScore": 4,
+    "awayScore": 4,
+    "home": "Minnesota Wild",
+    "homeScore": 3,
     "status": "Final/OT",
     "teams": [
      "nhl-montreal-canadiens",
-     "nhl-buffalo-sabres"
+     "nhl-minnesota-wild"
     ],
-    "note": "Benson 13 seconds into OT.",
-    "source": "AP",
-    "url": "https://apnews.com/article/canadiens-sabres-score-d7597e6374d32c7d3821bab71da1a5b3"
-   },
-   {
-    "league": "NHL",
-    "away": "Seattle Kraken",
-    "awayScore": 4,
-    "home": "Pittsburgh Penguins",
-    "homeScore": 5,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-seattle-kraken",
-     "nhl-pittsburgh-penguins"
-    ],
-    "note": "Karlsson twice, including OT.",
+    "note": "Larkin in OT.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/seattle-kraken-pittsburgh-penguins-game-recap-december-18-2026"
+    "url": "https://www.nhl.com/news/montreal-canadiens-minnesota-wild-game-recap-december-19-2026"
    },
    {
-    "league": "NHL",
-    "away": "Detroit Red Wings",
-    "awayScore": 2,
-    "home": "Philadelphia Flyers",
-    "homeScore": 5,
+    "league": "Soccer",
+    "away": "Tottenham",
+    "awayScore": 1,
+    "home": "Liverpool",
+    "homeScore": 2,
     "status": "Final",
     "teams": [
-     "nhl-detroit-red-wings",
-     "nhl-philadelphia-flyers"
+     "soc-tottenham-hotspur",
+     "soc-liverpool"
     ],
-    "note": "Barkey 2G 1A.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/detroit-red-wings-philadelphia-flyers-game-recap-december-18-2026"
+    "note": "Gakpo twice.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/match/_/gameId/401879200/tottenham-hotspur-liverpool"
    },
    {
-    "league": "NHL",
-    "away": "Nashville Predators",
-    "awayScore": 5,
-    "home": "New York Rangers",
+    "league": "Soccer",
+    "away": "Hull City",
+    "awayScore": 1,
+    "home": "Manchester City",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-hull-city",
+     "soc-manchester-city"
+    ],
+    "note": "Haaland twice.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/match/_/gameId/401879199/hull-city-manchester-city"
+   },
+   {
+    "league": "Soccer",
+    "away": "Borussia Dortmund",
+    "awayScore": 0,
+    "home": "RB Leipzig",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "soc-borussia-dortmund",
+     "soc-rb-leipzig"
+    ],
+    "note": "Leverkusen top at the break.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401884699"
+   },
+   {
+    "league": "Soccer",
+    "away": "Juventus",
+    "awayScore": 3,
+    "home": "Roma",
+    "homeScore": 0,
+    "status": "Final",
+    "teams": [
+     "soc-juventus",
+     "soc-roma"
+    ],
+    "note": "Kolo Muani, Woltemade, Conceicao.",
+    "source": "BBC",
+    "url": "https://www.bbc.com/sport/football/live/cv62pkpkyw9zt"
+   },
+   {
+    "league": "Soccer",
+    "away": "Como",
+    "awayScore": 1,
+    "home": "AC Milan",
     "homeScore": 1,
     "status": "Final",
     "teams": [
-     "nhl-nashville-predators",
-     "nhl-new-york-rangers"
+     "soc-como",
+     "soc-ac-milan"
     ],
-    "note": "Forsberg, Bourque 1G 1A.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/nashville-predators-new-york-rangers-game-recap-december-18-2026"
+    "note": "Pulisic; Nico Paz.",
+    "source": "ESPN",
+    "url": "https://global.espn.com/football/match/_/gameId/401875044/como-ac-milan"
    },
    {
-    "league": "NHL",
-    "away": "Anaheim Ducks",
-    "awayScore": 2,
-    "home": "Minnesota Wild",
+    "league": "Soccer",
+    "away": "Real Sociedad",
+    "awayScore": 0,
+    "home": "Barcelona",
     "homeScore": 3,
     "status": "Final",
     "teams": [
-     "nhl-anaheim-ducks",
-     "nhl-minnesota-wild"
+     "soc-barcelona"
     ],
-    "note": "Eriksson Ek go-ahead goal.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/anaheim-ducks-minnesota-wild-game-recap-december-18-2026"
-   },
-   {
-    "league": "Soccer",
-    "away": "Werder Bremen",
-    "awayScore": 0,
-    "home": "Bayern Munich",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "soc-bayern-munich"
-    ],
-    "note": "Diaz, Upamecano.",
+    "note": "Raphinha twice; Cancelo.",
     "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich"
-   },
-   {
-    "league": "Soccer",
-    "away": "Lazio",
-    "awayScore": 6,
-    "home": "Frosinone",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "soc-lazio"
-    ],
-    "note": "Rovella twice.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone"
-   },
-   {
-    "league": "Soccer",
-    "away": "Inter",
-    "awayScore": 5,
-    "home": "Lecce",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "soc-inter-milan"
-    ],
-    "note": "Barella twice.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401874996/internazionale-lecce"
+    "url": "https://www.espn.com/soccer/match/_/gameId/401882762"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 18",
-   "sport": "College",
-   "title": "BYU knocks defending champion Indiana out of the Playoff, 31-21",
-   "teams": [],
-   "source": "AP",
-   "url": "https://apnews.com/17e5ebedd1fcde209b1bab7397bddee1",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 18",
-   "sport": "College",
-   "title": "Texas Tech QB Castellanos cleared to play at Miami after the NCAA is denied a stay",
-   "teams": [],
-   "source": "AP",
-   "url": "https://apnews.com/article/thomas-castellanos-eligibility-ncaa-cfp-1cf544426a09f33434d47bfc041747bc",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 18",
+   "when": "Dec 19",
    "sport": "NBA",
-   "title": "Doncic scores 42 and Reaves 35 as the Lakers beat Minnesota 131-116",
+   "title": "Cooper Flagg scores a season-high 48 as Dallas beats Chicago",
    "teams": [
-    "nba-los-angeles-lakers",
-    "nba-minnesota-timberwolves"
+    "nba-dallas-mavericks",
+    "nba-chicago-bulls"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910142",
+   "url": "https://www.espn.com/nba/recap?gameId=401910147",
    "cardAngle": ""
   },
   {
-   "when": "Dec 18",
-   "sport": "NBA",
-   "title": "Bulls end the Spurs' six-game win streak despite 28 from Wembanyama",
-   "teams": [
-    "nba-chicago-bulls",
-    "nba-san-antonio-spurs"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910144",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 18",
+   "when": "Dec 19",
    "sport": "NHL",
-   "title": "Blackhawks beat the Senators 5-1 in Germany to open the Global Series",
+   "title": "McDavid wins it in OT for his 1,300th career point",
    "teams": [
-    "nhl-chicago-blackhawks",
-    "nhl-ottawa-senators"
+    "nhl-edmonton-oilers",
+    "nhl-utah-mammoth"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026",
+   "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026",
    "cardAngle": ""
   },
   {
-   "when": "Dec 18",
+   "when": "Dec 19",
    "sport": "NFL",
-   "title": "Trevor Lawrence ruled out at Houston; Quinn Ewers will start",
+   "title": "Bills beat the Bears 34-28 and clinch the AFC East",
    "teams": [
-    "nfl-jacksonville-jaguars",
-    "nfl-houston-texans"
-   ],
-   "source": "NFL.com",
-   "url": "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 18",
-   "sport": "Soccer",
-   "title": "Lazio win 6-2 at Frosinone and Inter win 5-1 at Lecce",
-   "teams": [
-    "soc-lazio",
-    "soc-inter-milan"
+    "nfl-buffalo-bills",
+    "nfl-chicago-bears"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone",
+   "url": "https://www.espn.com/nfl/recap?gameId=401873126",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 19",
+   "sport": "College",
+   "title": "Miami rallies past Texas Tech in double overtime",
+   "teams": [],
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 19",
+   "sport": "Soccer",
+   "title": "Raphinha double sends 10-man Barcelona 11 points clear",
+   "teams": [
+    "soc-barcelona"
+   ],
+   "source": "Reuters",
+   "url": "https://www.reuters.com/sports/soccer/raphinha-double-helps-10-man-barca-beat-sociedad-go-11-points-clear-2026-12-19/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 19",
+   "sport": "NHL",
+   "title": "Rantanen doubtful for today after leaving with a hand injury",
+   "teams": [
+    "nhl-dallas-stars"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-19-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 20",
+   "sport": "Golf",
+   "title": "Final-round tee times for the PNC Championship",
+   "teams": [
+    "golf-pga-tour"
+   ],
+   "source": "Golf Channel",
+   "url": "https://www.golfchannel.com/pga-tour/news/pnc-championship-2026-final-round-tee-times-how-to-watch-sunday-scramble",
    "cardAngle": ""
   }
  ],
