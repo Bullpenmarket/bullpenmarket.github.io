@@ -1,7 +1,109 @@
 /* Card & Player of the Week. Updated weekly (Mondays) — see ops/DAILY.md. */
 window.BPM_WEEK = {
- "week": "Week of Dec 14, 2026",
+ "week": "Week of Dec 21, 2026",
  "picks": [
+  {
+   "type": "Card of the Week",
+   "title": "2025-26 Topps Chrome Cooper Flagg Rookie",
+   "player": "Cooper Flagg",
+   "team": "nba-dallas-mavericks",
+   "teamName": "Dallas Mavericks",
+   "league": "NBA",
+   "why": [
+    "Flagg scored a season-high 48 points with 8 assists and 7 rebounds in a 128-107 win over Chicago, per ESPN.",
+    "It was his fourth 40-point game, the most by any NBA teenager, and he tied LeBron James with 20 thirty-point games as a teen, per ESPN.",
+    "He turns 20 today, a game after his first NBA triple-double, per ESPN and Mavs Moneyball."
+   ],
+   "risk": "Flagg is already the most collected rookie in basketball, so a lot of good news is priced in. A cold stretch or injury can pull rookie cards back quickly.",
+   "stats": [
+    [
+     "Points",
+     "48"
+    ],
+    [
+     "Assists",
+     "8"
+    ],
+    [
+     "40-point games",
+     "4 (teen record)"
+    ]
+   ],
+   "links": [
+    {
+     "label": "eBay sold: Flagg Topps Chrome RC",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=2025-26+Topps+Chrome+Cooper+Flagg+rookie&LH_Sold=1&LH_Complete=1"
+    },
+    {
+     "label": "Card Search",
+     "url": "search.html?q=Cooper+Flagg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910147"
+    },
+    {
+     "name": "Mavs Moneyball",
+     "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64702/mavericks-vs-bulls-recap-cooper-flagg-does-it-all-for-dallas-in-128-107-win-over-chicago"
+    }
+   ]
+  },
+  {
+   "type": "Player of the Week",
+   "title": "Connor McDavid",
+   "player": "Connor McDavid",
+   "team": "nhl-edmonton-oilers",
+   "teamName": "Edmonton Oilers",
+   "league": "NHL",
+   "why": [
+    "Scored in overtime against Utah for his 1,300th career point, becoming the second-youngest player to get there behind Wayne Gretzky, per NHL.com.",
+    "Reached 80 points in 38 games, the fastest since Mario Lemieux and Jaromir Jagr in 1995-96, per NHL.com.",
+    "Added a goal and an assist against Anaheim to stretch his point streak to 15 games; he leads the NHL with 82 points, per NHL.com."
+   ],
+   "risk": "McDavid cards trade at the top of the hockey market, so one great week rarely moves them far. The playoffs matter more.",
+   "stats": [
+    [
+     "Points",
+     "82 in 39 games"
+    ],
+    [
+     "Point streak",
+     "15 games"
+    ],
+    [
+     "Career points",
+     "1,300+"
+    ]
+   ],
+   "links": [
+    {
+     "label": "eBay sold: McDavid Young Guns RC",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=2015-16+Upper+Deck+Young+Guns+Connor+McDavid&LH_Sold=1&LH_Complete=1"
+    },
+    {
+     "label": "Card Search",
+     "url": "search.html?q=Connor+McDavid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nhl/recap/_/gameId/401892976"
+    }
+   ]
+  }
+ ],
+ "past": [
   {
    "type": "Card of the Week",
    "title": "2018 Panini Prizm Josh Allen Rookie",
@@ -52,7 +154,8 @@ window.BPM_WEEK = {
      "name": "Buffalo Bills",
      "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
     }
-   ]
+   ],
+   "week": "Week of Dec 14, 2026"
   },
   {
    "type": "Player of the Week",
@@ -104,10 +207,9 @@ window.BPM_WEEK = {
      "name": "Sports Illustrated",
      "url": "https://www.si.com/nba/spurs/onsi/wemby-s-huge-game-gillespie-s-breakout-fuel-spurs-ot-comeback-win-over-clippers"
     }
-   ]
-  }
- ],
- "past": [
+   ],
+   "week": "Week of Dec 14, 2026"
+  },
   {
    "type": "Card of the Week",
    "title": "2005 Japanese PLAY Promo Gold Star Espeon #025",

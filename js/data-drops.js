@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -1511,13 +1511,13 @@ window.BPM_DROPS = {
     {
      "card": "Usopp SEC/SP (predicted)",
      "q": "One Piece EB-06 Usopp",
-     "detail": "Unofficial pre-release prediction: ¥130,000+",
+     "detail": "Unofficial pre-release prediction; not confirmed by Bandai.",
      "s": 1
     },
     {
      "card": "Monkey.D.Garp SEC/SP (predicted)",
      "q": "One Piece EB-06 Garp",
-     "detail": "Unofficial pre-release prediction: ¥100,000+",
+     "detail": "Unofficial pre-release prediction; not confirmed by Bandai.",
      "s": 1
     }
    ],
@@ -2674,7 +2674,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Football",
    "date": "2026-12-18",
-   "dateNote": "Released Dec 18. WaxStat shows an average market price of $649.95 per hobby box as of Dec 16; Panini did not announce a price.",
+   "dateNote": "Released Dec 18. WaxStat shows an average market price of $617.45 per hobby box as of Dec 20; Panini did not announce a price.",
    "summary": "High-end autographs and memorabilia from college stars and legends. Not NFL-licensed this year; some cards carry college licensing. The full checklist is not out yet.",
    "formats": [
     {
@@ -2805,6 +2805,59 @@ window.BPM_DROPS = {
     {
      "name": "Checklist Insider",
      "url": "https://www.checklistinsider.com/2026-bowman-draft-baseball"
+    }
+   ]
+  },
+  {
+   "id": "topps-triumphant-tennis-26",
+   "name": "2026 Topps Triumphant Tennis",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Tennis",
+   "date": "2026-12-30",
+   "dateNote": "Upcoming: Dec 30 through EQL. Release dates can move.",
+   "summary": "An autograph-focused tennis set with Joao Fonseca and Talia Gibson rookies.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "",
+     "contents": "1 pack of 5 cards; 3 numbered autographs.",
+     "s": 1
+    }
+   ],
+   "chase": [
+    {
+     "card": "Grand Slam Quad Autographs",
+     "q": "2026 Topps Triumphant Tennis Grand Slam Quad Autograph",
+     "detail": "1/1 quad autographs.",
+     "s": 1
+    },
+    {
+     "card": "Joao Fonseca rookie autographs",
+     "q": "2026 Topps Triumphant Tennis Joao Fonseca autograph",
+     "detail": "Rookie in the set.",
+     "s": 1
+    }
+   ],
+   "odds": [],
+   "names": [
+    "Joao Fonseca",
+    "Talia Gibson"
+   ],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar"
+    },
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-triumphant-tennis/"
+    },
+    {
+     "name": "Filthbomb Breaks",
+     "url": "https://filthbombbreaks.com/guides/2026-topps-triumphant-tennis"
     }
    ]
   }
