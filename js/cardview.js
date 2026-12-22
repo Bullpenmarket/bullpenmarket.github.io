@@ -37,9 +37,9 @@
     const col = up ? '#22B573' : '#F06A6E';
     const hv = esc(JSON.stringify({ c: col, t: T, b: H - B, p: points.map((p, i) => [+X(xs[i]).toFixed(1), +Y(p.v).toFixed(1), day(p.d), usd(p.v)]) }));
     return `<svg viewBox="0 0 ${W} ${H}" role="img" data-hover="${hv}" aria-label="Price graph, ${points.length} sale days, from ${usd(ys[0])} to ${usd(ys[ys.length - 1])}. Drag across the graph to see each sale day.">
-      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${usd(v)}</text>`).join('')}
-      <text x="${L}" y="${H - 6}" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmtT(x0)}</text>
-      <text x="${W - R}" y="${H - 6}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmtT(x1)}</text>
+      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${usd(v)}</text>`).join('')}
+      <text x="${L}" y="${H - 6}" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${fmtT(x0)}</text>
+      <text x="${W - R}" y="${H - 6}" text-anchor="end" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${fmtT(x1)}</text>
       <path d="${line} L${X(x1)},${H - B} L${X(x0)},${H - B} Z" fill="${col}" opacity=".10"/>
       <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       ${points.length <= 60 ? points.map((p, i) => `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="2.2" fill="${col}"/>`).join('') : ''}

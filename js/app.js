@@ -208,12 +208,12 @@
     const lbl = (v) => (v >= 10000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v).toLocaleString('en-US'));
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${days}-day chart of daily sale prices">
       <defs><linearGradient id="g-${c.id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
-      ${ticks.map((t) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(243,240,232,.08)"/><text x="${W - pad.r + 8}" y="${y(t) + 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${lbl(t)}</text>`).join('')}
+      ${ticks.map((t) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(243,240,232,.08)"/><text x="${W - pad.r + 8}" y="${y(t) + 4}" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${lbl(t)}</text>`).join('')}
       <path d="${area}" fill="url(#g-${c.id})"/>
       <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>
       <circle cx="${x(s.length - 1)}" cy="${y(s[s.length - 1])}" r="3.5" fill="${col}"/>
-      <text x="${pad.l}" y="${H - 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono">${days} days ago</text>
-      <text x="${W - pad.r}" y="${H - 4}" fill="#8A97A3" font-size="11" font-family="JetBrains Mono" text-anchor="end">Today</text>
+      <text x="${pad.l}" y="${H - 4}" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${days} days ago</text>
+      <text x="${W - pad.r}" y="${H - 4}" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif" text-anchor="end">Today</text>
     </svg>`;
   }
   // ---------- Your copy of this card (drawer) ----------
@@ -302,9 +302,9 @@
     const ticks = [y0 + (y1 - y0) * 0.1, (y0 + y1) / 2, y1 - (y1 - y0) * 0.1];
     const fmt = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
     return `<svg viewBox="0 0 ${W} ${H}" role="img" data-hover="${hv}" aria-label="Price graph, ${pts.length} sale days, ${usd2(ys[0])} to ${usd2(ys[ys.length - 1])}. Drag across the graph to see each sale day.">
-      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${usd2(v)}</text>`).join('')}
-      <text x="${L}" y="${H - 6}" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmt(x0)}</text>
-      <text x="${W - R}" y="${H - 6}" text-anchor="end" fill="#8A97A3" font-size="10.5" font-family="JetBrains Mono, monospace">${fmt(x1)}</text>
+      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(201,207,212,.12)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${usd2(v)}</text>`).join('')}
+      <text x="${L}" y="${H - 6}" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${fmt(x0)}</text>
+      <text x="${W - R}" y="${H - 6}" text-anchor="end" fill="#A7B2BC" font-size="12" font-family="Inter, sans-serif">${fmt(x1)}</text>
       <path d="${line} L${X(x1)},${H - B} L${X(x0)},${H - B} Z" fill="${col}" opacity=".10"/>
       <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       ${pts.length <= 70 ? pts.map((p, i) => `<circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="2.2" fill="${col}"/>`).join('') : ''}
