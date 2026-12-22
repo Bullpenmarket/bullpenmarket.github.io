@@ -17,574 +17,366 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-21T05:18:00-05:00",
+ "updated": "2026-12-22T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-20",
-  "asOf": "2026-12-21T05:18:00-05:00",
+  "date": "2026-12-21",
+  "asOf": "2026-12-22T05:17:00-05:00",
   "items": [
    {
     "league": "NFL",
-    "away": "Detroit Lions",
-    "awayScore": 27,
-    "home": "Minnesota Vikings",
-    "homeScore": 24,
-    "status": "Final",
-    "teams": [
-     "nfl-detroit-lions",
-     "nfl-minnesota-vikings"
-    ],
-    "note": "Reed pick-six; 7 sacks.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873138"
-   },
-   {
-    "league": "NFL",
-    "away": "Cincinnati Bengals",
-    "awayScore": 20,
-    "home": "Carolina Panthers",
-    "homeScore": 45,
-    "status": "Final",
-    "teams": [
-     "nfl-cincinnati-bengals",
-     "nfl-carolina-panthers"
-    ],
-    "note": "Young 4 TD; NFC South clinched.",
-    "source": "AP",
-    "url": "https://apnews.com/article/bengals-panthers-score-b4527e25dd24966ac96e44641d1d4adb"
-   },
-   {
-    "league": "NFL",
-    "away": "Jacksonville Jaguars",
-    "awayScore": 16,
-    "home": "Houston Texans",
-    "homeScore": 10,
-    "status": "Final",
-    "teams": [
-     "nfl-jacksonville-jaguars",
-     "nfl-houston-texans"
-    ],
-    "note": "AFC South clinched.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "Miami Dolphins",
-    "awayScore": 7,
-    "home": "Green Bay Packers",
-    "homeScore": 28,
-    "status": "Final",
-    "teams": [
-     "nfl-miami-dolphins",
-     "nfl-green-bay-packers"
-    ],
-    "note": "Green Bay win.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "Cleveland Browns",
-    "awayScore": 13,
-    "home": "New York Giants",
-    "homeScore": 21,
-    "status": "Final",
-    "teams": [
-     "nfl-cleveland-browns",
-     "nfl-new-york-giants"
-    ],
-    "note": "Sanders 3 turnovers.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50842523/qb-shedeur-sanders-takes-blame-browns-loss-giants-3-turnovers"
-   },
-   {
-    "league": "NFL",
-    "away": "Baltimore Ravens",
-    "awayScore": 13,
-    "home": "Pittsburgh Steelers",
-    "homeScore": 13,
-    "status": "Final/OT",
-    "teams": [
-     "nfl-baltimore-ravens",
-     "nfl-pittsburgh-steelers"
-    ],
-    "note": "Tie; Watt 3 sacks.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "New Orleans Saints",
-    "awayScore": 32,
-    "home": "Tampa Bay Buccaneers",
-    "homeScore": 20,
-    "status": "Final",
-    "teams": [
-     "nfl-new-orleans-saints",
-     "nfl-tampa-bay-buccaneers"
-    ],
-    "note": "Chase Young INT, sack, FF, FR.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "Indianapolis Colts",
-    "awayScore": 14,
-    "home": "Tennessee Titans",
-    "homeScore": 20,
-    "status": "Final",
-    "teams": [
-     "nfl-indianapolis-colts",
-     "nfl-tennessee-titans"
-    ],
-    "note": "Ward 2 TD.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "Atlanta Falcons",
-    "awayScore": 22,
-    "home": "Washington Commanders",
-    "homeScore": 21,
-    "status": "Final",
-    "teams": [
-     "nfl-atlanta-falcons",
-     "nfl-washington-commanders"
-    ],
-    "note": "One-point win.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "New York Jets",
-    "awayScore": 35,
-    "home": "Arizona Cardinals",
-    "homeScore": 14,
-    "status": "Final",
-    "teams": [
-     "nfl-new-york-jets",
-     "nfl-arizona-cardinals"
-    ],
-    "note": "McBride 100 catches again.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "Dallas Cowboys",
+    "away": "New England Patriots",
     "awayScore": 23,
-    "home": "Los Angeles Rams",
-    "homeScore": 30,
+    "home": "Kansas City Chiefs",
+    "homeScore": 20,
     "status": "Final",
     "teams": [
-     "nfl-dallas-cowboys",
-     "nfl-los-angeles-rams"
+     "nfl-new-england-patriots",
+     "nfl-kansas-city-chiefs"
     ],
-    "note": "Cowboys eliminated.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NFL",
-    "away": "Denver Broncos",
-    "awayScore": 31,
-    "home": "Las Vegas Raiders",
-    "homeScore": 30,
-    "status": "Final",
-    "teams": [
-     "nfl-denver-broncos",
-     "nfl-las-vegas-raiders"
-    ],
-    "note": "Nix late TD drive.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "league": "NBA",
-    "away": "San Antonio Spurs",
-    "awayScore": 109,
-    "home": "New Orleans Pelicans",
-    "homeScore": 96,
-    "status": "Final",
-    "teams": [
-     "nba-san-antonio-spurs",
-     "nba-new-orleans-pelicans"
-    ],
-    "note": "Wembanyama 27 and 12.",
+    "note": "DeVito TD with 8 seconds left.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910155"
-   },
-   {
-    "league": "NBA",
-    "away": "Oklahoma City Thunder",
-    "awayScore": 120,
-    "home": "Atlanta Hawks",
-    "homeScore": 110,
-    "status": "Final",
-    "teams": [
-     "nba-oklahoma-city-thunder",
-     "nba-atlanta-hawks"
-    ],
-    "note": "Gilgeous-Alexander 34.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910154"
-   },
-   {
-    "league": "NBA",
-    "away": "Golden State Warriors",
-    "awayScore": 116,
-    "home": "Milwaukee Bucks",
-    "homeScore": 101,
-    "status": "Final",
-    "teams": [
-     "nba-golden-state-warriors",
-     "nba-milwaukee-bucks"
-    ],
-    "note": "Curry 31.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910157"
-   },
-   {
-    "league": "NBA",
-    "away": "Sacramento Kings",
-    "awayScore": 107,
-    "home": "Miami Heat",
-    "homeScore": 119,
-    "status": "Final",
-    "teams": [
-     "nba-sacramento-kings",
-     "nba-miami-heat"
-    ],
-    "note": "Giannis 33, 10, 6 blocks.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910153"
-   },
-   {
-    "league": "NBA",
-    "away": "Detroit Pistons",
-    "awayScore": 115,
-    "home": "Boston Celtics",
-    "homeScore": 118,
-    "status": "Final",
-    "teams": [
-     "nba-detroit-pistons",
-     "nba-boston-celtics"
-    ],
-    "note": "Ninth straight win.",
-    "source": "Flashscore",
-    "url": "https://www.flashscore.com/news/nba-recap-december-20-2026/lId5SpJi/"
-   },
-   {
-    "league": "NBA",
-    "away": "Phoenix Suns",
-    "awayScore": 105,
-    "home": "Memphis Grizzlies",
-    "homeScore": 96,
-    "status": "Final",
-    "teams": [
-     "nba-phoenix-suns",
-     "nba-memphis-grizzlies"
-    ],
-    "note": "Booker 35.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910151"
-   },
-   {
-    "league": "NBA",
-    "away": "Houston Rockets",
-    "awayScore": 106,
-    "home": "Toronto Raptors",
-    "homeScore": 108,
-    "status": "Final",
-    "teams": [
-     "nba-houston-rockets",
-     "nba-toronto-raptors"
-    ],
-    "note": "Murray-Boyles winning FTs.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910150"
+    "url": "https://www.espn.com/nfl/recap?gameId=401873139"
    },
    {
     "league": "NBA",
     "away": "Indiana Pacers",
-    "awayScore": 132,
-    "home": "LA Clippers",
-    "homeScore": 124,
+    "awayScore": 108,
+    "home": "Los Angeles Lakers",
+    "homeScore": 109,
     "status": "Final",
     "teams": [
      "nba-indiana-pacers",
+     "nba-los-angeles-lakers"
+    ],
+    "note": "Doncic 39.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/schedule/20261221/"
+   },
+   {
+    "league": "NBA",
+    "away": "Milwaukee Bucks",
+    "awayScore": 103,
+    "home": "San Antonio Spurs",
+    "homeScore": 118,
+    "status": "Final",
+    "teams": [
+     "nba-milwaukee-bucks",
+     "nba-san-antonio-spurs"
+    ],
+    "note": "Harper 30, Castle 25.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910166"
+   },
+   {
+    "league": "NBA",
+    "away": "Denver Nuggets",
+    "awayScore": 126,
+    "home": "LA Clippers",
+    "homeScore": 88,
+    "status": "Final",
+    "teams": [
+     "nba-denver-nuggets",
      "nba-la-clippers"
     ],
-    "note": "Pacers win in LA.",
+    "note": "Hachimura 23.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910158"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910168"
    },
    {
-    "league": "NHL",
-    "away": "Anaheim Ducks",
-    "awayScore": 2,
-    "home": "Edmonton Oilers",
-    "homeScore": 3,
+    "league": "NBA",
+    "away": "Phoenix Suns",
+    "awayScore": 119,
+    "home": "Minnesota Timberwolves",
+    "homeScore": 113,
     "status": "Final",
     "teams": [
-     "nhl-anaheim-ducks",
-     "nhl-edmonton-oilers"
+     "nba-phoenix-suns",
+     "nba-minnesota-timberwolves"
     ],
-    "note": "McDavid 1G 1A; streak at 15.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026"
+    "note": "Booker 40.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910164"
    },
    {
-    "league": "NHL",
-    "away": "New York Rangers",
-    "awayScore": 3,
-    "home": "New York Islanders",
-    "homeScore": 4,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-new-york-rangers",
-     "nhl-new-york-islanders"
-    ],
-    "note": "Schaefer 2G, OT winner.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-york-rangers-new-york-islanders-game-recap-december-20-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Seattle Kraken",
-    "awayScore": 4,
-    "home": "Colorado Avalanche",
-    "homeScore": 5,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-seattle-kraken",
-     "nhl-colorado-avalanche"
-    ],
-    "note": "MacKinnon 2G; Kadri OT.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Ottawa Senators",
-    "awayScore": 5,
-    "home": "Chicago Blackhawks",
-    "homeScore": 2,
+    "league": "NBA",
+    "away": "New York Knicks",
+    "awayScore": 100,
+    "home": "Cleveland Cavaliers",
+    "homeScore": 107,
     "status": "Final",
     "teams": [
-     "nhl-ottawa-senators",
-     "nhl-chicago-blackhawks"
+     "nba-new-york-knicks",
+     "nba-cleveland-cavaliers"
     ],
-    "note": "Played in Dusseldorf.",
-    "source": "Webpuck",
-    "url": "https://webpuck.com/en/news/nhl-recap-december-20-2026-mackinnon-schaefer-benson"
+    "note": "Merrill 26; Towns 22.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910160"
    },
    {
-    "league": "NHL",
-    "away": "Dallas Stars",
-    "awayScore": 5,
-    "home": "Winnipeg Jets",
-    "homeScore": 3,
+    "league": "NBA",
+    "away": "Chicago Bulls",
+    "awayScore": 122,
+    "home": "Miami Heat",
+    "homeScore": 128,
     "status": "Final",
     "teams": [
-     "nhl-dallas-stars",
-     "nhl-winnipeg-jets"
+     "nba-chicago-bulls",
+     "nba-miami-heat"
     ],
-    "note": "Benn 2G 1A.",
-    "source": "Webpuck",
-    "url": "https://webpuck.com/en/news/nhl-recap-december-20-2026-mackinnon-schaefer-benson"
+    "note": "Thompson passes 3,000 threes.",
+    "source": "Fresno Bee",
+    "url": "https://www.fresnobee.com/sports/nba/article318677891.html"
    },
    {
-    "league": "NHL",
-    "away": "Philadelphia Flyers",
-    "awayScore": 4,
-    "home": "Boston Bruins",
-    "homeScore": 1,
+    "league": "NBA",
+    "away": "Sacramento Kings",
+    "awayScore": 103,
+    "home": "Orlando Magic",
+    "homeScore": 136,
     "status": "Final",
     "teams": [
-     "nhl-philadelphia-flyers",
-     "nhl-boston-bruins"
+     "nba-sacramento-kings",
+     "nba-orlando-magic"
     ],
-    "note": "Cates 2G.",
-    "source": "Webpuck",
-    "url": "https://webpuck.com/en/news/nhl-recap-december-20-2026-mackinnon-schaefer-benson"
+    "note": "Bane 30.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/schedule/20261221/"
+   },
+   {
+    "league": "NBA",
+    "away": "Philadelphia 76ers",
+    "awayScore": 96,
+    "home": "Charlotte Hornets",
+    "homeScore": 107,
+    "status": "Final",
+    "teams": [
+     "nba-philadelphia-76ers",
+     "nba-charlotte-hornets"
+    ],
+    "note": "G. Allen 22.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/schedule/20261221/"
+   },
+   {
+    "league": "NBA",
+    "away": "Portland Trail Blazers",
+    "awayScore": 95,
+    "home": "Brooklyn Nets",
+    "homeScore": 112,
+    "status": "Final",
+    "teams": [
+     "nba-portland-trail-blazers",
+     "nba-brooklyn-nets"
+    ],
+    "note": "Demin 19.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/schedule/20261221/"
+   },
+   {
+    "league": "NBA",
+    "away": "Memphis Grizzlies",
+    "awayScore": 102,
+    "home": "New Orleans Pelicans",
+    "homeScore": 90,
+    "status": "Final",
+    "teams": [
+     "nba-memphis-grizzlies",
+     "nba-new-orleans-pelicans"
+    ],
+    "note": "Coward 18.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/schedule/20261221/"
    },
    {
     "league": "NHL",
-    "away": "Tampa Bay Lightning",
+    "away": "Carolina Hurricanes",
     "awayScore": 1,
-    "home": "Detroit Red Wings",
+    "home": "Vegas Golden Knights",
     "homeScore": 4,
     "status": "Final",
     "teams": [
-     "nhl-tampa-bay-lightning",
-     "nhl-detroit-red-wings"
+     "nhl-carolina-hurricanes",
+     "nhl-vegas-golden-knights"
     ],
-    "note": "Detroit win.",
-    "source": "Webpuck",
-    "url": "https://webpuck.com/en/news/nhl-recap-december-20-2026-mackinnon-schaefer-benson"
+    "note": "Marner 2G; Hill 34 saves.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/carolina-hurricanes-vegas-golden-knights-game-recap-december-21-2026"
    },
    {
     "league": "NHL",
-    "away": "Los Angeles Kings",
-    "awayScore": 2,
-    "home": "Buffalo Sabres",
-    "homeScore": 5,
-    "status": "Final",
-    "teams": [
-     "nhl-los-angeles-kings",
-     "nhl-buffalo-sabres"
-    ],
-    "note": "Benson 2G 1A.",
-    "source": "Webpuck",
-    "url": "https://webpuck.com/en/news/nhl-recap-december-20-2026-mackinnon-schaefer-benson"
-   },
-   {
-    "league": "NHL",
-    "away": "Nashville Predators",
+    "away": "Washington Capitals",
     "awayScore": 3,
-    "home": "New Jersey Devils",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-nashville-predators",
-     "nhl-new-jersey-devils"
-    ],
-    "note": "Road win.",
-    "source": "Webpuck",
-    "url": "https://webpuck.com/en/news/nhl-recap-december-20-2026-mackinnon-schaefer-benson"
-   },
-   {
-    "league": "Soccer",
-    "away": "Manchester United",
-    "awayScore": 2,
-    "home": "Arsenal",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "soc-manchester-united",
-     "soc-arsenal"
-    ],
-    "note": "Havertz; Fernandes twice.",
-    "source": "ESPN",
-    "url": "https://global.espn.com/football/match/_/gameId/401879204/manchester-united-arsenal"
-   },
-   {
-    "league": "Soccer",
-    "away": "Real Madrid",
-    "awayScore": 3,
-    "home": "Deportivo",
+    "home": "Toronto Maple Leafs",
     "homeScore": 0,
     "status": "Final",
     "teams": [
-     "soc-real-madrid",
-     "soc-deportivo-la-coru-a"
+     "nhl-washington-capitals",
+     "nhl-toronto-maple-leafs"
     ],
-    "note": "Mbappe twice, Bellingham.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/report/_/gameId/401882763"
+    "note": "Thompson 24 saves.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-recap-december-21-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "St. Louis Blues",
+    "awayScore": 7,
+    "home": "Florida Panthers",
+    "homeScore": 5,
+    "status": "Final",
+    "teams": [
+     "nhl-st-louis-blues",
+     "nhl-florida-panthers"
+    ],
+    "note": "Thomas reaches 500 points.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/blues/news/topic/gameday/st-louis-blues-florida-panthers-game-recap-december-21-2026-x6769"
+   },
+   {
+    "league": "NHL",
+    "away": "Columbus Blue Jackets",
+    "awayScore": 4,
+    "home": "Philadelphia Flyers",
+    "homeScore": 3,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-columbus-blue-jackets",
+     "nhl-philadelphia-flyers"
+    ],
+    "note": "Fantilli OT winner.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/schedule/2026-12-21"
+   },
+   {
+    "league": "NHL",
+    "away": "Utah Mammoth",
+    "awayScore": 1,
+    "home": "Vancouver Canucks",
+    "homeScore": 5,
+    "status": "Final",
+    "teams": [
+     "nhl-utah-mammoth",
+     "nhl-vancouver-canucks"
+    ],
+    "note": "Boeser winner.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/schedule/2026-12-21"
    },
    {
     "league": "Soccer",
-    "away": "Napoli",
+    "away": "Aston Villa",
     "awayScore": 2,
-    "home": "Atalanta",
+    "home": "Chelsea",
+    "homeScore": 0,
+    "status": "Final",
+    "teams": [
+     "soc-aston-villa",
+     "soc-chelsea"
+    ],
+    "note": "Alysson twice; Villa down to 10.",
+    "source": "Premier League",
+    "url": "https://www.premierleague.com/en/news/4803232/chelsea-0-2-aston-villa"
+   },
+   {
+    "league": "Soccer",
+    "away": "Real Betis",
+    "awayScore": 1,
+    "home": "Athletic Club",
     "homeScore": 2,
     "status": "Final",
     "teams": [
-     "soc-napoli",
-     "soc-atalanta"
+     "soc-real-betis",
+     "soc-athletic-club"
     ],
-    "note": "Kessie pen, Krstovic.",
+    "note": "Comeback win at San Mames.",
     "source": "ESPN",
-    "url": "https://global.espn.com/football/match/_/gameId/401874777"
+    "url": "https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 20",
+   "when": "Dec 21",
    "sport": "NFL",
-   "title": "Lions beat the Vikings on a pick-six to tie the Bears for first",
+   "title": "Tommy DeVito rallies the Patriots past the Chiefs 23-20",
    "teams": [
-    "nfl-detroit-lions",
-    "nfl-minnesota-vikings"
+    "nfl-new-england-patriots",
+    "nfl-kansas-city-chiefs"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nfl/recap/_/gameId/401873138",
+   "url": "https://www.espn.com/nfl/recap?gameId=401873139",
    "cardAngle": ""
   },
   {
-   "when": "Dec 20",
-   "sport": "NFL",
-   "title": "Bryce Young throws 4 TDs as Carolina clinches the NFC South",
-   "teams": [
-    "nfl-carolina-panthers",
-    "nfl-cincinnati-bengals"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/bengals-panthers-score-b4527e25dd24966ac96e44641d1d4adb",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 20",
-   "sport": "NHL",
-   "title": "McDavid extends his point streak to 15 games",
-   "teams": [
-    "nhl-edmonton-oilers",
-    "nhl-anaheim-ducks"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 20",
-   "sport": "NHL",
-   "title": "MacKinnon scores twice in his return as Colorado wins in OT",
-   "teams": [
-    "nhl-colorado-avalanche",
-    "nhl-seattle-kraken"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 20",
-   "sport": "Soccer",
-   "title": "Mbappe scores twice on his birthday in Real Madrid win",
-   "teams": [
-    "soc-real-madrid"
-   ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-close-out-2026-with-win-over-deportivo-2026-12-20/",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 20",
+   "when": "Dec 21",
    "sport": "NBA",
-   "title": "Wembanyama has 27 and 12 as the Spurs beat the Pelicans",
+   "title": "Doncic scores 39 as the Lakers edge the Pacers",
+   "teams": [
+    "nba-los-angeles-lakers",
+    "nba-indiana-pacers"
+   ],
+   "source": "Orange County Register",
+   "url": "https://www.ocregister.com/2026/12/21/luka-doncic-powers-lakers-past-pacers-in-competitive-stamina-showcase/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 21",
+   "sport": "NBA",
+   "title": "Dylan Harper scores 30 as the Spurs win without Wembanyama",
    "teams": [
     "nba-san-antonio-spurs",
-    "nba-new-orleans-pelicans"
+    "nba-milwaukee-bucks"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910155",
+   "url": "https://www.espn.com/nba/recap?gameId=401910166",
    "cardAngle": ""
   },
   {
-   "when": "Dec 20",
-   "sport": "Golf",
-   "title": "David and Brady Duval win the PNC Championship",
+   "when": "Dec 21",
+   "sport": "NHL",
+   "title": "Marner scores twice as Vegas beats Carolina",
    "teams": [
-    "golf-pga-tour"
+    "nhl-vegas-golden-knights",
+    "nhl-carolina-hurricanes"
    ],
-   "source": "Golfweek",
-   "url": "https://golfweek.usatoday.com/story/sports/golf/2026/12/20/pnc-championship-leaderboard-round-2-live-updates-tee-times-2026/93246765007/",
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/carolina-hurricanes-vegas-golden-knights-game-recap-december-21-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 21",
+   "sport": "NBA",
+   "title": "Hachimura scores 23 against his old team as Denver routs the Clippers",
+   "teams": [
+    "nba-denver-nuggets",
+    "nba-la-clippers"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910168",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 21",
+   "sport": "NBA",
+   "title": "Booker scores 40 for a fifth straight Suns win",
+   "teams": [
+    "nba-phoenix-suns",
+    "nba-minnesota-timberwolves"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910164",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 21",
+   "sport": "Soccer",
+   "title": "Ten-man Aston Villa win 2-0 at Chelsea",
+   "teams": [
+    "soc-aston-villa",
+    "soc-chelsea"
+   ],
+   "source": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4803232/chelsea-0-2-aston-villa",
    "cardAngle": ""
   }
  ],

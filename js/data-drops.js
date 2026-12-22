@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2126,13 +2126,13 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Non-sport",
    "date": "2026-12-23",
-   "dateNote": "Pre-orders open. Release dates can move.",
+   "dateNote": "Releases Wed, Dec 23 at 1 PM ET, per Breaking Analytics. WaxStat shows a presale average market price of $629.95 per hobby box as of Dec 22. Release dates can move.",
    "summary": "A 200-card Chrome set built around the Marvel Studios films, with Avengers: Doomsday Doctor Doom chase cards and actor autographs.",
    "formats": [
     {
      "name": "Hobby Box",
-     "price": "$399.99 (per ICv2)",
-     "contents": "80 cards in 10 packs; Doom Packs and a Punisher: One Last Kill insert are Hobby-exclusive.",
+     "price": "$349.99 release-day price (per Breaking Analytics); ICv2 listed $399.99",
+     "contents": "10 packs of 8 cards; Doom Packs and a Punisher: One Last Kill insert are Hobby-exclusive.",
      "s": 1
     },
     {
@@ -2149,6 +2149,12 @@ window.BPM_DROPS = {
     }
    ],
    "chase": [
+    {
+     "card": "Tom Holland Spider-Man autographs",
+     "q": "2026 Topps Chrome Marvel Studios Tom Holland Spider-Man autograph",
+     "detail": "His first Topps cards as Spider-Man, per Breaking Analytics.",
+     "s": 1
+    },
     {
      "card": "Doctor Doom Superfractor",
      "q": "2026 Topps Chrome Marvel Studios Doctor Doom Superfractor",
@@ -2198,6 +2204,14 @@ window.BPM_DROPS = {
     {
      "name": "Versatile Collectibles",
      "url": "https://www.versatilecollectibles.com/blogs/news/2026-12-02-topps-chrome-marvel-studios"
+    },
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-chrome-marvel-studios/"
+    },
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-marvel-studios-hobby-box"
     }
    ],
    "checklistSrc": "Beckett"

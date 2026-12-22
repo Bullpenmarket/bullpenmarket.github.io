@@ -1,214 +1,198 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 22,
- "date": "2026-12-21",
- "dateLabel": "Monday, December 21, 2026",
+ "number": 23,
+ "date": "2026-12-22",
+ "dateLabel": "Tuesday, December 22, 2026",
  "readMinutes": 12,
- "headline": "A $671,000 Fleer Jordan at Heritage, a $2.04 million Pikachu, and Patriots at Chiefs tonight",
- "dek": "Heritage's winter sports sale passed $30 million in extended bidding, led by a PSA 10 Fleer Jordan rookie, and Fanatics Collect's December Premier hit $26.8 million. On the field, Detroit won a wild one in Minnesota, Bryce Young threw four touchdowns, McDavid stretched his streak to 15, and Mbappe scored twice on his birthday. Tonight: Doncic returns, Hutson meets McKenna, and Patriots at Chiefs on Monday Night Football.",
+ "headline": "A $5.55 million Jordan, a Patriots stunner in Kansas City, and Flagg vs. Curry tonight",
+ "dek": "Heritage sold a signed 1997 Upper Deck Game Jersey Michael Jordan for $5,551,000, and Fanatics warned that the lockout could cut 2027 baseball products. Tommy DeVito beat the Chiefs with 8 seconds left, Doncic scored 39, and 10-man Villa won at Chelsea. Tonight: Flagg meets Curry, Inter play Lazio for the Supercoppa, and Topps Chrome Marvel Studios drops Wednesday.",
  "tonight": {
-  "label": "Monday, Dec 21 · Today & tonight",
+  "label": "Tuesday, Dec 22 · Today & tonight",
   "games": [
    {
-    "league": "NHL",
-    "game": "Capitals at Maple Leafs",
-    "start": "2026-12-21T14:00:00-05:00",
-    "time": "2:00 PM ET",
-    "tv": "NHLN/ESPN+",
-    "stakes": "Rookie points leader Cole Hutson (33) faces Gavin McKenna (21).",
-    "teams": [
-     "nhl-washington-capitals",
-     "nhl-toronto-maple-leafs"
-    ],
-    "players": [
-     "Cole Hutson",
-     "Gavin McKenna"
-    ],
-    "angle": "Two of the top rookie card names in hockey.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026"
-     }
-    ]
-   },
-   {
     "league": "Soccer",
-    "game": "Chelsea vs. Aston Villa",
-    "start": "2026-12-21T15:00:00-05:00",
+    "game": "Inter vs. Lazio (Supercoppa Italiana)",
+    "start": "2026-12-22T15:00:00-05:00",
     "time": "3:00 PM ET",
-    "tv": "",
-    "stakes": "One point separates the sides in the Premier League.",
+    "tv": "CBS Sports Network/Paramount+",
+    "stakes": "A trophy at San Siro.",
     "teams": [
-     "soc-chelsea",
-     "soc-aston-villa"
+     "soc-inter-milan",
+     "soc-lazio"
     ],
     "players": [],
-    "angle": "Chelsea are one of England's big club card markets.",
+    "angle": "Inter are one of Italy's biggest club card markets.",
     "cards": [],
     "links": [
      {
-      "label": "The Guardian",
-      "url": "https://www.theguardian.com/football/fixtures/2026/Dec/21"
+      "label": "Inter",
+      "url": "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026"
      },
      {
-      "label": "Yahoo Sports",
-      "url": "https://ca.sports.yahoo.com/news/chelsea-vs-aston-villa-match-050000160.html"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Knicks at Cavaliers",
-    "start": "2026-12-21T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "NBCS",
-    "stakes": "An East matchup on national TV.",
-    "teams": [
-     "nba-new-york-knicks",
-     "nba-cleveland-cavaliers"
-    ],
-    "players": [
-     "Jalen Brunson",
-     "Donovan Mitchell"
-    ],
-    "angle": "Two big-market guards.",
-    "cards": [],
-    "links": [
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261221/"
+      "label": "ESPN",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401928184/lazio-internazionale"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Blues at Panthers",
-    "start": "2026-12-21T19:00:00-05:00",
+    "game": "Maple Leafs at Red Wings",
+    "start": "2026-12-22T19:00:00-05:00",
     "time": "7:00 PM ET",
     "tv": "",
-    "stakes": "Brady Tkachuk needs two points for 500 in his career.",
+    "stakes": "Toronto tries to end a five-game skid.",
     "teams": [
-     "nhl-st-louis-blues",
-     "nhl-florida-panthers"
+     "nhl-toronto-maple-leafs",
+     "nhl-detroit-red-wings"
     ],
     "players": [
-     "Brady Tkachuk",
-     "Matthew Tkachuk"
+     "Gavin McKenna",
+     "Auston Matthews"
     ],
-    "angle": "A milestone watch.",
+    "angle": "McKenna is one of hockey's top rookie card names.",
     "cards": [],
     "links": [
      {
       "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Bucks at Spurs",
-    "start": "2026-12-21T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "",
-    "stakes": "San Antonio plays again after beating New Orleans on Sunday.",
-    "teams": [
-     "nba-milwaukee-bucks",
-     "nba-san-antonio-spurs"
-    ],
-    "players": [
-     "Victor Wembanyama"
-    ],
-    "angle": "Wembanyama is one of the hobby's biggest names.",
-    "cards": [],
-    "links": [
+      "url": "https://www.nhl.com/schedule/2026-12-21"
+     },
      {
       "label": "AP",
-      "url": "https://apnews.com/02b3c39ca7487f0a1a9d55f8c5e7d256"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261221/"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Patriots at Chiefs",
-    "start": "2026-12-21T20:15:00-05:00",
-    "time": "8:15 PM ET",
-    "tv": "ABC/ESPN",
-    "stakes": "New England (7-6) is fighting for a wild card; Kansas City (9-4) is favored by 10.5.",
-    "teams": [
-     "nfl-new-england-patriots",
-     "nfl-kansas-city-chiefs"
-    ],
-    "players": [
-     "Patrick Mahomes",
-     "Travis Kelce"
-    ],
-    "angle": "Mahomes in prime time.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/where-watch-chiefs-vs-patriots-090001875.html"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261221_NE@KC/"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Pacers at Lakers",
-    "start": "2026-12-21T22:00:00-05:00",
-    "time": "10:00 PM ET",
-    "tv": "NBA TV",
-    "stakes": "Luka Doncic returns, per the Lakers.",
-    "teams": [
-     "nba-indiana-pacers",
-     "nba-los-angeles-lakers"
-    ],
-    "players": [
-     "Luka Doncic",
-     "Austin Reaves"
-    ],
-    "angle": "Doncic is one of basketball's top card names.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-reveal-positive-injury-report-043906916.html"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261221/"
+      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Hurricanes at Golden Knights",
-    "start": "2026-12-21T22:00:00-05:00",
-    "time": "10:00 PM ET",
+    "game": "Bruins at Islanders",
+    "start": "2026-12-22T19:00:00-05:00",
+    "time": "7:00 PM ET",
     "tv": "",
-    "stakes": "A Stanley Cup Final rematch; Carolina is 27-5-3 and Vegas has lost four straight.",
+    "stakes": "Matthew Schaefer is coming off a two-goal night.",
     "teams": [
-     "nhl-carolina-hurricanes",
-     "nhl-vegas-golden-knights"
+     "nhl-boston-bruins",
+     "nhl-new-york-islanders"
     ],
     "players": [
-     "Sebastian Aho"
+     "Matthew Schaefer"
     ],
-    "angle": "The champs on a late-night stage.",
+    "angle": "Schaefer is a young defenseman collectors watch.",
     "cards": [],
     "links": [
      {
       "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026"
+      "url": "https://www.nhl.com/schedule/2026-12-21"
+     },
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Devils at Rangers",
+    "start": "2026-12-22T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "",
+    "stakes": "A Hudson River rivalry before the holiday break.",
+    "teams": [
+     "nhl-new-jersey-devils",
+     "nhl-new-york-rangers"
+    ],
+    "players": [],
+    "angle": "A rivalry game in a big market.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/schedule/2026-12-21"
+     },
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Pistons at Thunder",
+    "start": "2026-12-22T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "NBC",
+    "stakes": "Detroit is without Cade Cunningham; Oklahoma City has won four of five.",
+    "teams": [
+     "nba-detroit-pistons",
+     "nba-oklahoma-city-thunder"
+    ],
+    "players": [
+     "Shai Gilgeous-Alexander"
+    ],
+    "angle": "Gilgeous-Alexander on national TV.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/basketball/isaiah-joe-ailing-pistons-looking-first-win-4-plus-seasons-thunder--flm-2026-12-22/"
+     },
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261222/"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Golden Knights at Ducks",
+    "start": "2026-12-22T21:30:00-05:00",
+    "time": "9:30 PM ET",
+    "tv": "",
+    "stakes": "Vegas plays a night after beating Carolina.",
+    "teams": [
+     "nhl-vegas-golden-knights",
+     "nhl-anaheim-ducks"
+    ],
+    "players": [
+     "Mitch Marner"
+    ],
+    "angle": "Marner is coming off a two-goal game.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/schedule/2026-12-21"
+     },
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Mavericks at Warriors",
+    "start": "2026-12-22T22:30:00-05:00",
+    "time": "10:30 PM ET",
+    "tv": "NBC",
+    "stakes": "Cooper Flagg faces Stephen Curry for the third time.",
+    "teams": [
+     "nba-dallas-mavericks",
+     "nba-golden-state-warriors"
+    ],
+    "players": [
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "angle": "Flagg is one of the most collected young players in basketball.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
+     },
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261222/"
      }
     ]
    }
@@ -217,39 +201,31 @@ window.BPM_EDITION = {
  "quick": [
   {
    "tag": "Market",
-   "text": "1986 Fleer Michael Jordan rookie PSA 10 sold for $671,000 at Heritage; the sale passed $30 million.",
+   "text": "Signed 1997 Upper Deck Game Jersey Jordan 14/23 sold for $5,551,000 at Heritage.",
    "links": [
     {
      "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/itm/basketball-cards/singles-1980-now-/1986-fleer-michael-jordan-rookie-57-psa-gem-mint-10-mba-gold-/a/50089-80831.s"
-    },
-    {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/c/auction-home.zx?saleNo=50089"
+     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
     }
    ]
   },
   {
    "tag": "Football",
-   "text": "Patriots at Chiefs at 8:15 PM ET on ABC and ESPN. Lions tie the Bears for first.",
+   "text": "Patriots 23, Chiefs 20: DeVito wins it with 8 seconds left. New England takes the No. 7 seed.",
    "links": [
     {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/where-watch-chiefs-vs-patriots-090001875.html"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873138"
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/chiefs-vs-patriots-live-updates-score-highlights/live/"
     }
    ]
   },
   {
-   "tag": "Hockey",
-   "text": "Rookies Cole Hutson and Gavin McKenna meet at 2 PM ET.",
+   "tag": "Basketball",
+   "text": "Mavericks at Warriors, 10:30 PM ET on NBC: Flagg vs. Curry.",
    "links": [
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
     }
    ]
   }
@@ -302,53 +278,45 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Big money for a big Jordan",
-   "body": "A PSA 10 Fleer Jordan with an MBA Gold sticker brought $671,000 at Heritage, while another PSA 10 sold for $329,400 at Goldin on Dec. 12.",
+   "title": "A record for a Jordan-only card",
+   "body": "The signed Game Jersey Jordan, pulled by a 9-year-old in 1998, sold for $5,551,000. Heritage's sale closed at $30.16 million.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "The same grade can sell for very different prices.",
+   "effect": "bullish",
+   "effectText": "The high end stays strong into the holidays.",
    "links": [
     {
      "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/itm/basketball-cards/singles-1980-now-/1986-fleer-michael-jordan-rookie-57-psa-gem-mint-10-mba-gold-/a/50089-80831.s"
-    },
-    {
-     "label": "Pregrade",
-     "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026"
+     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
     }
    ]
   },
   {
-   "title": "TCG and modern 1/1s lead Fanatics",
-   "body": "A Pikamania Pikachu PSA 10 sold for $2.04 million; a Wembanyama Logoman 1/1 and a Drake Maye PREM1ERE 1/1 followed.",
+   "title": "Lockout warning for 2027 baseball",
+   "body": "Fanatics says Topps will put out fewer 2027 baseball products, and Bowman Draft, Bowman Chrome and Chrome Update depend on a draft, signings and a season.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "High-end buyers are active before the holidays.",
+   "effect": "watch",
+   "effectText": "Fewer new products could change the baseball market.",
    "links": [
     {
-     "label": "The Collectibles Exchange",
-     "url": "https://thecollectiblesexchange.com/news/psa-10-art-academy-pikamania-pikachu-sells-for-us-2-04-million-on-fanatics-colle"
-    },
-    {
-     "label": "Pregrade",
-     "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026"
+     "label": "Razmania",
+     "url": "https://razmania.com/trading-card/the-raz-report-december-21-2026/"
     }
    ]
   },
   {
-   "title": "Young stars keep delivering",
-   "body": "McDavid is at 82 points in 39 games, Schaefer won it in overtime, and Wembanyama and Mbappe both produced.",
+   "title": "Young stars in prime time",
+   "body": "Flagg and Curry meet tonight on NBC, and Dylan Harper scored 30 with Wembanyama resting.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "Top names stay in the spotlight.",
+   "effect": "watch",
+   "effectText": "Big national games keep young players in view.",
    "links": [
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
     },
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/new-york-rangers-new-york-islanders-game-recap-december-20-2026"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910166"
     }
    ]
   }
@@ -357,40 +325,32 @@ window.BPM_EDITION = {
   {
    "sport": "Market",
    "type": "Auction",
-   "time": "This weekend",
-   "title": "Fleer Jordan PSA 10 sells for $671,000 at Heritage",
-   "what": "A 1957 Topps Bill Russell rookie PSA 8 sold for $100,650. The sale passed $30.1 million in extended bidding.",
+   "time": "Weekend",
+   "title": "Signed Game Jersey Jordan sells for $5,551,000",
+   "what": "Heritage's Winter Sports sale closed at $30,156,859. A photo-matched Jordan uniform brought $1,586,000.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "A big sports close before Christmas.",
+   "effect": "bullish",
+   "effectText": "Top-end demand is strong.",
    "links": [
     {
      "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/itm/basketball-cards/singles-1980-now-/1986-fleer-michael-jordan-rookie-57-psa-gem-mint-10-mba-gold-/a/50089-80831.s"
-    },
-    {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/c/auction-home.zx?saleNo=50089"
+     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
     }
    ]
   },
   {
    "sport": "Market",
-   "type": "Auction",
-   "time": "Last week",
-   "title": "Fanatics December Premier: $26.8 million",
-   "what": "Pikamania Pikachu PSA 10 $2.04 million; Wembanyama Logoman 1/1 $312,000; Drake Maye PREM1ERE 1/1 $252,000.",
+   "type": "Products",
+   "time": "This week",
+   "title": "Fanatics: fewer 2027 baseball products if the lockout drags on",
+   "what": "No draft would mean no 2027 Bowman Draft, per CEO Mike Mahan.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "TCG and modern 1/1s are leading.",
+   "effect": "watch",
+   "effectText": "Baseball's 2027 calendar is uncertain.",
    "links": [
     {
-     "label": "Pregrade",
-     "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026"
-    },
-    {
-     "label": "Collectibles On SI",
-     "url": "https://sports.yahoo.com/collectibles/articles/drake-mayes-prem1ere-patch-becomes-194500079.html"
+     "label": "Razmania",
+     "url": "https://razmania.com/trading-card/the-raz-report-december-21-2026/"
     }
    ]
   },
@@ -398,55 +358,39 @@ window.BPM_EDITION = {
    "sport": "Football",
    "type": "Game",
    "time": "Last night",
-   "title": "Lions 27, Vikings 24",
-   "what": "D.J. Reed pick-six and a late Cisco interception. Detroit ties Chicago at 11-3. St. Brown hurt his ribs.",
+   "title": "Patriots 23, Chiefs 20",
+   "what": "DeVito 255 yards and 2 TDs, including the winner with 8 seconds left. Mahomes threw for 109 yards.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "The NFC North race tightens.",
+   "effectText": "A big AFC playoff swing.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873138"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "Panthers 45, Bengals 20; Jaguars clinch too",
-   "what": "Young 4 TD, McMillan 171 yards. Shedeur Sanders had three turnovers in Cleveland's loss. Cowboys eliminated.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Young quarterbacks went both ways.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/bengals-panthers-score-b4527e25dd24966ac96e44641d1d4adb"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50842523/qb-shedeur-sanders-takes-blame-browns-loss-giants-3-turnovers"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Preview",
-   "time": "Tonight",
-   "title": "Patriots at Chiefs, 8:15 PM ET",
-   "what": "Maye is out with a fractured fibula but out of his boot. Kansas City is favored by 10.5.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Mahomes in prime time.",
-   "links": [
-    {
-     "label": "CBS Boston",
-     "url": "https://www.cbsnews.com/boston/news/drake-maye-injury-latest-patriots-chiefs/"
+     "url": "https://www.espn.com/nfl/recap?gameId=401873139"
     },
     {
      "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261221_NE@KC/"
+     "url": "https://www.cbssports.com/nfl/news/chiefs-vs-patriots-live-updates-score-highlights/live/"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Injury",
+   "time": "Yesterday",
+   "title": "Good news on St. Brown; Barkley misses practice",
+   "what": "St. Brown could play Monday. Barkley and Carter have neck injuries.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Star availability for Week 16.",
+   "links": [
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"
     }
    ]
   },
@@ -454,59 +398,75 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Wembanyama 27 and 12; Giannis 33 with 6 blocks",
-   "what": "Spurs beat the Pelicans; Heat beat the Kings. Curry 31, Gilgeous-Alexander 34. Celtics win nine straight.",
+   "title": "Doncic 39 in a one-point Lakers win",
+   "what": "Lakers 109, Pacers 108; Los Angeles has won five straight.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Big names had big nights.",
+   "effectText": "Doncic is rolling.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910155"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910153"
+     "label": "Orange County Register",
+     "url": "https://www.ocregister.com/2026/12/21/luka-doncic-powers-lakers-past-pacers-in-competitive-stamina-showcase/"
     }
    ]
   },
   {
    "sport": "Basketball",
-   "type": "Injury",
-   "time": "Tonight",
-   "title": "Doncic returns against Indiana",
-   "what": "Lakers vs. Pacers at 10 PM ET on NBA TV.",
+   "type": "Game",
+   "time": "Last night",
+   "title": "Harper scores 30 as the Spurs rest Wembanyama",
+   "what": "Spurs 118, Bucks 103. Booker scored 40, and Hachimura had 23 in his Nuggets return to LA.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "One of basketball's top card names is back.",
+   "effect": "neutral",
+   "effectText": "Young guards stepping up.",
    "links": [
     {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-reveal-positive-injury-report-043906916.html"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910166"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910164"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910168"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Preview",
+   "time": "Tonight",
+   "title": "Flagg meets Curry at 10:30 PM ET",
+   "what": "Flagg finished his teen years with 2,165 points, second to LeBron James.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Prime-time showcase.",
+   "links": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
     }
    ]
   },
   {
    "sport": "Hockey",
-   "type": "Milestone",
+   "type": "Game",
    "time": "Last night",
-   "title": "McDavid streak at 15; Schaefer wins it in OT",
-   "what": "McDavid has 82 points in 39 games. MacKinnon scored twice in his return. Sorokin left hurt.",
+   "title": "Marner twice as Vegas beats Carolina",
+   "what": "Vegas 4, Carolina 1. Capitals blank the Leafs; Toronto has lost five straight.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "Hockey's top names keep producing.",
+   "effect": "neutral",
+   "effectText": "Leafs skid continues.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026"
+     "url": "https://www.nhl.com/news/carolina-hurricanes-vegas-golden-knights-game-recap-december-21-2026"
     },
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/new-york-rangers-new-york-islanders-game-recap-december-20-2026"
-    },
-    {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026"
+     "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-recap-december-21-2026"
     }
    ]
   },
@@ -514,129 +474,121 @@ window.BPM_EDITION = {
    "sport": "Soccer",
    "type": "Game",
    "time": "Yesterday",
-   "title": "Arsenal 3-2 United; Mbappe twice for Madrid",
-   "what": "Arsenal go six clear. United are bottom at Christmas. Atalanta and Napoli drew 2-2. Chelsea host Villa today.",
+   "title": "10-man Villa win 2-0 at Chelsea",
+   "what": "Alysson scored twice; Villa are unbeaten in 12. Inter play Lazio for the Supercoppa today at 3 PM ET.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Mbappe and Arsenal delivered.",
+   "effectText": "Villa keep climbing.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://global.espn.com/football/match/_/gameId/401879204/manchester-united-arsenal"
+     "label": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4803232/chelsea-0-2-aston-villa"
     },
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-close-out-2026-with-win-over-deportivo-2026-12-20/"
-    },
-    {
-     "label": "The Guardian",
-     "url": "https://www.theguardian.com/football/fixtures/2026/Dec/21"
+     "label": "Inter",
+     "url": "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "This week",
-   "title": "Lockout now the third-longest in MLB history",
-   "what": "Talks are paused until 2027.",
+   "time": "Yesterday",
+   "title": "Mexico and Venezuela open roster spots during lockout",
+   "what": "Talks are not expected to resume until January.",
    "cards": [],
    "effect": "bearish",
    "effectText": "Baseball products wait on a deal.",
    "links": [
     {
-     "label": "Sports Illustrated",
-     "url": "https://digital-release.koin.com/sports/sports-illustrated/2eb6552e/mlb-owners-have-the-most-to-gain-and-lose-as-lockout-passes-a-milestone/"
-    },
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-labor-negotiations-paused-remainder-012350310.html"
+     "label": "AP",
+     "url": "https://www.clickondetroit.com/sports/2026/12/21/mexico-and-venezuela-open-roster-spots-for-big-leaguers-while-mlb-is-locked-out/"
     }
    ]
   },
   {
    "sport": "Golf",
    "type": "Event",
-   "time": "Yesterday",
-   "title": "Duvals win the PNC by three",
-   "what": "27 under. Stensons second; Koepka 10th, Korda 11th.",
+   "time": "Dec 27",
+   "title": "Tiger Woods will play TGL's opener",
+   "what": "Jupiter Links vs. Los Angeles Golf Club at 3 PM ET on ABC.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Golf's year is done.",
+   "effect": "watch",
+   "effectText": "Tiger draws attention.",
    "links": [
     {
-     "label": "The Head Pro",
-     "url": "https://www.theheadpro.com/tournaments/pnc-championship-2026-winner/"
+     "label": "Golf Channel",
+     "url": "https://www.golfchannel.com/news/news/tgl-2027-season-kicks-off-two-days-after-christmas"
     }
    ]
   },
   {
    "sport": "WNBA",
-   "type": "League",
+   "type": "Team",
    "time": "Yesterday",
-   "title": "Wilson keeps her full salary under the new CBA",
-   "what": "The Aces get cap relief; she cannot be traded without consent.",
+   "title": "Sky hire Roneeka Hodges as associate head coach",
+   "what": "She was on the Liberty's 2024 title staff.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Her 2027 status is the question.",
+   "effect": "neutral",
+   "effectText": "Offseason staffing.",
    "links": [
     {
-     "label": "TheGrio",
-     "url": "https://thegrio.com/2026/12/20/aja-wilson-pregnant-wnba-cba-maternity-pay-aces/"
+     "label": "ABC7 Chicago",
+     "url": "https://abc7chicago.com/post/chicago-sky-hire-ex-wnba-player-assistant-roneeka-hodges-associate-head-coach/20185508/"
     }
    ]
   }
  ],
  "sales": [
   {
-   "title": "2015 Pokemon Art Academy Pikachu",
-   "grade": "PSA 10",
-   "price": 4026000,
-   "venue": "Goldin",
-   "date": "Dec 6",
-   "note": "Per SI Collectibles",
-   "url": "https://www.si.com/collectibles/4-million-art-academy-pikachu-leads-a-10-2-million-week-in-tcg-sales"
-  },
-  {
-   "title": "Pikachu Illustrator",
-   "grade": "PSA 8",
-   "price": 1687500,
+   "title": "1997 Upper Deck Game Jersey Michael Jordan Autograph #14/23",
+   "grade": "PSA 5, Auto 7",
+   "price": 5551000,
    "venue": "Heritage",
-   "date": "Dec 11-12",
-   "note": "Top lot of a record auction, per Heritage",
-   "url": "https://www.ha.com/heritage-auctions-press-releases-and-news/heritage-trading-card-games-auction-draws-all-time-high-of-15.32-million.s?releaseId=5609"
+   "date": "Dec 18",
+   "note": "Record for a card of Jordan alone, per Heritage",
+   "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
   },
   {
-   "title": "2018 Bowman Chrome Red Refractor Shohei Ohtani /5",
-   "grade": "BGS 9.5",
-   "price": 719800,
-   "venue": "Goldin",
-   "date": "Dec 12",
-   "note": "Unsigned rookie, per RazMania",
-   "url": "https://razmania.com/trading-card/ohtani-bowman-chrome-red-refractor-719800-goldin/"
+   "title": "2015 Pokemon Art Academy Pikamania Pikachu",
+   "grade": "PSA 10",
+   "price": 2040000,
+   "venue": "Fanatics Collect",
+   "date": "Dec 18",
+   "note": "54 bids, per The Collectibles Exchange",
+   "url": "https://thecollectiblesexchange.com/news/psa-10-art-academy-pikamania-pikachu-sells-for-us-2-04-million-on-fanatics-colle"
   },
   {
-   "title": "2000 Playoff Contenders Championship Ticket Tom Brady Auto /100",
-   "grade": "PSA 6",
-   "price": 396500,
-   "venue": "Goldin",
-   "date": "Dec 12",
-   "note": "Third public sale since July, per The Collectibles Exchange",
-   "url": "https://thecollectiblesexchange.com/news/tom-brady-contenders-championship-ticket-rookie-auto-sells-for-us-396-500-at-gol"
+   "title": "1986 Fleer Michael Jordan Rookie #57 (MBA Gold)",
+   "grade": "PSA 10",
+   "price": 671000,
+   "venue": "Heritage",
+   "date": "Dec 18",
+   "note": "Per Heritage",
+   "url": "https://sports.ha.com/itm/basketball-cards/singles-1980-now-/1986-fleer-michael-jordan-rookie-57-psa-gem-mint-10-mba-gold-/a/50089-80831.s"
+  },
+  {
+   "title": "2000 Playoff Contenders Championship Ticket Tom Brady Rookie Auto #29/100",
+   "grade": "BGS 8, Auto 10",
+   "price": 475800,
+   "venue": "Heritage",
+   "date": "Dec 18-20",
+   "note": "Per Heritage",
+   "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
   }
  ],
  "watch": [
   {
    "when": "Today",
-   "time": "2:00 PM ET",
-   "what": "Capitals at Maple Leafs",
-   "why": "Rookies Cole Hutson and Gavin McKenna"
+   "time": "3:00 PM ET",
+   "what": "Inter vs. Lazio, Supercoppa Italiana",
+   "why": "First Italian trophy of the season"
   },
   {
    "when": "Today",
-   "time": "8:15 PM ET",
-   "what": "Patriots at Chiefs",
-   "why": "Monday Night Football on ABC and ESPN"
+   "time": "10:30 PM ET",
+   "what": "Mavericks at Warriors",
+   "why": "Flagg vs. Curry on NBC"
   },
   {
    "when": "Wed Dec 23",
@@ -644,9 +596,9 @@ window.BPM_EDITION = {
    "why": "Next release day"
   },
   {
-   "when": "Wed Dec 30",
-   "what": "Topps Star Wars Masterwork and Topps Triumphant Tennis",
-   "why": "Last releases of 2026"
+   "when": "Fri Dec 25",
+   "what": "Packers at Bears",
+   "why": "Christmas Day football"
   }
  ],
  "releases": [
@@ -670,6 +622,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 22,
+  "date": "2026-12-21",
+  "dateLabel": "Mon, Dec 21, 2026",
+  "headline": "A $671,000 Fleer Jordan at Heritage, a $2.04 million Pikachu, and Patriots at Chiefs tonight",
+  "tags": [
+   "Fleer Jordan",
+   "Lions win",
+   "Mbappe double"
+  ]
+ },
  {
   "number": 21,
   "date": "2026-12-20",
