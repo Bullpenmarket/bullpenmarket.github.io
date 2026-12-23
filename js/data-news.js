@@ -1,547 +1,487 @@
 /* News feed. Updated daily; see ops/DAILY.md. Every item links to its sources. */
 window.BPM_NEWS = {
- "updated": "2026-12-22",
- "window": "Dec 21 games & news",
+ "updated": "2026-12-23",
+ "window": "Dec 22 games & news",
  "items": [
   {
-   "id": "nmj-1222",
-   "date": "2026-12-22",
+   "id": "ndyb-1223",
+   "date": "2026-12-23",
+   "league": "Market",
+   "teams": [
+    "nba-washington-wizards"
+   ],
+   "players": [
+    "AJ Dybantsa"
+   ],
+   "headline": "AJ Dybantsa is the cover athlete for 2026-27 Topps Chrome Basketball",
+   "dek": "Topps lists a Jan. 22, 2027 release; preorders for the wider release open Dec. 29, per Heavy.",
+   "body": [
+    "First Day Issue boxes opened in a Dutch auction at noon ET on Dec. 22, starting at $3,500 a box, per Heavy. Each First Day Issue box has 12 packs, 132 cards, three autographs and two exclusive First Day Issue Refractors. The standard hobby box advertises one autograph. Dybantsa scored 23 in Washington's 109-102 win over Toronto on Tuesday, per ESPN."
+   ],
+   "cardAngle": "The No. 1 pick is now the face of basketball's biggest Chrome release.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Heavy",
+     "url": "https://heavy.com/sports/cards/aj-dybantsa-topps-chrome-basketball/"
+    },
+    {
+     "name": "Headline",
+     "url": "https://shopwithheadline.com/blogs/news/close-2026-12-22-aj-dybantsa-cover-athlete-2026-27-topps-chrome-basketball"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910169"
+    }
+   ]
+  },
+  {
+   "id": "npsa-1223",
+   "date": "2026-12-23",
    "league": "Market",
    "teams": [],
    "players": [
+    "Shohei Ohtani",
     "Michael Jordan",
-    "Victor Wembanyama",
-    "Tom Brady"
+    "Cooper Flagg"
    ],
-   "headline": "A signed 1997 Upper Deck Game Jersey Michael Jordan sells for $5,551,000, a record for a card of Jordan alone",
-   "dek": "Heritage's Winter Sports auction closed at $30,156,859.",
+   "headline": "PSA's 2026 report: Ohtani passes Jordan as the most-graded athlete, and basketball passes football",
+   "dek": "More than 28 million cards went through PSA's grading room in 2026.",
    "body": [
-    "The card is numbered 14/23 and graded PSA 5 with a PSA/DNA 7 autograph. A 9-year-old in Ohio pulled it from a pack in 1998, and a newspaper photo from that spring shows it, per Heritage. Heritage calls it the second-highest price for any Jordan card. Other top lots included a Jordan photo-matched game-worn Bulls uniform at $1,586,000, a 2000 Playoff Contenders Tom Brady rookie auto at $475,800, and a 2023 Prizm Wembanyama Gold Shimmer 1/10 PSA 10 at $317,200."
+    "PSA graded about 2.6 million basketball cards, up 41.2% from a year earlier, making basketball its second-most-graded sport behind baseball, per Yahoo Sports. Ohtani led with 483,030 cards graded, ahead of Jordan at 454,110 and Cooper Flagg at 308,730. Victor Wembanyama, Kobe Bryant, Drake Maye, LeBron James, Ken Griffey Jr., Kon Knueppel and Aaron Judge round out the top 10."
    ],
-   "cardAngle": "A documented pack pull helped make this one of the biggest card sales ever.",
+   "cardAngle": "Grading volume shows where collectors are spending.",
    "watch": [],
    "sources": [
     {
-     "name": "Heritage Auctions",
-     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/collectibles/articles/psa-reveals-major-shift-sports-012120688.html"
     },
     {
-     "name": "Heritage Auctions",
-     "url": "https://sports.ha.com/c/auction-home.zx?saleNo=50089"
-    },
-    {
-     "name": "Razmania",
-     "url": "https://razmania.com/trading-card/the-raz-report-december-21-2026/"
+     "name": "Investing Sports Memorabilia",
+     "url": "https://investing-sportsmemorabilia.com/sports-cards/psa-grading-report-2026-sports-cards/"
     }
    ]
   },
   {
-   "id": "nlock-1222",
-   "date": "2026-12-22",
+   "id": "nrel-1223",
+   "date": "2026-12-23",
    "league": "Market",
    "teams": [],
    "players": [],
-   "headline": "Fanatics says Topps will release fewer 2027 baseball products, depending on how long the lockout lasts",
-   "dek": "Fanatics Collectibles CEO Mike Mahan's comments ran in The Athletic, per the Raz Report.",
+   "headline": "Release day: Topps Chrome Marvel Studios, Stadium Club Football and Black and White Baseball",
+   "dek": "Stadium Club Football is back for the first time since 2008.",
    "body": [
-    "Mahan said a canceled draft would mean no 2027 Bowman Draft, no international signings would mean no Bowman Chrome, and no season would make Topps Chrome Update unlikely, per Razmania. The 2026 Bowman Draft is still listed for Jan. 13."
+    "Marvel Studios hobby boxes include Doom Packs with one autograph parallel each, per Columbia Sports Cards; named signers include Chris Evans, Ian McKellen, Pedro Pascal and Florence Pugh. Stadium Club Football hobby boxes have 16 packs of 8 cards with one autograph, a 300-card base set with 100 rookies, and a $169.99 presale price, per MyCardRips. Elsewhere, CardVault by Tom Brady opens its Detroit store on Jan. 7, and federal investigators are looking into more than $200,000 in missing card shipments, per Sports Collectors Daily."
    ],
-   "cardAngle": "Baseball collectors may see a thinner 2027 release calendar.",
+   "cardAngle": "Three new products land the same day, including one non-sport set.",
    "watch": [],
    "sources": [
     {
-     "name": "Razmania",
-     "url": "https://razmania.com/trading-card/the-raz-report-december-21-2026/"
+     "name": "Columbia Sports Cards",
+     "url": "https://columbiasportscard.com/blogs/hobby-headlines/topps-chrome-marvel-studios-adds-doom-packs-with-an-autograph-in-each"
+    },
+    {
+     "name": "MyCardRips",
+     "url": "https://mycardrips.com/news/topps-stadium-club-football-returns-december-23/"
+    },
+    {
+     "name": "PR Newswire via Morningstar",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261222ph25578/cardvault-by-tom-brady-is-coming-to-detroit"
+    },
+    {
+     "name": "Sports Collectors Daily",
+     "url": "http://news.sportscollectorsdaily.com/"
     }
    ]
   },
   {
-   "id": "nmar-1222",
-   "date": "2026-12-22",
-   "league": "Market",
-   "teams": [],
-   "players": [],
-   "headline": "Topps Chrome Marvel Studios releases Wednesday at 1 PM ET with Tom Holland Spider-Man autographs",
-   "dek": "Breaking Analytics lists the hobby box at $349.99 on release day.",
-   "body": [
-    "Hobby boxes have 10 packs of 8 cards. The Holland autographs are his first Topps cards as Spider-Man, per Breaking Analytics. Presale boxes average $629.95 on WaxStat this morning."
-   ],
-   "cardAngle": "Non-sport releases keep drawing big presale interest.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Breaking Analytics",
-     "url": "https://www.breakinganalytics.com/release-calendar/2026-topps-chrome-marvel-studios/"
-    },
-    {
-     "name": "WaxStat",
-     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-marvel-studios-hobby-box"
-    },
-    {
-     "name": "CardWire",
-     "url": "https://cardwire.com/calendar"
-    }
-   ]
-  },
-  {
-   "id": "nne-1222",
-   "date": "2026-12-22",
-   "league": "NFL",
-   "teams": [
-    "nfl-new-england-patriots",
-    "nfl-kansas-city-chiefs"
-   ],
-   "players": [
-    "Tommy DeVito",
-    "Patrick Mahomes",
-    "Drake Maye"
-   ],
-   "headline": "Tommy DeVito leads a late comeback as the Patriots stun the Chiefs 23-20",
-   "dek": "His 9-yard TD pass to Hunter Henry came with 8 seconds left.",
-   "body": [
-    "DeVito went 23 of 36 for 255 yards and 2 TDs, per CBS Sports. Patrick Mahomes threw for 109 yards, the fewest in a game he started and finished, and his 4.0 yards per attempt was a career low. New England (8-6) moved into the No. 7 seed in the AFC. Drake Maye was on the sideline for the first time since breaking his fibula, per Yahoo Sports."
-   ],
-   "cardAngle": "Maye's return timeline matters most for Patriots collectors.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nfl/recap?gameId=401873139"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/chiefs-vs-patriots-live-updates-score-highlights/live/"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"
-    }
-   ]
-  },
-  {
-   "id": "nnfli-1222",
-   "date": "2026-12-22",
-   "league": "NFL",
-   "teams": [
-    "nfl-detroit-lions",
-    "nfl-philadelphia-eagles",
-    "nfl-chicago-bears"
-   ],
-   "players": [
-    "Amon-Ra St. Brown",
-    "Saquon Barkley",
-    "Caleb Williams"
-   ],
-   "headline": "Amon-Ra St. Brown's rib tests bring good news; Saquon Barkley misses practice",
-   "dek": "St. Brown could play Monday night against the Giants, per CBS Sports.",
-   "body": [
-    "Barkley and Jalen Carter sat out Monday with neck injuries, and QB Joe Milton has a high ankle sprain, per Yahoo Sports. Bears TE Colston Loveland has a chance to return for Friday's Christmas game against Green Bay."
-   ],
-   "cardAngle": "Injury news moves star cards quickly late in the season.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/"
-    },
-    {
-     "name": "Detroit Free Press",
-     "url": "https://theeagleswire.usatoday.com/story/sports/nfl/lions/2026/12/21/amon-ra-st-brown-injury-update-ribs-detroit-lions/93328806007/"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"
-    }
-   ]
-  },
-  {
-   "id": "nlal-1222",
-   "date": "2026-12-22",
-   "league": "NBA",
-   "teams": [
-    "nba-los-angeles-lakers",
-    "nba-indiana-pacers"
-   ],
-   "players": [
-    "Luka Doncic"
-   ],
-   "headline": "Doncic scores 39 as the Lakers edge the Pacers 109-108 for a fifth straight win",
-   "dek": "Walker Kessler added 17 points and 20 rebounds.",
-   "body": [
-    "Doncic shot 14 of 31 with 7 assists in his third game back from a calf contusion; the Lakers are 23-6, per the Orange County Register. CBS Sports lists the final."
-   ],
-   "cardAngle": "Doncic is one of basketball's top card names.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Orange County Register",
-     "url": "https://www.ocregister.com/2026/12/21/luka-doncic-powers-lakers-past-pacers-in-competitive-stamina-showcase/"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/schedule/20261221/"
-    }
-   ]
-  },
-  {
-   "id": "nsas-1222",
-   "date": "2026-12-22",
-   "league": "NBA",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-milwaukee-bucks"
-   ],
-   "players": [
-    "Dylan Harper",
-    "Stephon Castle",
-    "Victor Wembanyama"
-   ],
-   "headline": "Dylan Harper scores 30 as the Spurs win without a resting Wembanyama",
-   "dek": "Stephon Castle added 25 in a 118-103 win over Milwaukee.",
-   "body": [
-    "San Antonio is 25-6, the NBA's best record. Milwaukee has lost eight straight, per ESPN. Wembanyama sat to rest, per USA Today."
-   ],
-   "cardAngle": "Harper is a young name collectors are watching.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910166"
-    },
-    {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/nba/spurs/2026/12/21/victor-wembanyama-out-for-spurs-vs-bucks/93337825007/"
-    }
-   ]
-  },
-  {
-   "id": "nnbar-1222",
-   "date": "2026-12-22",
-   "league": "NBA",
-   "teams": [
-    "nba-phoenix-suns",
-    "nba-minnesota-timberwolves",
-    "nba-denver-nuggets",
-    "nba-la-clippers",
-    "nba-miami-heat"
-   ],
-   "players": [
-    "Devin Booker",
-    "Rui Hachimura",
-    "Klay Thompson"
-   ],
-   "headline": "Booker scores 40 for a fifth straight Suns win; Hachimura scores 23 against his old team",
-   "dek": "Denver routed the Clippers 126-88 in Aaron Gordon's Clippers debut.",
-   "body": [
-    "Phoenix won 119-113 at Minnesota, per ESPN and the Sacramento Bee. Hachimura had 21 by halftime days after the trade, per ESPN. In Miami, Klay Thompson passed 3,000 career threes as the Heat won a 13th straight home game, 128-122 over Chicago, per the Fresno Bee and the Sun Sentinel."
-   ],
-   "cardAngle": "Trade debuts and milestones keep players in the news.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910164"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910168"
-    },
-    {
-     "name": "Press-Enterprise",
-     "url": "https://www.pressenterprise.com/2026/12/21/clippers-routed-by-nuggets-in-aaron-gordons-debut/"
-    },
-    {
-     "name": "Fresno Bee",
-     "url": "https://www.fresnobee.com/sports/nba/article318677891.html"
-    },
-    {
-     "name": "Sun Sentinel",
-     "url": "https://www.sun-sentinel.com/2026/12/21/heat-sweat-out-bulls-and-powells-40-but-find-way-to-13th-consecutive-home-win/"
-    }
-   ]
-  },
-  {
-   "id": "ntue-1222",
-   "date": "2026-12-22",
+   "id": "ndal-1223",
+   "date": "2026-12-23",
    "league": "NBA",
    "teams": [
     "nba-dallas-mavericks",
-    "nba-golden-state-warriors",
-    "nba-detroit-pistons",
-    "nba-oklahoma-city-thunder"
+    "nba-golden-state-warriors"
    ],
    "players": [
     "Cooper Flagg",
-    "Stephen Curry",
-    "Shai Gilgeous-Alexander"
+    "Stephen Curry"
    ],
-   "headline": "Tonight: Cooper Flagg meets Stephen Curry at 10:30 PM ET on NBC",
-   "dek": "Pistons at Thunder is on NBC at 8 PM ET.",
+   "headline": "Cooper Flagg scores 29 as the Mavericks beat the Warriors 128-118",
+   "dek": "Golden State rested Stephen Curry, Draymond Green and Al Horford.",
    "body": [
-    "Flagg, who turned 20 on Monday, finished his teenage years with 2,165 points, second only to LeBron James, per Reuters. Detroit is without Cade Cunningham, out since Nov. 22, per Reuters."
+    "Flagg added 7 assists a day after his 20th birthday, and Zaccharie Risacher scored 20, per ESPN. Dallas made a season-high 18 threes, per the Sacramento Bee. Curry has right elbow inflammation and is listed out again tonight at the Clippers, per ABC7."
    ],
-   "cardAngle": "Flagg and Curry in prime time is a big card-collector matchup.",
+   "cardAngle": "Flagg is the third-most-graded athlete of 2026, per PSA.",
    "watch": [],
    "sources": [
     {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910171"
+    },
+    {
+     "name": "Sacramento Bee",
+     "url": "https://www.sacbee.com/sports/nba/article318697079.html"
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7news.com/post/los-angeles-faces-golden-state-aims-break-home-losing-streak/20190027/"
+    }
+   ]
+  },
+  {
+   "id": "ndet-1223",
+   "date": "2026-12-23",
+   "league": "NBA",
+   "teams": [
+    "nba-detroit-pistons",
+    "nba-oklahoma-city-thunder",
+    "nba-washington-wizards",
+    "nba-toronto-raptors"
+   ],
+   "players": [
+    "Shai Gilgeous-Alexander",
+    "AJ Dybantsa"
+   ],
+   "headline": "Short-handed Pistons hit 20 threes to beat the Thunder 127-117",
+   "dek": "Detroit played without Cade Cunningham and Jalen Duren.",
+   "body": [
+    "Shai Gilgeous-Alexander scored 31 for Oklahoma City, and Ausar Thompson had a career-high 13 assists, per ESPN. In Washington, Dybantsa and Kyshawn George each scored 23 and Anthony Davis had 15 points and 16 rebounds in a 109-102 win; Immanuel Quickley scored 40 for Toronto, per ESPN and Reuters."
+   ],
+   "cardAngle": "Injuries are piling up for contenders before Christmas.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910170"
+    },
+    {
+     "name": "Lexington Herald-Leader",
+     "url": "https://www.kentucky.com/sports/nba/article318696220.html"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910169"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/isaiah-joe-ailing-pistons-looking-first-win-4-plus-seasons-thunder--flm-2026-12-22/"
+     "url": "https://www.reuters.com/sports/basketball/big-fourth-quarter-powers-wizards-over-raptors--flm-2026-12-23/"
+    }
+   ]
+  },
+  {
+   "id": "nnbat-1223",
+   "date": "2026-12-23",
+   "league": "NBA",
+   "teams": [
+    "nba-denver-nuggets",
+    "nba-los-angeles-lakers",
+    "nba-san-antonio-spurs",
+    "nba-brooklyn-nets",
+    "nba-houston-rockets",
+    "nba-philadelphia-76ers"
+   ],
+   "players": [
+    "Luka Doncic",
+    "Nikola Jokic",
+    "Victor Wembanyama"
+   ],
+   "headline": "Tonight: Doncic vs. Jokic at 10 PM ET on Prime Video, and Wembanyama returns in Brooklyn",
+   "dek": "The NBA has 15 games tonight before its Christmas Day slate.",
+   "body": [
+    "The Lakers have won five straight and Doncic is averaging 36.5 points a game, per ESPN. Wembanyama is back after resting Monday and has scored at least 25 in 15 straight games, per CBS Sports. Philadelphia hosts Houston at 7:30 PM ET without Joel Embiid or LeBron James, per Reuters. Christmas Day features Spurs at Knicks, Heat at Celtics, 76ers at Lakers and Thunder at Timberwolves, per Basketball Reference."
+   ],
+   "cardAngle": "Big national games keep star cards in front of buyers.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401910184"
     },
     {
      "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/schedule/20261222/"
+     "url": "https://www.cbssports.com/nba/news/victor-wembanyama-returns-as-surging-spurs-visit-nets/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/76ers-rockets-want-right-ship-amid-frustrating-stretches--flm-2026-12-23/"
+    },
+    {
+     "name": "Basketball Reference",
+     "url": "https://www.basketball-reference.com/leagues/NBA_2027_games-december.html"
     }
    ]
   },
   {
-   "id": "nvgk-1222",
-   "date": "2026-12-22",
-   "league": "NHL",
+   "id": "nnfl-1223",
+   "date": "2026-12-23",
+   "league": "NFL",
    "teams": [
-    "nhl-vegas-golden-knights",
-    "nhl-carolina-hurricanes"
+    "nfl-philadelphia-eagles",
+    "nfl-cincinnati-bengals",
+    "nfl-chicago-bears",
+    "nfl-green-bay-packers"
    ],
    "players": [
-    "Mitch Marner",
-    "Mark Stone"
+    "Saquon Barkley",
+    "Joe Burrow",
+    "Colston Loveland",
+    "Micah Parsons"
    ],
-   "headline": "Marner scores twice as Vegas beats Carolina 4-1 in the Cup Final rematch",
-   "dek": "Vegas scored three times in the first 10 minutes and snapped a four-game skid.",
+   "headline": "Barkley sits again with a neck injury as the NFL heads into Christmas week",
+   "dek": "Texans at Eagles opens Week 16 on Thursday night.",
    "body": [
-    "Adin Hill made 34 saves, per NHL.com. Carolina is 27-6-3, per NHL.com and ESPN."
+    "Barkley and Jalen Carter did not practice Tuesday, per NFL.com. Joe Burrow was limited with a rib injury, and Chase Brown's Week 16 status is in doubt with an ankle sprain, per NBC Sports. Colston Loveland was limited in his first practice since his Thanksgiving knee injury, per Newsday, and Micah Parsons was a full participant before Friday's Packers-Bears game. Jayden Daniels was also a full participant, per NFL.com."
    ],
-   "cardAngle": "Marner remains one of hockey's bigger card names.",
+   "cardAngle": "Star availability for the holiday games moves football cards.",
    "watch": [],
    "sources": [
     {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/carolina-hurricanes-vegas-golden-knights-game-recap-december-21-2026"
+     "name": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22"
     },
     {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nhl/recap/_/gameId/401892982"
-    }
-   ]
-  },
-  {
-   "id": "nnhlr-1222",
-   "date": "2026-12-22",
-   "league": "NHL",
-   "teams": [
-    "nhl-washington-capitals",
-    "nhl-toronto-maple-leafs",
-    "nhl-st-louis-blues",
-    "nhl-florida-panthers"
-   ],
-   "players": [
-    "Logan Thompson",
-    "Robert Thomas",
-    "Gavin McKenna"
-   ],
-   "headline": "Capitals blank the Leafs 3-0; Robert Thomas reaches 500 points in a 7-5 Blues win",
-   "dek": "Toronto has lost five straight and eight of its last nine.",
-   "body": [
-    "Logan Thompson made 24 saves, per NHL.com. Thomas became the sixth Blues player to reach 500 points, per NHL.com. Columbus beat Philadelphia in overtime and Vancouver beat Utah 5-1."
-   ],
-   "cardAngle": "Leafs collectors will be watching Gavin McKenna's rookie year through the skid.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-recap-december-21-2026"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/blues/news/topic/gameday/st-louis-blues-florida-panthers-game-recap-december-21-2026-x6769"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/schedule/2026-12-21"
-    }
-   ]
-  },
-  {
-   "id": "nche-1222",
-   "date": "2026-12-22",
-   "league": "Soccer",
-   "teams": [
-    "soc-chelsea",
-    "soc-aston-villa"
-   ],
-   "players": [
-    "Moises Caicedo"
-   ],
-   "headline": "Ten-man Aston Villa win 2-0 at Chelsea for a 12th straight league match unbeaten",
-   "dek": "Alysson scored both goals in the first half.",
-   "body": [
-    "Joao Gomes was sent off for a second yellow, and Alysson's red card was reduced to a yellow after VAR, per the Premier League. Villa moved up to seventh."
-   ],
-   "cardAngle": "Villa's run keeps them in the European race.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4803232/chelsea-0-2-aston-villa"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401879202"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/football/match/2026/dec/21/chelsea-v-aston-villa"
-    }
-   ]
-  },
-  {
-   "id": "nsup-1222",
-   "date": "2026-12-22",
-   "league": "Soccer",
-   "teams": [
-    "soc-inter-milan",
-    "soc-lazio",
-    "soc-athletic-club",
-    "soc-real-betis"
-   ],
-   "players": [],
-   "headline": "Today: Inter play Lazio in the Supercoppa Italiana at San Siro, 3 PM ET",
-   "dek": "It is the first Italian trophy of the season.",
-   "body": [
-    "Kickoff is 21:00 CET, per Inter. On Monday, Athletic Club beat Real Betis 2-1 at San Mames, per ESPN and BBC Sport. The Premier League returns Dec. 26 with seven Boxing Day matches, per NBC Sports."
-   ],
-   "cardAngle": "A trophy match in Italy, with Premier League football back on Saturday.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Inter",
-     "url": "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401928184/lazio-internazionale"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club"
+     "name": "AP",
+     "url": "https://apnews.com/33fe52eb5e5cef3d24f699107da129e2"
     },
     {
      "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives"
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chase-browns-week-16-status-in-doubt-due-to-ankle-sprain"
+    },
+    {
+     "name": "Newsday",
+     "url": "https://www.newsday.com/sports/football/colston-loveland-bears-o70211"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-listed-as-full-christian-watson-limited-on-tuesday-injury-report"
     }
    ]
   },
   {
-   "id": "nmlb-1222",
-   "date": "2026-12-22",
-   "league": "MLB",
-   "teams": [],
+   "id": "ndals-1223",
+   "date": "2026-12-23",
+   "league": "NHL",
+   "teams": [
+    "nhl-dallas-stars",
+    "nhl-calgary-flames",
+    "nhl-los-angeles-kings",
+    "nhl-minnesota-wild"
+   ],
    "players": [
-    "Trevor Bauer"
+    "Jason Robertson",
+    "Adrian Kempe"
    ],
-   "headline": "Mexico and Venezuela open roster spots for MLB players during the lockout",
-   "dek": "Mexican League teams can add up to six; Venezuelan teams up to four.",
+   "headline": "Stars lose Jason Robertson to a lower-body injury; Kempe's hat trick powers a 9-3 Kings win",
+   "dek": "Robertson scored his team-high 19th goal before leaving late in the first period.",
    "body": [
-    "Both seasons start April 17. MLB wants a $258.2 million hard cap for 2028, and talks are not expected to resume until January, per AP. The lockout has also put the Jan. 15 international signing period on hold, per Fox Sports Radio."
+    "Dallas beat Calgary 5-2, and coach Glen Gulutzan said Robertson took a hit and will be evaluated Wednesday, per AP. Adrian Kempe had a career-high five points as Los Angeles scored nine for the first time since 2016, per NHL.com and AP. The NHL is off until Dec. 27 for the holiday break."
    ],
-   "cardAngle": "A longer lockout could thin out the 2027 baseball release calendar.",
+   "cardAngle": "Robertson's update today is the hockey injury to watch.",
    "watch": [],
    "sources": [
     {
      "name": "AP",
-     "url": "https://www.clickondetroit.com/sports/2026/12/21/mexico-and-venezuela-open-roster-spots-for-big-leaguers-while-mlb-is-locked-out/"
+     "url": "https://apnews.com/article/stars-flames-score-jason-robertson-28bb3db427ee4e44a2d3e7a562fc84ec"
     },
     {
-     "name": "Fox Sports Radio",
-     "url": "https://foxsportsradionewjersey.com/2026/12/21/mlb-lockout-puts-jan-15-international-signing-period-on-hold/"
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/kings-wild-score-3e3749d13ab7986c6c1292eb0da24ee8"
     }
    ]
   },
   {
-   "id": "ntgl-1222",
-   "date": "2026-12-22",
+   "id": "nnhl-1223",
+   "date": "2026-12-23",
+   "league": "NHL",
+   "teams": [
+    "nhl-new-york-islanders",
+    "nhl-boston-bruins",
+    "nhl-anaheim-ducks",
+    "nhl-vegas-golden-knights",
+    "nhl-toronto-maple-leafs",
+    "nhl-detroit-red-wings"
+   ],
+   "players": [
+    "Matthew Schaefer",
+    "Cutter Gauthier",
+    "Auston Matthews"
+   ],
+   "headline": "Schaefer scores on his first two shifts; Gauthier reaches 30 goals; the Leafs lose a sixth straight",
+   "dek": "Islanders 5, Bruins 2. Ducks 3, Golden Knights 1. Red Wings 6, Maple Leafs 3.",
+   "body": [
+    "Matthew Schaefer's two goals came in the first 2:32, per NHL.com. Cutter Gauthier scored his 30th and 31st goals in his 38th game, the second-fastest to 30 in Ducks history, per AP. Toronto has lost six straight and nine of 10, per NHL.com."
+   ],
+   "cardAngle": "Gauthier is up 11.5% over the past week in our Weekly Movers.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/boston-bruins-new-york-islanders-game-recap-december-22-2026"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/ducks-golden-knights-score-572456c0f3a21001108129d4d3ae7391"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/vegas-golden-knights-anaheim-ducks-game-recap-december-22-2026"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/toronto-maple-leafs-detroit-red-wings-game-recap-december-22-2026"
+    }
+   ]
+  },
+  {
+   "id": "nlaz-1223",
+   "date": "2026-12-23",
+   "league": "Soccer",
+   "teams": [
+    "soc-lazio",
+    "soc-inter-milan"
+   ],
+   "players": [],
+   "headline": "Isaksen scores twice as Lazio beat Inter 2-1 to win the Supercoppa Italiana",
+   "dek": "It is Gennaro Gattuso's first trophy as Lazio coach.",
+   "body": [
+    "Gustav Isaksen scored in the 29th and 56th minutes at San Siro, and Inter's goal came in the 76th, per Inter. ESPN reports it is Lazio's sixth Supercoppa. Today, Cristiano Ronaldo's Al-Nassr face Al-Ahli in the Saudi Super Cup final in Kuwait City; Ronaldo is on 991 career goals, per USA Today."
+   ],
+   "cardAngle": "Ronaldo's march toward 1,000 goals keeps him in the news.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Inter",
+     "url": "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/sports/soccer/2026/12/22/al-nassr-al-ahli-how-to-watch-ronaldo-saudi-super-cup-final/93350358007/"
+    }
+   ]
+  },
+  {
+   "id": "npl-1223",
+   "date": "2026-12-23",
+   "league": "Soccer",
+   "teams": [
+    "soc-manchester-united",
+    "soc-manchester-city"
+   ],
+   "players": [],
+   "headline": "Manchester United will be bottom of the table at Christmas for the first time in 90 years",
+   "dek": "The Premier League's festive fixtures start Dec. 26.",
+   "body": [
+    "United play Nottingham Forest on Dec. 27, per NBC Sports. Manchester City's appeal hearing has ended, with a verdict expected by the end of January, per Yahoo Sports."
+   ],
+   "cardAngle": "A relegation fight at United would be a major story in Europe.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/news/bottom-at-christmas-but-did-manchester-united-show-they-are-capable-of-a-great-escape-against-relegation"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://ca.sports.yahoo.com/news/man-city-appeal-hearing-concludes-085818889.html"
+    }
+   ]
+  },
+  {
+   "id": "nmlb-1223",
+   "date": "2026-12-23",
+   "league": "MLB",
+   "teams": [],
+   "players": [],
+   "headline": "MLB lockout talks stay on hold until January as House Democrats press the league",
+   "dek": "Mexican and Venezuelan winter leagues have opened roster spots for locked-out players.",
+   "body": [
+    "Mexico's teams can add up to six MLB players and Venezuela's up to four, per Reuters and CBS Sports. Lawmakers set a Dec. 23 deadline for answers from Commissioner Rob Manfred, per Politico. Spring training is scheduled for Feb. 9."
+   ],
+   "cardAngle": "A long lockout could thin out 2027 baseball products.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/mexican-venezuelan-leagues-allow-mlb-players-2027--flm-2026-12-22/"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-international-leagues-mexico-venezuela/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/22/mlb-lockout-baseball-washington-problem-01221388"
+    }
+   ]
+  },
+  {
+   "id": "ngolf-1223",
+   "date": "2026-12-23",
    "league": "Golf",
    "teams": [
     "golf-pga-tour"
    ],
    "players": [
-    "Tiger Woods",
-    "Max Homa",
-    "Justin Rose"
+    "Tiger Woods"
    ],
-   "headline": "Tiger Woods will play in TGL's season opener on Dec. 27",
-   "dek": "Jupiter Links face Los Angeles Golf Club at 3 PM ET on ABC.",
+   "headline": "Tiger Woods faces a Wednesday deadline on his one-time career money list exemption",
+   "dek": "Using it would point to a bigger 2027 schedule.",
    "body": [
-    "Woods missed TGL's 2026 regular season and played only in the final, per Golf Channel. He finished last at the Hero in the Bahamas this month."
+    "To carry the exemption into the 2028 Championship Series, a player must play at least 15 PGA Tour events in 2027, per Golfweek. Separately, Golf Channel reports LIV Golf has been denied world ranking points for 2027. Woods plays TGL's opener on Dec. 27."
    ],
-   "cardAngle": "Any Tiger appearance gets collectors talking.",
+   "cardAngle": "More Tiger starts would be big news for golf collectors.",
    "watch": [],
    "sources": [
+    {
+     "name": "Golfweek",
+     "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/22/tiger-woods-faces-pga-tour-exemption-deadline-for-2027-season-career-money-list-exemption/93347009007/"
+    },
+    {
+     "name": "Golf Channel",
+     "url": "https://www.golfchannel.com/news/news/liv-golf-denied-official-world-golf-ranking-points-for-2027"
+    },
     {
      "name": "Golf Channel",
      "url": "https://www.golfchannel.com/news/news/tgl-2027-season-kicks-off-two-days-after-christmas"
-    },
-    {
-     "name": "Belleville News-Democrat",
-     "url": "https://www.bnd.com/sports/golf/article318654592.html"
     }
    ]
   },
   {
-   "id": "nwnba-1222",
-   "date": "2026-12-22",
+   "id": "nwnba-1223",
+   "date": "2026-12-23",
    "league": "WNBA",
-   "teams": [
-    "wnba-chicago-sky",
-    "wnba-las-vegas-aces"
-   ],
+   "teams": [],
    "players": [
-    "A'ja Wilson"
+    "Sophie Cunningham"
    ],
-   "headline": "Chicago Sky hire Roneeka Hodges as associate head coach",
-   "dek": "Hodges was part of the Liberty's 2024 title staff.",
+   "headline": "Sophie Cunningham questions the WNBA's commissioner shortlist",
+   "dek": "Cathy Engelbert retires Dec. 31, with Mark Tatum as interim commissioner.",
    "body": [
-    "She spent the last two seasons with Connecticut, per ABC7 Chicago. A'ja Wilson and Bam Adebayo announced their engagement and that they are expecting, per NBC Sports and WPXI."
+    "Cunningham publicly questioned the reported list of candidates, per Yahoo Sports."
    ],
-   "cardAngle": "Wilson's 2027 status is the big WNBA card question.",
+   "cardAngle": "League leadership is a long-term factor for the WNBA card market.",
    "watch": [],
    "sources": [
     {
-     "name": "ABC7 Chicago",
-     "url": "https://abc7chicago.com/post/chicago-sky-hire-ex-wnba-player-assistant-roneeka-hodges-associate-head-coach/20185508/"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/watch/wnba/what-could-aja-wilsons-pregnancy-mean-for-five-time-mvp-las-vegas-aces"
-    },
-    {
-     "name": "WPXI",
-     "url": "https://www.wpxi.com/news/trending/aja-wilson-bam-adebayo-announce-theyre-expecting/OY7P57RE7RFWZKFANA44UHQ7AY/"
-    }
-   ]
-  },
-  {
-   "id": "nduke-1222",
-   "date": "2026-12-22",
-   "league": "College",
-   "teams": [
-    "college-duke"
-   ],
-   "players": [],
-   "headline": "No. 6 Duke beats No. 16 Texas Tech 68-48 at Madison Square Garden",
-   "dek": "Boozer had 17 points and 7 assists.",
-   "body": [
-    "John Blackwell added 15, per Texas Tech Athletics."
-   ],
-   "cardAngle": "Boozer is one of college basketball's top prospects for collectors.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Texas Tech Athletics",
-     "url": "https://texastech.com/news/2026/12/21/mens-basketball-no-16-tech-falls-to-no-6-duke-at-msg"
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-questions-wnba-commissioner-112212223.html"
     }
    ]
   }

@@ -1,198 +1,212 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 23,
- "date": "2026-12-22",
- "dateLabel": "Tuesday, December 22, 2026",
+ "number": 24,
+ "date": "2026-12-23",
+ "dateLabel": "Wednesday, December 23, 2026",
  "readMinutes": 12,
- "headline": "A $5.55 million Jordan, a Patriots stunner in Kansas City, and Flagg vs. Curry tonight",
- "dek": "Heritage sold a signed 1997 Upper Deck Game Jersey Michael Jordan for $5,551,000, and Fanatics warned that the lockout could cut 2027 baseball products. Tommy DeVito beat the Chiefs with 8 seconds left, Doncic scored 39, and 10-man Villa won at Chelsea. Tonight: Flagg meets Curry, Inter play Lazio for the Supercoppa, and Topps Chrome Marvel Studios drops Wednesday.",
+ "headline": "Dybantsa fronts Topps Chrome, PSA crowns Ohtani, and three products drop today",
+ "dek": "AJ Dybantsa is the 2026-27 Topps Chrome Basketball cover athlete, and PSA says Shohei Ohtani passed Michael Jordan as its most-graded athlete. Cooper Flagg scored 29 against a Curry-less Warriors, Lazio won the Supercoppa, and the Stars lost Jason Robertson. Today: Topps Chrome Marvel Studios, Stadium Club Football and Black and White Baseball release, and Doncic meets Jokic tonight.",
  "tonight": {
-  "label": "Tuesday, Dec 22 · Today & tonight",
+  "label": "Wednesday, Dec 23 · Today & tonight",
   "games": [
    {
     "league": "Soccer",
-    "game": "Inter vs. Lazio (Supercoppa Italiana)",
-    "start": "2026-12-22T15:00:00-05:00",
-    "time": "3:00 PM ET",
-    "tv": "CBS Sports Network/Paramount+",
-    "stakes": "A trophy at San Siro.",
-    "teams": [
-     "soc-inter-milan",
-     "soc-lazio"
-    ],
-    "players": [],
-    "angle": "Inter are one of Italy's biggest club card markets.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Inter",
-      "url": "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026"
-     },
-     {
-      "label": "ESPN",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401928184/lazio-internazionale"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Maple Leafs at Red Wings",
-    "start": "2026-12-22T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "",
-    "stakes": "Toronto tries to end a five-game skid.",
-    "teams": [
-     "nhl-toronto-maple-leafs",
-     "nhl-detroit-red-wings"
-    ],
+    "game": "Al-Ahli vs. Al-Nassr (Saudi Super Cup final)",
+    "start": "2026-12-23T11:00:00-05:00",
+    "time": "11:00 AM ET",
+    "tv": "FS2",
+    "stakes": "A rematch of last year’s final, in Kuwait City.",
+    "teams": [],
     "players": [
-     "Gavin McKenna",
-     "Auston Matthews"
+     "Cristiano Ronaldo"
     ],
-    "angle": "McKenna is one of hockey's top rookie card names.",
+    "angle": "Ronaldo is chasing goal No. 992.",
     "cards": [],
     "links": [
      {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-21"
+      "label": "101 Great Goals",
+      "url": "https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge/"
      },
      {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Bruins at Islanders",
-    "start": "2026-12-22T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "",
-    "stakes": "Matthew Schaefer is coming off a two-goal night.",
-    "teams": [
-     "nhl-boston-bruins",
-     "nhl-new-york-islanders"
-    ],
-    "players": [
-     "Matthew Schaefer"
-    ],
-    "angle": "Schaefer is a young defenseman collectors watch.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-21"
-     },
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Devils at Rangers",
-    "start": "2026-12-22T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "",
-    "stakes": "A Hudson River rivalry before the holiday break.",
-    "teams": [
-     "nhl-new-jersey-devils",
-     "nhl-new-york-rangers"
-    ],
-    "players": [],
-    "angle": "A rivalry game in a big market.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-21"
-     },
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
+      "label": "USA Today",
+      "url": "https://www.usatoday.com/story/sports/soccer/2026/12/22/al-nassr-al-ahli-how-to-watch-ronaldo-saudi-super-cup-final/93350358007/"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Pistons at Thunder",
-    "start": "2026-12-22T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "NBC",
-    "stakes": "Detroit is without Cade Cunningham; Oklahoma City has won four of five.",
+    "game": "Cavaliers at Wizards",
+    "start": "2026-12-23T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "",
+    "stakes": "Washington plays a night after beating Toronto.",
     "teams": [
-     "nba-detroit-pistons",
-     "nba-oklahoma-city-thunder"
+     "nba-cleveland-cavaliers",
+     "nba-washington-wizards"
+    ],
+    "players": [
+     "AJ Dybantsa"
+    ],
+    "angle": "Dybantsa’s first game as the Topps Chrome cover athlete.",
+    "cards": [],
+    "links": [
+     {
+      "label": "AP",
+      "url": "https://apnews.com/aa2e2a98c03a9352fae181c37ced0424"
+     },
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261223/"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Rockets at 76ers",
+    "start": "2026-12-23T19:30:00-05:00",
+    "time": "7:30 PM ET",
+    "tv": "Prime Video",
+    "stakes": "Philadelphia is without Joel Embiid and LeBron James.",
+    "teams": [
+     "nba-houston-rockets",
+     "nba-philadelphia-76ers"
+    ],
+    "players": [
+     "Tyrese Maxey",
+     "Alperen Sengun"
+    ],
+    "angle": "Two teams trying to snap slides.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/basketball/76ers-rockets-want-right-ship-amid-frustrating-stretches--flm-2026-12-23/"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Spurs at Nets",
+    "start": "2026-12-23T19:30:00-05:00",
+    "time": "7:30 PM ET",
+    "tv": "",
+    "stakes": "Wembanyama returns after a rest night.",
+    "teams": [
+     "nba-san-antonio-spurs",
+     "nba-brooklyn-nets"
+    ],
+    "players": [
+     "Victor Wembanyama"
+    ],
+    "angle": "Wembanyama has 15 straight games of 25 or more.",
+    "cards": [],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/victor-wembanyama-returns-as-surging-spurs-visit-nets/"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Thunder at Pelicans",
+    "start": "2026-12-23T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "",
+    "stakes": "Oklahoma City is coming off a loss to Detroit.",
+    "teams": [
+     "nba-oklahoma-city-thunder",
+     "nba-new-orleans-pelicans"
     ],
     "players": [
      "Shai Gilgeous-Alexander"
     ],
-    "angle": "Gilgeous-Alexander on national TV.",
+    "angle": "Gilgeous-Alexander scored 31 last night.",
     "cards": [],
     "links": [
      {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/isaiah-joe-ailing-pistons-looking-first-win-4-plus-seasons-thunder--flm-2026-12-22/"
+      "label": "AP",
+      "url": "https://apnews.com/aa2e2a98c03a9352fae181c37ced0424"
      },
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261222/"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Golden Knights at Ducks",
-    "start": "2026-12-22T21:30:00-05:00",
-    "time": "9:30 PM ET",
-    "tv": "",
-    "stakes": "Vegas plays a night after beating Carolina.",
-    "teams": [
-     "nhl-vegas-golden-knights",
-     "nhl-anaheim-ducks"
-    ],
-    "players": [
-     "Mitch Marner"
-    ],
-    "angle": "Marner is coming off a two-goal game.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-21"
-     },
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/general-news-fe2d0e6578949a16e8edcae81aeda692"
+      "url": "https://www.cbssports.com/nba/schedule/20261223/"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Mavericks at Warriors",
-    "start": "2026-12-22T22:30:00-05:00",
-    "time": "10:30 PM ET",
-    "tv": "NBC",
-    "stakes": "Cooper Flagg faces Stephen Curry for the third time.",
+    "game": "Nuggets at Lakers",
+    "start": "2026-12-23T22:00:00-05:00",
+    "time": "10:00 PM ET",
+    "tv": "Prime Video",
+    "stakes": "The Lakers go for six straight.",
     "teams": [
-     "nba-dallas-mavericks",
-     "nba-golden-state-warriors"
+     "nba-denver-nuggets",
+     "nba-los-angeles-lakers"
     ],
     "players": [
-     "Cooper Flagg",
-     "Stephen Curry"
+     "Luka Doncic",
+     "Nikola Jokic"
     ],
-    "angle": "Flagg is one of the most collected young players in basketball.",
+    "angle": "Doncic is one of basketball’s top card names.",
+    "cards": [
+     "p-luka-doncic"
+    ],
+    "links": [
+     {
+      "label": "ESPN",
+      "url": "https://www.espn.com/nba/preview/_/gameId/401910184"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Mavericks at Kings",
+    "start": "2026-12-23T22:00:00-05:00",
+    "time": "10:00 PM ET",
+    "tv": "",
+    "stakes": "Dallas plays the second night of a back-to-back.",
+    "teams": [
+     "nba-dallas-mavericks",
+     "nba-sacramento-kings"
+    ],
+    "players": [
+     "Cooper Flagg"
+    ],
+    "angle": "Flagg is coming off 29 points.",
     "cards": [],
     "links": [
      {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
+      "label": "AP",
+      "url": "https://apnews.com/aa2e2a98c03a9352fae181c37ced0424"
      },
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261222/"
+      "url": "https://www.cbssports.com/nba/schedule/20261223/"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Warriors at Clippers",
+    "start": "2026-12-23T22:30:00-05:00",
+    "time": "10:30 PM ET",
+    "tv": "",
+    "stakes": "Curry and Green are listed out.",
+    "teams": [
+     "nba-golden-state-warriors",
+     "nba-la-clippers"
+    ],
+    "players": [
+     "Stephen Curry"
+    ],
+    "angle": "Curry is 10 points from 27,000.",
+    "cards": [],
+    "links": [
+     {
+      "label": "ABC7",
+      "url": "https://abc7news.com/post/los-angeles-faces-golden-state-aims-break-home-losing-streak/20190027/"
      }
     ]
    }
@@ -201,31 +215,31 @@ window.BPM_EDITION = {
  "quick": [
   {
    "tag": "Market",
-   "text": "Signed 1997 Upper Deck Game Jersey Jordan 14/23 sold for $5,551,000 at Heritage.",
+   "text": "Dybantsa is the 2026-27 Topps Chrome Basketball cover athlete; release listed for Jan. 22.",
    "links": [
     {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
+     "label": "Heavy",
+     "url": "https://heavy.com/sports/cards/aj-dybantsa-topps-chrome-basketball/"
     }
    ]
   },
   {
-   "tag": "Football",
-   "text": "Patriots 23, Chiefs 20: DeVito wins it with 8 seconds left. New England takes the No. 7 seed.",
+   "tag": "Market",
+   "text": "PSA 2026: Ohtani 483,030 graded, Jordan 454,110, Flagg 308,730. Basketball grading up 41.2%.",
    "links": [
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/chiefs-vs-patriots-live-updates-score-highlights/live/"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/collectibles/articles/psa-reveals-major-shift-sports-012120688.html"
     }
    ]
   },
   {
    "tag": "Basketball",
-   "text": "Mavericks at Warriors, 10:30 PM ET on NBC: Flagg vs. Curry.",
+   "text": "Nuggets at Lakers, 10 PM ET on Prime Video: Doncic vs. Jokic.",
    "links": [
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401910184"
     }
    ]
   }
@@ -278,45 +292,49 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "A record for a Jordan-only card",
-   "body": "The signed Game Jersey Jordan, pulled by a 9-year-old in 1998, sold for $5,551,000. Heritage's sale closed at $30.16 million.",
+   "title": "Dybantsa becomes the face of Chrome",
+   "body": "Topps put the No. 1 pick on the 2026-27 Topps Chrome Basketball box. First Day Issue boxes started at $3,500 in a Dutch auction, and preorders for the wider release open Dec. 29.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Cover status keeps Dybantsa at the center of the basketball release calendar.",
+   "links": [
+    {
+     "label": "Heavy",
+     "url": "https://heavy.com/sports/cards/aj-dybantsa-topps-chrome-basketball/"
+    }
+   ]
+  },
+  {
+   "title": "Basketball is grading’s growth story",
+   "body": "PSA graded about 2.6 million basketball cards in 2026, up 41.2%, and Flagg ranked third among all athletes in his rookie year.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "The high end stays strong into the holidays.",
+   "effectText": "Strong grading volume points to active demand for basketball.",
    "links": [
     {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/collectibles/articles/psa-reveals-major-shift-sports-012120688.html"
     }
    ]
   },
   {
-   "title": "Lockout warning for 2027 baseball",
-   "body": "Fanatics says Topps will put out fewer 2027 baseball products, and Bowman Draft, Bowman Chrome and Chrome Update depend on a draft, signings and a season.",
+   "title": "Holiday injuries to watch",
+   "body": "Barkley missed practice again, Robertson will be evaluated today, and Curry, Embiid and LeBron James are listed out tonight.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Fewer new products could change the baseball market.",
+   "effectText": "Availability news moves star cards fastest.",
    "links": [
     {
-     "label": "Razmania",
-     "url": "https://razmania.com/trading-card/the-raz-report-december-21-2026/"
-    }
-   ]
-  },
-  {
-   "title": "Young stars in prime time",
-   "body": "Flagg and Curry meet tonight on NBC, and Dylan Harper scored 30 with Wembanyama resting.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Big national games keep young players in view.",
-   "links": [
-    {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22"
     },
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910166"
+     "label": "AP",
+     "url": "https://apnews.com/article/stars-flames-score-jason-robertson-28bb3db427ee4e44a2d3e7a562fc84ec"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/basketball/76ers-rockets-want-right-ship-amid-frustrating-stretches--flm-2026-12-23/"
     }
    ]
   }
@@ -324,73 +342,57 @@ window.BPM_EDITION = {
  "news": [
   {
    "sport": "Market",
-   "type": "Auction",
-   "time": "Weekend",
-   "title": "Signed Game Jersey Jordan sells for $5,551,000",
-   "what": "Heritage's Winter Sports sale closed at $30,156,859. A photo-matched Jordan uniform brought $1,586,000.",
+   "type": "Products",
+   "time": "Yesterday",
+   "title": "Dybantsa named Topps Chrome Basketball cover athlete",
+   "what": "First Day Issue boxes started at $3,500; Topps lists a Jan. 22 release.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "Top-end demand is strong.",
+   "effect": "watch",
+   "effectText": "A new flagship rookie face.",
    "links": [
     {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
+     "label": "Heavy",
+     "url": "https://heavy.com/sports/cards/aj-dybantsa-topps-chrome-basketball/"
+    },
+    {
+     "label": "Headline",
+     "url": "https://shopwithheadline.com/blogs/news/close-2026-12-22-aj-dybantsa-cover-athlete-2026-27-topps-chrome-basketball"
+    }
+   ]
+  },
+  {
+   "sport": "Market",
+   "type": "Grading",
+   "time": "This week",
+   "title": "PSA: Ohtani passes Jordan as most-graded athlete",
+   "what": "More than 28 million cards graded in 2026; basketball passed football.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Basketball demand is growing.",
+   "links": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/collectibles/articles/psa-reveals-major-shift-sports-012120688.html"
     }
    ]
   },
   {
    "sport": "Market",
    "type": "Products",
-   "time": "This week",
-   "title": "Fanatics: fewer 2027 baseball products if the lockout drags on",
-   "what": "No draft would mean no 2027 Bowman Draft, per CEO Mike Mahan.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Baseball's 2027 calendar is uncertain.",
-   "links": [
-    {
-     "label": "Razmania",
-     "url": "https://razmania.com/trading-card/the-raz-report-december-21-2026/"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Patriots 23, Chiefs 20",
-   "what": "DeVito 255 yards and 2 TDs, including the winner with 8 seconds left. Mahomes threw for 109 yards.",
+   "time": "Today",
+   "title": "Marvel Studios, Stadium Club Football and Black and White Baseball release",
+   "what": "Stadium Club Football returns for the first time since 2008 with one auto per hobby box.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "A big AFC playoff swing.",
+   "effectText": "A busy release day before Christmas.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap?gameId=401873139"
+     "label": "MyCardRips",
+     "url": "https://mycardrips.com/news/topps-stadium-club-football-returns-december-23/"
     },
     {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/chiefs-vs-patriots-live-updates-score-highlights/live/"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Yesterday",
-   "title": "Good news on St. Brown; Barkley misses practice",
-   "what": "St. Brown could play Monday. Barkley and Carter have neck injuries.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Star availability for Week 16.",
-   "links": [
-    {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/"
-    },
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"
+     "label": "Columbia Sports Cards",
+     "url": "https://columbiasportscard.com/blogs/hobby-headlines/topps-chrome-marvel-studios-adds-doom-packs-with-an-autograph-in-each"
     }
    ]
   },
@@ -398,15 +400,15 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Doncic 39 in a one-point Lakers win",
-   "what": "Lakers 109, Pacers 108; Los Angeles has won five straight.",
+   "title": "Flagg 29 as Dallas beats Golden State",
+   "what": "Mavericks 128, Warriors 118, with Curry, Green and Horford resting.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Doncic is rolling.",
+   "effectText": "Flagg keeps producing.",
    "links": [
     {
-     "label": "Orange County Register",
-     "url": "https://www.ocregister.com/2026/12/21/luka-doncic-powers-lakers-past-pacers-in-competitive-stamina-showcase/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910171"
     }
    ]
   },
@@ -414,23 +416,19 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Harper scores 30 as the Spurs rest Wembanyama",
-   "what": "Spurs 118, Bucks 103. Booker scored 40, and Hachimura had 23 in his Nuggets return to LA.",
+   "title": "Pistons hit 20 threes to beat the Thunder",
+   "what": "Pistons 127, Thunder 117 without Cunningham and Duren. Dybantsa scored 23 in a Wizards win.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Young guards stepping up.",
+   "effectText": "Depth wins in December.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910166"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910170"
     },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910164"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910168"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910169"
     }
    ]
   },
@@ -438,55 +436,91 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Preview",
    "time": "Tonight",
-   "title": "Flagg meets Curry at 10:30 PM ET",
-   "what": "Flagg finished his teen years with 2,165 points, second to LeBron James.",
+   "title": "Doncic vs. Jokic; Wembanyama returns",
+   "what": "15 NBA games tonight. Embiid and LeBron James are out for Philadelphia.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Prime-time showcase.",
+   "effectText": "Star matchups before Christmas.",
    "links": [
     {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401910184"
+    },
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/victor-wembanyama-returns-as-surging-spurs-visit-nets/"
+    },
+    {
      "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/cooper-flagg-stephen-curry-square-off-latest-battle-ages--flm-2026-12-22/"
+     "url": "https://www.reuters.com/sports/basketball/76ers-rockets-want-right-ship-amid-frustrating-stretches--flm-2026-12-23/"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Injury",
+   "time": "Yesterday",
+   "title": "Barkley misses practice; Burrow limited",
+   "what": "Chase Brown is in doubt for Week 16, and Loveland was limited in his return to practice.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Holiday-week availability.",
+   "links": [
+    {
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chase-browns-week-16-status-in-doubt-due-to-ankle-sprain"
+    },
+    {
+     "label": "Newsday",
+     "url": "https://www.newsday.com/sports/football/colston-loveland-bears-o70211"
     }
    ]
   },
   {
    "sport": "Hockey",
-   "type": "Game",
+   "type": "Injury",
    "time": "Last night",
-   "title": "Marner twice as Vegas beats Carolina",
-   "what": "Vegas 4, Carolina 1. Capitals blank the Leafs; Toronto has lost five straight.",
+   "title": "Stars lose Robertson; Kempe hat trick",
+   "what": "Robertson will be evaluated today. Kings 9, Wild 3. Gauthier reached 30 goals.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Leafs skid continues.",
+   "effect": "watch",
+   "effectText": "Robertson update pending.",
    "links": [
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/carolina-hurricanes-vegas-golden-knights-game-recap-december-21-2026"
+     "label": "AP",
+     "url": "https://apnews.com/article/stars-flames-score-jason-robertson-28bb3db427ee4e44a2d3e7a562fc84ec"
     },
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-recap-december-21-2026"
+     "url": "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/ducks-golden-knights-score-572456c0f3a21001108129d4d3ae7391"
     }
    ]
   },
   {
    "sport": "Soccer",
    "type": "Game",
-   "time": "Yesterday",
-   "title": "10-man Villa win 2-0 at Chelsea",
-   "what": "Alysson scored twice; Villa are unbeaten in 12. Inter play Lazio for the Supercoppa today at 3 PM ET.",
+   "time": "Last night",
+   "title": "Lazio beat Inter for the Supercoppa",
+   "what": "Isaksen scored twice in a 2-1 win at San Siro. Al-Nassr play Al-Ahli for the Saudi Super Cup today.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Villa keep climbing.",
+   "effectText": "A trophy for Gattuso.",
    "links": [
     {
-     "label": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4803232/chelsea-0-2-aston-villa"
+     "label": "Inter",
+     "url": "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27"
     },
     {
-     "label": "Inter",
-     "url": "https://www.inter.it/en/news/inter-lazio-previous-supercoppa-italiana-2026"
+     "label": "USA Today",
+     "url": "https://www.usatoday.com/story/sports/soccer/2026/12/22/al-nassr-al-ahli-how-to-watch-ronaldo-saudi-super-cup-final/93350358007/"
     }
    ]
   },
@@ -494,47 +528,51 @@ window.BPM_EDITION = {
    "sport": "Baseball",
    "type": "League",
    "time": "Yesterday",
-   "title": "Mexico and Venezuela open roster spots during lockout",
-   "what": "Talks are not expected to resume until January.",
+   "title": "Lockout talks on hold until January",
+   "what": "Lawmakers asked MLB for answers by Dec. 23.",
    "cards": [],
    "effect": "bearish",
    "effectText": "Baseball products wait on a deal.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://www.clickondetroit.com/sports/2026/12/21/mexico-and-venezuela-open-roster-spots-for-big-leaguers-while-mlb-is-locked-out/"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/mexican-venezuelan-leagues-allow-mlb-players-2027--flm-2026-12-22/"
+    },
+    {
+     "label": "Politico",
+     "url": "https://www.politico.com/news/2026/12/22/mlb-lockout-baseball-washington-problem-01221388"
     }
    ]
   },
   {
    "sport": "Golf",
-   "type": "Event",
-   "time": "Dec 27",
-   "title": "Tiger Woods will play TGL's opener",
-   "what": "Jupiter Links vs. Los Angeles Golf Club at 3 PM ET on ABC.",
+   "type": "Tour",
+   "time": "Today",
+   "title": "Tiger Woods exemption deadline",
+   "what": "Woods must tell the PGA Tour today whether he will use his career money list exemption.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Tiger draws attention.",
+   "effectText": "A sign of how much Tiger will play.",
    "links": [
     {
-     "label": "Golf Channel",
-     "url": "https://www.golfchannel.com/news/news/tgl-2027-season-kicks-off-two-days-after-christmas"
+     "label": "Golfweek",
+     "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/22/tiger-woods-faces-pga-tour-exemption-deadline-for-2027-season-career-money-list-exemption/93347009007/"
     }
    ]
   },
   {
    "sport": "WNBA",
-   "type": "Team",
+   "type": "League",
    "time": "Yesterday",
-   "title": "Sky hire Roneeka Hodges as associate head coach",
-   "what": "She was on the Liberty's 2024 title staff.",
+   "title": "Cunningham questions the commissioner shortlist",
+   "what": "Engelbert retires Dec. 31; Mark Tatum is interim.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Offseason staffing.",
+   "effectText": "Leadership change ahead.",
    "links": [
     {
-     "label": "ABC7 Chicago",
-     "url": "https://abc7chicago.com/post/chicago-sky-hire-ex-wnba-player-assistant-roneeka-hodges-associate-head-coach/20185508/"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-questions-wnba-commissioner-112212223.html"
     }
    ]
   }
@@ -580,25 +618,30 @@ window.BPM_EDITION = {
  "watch": [
   {
    "when": "Today",
-   "time": "3:00 PM ET",
-   "what": "Inter vs. Lazio, Supercoppa Italiana",
-   "why": "First Italian trophy of the season"
+   "time": "11:00 AM ET",
+   "what": "Al-Ahli vs. Al-Nassr, Saudi Super Cup final",
+   "why": "Ronaldo is on 991 career goals"
   },
   {
    "when": "Today",
-   "time": "10:30 PM ET",
-   "what": "Mavericks at Warriors",
-   "why": "Flagg vs. Curry on NBC"
+   "what": "Topps Chrome Marvel Studios, Topps Stadium Club Football and Topps Black and White Baseball",
+   "why": "Release day"
   },
   {
-   "when": "Wed Dec 23",
-   "what": "Topps Chrome Marvel Studios, Topps Stadium Club Football and Topps Black and White Baseball",
-   "why": "Next release day"
+   "when": "Today",
+   "time": "10:00 PM ET",
+   "what": "Nuggets at Lakers",
+   "why": "Doncic vs. Jokic on Prime Video"
+  },
+  {
+   "when": "Thu Dec 24",
+   "what": "Texans at Eagles",
+   "why": "Week 16 opens on Christmas Eve"
   },
   {
    "when": "Fri Dec 25",
-   "what": "Packers at Bears",
-   "why": "Christmas Day football"
+   "what": "NBA and NFL Christmas Day games",
+   "why": "Spurs at Knicks, Packers at Bears and more"
   }
  ],
  "releases": [
@@ -611,8 +654,16 @@ window.BPM_EDITION = {
    "name": "Topps Black and White Baseball (moved from Dec 16)"
   },
   {
+   "date": "2026-12-23",
+   "name": "Topps Chrome Marvel Studios"
+  },
+  {
    "date": "2027-01-13",
    "name": "Bowman Draft Baseball (pre-orders open Dec 15)"
+  },
+  {
+   "date": "2027-01-22",
+   "name": "Topps Chrome Basketball (pre-orders open Dec 29)"
   }
  ],
  "releasesSource": {
@@ -622,6 +673,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 23,
+  "date": "2026-12-22",
+  "dateLabel": "Tue, Dec 22, 2026",
+  "headline": "A $5.55 million Jordan, a Patriots stunner in Kansas City, and Flagg vs. Curry tonight",
+  "tags": [
+   "Heritage Jordan",
+   "Patriots stun Chiefs",
+   "Flagg vs. Curry"
+  ]
+ },
  {
   "number": 22,
   "date": "2026-12-21",

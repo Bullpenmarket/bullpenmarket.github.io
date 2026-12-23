@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2126,7 +2126,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Non-sport",
    "date": "2026-12-23",
-   "dateNote": "Releases Wed, Dec 23 at 1 PM ET, per Breaking Analytics. WaxStat shows a presale average market price of $629.95 per hobby box as of Dec 22. Release dates can move.",
+   "dateNote": "Releases today, Dec 23, at 1 PM ET, per Breaking Analytics. WaxStat did not show an average market price this morning. Release dates can move.",
    "summary": "A 200-card Chrome set built around the Marvel Studios films, with Avengers: Doomsday Doctor Doom chase cards and actor autographs.",
    "formats": [
     {
@@ -2178,6 +2178,12 @@ window.BPM_DROPS = {
      "q": "2026 Topps Chrome Marvel Studios Doom Mask",
      "detail": "Layered shadowbox design.",
      "s": 0
+    },
+    {
+     "card": "Doom Pack autograph parallels",
+     "q": "2026 Topps Chrome Marvel Studios Doom Pack autograph",
+     "detail": "Each hobby Doom Pack has one autograph parallel; signers include Chris Evans, Ian McKellen, Pedro Pascal and Florence Pugh, per Columbia Sports Cards.",
+     "s": 1
     }
    ],
    "odds": [
@@ -2212,6 +2218,10 @@ window.BPM_DROPS = {
     {
      "name": "WaxStat",
      "url": "https://www.waxstat.com/boxes/2026-topps-chrome-marvel-studios-hobby-box"
+    },
+    {
+     "name": "Columbia Sports Cards",
+     "url": "https://columbiasportscard.com/blogs/hobby-headlines/topps-chrome-marvel-studios-adds-doom-packs-with-an-autograph-in-each"
     }
    ],
    "checklistSrc": "Beckett"
@@ -2484,7 +2494,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-23",
-   "dateNote": "Moved from Dec 16 to Dec 23 on the Topps release calendar, per Breaking Analytics, Steel City Collectibles and Cardsmiths. Dates can move.",
+   "dateNote": "Releases today, Dec 23, after moving from Dec 16 on the Topps release calendar, per Breaking Analytics, Steel City Collectibles and Cardsmiths.",
    "summary": "A black-and-white themed baseball release in hobby and hobby lite formats.",
    "formats": [
     {
@@ -2872,6 +2882,99 @@ window.BPM_DROPS = {
     {
      "name": "Filthbomb Breaks",
      "url": "https://filthbombbreaks.com/guides/2026-topps-triumphant-tennis"
+    }
+   ]
+  },
+  {
+   "id": "topps-stadium-club-fb-26",
+   "name": "2026 Topps Stadium Club Football",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Football",
+   "date": "2026-12-23",
+   "dateNote": "Releases today, Dec 23. The first Topps Stadium Club NFL set since 2008, per MyCardRips. Mega boxes are listed for Jan 6, 2027.",
+   "summary": "Stadium Club returns to football with a 300-card base set that includes 100 rookies.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "$169.99 (presale, per MyCardRips)",
+     "contents": "16 packs of 8 cards, 1 autograph per box.",
+     "s": 1
+    },
+    {
+     "name": "Mega Box",
+     "price": "$49.99 (listed, per MyCardRips)",
+     "contents": "No autograph promised. Listed for Jan 6, 2027.",
+     "s": 2
+    }
+   ],
+   "chase": [
+    {
+     "card": "Beam Team",
+     "q": "2026 Topps Stadium Club Football Beam Team",
+     "detail": "A 20-card short-print insert that returns from the 1990s Stadium Club era, per MyCardRips.",
+     "s": 1
+    }
+   ],
+   "odds": [],
+   "names": [
+    "Fernando Mendoza",
+    "Jeremiyah Love"
+   ],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "MyCardRips",
+     "url": "https://mycardrips.com/news/topps-stadium-club-football-returns-december-23/"
+    }
+   ]
+  },
+  {
+   "id": "topps-chrome-bk-2627",
+   "name": "2026-27 Topps Chrome Basketball",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Basketball",
+   "date": "2027-01-22",
+   "dateNote": "Upcoming: Topps lists Jan 22, 2027 on its First Day Issue page, per Heavy. Preorders for the wider release open Dec 29. Release dates can move.",
+   "summary": "AJ Dybantsa is the cover athlete. First Day Issue boxes went to a Dutch auction on Dec 22.",
+   "formats": [
+    {
+     "name": "First Day Issue Box",
+     "price": "Dutch auction starting at $3,500 (per Heavy)",
+     "contents": "12 packs, 132 cards, 3 autographs and 2 exclusive First Day Issue Refractors.",
+     "s": 1
+    },
+    {
+     "name": "Hobby Box",
+     "price": "Not announced",
+     "contents": "Packaging advertises 1 autograph per box.",
+     "s": 2
+    }
+   ],
+   "chase": [
+    {
+     "card": "First Day Issue exclusive autographs",
+     "q": "2026-27 Topps Chrome Basketball First Day Issue autograph",
+     "detail": "One of the three autographs in each First Day Issue box is a Black/Orange /13 or Molten Mercury /18, per Heavy.",
+     "s": 1
+    }
+   ],
+   "odds": [],
+   "names": [
+    "AJ Dybantsa"
+   ],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Heavy",
+     "url": "https://heavy.com/sports/cards/aj-dybantsa-topps-chrome-basketball/"
+    },
+    {
+     "name": "Headline",
+     "url": "https://shopwithheadline.com/blogs/news/close-2026-12-22-aj-dybantsa-cover-athlete-2026-27-topps-chrome-basketball"
     }
    ]
   }
