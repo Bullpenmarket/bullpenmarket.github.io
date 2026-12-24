@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2126,7 +2126,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Non-sport",
    "date": "2026-12-23",
-   "dateNote": "Releases today, Dec 23, at 1 PM ET, per Breaking Analytics. WaxStat did not show an average market price this morning. Release dates can move.",
+   "dateNote": "Released Dec 23. WaxStat showed an average hobby box price of $724.95 on Dec 24.",
    "summary": "A 200-card Chrome set built around the Marvel Studios films, with Avengers: Doomsday Doctor Doom chase cards and actor autographs.",
    "formats": [
     {
@@ -2494,7 +2494,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Baseball",
    "date": "2026-12-23",
-   "dateNote": "Releases today, Dec 23, after moving from Dec 16 on the Topps release calendar, per Breaking Analytics, Steel City Collectibles and Cardsmiths.",
+   "dateNote": "Released Dec 23, after moving from Dec 16 on the Topps release calendar.",
    "summary": "A black-and-white themed baseball release in hobby and hobby lite formats.",
    "formats": [
     {
@@ -2892,7 +2892,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Football",
    "date": "2026-12-23",
-   "dateNote": "Releases today, Dec 23. The first Topps Stadium Club NFL set since 2008, per MyCardRips. Mega boxes are listed for Jan 6, 2027.",
+   "dateNote": "Released Dec 23. The first Topps Stadium Club NFL set since 2008, per MyCardRips. Mega boxes are listed for Jan 6, 2027.",
    "summary": "Stadium Club returns to football with a 300-card base set that includes 100 rookies.",
    "formats": [
     {
@@ -2975,6 +2975,58 @@ window.BPM_DROPS = {
     {
      "name": "Headline",
      "url": "https://shopwithheadline.com/blogs/news/close-2026-12-22-aj-dybantsa-cover-athlete-2026-27-topps-chrome-basketball"
+    }
+   ]
+  },
+  {
+   "id": "panini-prizm-fb-26",
+   "name": "2026 Panini Prizm Football",
+   "company": "Panini",
+   "group": "Panini",
+   "category": "Football",
+   "date": "2026-12-30",
+   "dateNote": "Upcoming: listed for Dec 30, 2026 by Panini’s distributor GTS, per Rip Nerd. Panini does not publish release dates, so this can move.",
+   "summary": "A mostly unlicensed set of retired pros and college players, without NFL logos, per HUB Sports Cards.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "Not announced",
+     "contents": "Configuration not confirmed.",
+     "s": 1
+    },
+    {
+     "name": "Mega Box",
+     "price": "Not announced",
+     "contents": "Listed format.",
+     "s": 2
+    },
+    {
+     "name": "Blaster Box",
+     "price": "Not announced",
+     "contents": "Listed format.",
+     "s": 2
+    }
+   ],
+   "chase": [
+    {
+     "card": "Prizm parallels",
+     "q": "2026 Panini Prizm Football",
+     "detail": "Checklist and odds not yet published.",
+     "s": 2
+    }
+   ],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "HUB Sports Cards",
+     "url": "https://hubsportscards.com/blog/panini-prizm-football-2026-december-30-unlicensed"
+    },
+    {
+     "name": "Rip Nerd",
+     "url": "https://ripnerd.com/2026-panini-prizm-football/"
     }
    ]
   }

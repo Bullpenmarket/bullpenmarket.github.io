@@ -17,318 +17,333 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-23T05:17:00-05:00",
+ "updated": "2026-12-24T05:16:00-05:00",
  "scores": {
-  "date": "2026-12-22",
-  "asOf": "2026-12-23T05:17:00-05:00",
+  "date": "2026-12-23",
+  "asOf": "2026-12-24T05:16:00-05:00",
   "items": [
    {
     "league": "NBA",
-    "away": "Dallas Mavericks",
-    "awayScore": 128,
-    "home": "Golden State Warriors",
-    "homeScore": 118,
-    "status": "Final",
-    "teams": [
-     "nba-dallas-mavericks",
-     "nba-golden-state-warriors"
-    ],
-    "note": "Flagg 29; Risacher 20.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910171"
-   },
-   {
-    "league": "NBA",
     "away": "Detroit Pistons",
-    "awayScore": 127,
-    "home": "Oklahoma City Thunder",
-    "homeScore": 117,
+    "awayScore": 102,
+    "home": "Atlanta Hawks",
+    "homeScore": 129,
     "status": "Final",
     "teams": [
      "nba-detroit-pistons",
-     "nba-oklahoma-city-thunder"
+     "nba-atlanta-hawks"
     ],
-    "note": "Robinson 22; SGA 31.",
+    "note": "",
+    "source": "Sportsnet",
+    "url": "https://www.sportsnet.ca/basketball/nba/scores/2026-12-23"
+   },
+   {
+    "league": "NBA",
+    "away": "Charlotte Hornets",
+    "awayScore": 129,
+    "home": "Orlando Magic",
+    "homeScore": 114,
+    "status": "Final",
+    "teams": [
+     "nba-charlotte-hornets",
+     "nba-orlando-magic"
+    ],
+    "note": "",
+    "source": "Sportsnet",
+    "url": "https://www.sportsnet.ca/basketball/nba/scores/2026-12-23"
+   },
+   {
+    "league": "NBA",
+    "away": "Cleveland Cavaliers",
+    "awayScore": 125,
+    "home": "Washington Wizards",
+    "homeScore": 112,
+    "status": "Final",
+    "teams": [
+     "nba-cleveland-cavaliers",
+     "nba-washington-wizards"
+    ],
+    "note": "Harden 26; Dybantsa 18.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910170"
+    "url": "https://www.espn.com/nba/recap?gameId=401910174"
+   },
+   {
+    "league": "NBA",
+    "away": "Portland Trail Blazers",
+    "awayScore": 104,
+    "home": "Boston Celtics",
+    "homeScore": 107,
+    "status": "Final/OT",
+    "teams": [
+     "nba-portland-trail-blazers",
+     "nba-boston-celtics"
+    ],
+    "note": "",
+    "source": "Sportsnet",
+    "url": "https://www.sportsnet.ca/basketball/nba/scores/2026-12-23"
+   },
+   {
+    "league": "NBA",
+    "away": "San Antonio Spurs",
+    "awayScore": 94,
+    "home": "Brooklyn Nets",
+    "homeScore": 90,
+    "status": "Final",
+    "teams": [
+     "nba-san-antonio-spurs",
+     "nba-brooklyn-nets"
+    ],
+    "note": "Wembanyama 25 and 16.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910176"
+   },
+   {
+    "league": "NBA",
+    "away": "Chicago Bulls",
+    "awayScore": 143,
+    "home": "Miami Heat",
+    "homeScore": 110,
+    "status": "Final",
+    "teams": [
+     "nba-chicago-bulls",
+     "nba-miami-heat"
+    ],
+    "note": "Hield 25 off the bench.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910177"
+   },
+   {
+    "league": "NBA",
+    "away": "Utah Jazz",
+    "awayScore": 127,
+    "home": "New York Knicks",
+    "homeScore": 114,
+    "status": "Final",
+    "teams": [
+     "nba-utah-jazz",
+     "nba-new-york-knicks"
+    ],
+    "note": "Markkanen 30; Bailey 22.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910178/jazz-knicks"
+   },
+   {
+    "league": "NBA",
+    "away": "Houston Rockets",
+    "awayScore": 124,
+    "home": "Philadelphia 76ers",
+    "homeScore": 97,
+    "status": "Final",
+    "teams": [
+     "nba-houston-rockets",
+     "nba-philadelphia-76ers"
+    ],
+    "note": "Sengun 27; Durant 26.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910179"
    },
    {
     "league": "NBA",
     "away": "Toronto Raptors",
-    "awayScore": 102,
-    "home": "Washington Wizards",
-    "homeScore": 109,
+    "awayScore": 104,
+    "home": "Memphis Grizzlies",
+    "homeScore": 141,
     "status": "Final",
     "teams": [
      "nba-toronto-raptors",
-     "nba-washington-wizards"
+     "nba-memphis-grizzlies"
     ],
-    "note": "Dybantsa and George 23 each.",
+    "note": "",
+    "source": "Sportsnet",
+    "url": "https://www.sportsnet.ca/basketball/nba/scores/2026-12-23"
+   },
+   {
+    "league": "NBA",
+    "away": "Minnesota Timberwolves",
+    "awayScore": 104,
+    "home": "Milwaukee Bucks",
+    "homeScore": 96,
+    "status": "Final",
+    "teams": [
+     "nba-minnesota-timberwolves",
+     "nba-milwaukee-bucks"
+    ],
+    "note": "",
+    "source": "Sportsnet",
+    "url": "https://www.sportsnet.ca/basketball/nba/scores/2026-12-23"
+   },
+   {
+    "league": "NBA",
+    "away": "Oklahoma City Thunder",
+    "awayScore": 108,
+    "home": "New Orleans Pelicans",
+    "homeScore": 98,
+    "status": "Final",
+    "teams": [
+     "nba-oklahoma-city-thunder",
+     "nba-new-orleans-pelicans"
+    ],
+    "note": "",
+    "source": "Sportsnet",
+    "url": "https://www.sportsnet.ca/basketball/nba/scores/2026-12-23"
+   },
+   {
+    "league": "NBA",
+    "away": "Indiana Pacers",
+    "awayScore": 111,
+    "home": "Phoenix Suns",
+    "homeScore": 82,
+    "status": "Final",
+    "teams": [
+     "nba-indiana-pacers",
+     "nba-phoenix-suns"
+    ],
+    "note": "Toppin 25.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910169"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910183"
    },
    {
-    "league": "NHL",
-    "away": "St. Louis Blues",
-    "awayScore": 2,
-    "home": "Tampa Bay Lightning",
-    "homeScore": 1,
-    "status": "Final/SO",
-    "teams": [
-     "nhl-st-louis-blues",
-     "nhl-tampa-bay-lightning"
-    ],
-    "note": "Decided in a shootout.",
-    "source": "OddPuck",
-    "url": "https://www.oddpuck.com/scores/2026-12-22"
-   },
-   {
-    "league": "NHL",
-    "away": "Boston Bruins",
-    "awayScore": 2,
-    "home": "New York Islanders",
-    "homeScore": 5,
+    "league": "NBA",
+    "away": "Denver Nuggets",
+    "awayScore": 132,
+    "home": "Los Angeles Lakers",
+    "homeScore": 110,
     "status": "Final",
     "teams": [
-     "nhl-boston-bruins",
-     "nhl-new-york-islanders"
+     "nba-denver-nuggets",
+     "nba-los-angeles-lakers"
     ],
-    "note": "Schaefer 2 goals.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/boston-bruins-new-york-islanders-game-recap-december-22-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "New Jersey Devils",
-    "awayScore": 2,
-    "home": "New York Rangers",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "nhl-new-jersey-devils",
-     "nhl-new-york-rangers"
-    ],
-    "note": "",
-    "source": "OddPuck",
-    "url": "https://www.oddpuck.com/scores/2026-12-22"
-   },
-   {
-    "league": "NHL",
-    "away": "Buffalo Sabres",
-    "awayScore": 4,
-    "home": "Pittsburgh Penguins",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "nhl-buffalo-sabres",
-     "nhl-pittsburgh-penguins"
-    ],
-    "note": "",
-    "source": "OddPuck",
-    "url": "https://www.oddpuck.com/scores/2026-12-22"
-   },
-   {
-    "league": "NHL",
-    "away": "Montreal Canadiens",
-    "awayScore": 3,
-    "home": "Columbus Blue Jackets",
-    "homeScore": 4,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-montreal-canadiens",
-     "nhl-columbus-blue-jackets"
-    ],
-    "note": "",
-    "source": "OddPuck",
-    "url": "https://www.oddpuck.com/scores/2026-12-22"
-   },
-   {
-    "league": "NHL",
-    "away": "Toronto Maple Leafs",
-    "awayScore": 3,
-    "home": "Detroit Red Wings",
-    "homeScore": 6,
-    "status": "Final",
-    "teams": [
-     "nhl-toronto-maple-leafs",
-     "nhl-detroit-red-wings"
-    ],
-    "note": "Leafs lose sixth straight.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/toronto-maple-leafs-detroit-red-wings-game-recap-december-22-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Winnipeg Jets",
-    "awayScore": 3,
-    "home": "Nashville Predators",
-    "homeScore": 2,
-    "status": "Final/SO",
-    "teams": [
-     "nhl-winnipeg-jets",
-     "nhl-nashville-predators"
-    ],
-    "note": "Decided in a shootout.",
-    "source": "OddPuck",
-    "url": "https://www.oddpuck.com/scores/2026-12-22"
-   },
-   {
-    "league": "NHL",
-    "away": "Calgary Flames",
-    "awayScore": 2,
-    "home": "Dallas Stars",
-    "homeScore": 5,
-    "status": "Final",
-    "teams": [
-     "nhl-calgary-flames",
-     "nhl-dallas-stars"
-    ],
-    "note": "Robertson left injured.",
+    "note": "Murray 39; Doncic left injured.",
     "source": "AP",
-    "url": "https://apnews.com/article/stars-flames-score-jason-robertson-28bb3db427ee4e44a2d3e7a562fc84ec"
+    "url": "https://apnews.com/article/nuggets-lakers-score-a22c715bb5c9f3c6ae987d03168a77b6"
    },
    {
-    "league": "NHL",
-    "away": "Los Angeles Kings",
-    "awayScore": 9,
-    "home": "Minnesota Wild",
-    "homeScore": 3,
+    "league": "NBA",
+    "away": "Dallas Mavericks",
+    "awayScore": 117,
+    "home": "Sacramento Kings",
+    "homeScore": 111,
     "status": "Final",
     "teams": [
-     "nhl-los-angeles-kings",
-     "nhl-minnesota-wild"
+     "nba-dallas-mavericks",
+     "nba-sacramento-kings"
     ],
-    "note": "Kempe hat trick.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026"
+    "note": "Flagg 39 and 15 assists.",
+    "source": "AP",
+    "url": "https://apnews.com/article/mavericks-kings-score-f82d978140a6cf64b7d9ebffc3d70d35"
    },
    {
-    "league": "NHL",
-    "away": "Vegas Golden Knights",
-    "awayScore": 1,
-    "home": "Anaheim Ducks",
-    "homeScore": 3,
+    "league": "NBA",
+    "away": "Golden State Warriors",
+    "awayScore": 109,
+    "home": "LA Clippers",
+    "homeScore": 114,
     "status": "Final",
     "teams": [
-     "nhl-vegas-golden-knights",
-     "nhl-anaheim-ducks"
+     "nba-golden-state-warriors",
+     "nba-la-clippers"
     ],
-    "note": "Gauthier 2 goals.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/vegas-golden-knights-anaheim-ducks-game-recap-december-22-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "San Jose Sharks",
-    "awayScore": 5,
-    "home": "Seattle Kraken",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-san-jose-sharks",
-     "nhl-seattle-kraken"
-    ],
-    "note": "",
-    "source": "OddPuck",
-    "url": "https://www.oddpuck.com/scores/2026-12-22"
+    "note": "Curry 32; reaches 27,000.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910186"
    },
    {
     "league": "Soccer",
-    "away": "Lazio",
-    "awayScore": 2,
-    "home": "Inter",
-    "homeScore": 1,
+    "away": "Al-Ahli",
+    "awayScore": 1,
+    "home": "Al-Nassr",
+    "homeScore": 3,
     "status": "Final",
-    "teams": [
-     "soc-lazio",
-     "soc-inter-milan"
-    ],
-    "note": "Isaksen twice; Supercoppa final.",
-    "source": "Inter",
-    "url": "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27"
+    "teams": [],
+    "note": "Saudi Super Cup final; Ronaldo scored.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/sports/soccer/ronaldo-strikes-al-nassr-win-saudi-super-cup-2026-12-23/"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 22",
+   "when": "Dec 23",
    "sport": "NBA",
-   "title": "Cooper Flagg scores 29 as Dallas beats a short-handed Golden State",
+   "title": "Doncic leaves with a right quad contusion; Christmas status uncertain",
    "teams": [
-    "nba-dallas-mavericks",
-    "nba-golden-state-warriors"
+    "nba-los-angeles-lakers",
+    "nba-denver-nuggets"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910171",
+   "url": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
    "cardAngle": ""
   },
   {
-   "when": "Dec 22",
-   "sport": "Soccer",
-   "title": "Isaksen scores twice as Lazio win the Supercoppa Italiana",
-   "teams": [
-    "soc-lazio",
-    "soc-inter-milan"
-   ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 22",
-   "sport": "NHL",
-   "title": "Stars lose Jason Robertson to a lower-body injury",
-   "teams": [
-    "nhl-dallas-stars",
-    "nhl-calgary-flames"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/stars-flames-score-jason-robertson-28bb3db427ee4e44a2d3e7a562fc84ec",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 22",
-   "sport": "NHL",
-   "title": "Kempe hat trick as the Kings score nine against the Wild",
-   "teams": [
-    "nhl-los-angeles-kings",
-    "nhl-minnesota-wild"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 22",
+   "when": "Dec 23",
    "sport": "NBA",
-   "title": "Dybantsa scores 23 as Washington beats Toronto",
+   "title": "Murray scores 39 as Denver hits 22 threes against the Lakers",
    "teams": [
-    "nba-washington-wizards",
-    "nba-toronto-raptors"
+    "nba-denver-nuggets",
+    "nba-los-angeles-lakers"
    ],
    "source": "AP",
-   "url": "https://apnews.com/article/raptors-wizards-score-9cb013b6beb966315d6c70fa76dc91cb",
+   "url": "https://apnews.com/article/nuggets-lakers-score-a22c715bb5c9f3c6ae987d03168a77b6",
    "cardAngle": ""
   },
   {
-   "when": "Dec 22",
-   "sport": "Market",
-   "title": "Dybantsa named the Topps Chrome Basketball cover athlete",
-   "teams": [],
-   "source": "Heavy",
-   "url": "https://heavy.com/sports/cards/aj-dybantsa-topps-chrome-basketball/",
+   "when": "Dec 23",
+   "sport": "NBA",
+   "title": "Flagg posts 39 points and a career-high 15 assists in Sacramento",
+   "teams": [
+    "nba-dallas-mavericks",
+    "nba-sacramento-kings"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/mavericks-kings-score-f82d978140a6cf64b7d9ebffc3d70d35",
    "cardAngle": ""
   },
   {
-   "when": "Dec 22",
-   "sport": "NHL",
-   "title": "Gauthier reaches 30 goals in a Ducks win over Vegas",
+   "when": "Dec 23",
+   "sport": "NBA",
+   "title": "Curry reaches 27,000 career points in a loss to the Clippers",
    "teams": [
-    "nhl-anaheim-ducks",
-    "nhl-vegas-golden-knights"
+    "nba-golden-state-warriors",
+    "nba-la-clippers"
    ],
    "source": "AP",
-   "url": "https://apnews.com/article/ducks-golden-knights-score-572456c0f3a21001108129d4d3ae7391",
+   "url": "https://apnews.com/article/warriors-clippers-score-684456b4c65d59df18484005f923e3d2",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 23",
+   "sport": "NBA",
+   "title": "Wembanyama has 25 and 16 as the Spurs beat the Nets",
+   "teams": [
+    "nba-san-antonio-spurs",
+    "nba-brooklyn-nets"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/spurs-nets-score-4096459b33a33835cb8648dd1134817e",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 23",
+   "sport": "NBA",
+   "title": "Durant scores 26 as Houston routs the 76ers",
+   "teams": [
+    "nba-houston-rockets",
+    "nba-philadelphia-76ers"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910179",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 23",
+   "sport": "NBA",
+   "title": "Bulls snap the Heat’s 13-game home winning streak",
+   "teams": [
+    "nba-chicago-bulls",
+    "nba-miami-heat"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910177",
    "cardAngle": ""
   }
  ],
