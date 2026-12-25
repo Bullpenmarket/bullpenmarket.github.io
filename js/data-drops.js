@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -1744,7 +1744,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Soccer",
    "date": "2026-11-30",
-   "dateNote": "Topps.com exclusive; pre-order opened Nov 30.",
+   "dateNote": "Topps.com exclusive; pre-order opened Nov 30. Listed for release Dec 28, per The Hobby Vault citing RotoWire.",
    "summary": "A black-and-white photo set for MLS with Messi, Son and Griezmann autographs, Flashpoint short prints, and a rookie class that includes Adri Mehmeti, Jude Terry and Mateo Silvetti.",
    "formats": [
     {
@@ -2092,7 +2092,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Entertainment",
    "date": "2026-12-01",
-   "dateNote": "Topps relisted it Nov 30 for Dec 1 at 12 PM ET on EQL, per Breaking Analytics. CardWire lists Dec 2.",
+   "dateNote": "Pre-sale opened Dec 1 on EQL. Listed for release Dec 30, per The Hobby Vault citing RotoWire. Release dates can move.",
    "summary": "Premium Star Wars set in mini boxes, with two autographs per master box.",
    "formats": [
     {
@@ -2126,7 +2126,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Non-sport",
    "date": "2026-12-23",
-   "dateNote": "Released Dec 23. WaxStat showed an average hobby box price of $724.95 on Dec 24.",
+   "dateNote": "Released Dec 23. WaxStat showed an average hobby box price of $749.95 on Dec 25, up from $724.95 on Dec 24.",
    "summary": "A 200-card Chrome set built around the Marvel Studios films, with Avengers: Doomsday Doctor Doom chase cards and actor autographs.",
    "formats": [
     {
@@ -3027,6 +3027,42 @@ window.BPM_DROPS = {
     {
      "name": "Rip Nerd",
      "url": "https://ripnerd.com/2026-panini-prizm-football/"
+    }
+   ]
+  },
+  {
+   "id": "topps-composite-f1-26",
+   "name": "2026 Topps Composite Formula 1",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Racing",
+   "date": "2026-12-29",
+   "dateNote": "Upcoming: listed for Dec 29, 2026, per The Hobby Vault citing RotoWire and Topps RIPPED. Release dates can move.",
+   "summary": "A Topps Formula 1 release listed for the week after Christmas. Formats and pricing not confirmed yet.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "Not announced",
+     "contents": "Configuration not confirmed.",
+     "s": 2
+    }
+   ],
+   "chase": [
+    {
+     "card": "Checklist pending",
+     "q": "2026 Topps Composite Formula 1",
+     "detail": "Checklist and odds not yet published.",
+     "s": 2
+    }
+   ],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-24"
     }
    ]
   }

@@ -1,352 +1,268 @@
 /* News feed. Updated daily; see ops/DAILY.md. Every item links to its sources. */
 window.BPM_NEWS = {
- "updated": "2026-12-24",
- "window": "Dec 23 games & news",
+ "updated": "2026-12-25",
+ "window": "Dec 24 games & news",
  "items": [
   {
-   "id": "nher-1224",
-   "date": "2026-12-24",
+   "id": "ntape-1225",
+   "date": "2026-12-25",
    "league": "Market",
    "teams": [],
    "players": [
-    "Michael Jordan"
+    "Kobe Bryant",
+    "Tom Brady",
+    "Stephen Curry"
    ],
-   "headline": "Heritage's $30 million Winter Sports auction caps a record $2.5 billion year",
-   "dek": "A 1997 Upper Deck Game Jersey Michael Jordan autograph sold for $5,551,000, a record for any card of Jordan alone.",
+   "headline": "Heritage and Fanatics Collect: two Kobe Exquisite Limited Logos bring $610,000, and 56 cards top $100,000",
+   "dek": "Both houses closed their big December sales on Dec. 18.",
    "body": [
-    "The card, PSA EX 5 with a PSA/DNA 7 autograph and numbered 14/23, was pulled from a pack by a 9-year-old Ohio boy in 1998, per Auction Report. The Dec. 18-20 sale totaled $30,156,859, and the result ranks eighth among all sports card sales."
+    "Kobe Bryant 2003-04 Exquisite Limited Logos copies 66/75 and 65/75, both BGS 9 with 10 autographs, sold back to back at Heritage for $317,200 and $292,800, per Pop Won and Heritage's lot page. A Tom Brady 2000 Contenders Championship Ticket auto, BGS 8, brought $475,800 at Heritage, per HUB Sports Cards. At Fanatics Collect, a PSA 10 Kobe 1996-97 E-X2000 Credentials sold for $480,000 and a BGS 9.5 Curry 2018 Kaboom! Gold for $432,000, per Pop Won. Prices include buyer's premium."
    ],
-   "cardAngle": "Seven-figure vintage-modern Jordan results set the tone for the high end heading into 2027.",
+   "cardAngle": "Six-figure results for Kobe, Brady and Curry show deep demand at the top of the market.",
    "watch": [],
    "sources": [
     {
-     "name": "Auction Report",
-     "url": "https://www.auctionreport.com/30-million-heritage-auctions-winter-sports-catalog-auction-caps-heritages-record-2-5-billion-year/"
-    }
-   ]
-  },
-  {
-   "id": "nzard-1224",
-   "date": "2026-12-24",
-   "league": "Market",
-   "teams": [],
-   "players": [],
-   "headline": "TCG: a PSA 10 Base Set 2 Charizard sets a record at $96,000 on Fanatics Collect",
-   "dek": "The Dec. 21 sale drew 27 bids and beat the previous record by about 67%.",
-   "body": [
-    "The prior high for a PSA 10 Base Set 2 Charizard was $57,600 three months earlier, per Polygon. In non-sport, Goldin's Fall Pop Culture Elite auction closed at $18 million, led by a $1,250,500 PSA-graded 1977 Topps Star Wars master set, per Auction Report. Pokemon Mega Evolution Stacking Tins are reported for March 6, 2027 at $14.99 each, per The Hobby Vault citing Screen Rant."
-   ],
-   "cardAngle": "Pokemon and pop-culture records keep pulling new money into the hobby.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Polygon",
-     "url": "https://www.polygon.com/pokemon-tcg-base-set-2-charizard-record-auction-sale/"
+     "name": "Pop Won",
+     "url": "https://popwon.com/pop-won-brief-dec-24-2026/"
     },
     {
-     "name": "Cardsrealm",
-     "url": "https://pokemon.cardsrealm.com/en-ca/articles/base-set-2-charizard-sells-for-record-us-96000-at-auction"
+     "name": "Heritage Auctions",
+     "url": "https://sports.ha.com/itm/basketball-cards/singles-1980-now-/2003-upper-deck-exquisite-collection-kobe-bryant-limited-logos-kb-bgs-mint-9-beckett-auto-10-d-65-75/a/50089-80890.s"
     },
-    {
-     "name": "Auction Report",
-     "url": "https://www.auctionreport.com/goldins-fall-pop-culture-elite-auction-closes-with-18-million-in-sales/"
-    },
-    {
-     "name": "The Hobby Vault",
-     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-23"
-    }
-   ]
-  },
-  {
-   "id": "nprod-1224",
-   "date": "2026-12-24",
-   "league": "Market",
-   "teams": [],
-   "players": [],
-   "headline": "Release week: Marvel Studios is out, and Panini Prizm Football is listed for Dec. 30 without NFL logos",
-   "dek": "USA Softball signed a multi-year trading card deal with Panini.",
-   "body": [
-    "Topps Chrome Marvel Studios released Dec. 23, along with Topps Stadium Club Football and Topps Black and White Baseball. Panini Prizm Football is a mostly unlicensed set of retired pros and college players, per HUB Sports Cards. The first USA Softball cards will feature the 2027 U.S. Women's National Team on Panini's Instant platform, per USA Softball. Topps MLS Black and White Soccer is listed for Dec. 28 and Topps Composite Formula 1 for Dec. 29, per The Hobby Vault citing RotoWire."
-   ],
-   "cardAngle": "Prizm Football lands without NFL logos, so expect it to trade differently from licensed football.",
-   "watch": [],
-   "sources": [
     {
      "name": "HUB Sports Cards",
-     "url": "https://hubsportscards.com/blog/panini-prizm-football-2026-december-30-unlicensed"
-    },
-    {
-     "name": "Rip Nerd",
-     "url": "https://ripnerd.com/2026-panini-prizm-football/"
-    },
-    {
-     "name": "USA Softball",
-     "url": "https://www.usasoftball.com/news/2026/12/23/usa-softball-announces-multi-year-trading-card-partnership-with-panini-america/"
-    },
-    {
-     "name": "The Hobby Vault",
-     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-23"
+     "url": "https://hubsportscards.com/blog/heritage-winter-auction-michael-jordan-5-55m-tom-brady-475k-december-24"
     }
    ]
   },
   {
-   "id": "nluka-1224",
-   "date": "2026-12-24",
+   "id": "nshantz-1225",
+   "date": "2026-12-25",
+   "league": "Market",
+   "teams": [],
+   "players": [
+    "Bobby Shantz"
+   ],
+   "headline": "Bobby Shantz, the 1952 AL MVP and last living Philadelphia Athletic, dies at 101",
+   "dek": "He was the oldest living former MVP and World Series champion.",
+   "body": [
+    "Shantz pitched 16 seasons from 1949 to 1964, per MLB.com, and was the last player alive to play for Connie Mack, per AP. Razmania notes he appeared in 1952 Topps, opened Topps' first 2026 pack at 100, and was still signing cards by mail this fall."
+   ],
+   "cardAngle": "Vintage collectors often revisit a player's early cards after news like this.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "MLB.com",
+     "url": "https://www.mlb.com/news/bobby-shantz-dies-at-101"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/bobby-shantz-dies-philadelphia-as-mvp-ab4e204dcc7829f0595499001a94f8ac"
+    },
+    {
+     "name": "Razmania",
+     "url": "https://razmania.com/desk/market/"
+    }
+   ]
+  },
+  {
+   "id": "nprod-1225",
+   "date": "2026-12-25",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "Post-Christmas releases: MLS Black and White, Composite Formula 1, Star Wars Masterwork and Prizm Football",
+   "dek": "Seven products are listed between Dec. 28 and Dec. 31.",
+   "body": [
+    "2026 Topps MLS Black and White Soccer is listed for Dec. 28, 2026 Topps Composite Formula 1 for Dec. 29, and 2026 Topps Star Wars Masterwork and 2026 Topps Triumphant Tennis for Dec. 30, per The Hobby Vault citing RotoWire. Panini Prizm Football and Panini Three and Two Baseball (Dec. 30) and Panini Flawless World Cup Soccer (Dec. 31) are third-party dates that can move."
+   ],
+   "cardAngle": "A busy last week of the year for soccer, racing and non-sport.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "ntcg-1225",
+   "date": "2026-12-25",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "TCG: Pokemon's Mega Evolution Flowing Fists prereleases start Jan. 23; One Piece East Blue lands Jan. 29",
+   "dek": "Flowing Fists is the first English Pokemon expansion of 2027.",
+   "body": [
+    "Mega Lucario Z leads Flowing Fists, with Mega Garchomp Z, Mega Absol Z and Mega Glimmora also featured; Pokemon TCG Live follows Feb. 4 and retail Feb. 6, per The Hobby Vault citing ColleX. A Valentine's Box is listed for Jan. 15 and Wonderful Waters Mini Tins for Jan. 29. For One Piece, Extra Booster East Blue arrives in English Jan. 29 and Come In, World on March 5."
+   ],
+   "cardAngle": "New sets set the early 2027 calendar for TCG buyers.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "nluka-1225",
+   "date": "2026-12-25",
    "league": "NBA",
    "teams": [
     "nba-los-angeles-lakers",
-    "nba-denver-nuggets",
     "nba-philadelphia-76ers"
    ],
    "players": [
     "Luka Doncic",
-    "Jamal Murray",
-    "Nikola Jokic",
-    "LeBron James"
+    "LeBron James",
+    "Joel Embiid"
    ],
-   "headline": "Doncic leaves with a quad contusion as Murray's 39 leads the Nuggets past the Lakers 132-110",
-   "dek": "Doncic's status for the Christmas game against LeBron James and the 76ers is uncertain.",
+   "headline": "Doncic is out for Christmas with a quad contusion; LeBron James is probable for his Lakers return",
+   "dek": "76ers at Lakers is the 5 PM ET game on ABC and ESPN.",
    "body": [
-    "Doncic, the NBA's leading scorer, banged knees with Rui Hachimura in the third quarter and finished with 24 points and 8 assists, per Reuters. Murray made eight threes and Denver hit a season-high 22, per AP. The loss ended the Lakers' five-game winning streak. LeBron James returns to Los Angeles in a 76ers uniform at 5 PM ET on Friday, per the NBA."
+    "The Lakers listed Doncic out on Thursday night's injury report, and no recovery timetable has been reported, per NBA.com. He leads the NBA at 36 points a game, per Reuters. James is probable with sciatica management, Joel Embiid is out with a left ankle sprain and bone bruise, and Quentin Grimes is expected to start for Doncic, per USA Today."
    ],
-   "cardAngle": "Doncic is up 9.0% over the past week in our Weekly Movers; his Christmas status is the story to watch.",
+   "cardAngle": "Doncic was up 9.0% over the past week in our Weekly Movers before the injury.",
    "watch": [],
    "sources": [
     {
+     "name": "NBA.com",
+     "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+    },
+    {
      "name": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets"
+     "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/nuggets-pull-away-lakers-after-luka-doncic-exits-with-quad-injury--flm-2026-12-24/"
+     "url": "https://www.reuters.com/sports/lakers-luka-doncic-quad-will-miss-christmas-game-vs-76ers--flm-2026-12-25/"
     },
     {
-     "name": "AP",
-     "url": "https://apnews.com/article/nuggets-lakers-score-a22c715bb5c9f3c6ae987d03168a77b6"
-    },
-    {
-     "name": "NBA.com",
-     "url": "https://www.nba.com/news/luka-doncic-quad-contusion-nuggets"
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/sports/nba/2026/12/24/76ers-lakers-injury-updates-stars-christmas-day-game/93375921007/"
     }
    ]
   },
   {
-   "id": "nflagg-1224",
-   "date": "2026-12-24",
+   "id": "nxnba-1225",
+   "date": "2026-12-25",
    "league": "NBA",
    "teams": [
-    "nba-dallas-mavericks",
-    "nba-sacramento-kings"
-   ],
-   "players": [
-    "Cooper Flagg"
-   ],
-   "headline": "Cooper Flagg scores 39 with a career-high 15 assists as Dallas wins at Sacramento",
-   "dek": "It is Flagg's 10th game of 30 or more points this season.",
-   "body": [
-    "Flagg went to the free-throw line 23 times and Caleb Martin added 26 in a 117-111 win, per AP and the Mavericks. Dallas swept its two-game Northern California trip and has won six of seven."
-   ],
-   "cardAngle": "Flagg was the third-most-graded athlete of 2026, per PSA.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/mavericks-kings-score-f82d978140a6cf64b7d9ebffc3d70d35"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910185"
-    },
-    {
-     "name": "Mavericks",
-     "url": "https://mavs.com/mavs/news/mavericks-continue-to-show-their-grit-with-rugged-win-at-sacramento"
-    }
-   ]
-  },
-  {
-   "id": "ncurry-1224",
-   "date": "2026-12-24",
-   "league": "NBA",
-   "teams": [
+    "nba-minnesota-timberwolves",
+    "nba-oklahoma-city-thunder",
     "nba-golden-state-warriors",
-    "nba-la-clippers"
+    "nba-denver-nuggets"
    ],
    "players": [
-    "Stephen Curry"
+    "Anthony Edwards",
+    "Stephen Curry",
+    "Chet Holmgren"
    ],
-   "headline": "Curry becomes the 15th player with 27,000 points, but the Clippers win 114-109",
-   "dek": "Curry played after being listed out and finished with 32 points and 10 rebounds.",
+   "headline": "Anthony Edwards will miss Christmas and targets a mid-to-late January return; Curry is questionable",
+   "dek": "Thunder at Timberwolves is at 8 PM ET; Nuggets at Warriors closes the day at 10:30 PM ET.",
    "body": [
-    "Curry shot 8 of 22, including 5 of 17 from three, per AP. Aaron Gordon scored 19 in his second game for the Clippers, who ended an eight-game losing streak, per the Orange County Register. Golden State hosts Denver at 10:30 PM ET on Christmas."
+    "Edwards is recovering from knee surgery, per Yahoo Sports. Oklahoma City is without Chet Holmgren, while Alex Caruso is available, per the Fort Worth Star-Telegram. Curry is questionable with a sore right elbow that has bothered him since Dec. 15, per the Mercury News and NBC Sports Bay Area."
    ],
-   "cardAngle": "Milestones keep Curry cards in the conversation late in his career.",
+   "cardAngle": "Star availability decides which Christmas games carry the spotlight.",
    "watch": [],
    "sources": [
     {
-     "name": "AP",
-     "url": "https://apnews.com/article/warriors-clippers-score-684456b4c65d59df18484005f923e3d2"
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-play-christmas-day-191326444.html"
     },
     {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910186"
+     "name": "Fort Worth Star-Telegram",
+     "url": "https://www.star-telegram.com/sports/article318724810.html"
     },
     {
-     "name": "Orange County Register",
-     "url": "https://www.ocregister.com/2026/12/23/clippers-beat-warriors-for-6th-win-of-season-halting-8-game-skid/"
+     "name": "Mercury News",
+     "url": "https://www.mercurynews.com/2026/12/24/steph-curry-injury-nuggets-warriors-christmas-game/"
+    },
+    {
+     "name": "NBC Sports Bay Area",
+     "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-injury-update-christmas-nuggets/1990828/"
     }
    ]
   },
   {
-   "id": "nwemby-1224",
-   "date": "2026-12-24",
+   "id": "nsas-1225",
+   "date": "2026-12-25",
    "league": "NBA",
    "teams": [
     "nba-san-antonio-spurs",
-    "nba-brooklyn-nets",
-    "nba-new-york-knicks"
-   ],
-   "players": [
-    "Victor Wembanyama"
-   ],
-   "headline": "Wembanyama has 25 and 16 as the Spurs beat the Nets 94-90 ahead of the Christmas Finals rematch",
-   "dek": "San Antonio plays the Knicks at noon ET on Christmas, a rematch of June's Finals.",
-   "body": [
-    "Wembanyama did not score until a three-pointer four minutes into the second quarter, then made his last three shots of the half as the Spurs outscored Brooklyn 35-15 in the period, per AP. The Knicks beat San Antonio in five games in the Finals."
-   ],
-   "cardAngle": "The NBA's Christmas opener puts Wembanyama on national TV.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/spurs-nets-score-4096459b33a33835cb8648dd1134817e"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/victor-wembanyama-spurs-endure-tough-start-rally-past-nets--flm-2026-12-24/"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910176"
-    }
-   ]
-  },
-  {
-   "id": "nhou-1224",
-   "date": "2026-12-24",
-   "league": "NBA",
-   "teams": [
-    "nba-houston-rockets",
-    "nba-philadelphia-76ers"
-   ],
-   "players": [
-    "Kevin Durant",
-    "Alperen Sengun"
-   ],
-   "headline": "Durant scores 26 in his first game since Nike cut ties as Houston routs the 76ers 124-97",
-   "dek": "Philadelphia played without LeBron James and Joel Embiid.",
-   "body": [
-    "Alperen Sengun had 27 points and 11 rebounds, and Amen Thompson added 20, per ESPN and Reuters. Durant says he is an investor in the Futures League, a rival to Nike's youth program, per ESPN. James sat for sciatica management and Embiid has a left ankle sprain."
-   ],
-   "cardAngle": "Sponsor changes are worth watching for Durant's licensed products.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910179"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/alperen-sengun-rockets-prolong-76ers-losing-skid--flm-2026-12-24/"
-    }
-   ]
-  },
-  {
-   "id": "nnbar-1224",
-   "date": "2026-12-24",
-   "league": "NBA",
-   "teams": [
-    "nba-chicago-bulls",
-    "nba-miami-heat",
-    "nba-utah-jazz",
     "nba-new-york-knicks",
-    "nba-indiana-pacers",
-    "nba-phoenix-suns",
-    "nba-cleveland-cavaliers",
-    "nba-washington-wizards"
+    "nba-miami-heat",
+    "nba-boston-celtics"
    ],
    "players": [
-    "AJ Dybantsa",
-    "Ace Bailey",
-    "James Harden"
+    "Victor Wembanyama",
+    "Jalen Brunson"
    ],
-   "headline": "Bulls end Miami's 13-game home streak; Jazz win at MSG; Dybantsa scores 18 in a loss",
-   "dek": "Bulls 143, Heat 110. Jazz 127, Knicks 114. Pacers 111, Suns 82. Cavaliers 125, Wizards 112.",
+   "headline": "Spurs at Knicks opens Christmas at noon: a Finals rematch with the teams heading in opposite directions",
+   "dek": "San Antonio has the NBA's best record; the champion Knicks are 15-15.",
    "body": [
-    "Buddy Hield scored 25 off the bench for Chicago, per ESPN. Lauri Markkanen had 30 and rookie Ace Bailey 22 as Utah snapped a five-game skid, per AP. Obi Toppin's 25 ended Phoenix's five-game winning streak, per AP. James Harden had 26 points and 11 assists against Washington; Dybantsa added 18, per AP."
+    "The Knicks beat the Spurs in five games in June with a record-setting comeback, per AP via ABC News. New York arrives with trade rumors around its lineup, per Rolling Out. Heat at Celtics follows at 2:30 PM ET, per the NBA."
    ],
-   "cardAngle": "Dybantsa's first game as the Topps Chrome cover athlete was a quiet one.",
+   "cardAngle": "Wembanyama on the Christmas opener is a national showcase for his cards.",
    "watch": [],
    "sources": [
     {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910177"
+     "name": "ABC News",
+     "url": "https://abcnews.com/Sports/wireStory/spurs-soaring-knicks-stumbling-teams-meet-nba-finals-139168699"
     },
     {
-     "name": "AP",
-     "url": "https://apnews.com/article/jazz-knicks-score-9eb4b09947c4b8dc1b3fb4d81168dc88"
+     "name": "Rolling Out",
+     "url": "https://rollingout.com/2026/12/24/knicks-title-defense-hits-new-christmas/"
     },
     {
-     "name": "AP",
-     "url": "https://apnews.com/article/pacers-suns-score-207beb6a15c55a3b02b0f6461b6632c0"
-    },
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/cavaliers-wizards-score-9c5930a3a06e048bc3222921b1a647ff"
+     "name": "NBA",
+     "url": "https://pr.nba.com/2026-27-nba-regular-season-schedule"
     }
    ]
   },
   {
-   "id": "nsq-1224",
-   "date": "2026-12-24",
+   "id": "ntnf-1225",
+   "date": "2026-12-25",
    "league": "NFL",
    "teams": [
-    "nfl-philadelphia-eagles",
-    "nfl-houston-texans"
+    "nfl-houston-texans",
+    "nfl-philadelphia-eagles"
    ],
    "players": [
-    "Saquon Barkley",
     "C.J. Stroud",
-    "Nico Collins"
+    "Marvin Harrison Jr.",
+    "Zach Ertz"
    ],
-   "headline": "Eagles end Saquon Barkley's season with IR before tonight's game against Houston",
-   "dek": "Barkley has a neck injury after a series of stingers.",
+   "headline": "Stroud hits Marvin Harrison Jr. late as the Texans beat the Eagles 17-13 in the rain",
+   "dek": "Zach Ertz, one catch from the Eagles' receptions record, was not targeted.",
    "body": [
-    "Specialists recommended he finish the season on injured reserve, per ESPN. Quarterback Joe Milton III and defensive tackle Byron Young also went on IR, per the Eagles. Tanner McKee is expected to start tonight at 8:15 PM ET on Prime Video, and Zach Ertz needs one catch to pass Harold Carmichael for the franchise receptions record, per ESPN. Both teams are eliminated from playoff contention, and heavy rain and wind are forecast."
+    "Stroud's 29-yard touchdown to Harrison came with less than a minute left and snapped Houston's three-game losing streak, per ESPN and CBS Sports. Tank Bigsby scored Philadelphia's touchdown, per the Eagles. Ertz stays at 589 catches, tied with Harold Carmichael, per AP."
    ],
-   "cardAngle": "A lost season for Barkley leaves his cards waiting on 2027 news.",
+   "cardAngle": "Harrison's late winner is a nice moment in his first Texans season.",
    "watch": [],
    "sources": [
     {
      "name": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+     "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
     },
     {
-     "name": "NFL.com",
-     "url": "https://www.nfl.com/news/eagles-saquon-barkley-injured-reserve-2026-season"
+     "name": "ESPN",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873140"
     },
     {
      "name": "Philadelphia Eagles",
-     "url": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson"
+     "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve"
     },
     {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nfl/preview/_/gameId/401873140"
+     "name": "AP",
+     "url": "https://apnews.com/article/philadelphia-eagles-ertz-b44a0afa3cc21fd13aa1f93126c02ddf"
     }
    ]
   },
   {
-   "id": "nxmas-1224",
-   "date": "2026-12-24",
+   "id": "nxnfl-1225",
+   "date": "2026-12-25",
    "league": "NFL",
    "teams": [
     "nfl-green-bay-packers",
@@ -357,56 +273,61 @@ window.BPM_NEWS = {
     "nfl-seattle-seahawks"
    ],
    "players": [
-    "Josh Allen",
-    "Micah Parsons"
+    "Davante Adams",
+    "Colston Loveland",
+    "Josh Allen"
    ],
-   "headline": "Christmas Day: Packers at Bears, Bills at Broncos and Rams at Seahawks",
-   "dek": "Two games stream on Netflix and the night game is on FOX.",
+   "headline": "Christmas injury report: Davante Adams out again; Colston Loveland set to return for Chicago",
+   "dek": "Packers at Bears 1 PM ET and Bills at Broncos 4:30 PM ET on Netflix; Rams at Seahawks 8:15 PM ET on FOX.",
    "body": [
-    "Green Bay plays at Chicago at 1 PM ET and Buffalo at Denver at 4:30 PM ET on Netflix, then the Rams visit Seattle at 8:15 PM ET on FOX, per USA Today and Fubo. Netflix calls the doubleheader two matchups that will shape the playoff picture."
+    "Adams (hamstring) misses a ninth straight game, per AP and the Rams. Chicago (11-3) expects Loveland back, per a Bears report carried by Reuters, and Green Bay ruled out three including cornerback Brandon Cisse, per Packers.com. Buffalo ruled out three, and Greg Rousseau and Denver's Mike McGlinchey are questionable, per the Bills and Buffalo Rumblings."
    ],
-   "cardAngle": "Holiday national windows are the biggest stage left before the playoffs.",
+   "cardAngle": "Holiday national windows are the last big stage before the playoffs.",
    "watch": [],
    "sources": [
     {
-     "name": "Netflix",
-     "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026"
+     "name": "Rams",
+     "url": "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night"
     },
     {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/nfl/2026/12/23/christmas-nfl-schedule-games-nfl-week-16-who-plays-football-christmas-day-game-time-watch-channel-tv/93345772007/"
+     "name": "AP",
+     "url": "https://apnews.com/article/davante-adams-la-rams-86a216fa8000b6e641e3844ea4662edf"
     },
     {
-     "name": "Fubo",
-     "url": "https://www.fubo.tv/news/nfl/what-channel-are-the-nfl-christmas-games-on/"
+     "name": "Packers.com",
+     "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
+    },
+    {
+     "name": "Buffalo Bills",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16"
+    },
+    {
+     "name": "Buffalo Rumblings",
+     "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/148604/bills-broncos-injury-report-greg-rousseau-mike-mcglinchey-questionable"
     }
    ]
   },
   {
-   "id": "nnhl-1224",
-   "date": "2026-12-24",
+   "id": "nnhl-1225",
+   "date": "2026-12-25",
    "league": "NHL",
-   "teams": [
-    "nhl-dallas-stars"
-   ],
-   "players": [
-    "Jason Robertson"
-   ],
-   "headline": "Stars wait on Jason Robertson's evaluation as the NHL pauses for Christmas",
-   "dek": "The league returns Dec. 26 with 11 games.",
+   "teams": [],
+   "players": [],
+   "headline": "The NHL returns Dec. 26 with 11 games, and the All-Star fan vote is open",
+   "dek": "Fans can pick up to three players for each of the Canada, Finland, Sweden, USA and World teams.",
    "body": [
-    "Robertson leads Dallas with 45 points in 36 games and left Tuesday's win with a lower-body injury, per NHL.com. Dallas has not given a timeline, per AP and NHL.com. There are no NHL games Dec. 24 or 25, per the NHL schedule."
+    "Voting runs on NHL.com and the NHL app, per NHL.com. The Blues and Sabres joined the Super 16 Power Rankings after winning streaks, and Edmonton is closing in on Carolina for the top spot, per NHL.com. The league is dark on Dec. 24 and 25, per the NHL schedule."
    ],
-   "cardAngle": "Robertson's timeline is the hockey update to watch this week.",
+   "cardAngle": "All-Star voting puts young stars back in front of fans over the break.",
    "watch": [],
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-23-2026"
+     "url": "https://www.nhl.com/news/"
     },
     {
-     "name": "AP",
-     "url": "https://apnews.com/article/dallas-stars-jason-robertson-0499ae86b1098fa79bf92ce17ce1cc86"
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/super-16-nhl-power-rankings-december-24-2026"
     },
     {
      "name": "NHL.com",
@@ -415,164 +336,194 @@ window.BPM_NEWS = {
    ]
   },
   {
-   "id": "nron-1224",
-   "date": "2026-12-24",
+   "id": "npl-1225",
+   "date": "2026-12-25",
+   "league": "Soccer",
+   "teams": [
+    "soc-manchester-united",
+    "soc-manchester-city"
+   ],
+   "players": [],
+   "headline": "Boxing Day: leaders Arsenal visit Crystal Palace, and last-place Manchester United host Forest",
+   "dek": "Arsenal lead Manchester City by six points.",
+   "body": [
+    "Three of Arsenal's four festive fixtures are against bottom-four teams, and all four are in London, per the Canberra Times. AP previews United's rock-bottom Christmas and the full holiday slate. England assistant Anthony Barry turned down Ipswich's vacant manager job, per ITV and The Independent."
+   ],
+   "cardAngle": "Festive results in England move demand for European player cards.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "AP via WTOP",
+     "url": "https://wtop.com/sports/2026/12/no-gifts-first-place-arsenal-visits-scrappy-palace-last-place-man-united-hosts-rising-forest/"
+    },
+    {
+     "name": "Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9414036/arsenal-seek-capital-gains-from-epl-festive-fixture-jam/"
+    },
+    {
+     "name": "ITV",
+     "url": "https://www.itv.com/news/anglia/2026-12-24/england-assistant-anthony-barry-opts-not-to-become-new-ipswich-manager"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.the-independent.com/sport/football/anthony-barry-ipwich-manager-england-thomas-tuchel-b3108133.html"
+    }
+   ]
+  },
+  {
+   "id": "nkerr-1225",
+   "date": "2026-12-25",
    "league": "Soccer",
    "teams": [],
    "players": [
-    "Cristiano Ronaldo",
-    "Sadio Mane",
-    "Ivan Toney"
+    "Sam Kerr"
    ],
-   "headline": "Ronaldo scores career goal No. 992 as Al-Nassr win the Saudi Super Cup",
-   "dek": "Al-Nassr beat Al-Ahli 3-1 in Kuwait City.",
+   "headline": "Sam Kerr leaves Gotham and the NWSL to rejoin Chelsea in January",
+   "dek": "She signed a three-and-a-half-year deal.",
    "body": [
-    "Ronaldo converted a 72nd-minute penalty after Ivan Toney scored one for Al-Ahli, and Sadio Mane added a late goal, per Reuters and ESPN. It is Ronaldo's first Saudi Super Cup. He came off in the 76th minute with a possible knock, per AS."
+    "Kerr scored a record-equalling 116 goals in her first Chelsea spell, per Chelsea. She returned to Gotham only in July, per AP. Razmania notes she is one goal from sole possession of Chelsea's women's scoring record."
    ],
-   "cardAngle": "Every goal toward 1,000 keeps Ronaldo cards in the headlines in Europe and beyond.",
+   "cardAngle": "A return to the WSL changes which of Kerr's cards collectors chase.",
    "watch": [],
    "sources": [
     {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/soccer/ronaldo-strikes-al-nassr-win-saudi-super-cup-2026-12-23/"
+     "name": "Chelsea FC",
+     "url": "https://www.chelseafc.com/en/news/article/sam-kerr-returns-to-chelsea"
     },
     {
-     "name": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup"
+     "name": "AP",
+     "url": "https://apnews.com/article/sam-kerr-chelsea-gotham-nwsl-2c47f67bf06f40dfea6265446de9dc7d"
     },
     {
-     "name": "AS",
-     "url": "https://en.as.com/soccer/another-goal-and-and-trophy-for-cristiano-ronaldo-as-al-nassr-bag-saudi-super-cup-f202612-n/"
-    },
-    {
-     "name": "Soccerway",
-     "url": "https://www.soccerway.com/news/soccer-super-cup-cristiano-ronaldo-scores-as-al-nassr-beat-al-ahli-to-win-super-cup/tA2n3Bef/"
+     "name": "Razmania",
+     "url": "https://razmania.com/desk/market/"
     }
    ]
   },
   {
-   "id": "nbd-1224",
-   "date": "2026-12-24",
-   "league": "Soccer",
-   "teams": [
-    "soc-manchester-city",
-    "soc-manchester-united"
-   ],
-   "players": [],
-   "headline": "Boxing Day preview: Newcastle host Manchester City, and Liverpool's defense is short at Hull",
-   "dek": "Arsenal lead by six points heading into the festive fixtures.",
-   "body": [
-    "Manchester City are without Mateo Kovacic and John Stones, and Ronald Araujo is suspended for Liverpool, per Fanline. Manchester United, bottom of the table, play Nottingham Forest on Dec. 27, per NBC Sports. The January transfer window opens Jan. 1 and runs until Feb. 1, per Sky Sports."
-   ],
-   "cardAngle": "Holiday results and January signings move European player demand.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Fanline",
-     "url": "https://fanline.io/news/premier-league-boxing-day-preview-2026-27/"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/news/premier-league-festive-fixtures-how-to-watch-dates-details-as-holiday-season-arrives"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
-    }
-   ]
-  },
-  {
-   "id": "nmlb-1224",
-   "date": "2026-12-24",
+   "id": "nmlb-1225",
+   "date": "2026-12-25",
    "league": "MLB",
    "teams": [],
    "players": [],
-   "headline": "Manfred answers House Democrats with a 25-page letter defending a salary cap",
-   "dek": "The MLB lockout is in its fourth week.",
+   "headline": "What MLB's letter to Congress means for the lockout",
+   "dek": "MLB says it has lost money for seven straight seasons.",
    "body": [
-    "Manfred wrote that MLB has operated at a loss for the last seven seasons, per Reuters, and urged lawmakers to push the players' union to engage on a cap and floor, per MLB.com. The letter responds to a Dec. 10 letter from 12 House Democrats led by Rep. Dave Min, per Front Office Sports."
+    "NBC Sports breaks down Manfred's 25-page response to 12 House Democrats and the gap between the league's salary cap plan and the union. The lockout began Dec. 2, MLB's 10th work stoppage since 1972, per ABC7."
    ],
-   "cardAngle": "No new deal yet, so 2027 baseball products still wait on the labor fight.",
+   "cardAngle": "Baseball products for 2027 still wait on a labor deal.",
    "watch": [],
    "sources": [
     {
-     "name": "MLB.com",
-     "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout"
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/mlb/news/mlbs-letter-to-congress-what-it-says-and-what-it-means-for-mlbs-lockout"
     },
     {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/commish-congress-mlb-operated-loss-last-7-seasons--flm-2026-12-23/"
-    },
-    {
-     "name": "Front Office Sports",
-     "url": "https://frontofficesports.com/article/manfred-defends-salary-cap-push-in-25-page-letter-to-congress/"
+     "name": "ABC7",
+     "url": "https://abc7news.com/story/mlb-says-has-lost-money-7-straight-seasons-letter-congress-defending-salary-cap-push/20193488/"
     }
    ]
   },
   {
-   "id": "ntiger-1224",
-   "date": "2026-12-24",
+   "id": "ntgl-1225",
+   "date": "2026-12-25",
    "league": "Golf",
    "teams": [
     "golf-tiger-woods",
     "golf-pga-tour"
    ],
    "players": [
-    "Tiger Woods"
+    "Tiger Woods",
+    "Max Homa",
+    "Tom Kim"
    ],
-   "headline": "Tiger Woods will use his top-25 career money exemption to play the PGA Tour in 2027",
-   "dek": "Woods ranks second on the career money list behind Scottie Scheffler.",
+   "headline": "Tiger Woods plays TGL's season opener Sunday with Jupiter Links",
+   "dek": "Jupiter faces defending champion Los Angeles Golf Club in a Finals rematch.",
    "body": [
-    "The decision showed up in the Tour's 2027 priority ranking on Wednesday, per the PGA Tour. It gives him full status if he can play a full schedule and keeps options open for the Tour's new model in 2028, per AP. Woods plays TGL's opener on Dec. 27, per Golf Channel."
+    "Woods joins Max Homa and Tom Kim at the SoFi Center in Palm Beach Gardens, three weeks after his return at the Hero World Challenge, per the PGA Tour. It is the second match of a Dec. 27 doubleheader, per Golfweek. On Wednesday, Woods chose his top-25 career money exemption for 2027, per the PGA Tour."
    ],
-   "cardAngle": "Any sign of a fuller Tiger schedule is big news for golf collectors.",
+   "cardAngle": "Every Tiger appearance draws eyes to golf's biggest card name.",
    "watch": [],
    "sources": [
     {
      "name": "PGA Tour",
-     "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027"
+     "url": "https://www.pgatour.com/article/news/tgl/tiger-woods-to-play-tgl-match-season-3"
     },
     {
-     "name": "AP",
-     "url": "https://apnews.com/article/tiger-woods-pga-tour-career-money-ab4ddf4e3c0ba91e14c8a46b6df053f6"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/golf/woods-use-career-money-exemption-pga-tour-access-2027-2026-12-23/"
+     "name": "Golfweek",
+     "url": "https://golfweek.usatoday.com/story/sports/golf/tgl/2026/12/20/tiger-woods-jupiter-links-lineup-2027-tgl-season-opener/93321188007/"
     },
     {
      "name": "Golf Channel",
      "url": "https://www.golfchannel.com/news/news/tgl-2027-season-kicks-off-two-days-after-christmas"
+    },
+    {
+     "name": "PGA Tour",
+     "url": "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027"
     }
    ]
   },
   {
-   "id": "nwnba-1224",
-   "date": "2026-12-24",
+   "id": "nwnba-1225",
+   "date": "2026-12-25",
    "league": "WNBA",
    "teams": [],
    "players": [
     "Sophie Cunningham"
    ],
-   "headline": "Sophie Cunningham draws backlash for asking why no men are on the commissioner shortlist",
-   "dek": "Cathy Engelbert steps down at the end of the year.",
+   "headline": "WNBA commissioner search: a successor is expected early in 2027",
+   "dek": "Cathy Engelbert leaves at the end of the year.",
    "body": [
-    "Cunningham raised the question on her No Hesitation podcast, and fans pointed to her past comments on transgender athletes, per Marca and Sportskeeda. The 2027 season tips off May 7 with the Houston Comets' return, per the WNBA."
+    "Adam Silver said a new commissioner likely will not be named until the first quarter of 2027, per ESPN. Sophie Cunningham's question about the all-female shortlist keeps drawing reaction, per Yardbarker. The 2027 season opens May 7 with the Houston Comets' return, per the WNBA."
    ],
    "cardAngle": "League leadership is a long-term factor for the WNBA card market.",
    "watch": [],
    "sources": [
     {
-     "name": "Marca",
-     "url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/23/sophie-cunningham-s-boomerang-she-criticized-men-in-the-wnba-and-social-media-dug-up-her-own-past-comments.html"
+     "name": "ESPN",
+     "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner"
     },
     {
-     "name": "Sportskeeda",
-     "url": "https://www.sportskeeda.com/us/wnba/news-so-now-you-want-men-women-s-sport-huh-wnba-fans-ridicule-sophie-cunningham-complaining-about-no-male-candidates-for-wnba-commissioner"
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/wnba/articles/sophie_cunningham_sends_clear_message_after_wnba_search_leak/s1_17812_44752635"
     },
     {
      "name": "WNBA",
      "url": "https://www.wnba.com/news/2027-schedule-release"
+    }
+   ]
+  },
+  {
+   "id": "ncfb-1225",
+   "date": "2026-12-25",
+   "league": "College",
+   "teams": [],
+   "players": [
+    "Jackson Arnold"
+   ],
+   "headline": "Jackson Arnold throws four first-half touchdowns as UNLV beats San Diego State 47-25 in the Hawaii Bowl",
+   "dek": "Wyoming beat Tulane 34-26 in the New Mexico Bowl.",
+   "body": [
+    "UNLV scored the final 33 points, and Kayden McGee had two touchdown catches and a rushing score, per AP. Landon Sims accounted for three touchdowns for Wyoming, per AP and ESPN."
+   ],
+   "cardAngle": "Bowl performances can lift college names ahead of draft season.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/unlv-san-diego-state-football-score-hawaii-bowl-d18c19a137e6950baad8e5e00a56cb75"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874416/san-diego-st-unlv"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/wyoming-tulane-football-score-new-mexico-bowl-57f6f8155a2ebdcd423d4767022689ab"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-football/recap/_/gameId/401874415"
     }
    ]
   }
