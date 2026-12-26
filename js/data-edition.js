@@ -1,238 +1,290 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 26,
- "date": "2026-12-25",
- "dateLabel": "Friday, December 25, 2026",
- "readMinutes": 11,
- "headline": "Christmas Day: Doncic out, LeBron back in LA, and eight games on the tree",
- "dek": "Merry Christmas. Luka Doncic is out for 76ers at Lakers, LeBron James is probable for his return, and Anthony Edwards and Joel Embiid sit too. Five NBA games and three NFL games fill the day. Last night C.J. Stroud beat the Eagles late, Zach Ertz was shut out one catch from a record, and two Kobe Exquisite Limited Logos brought $610,000 at Heritage.",
+ "number": 27,
+ "date": "2026-12-26",
+ "dateLabel": "Saturday, December 26, 2026",
+ "readMinutes": 12,
+ "headline": "Wembanyama’s 41, Allen’s late strike and a Bears clinch: the Christmas recap",
+ "dek": "Victor Wembanyama scored 41 to beat the Knicks, Josh Allen ended Denver’s record one-score streak with 1:10 left, and Chicago clinched on a stopped two-point try. Today brings Boxing Day soccer, the NHL’s return, the World Juniors, five bowls and an NFL doubleheader. In the market, Heritage’s winter sale hit $30.16 million while Fanatics’ December Premier fell to half of September.",
  "tonight": {
-  "label": "Friday, Dec 25 · Christmas Day",
+  "label": "Saturday, Dec 26 · Boxing Day",
   "games": [
    {
-    "league": "NBA",
-    "game": "Spurs at Knicks",
-    "start": "2026-12-25T12:00:00-05:00",
-    "time": "12:00 PM ET",
-    "tv": "ABC/ESPN",
-    "stakes": "A rematch of the 2026 NBA Finals.",
+    "league": "Soccer",
+    "game": "Hull City v Liverpool",
+    "start": "2026-12-26T12:30:00-05:00",
+    "time": "12:30 PM ET",
+    "tv": "NBC/Peacock/Telemundo",
+    "stakes": "Hull are unbeaten at home; Van Dijk is a doubt.",
     "teams": [
-     "nba-san-antonio-spurs",
-     "nba-new-york-knicks"
+     "soc-hull-city",
+     "soc-liverpool"
     ],
     "players": [
-     "Victor Wembanyama",
-     "Jalen Brunson"
+     "Cody Gakpo",
+     "Virgil van Dijk"
     ],
-    "angle": "Wembanyama opens Christmas on national TV.",
+    "angle": "Liverpool on the big Boxing Day stage.",
     "cards": [],
     "links": [
      {
-      "label": "NBA",
-      "url": "https://pr.nba.com/2026-27-nba-regular-season-schedule"
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive"
      },
      {
-      "label": "ABC News",
-      "url": "https://abcnews.com/Sports/wireStory/spurs-soaring-knicks-stumbling-teams-meet-nba-finals-139168699"
+      "label": "This Is Anfield",
+      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/"
+     }
+    ]
+   },
+   {
+    "league": "Soccer",
+    "game": "Newcastle v Manchester City",
+    "start": "2026-12-26T15:00:00-05:00",
+    "time": "3:00 PM ET",
+    "tv": "NBC/Peacock/Telemundo",
+    "stakes": "Second-place City try to keep pace with Arsenal.",
+    "teams": [
+     "soc-newcastle-united",
+     "soc-manchester-city"
+    ],
+    "players": [
+     "Erling Haaland"
+    ],
+    "angle": "Haaland has started all 16 league games.",
+    "cards": [],
+    "links": [
+     {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive"
+     },
+     {
+      "label": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50729845/newcastle-united-vs-manchester-city-team-news-injury-updates"
      }
     ]
    },
    {
     "league": "NFL",
-    "game": "Packers at Bears",
-    "start": "2026-12-25T13:00:00-05:00",
-    "time": "1:00 PM ET",
-    "tv": "Netflix",
-    "stakes": "Chicago (11-3) hosts its NFC North rival.",
-    "teams": [
-     "nfl-green-bay-packers",
-     "nfl-chicago-bears"
-    ],
-    "players": [
-     "Caleb Williams",
-     "Colston Loveland",
-     "Micah Parsons"
-    ],
-    "angle": "Loveland’s return is the one to watch.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Netflix",
-      "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026"
-     },
-     {
-      "label": "USA Today",
-      "url": "https://www.usatoday.com/story/sports/nfl/2026/12/23/christmas-nfl-schedule-games-nfl-week-16-who-plays-football-christmas-day-game-time-watch-channel-tv/93345772007/"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Heat at Celtics",
-    "start": "2026-12-25T14:30:00-05:00",
-    "time": "2:30 PM ET",
-    "tv": "ABC/ESPN",
-    "stakes": "An Eastern Conference rivalry.",
-    "teams": [
-     "nba-miami-heat",
-     "nba-boston-celtics"
-    ],
-    "players": [
-     "Jayson Tatum",
-     "Bam Adebayo"
-    ],
-    "angle": "A national window for both teams’ stars.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBA",
-      "url": "https://pr.nba.com/2026-27-nba-regular-season-schedule"
-     },
-     {
-      "label": "Dabble",
-      "url": "https://www.dabble.com/2026/12/21/nba-christmas-games-2026/"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Bills at Broncos",
-    "start": "2026-12-25T16:30:00-05:00",
+    "game": "Bengals at Colts",
+    "start": "2026-12-26T16:30:00-05:00",
     "time": "4:30 PM ET",
-    "tv": "Netflix",
-    "stakes": "An AFC showdown, per Netflix.",
+    "tv": "NFL Network",
+    "stakes": "Cincinnati (9-5) leads the AFC North by a half game.",
     "teams": [
-     "nfl-buffalo-bills",
-     "nfl-denver-broncos"
+     "nfl-cincinnati-bengals",
+     "nfl-indianapolis-colts"
     ],
     "players": [
-     "Josh Allen",
-     "Bo Nix"
+     "Joe Burrow"
     ],
-    "angle": "Allen is one of football’s biggest card names.",
-    "cards": [],
-    "links": [
-     {
-      "label": "Netflix",
-      "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026"
-     },
-     {
-      "label": "Buffalo Bills",
-      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "76ers at Lakers",
-    "start": "2026-12-25T17:00:00-05:00",
-    "time": "5:00 PM ET",
-    "tv": "ABC/ESPN",
-    "stakes": "LeBron James (probable) returns; Doncic and Embiid are out.",
-    "teams": [
-     "nba-philadelphia-76ers",
-     "nba-los-angeles-lakers"
-    ],
-    "players": [
-     "LeBron James",
-     "Austin Reaves"
-    ],
-    "angle": "James’ first game back in Los Angeles.",
+    "angle": "Burrow is 174 yards from 25,000.",
     "cards": [
-     "p-luka-doncic"
+     "p-joe-burrow"
     ],
     "links": [
      {
-      "label": "USA Today",
-      "url": "https://www.usatoday.com/story/sports/nba/2026/12/24/76ers-lakers-injury-updates-stars-christmas-day-game/93375921007/"
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
      },
      {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/lebron-james-faces-former-team-son-76ers-visit-lakers--flm-2026-12-25/"
+      "label": "Bengals",
+      "url": "https://www.bengals.com/news/game-preview-2026-week-16-bengals-colts-what-to-watch-for"
      }
     ]
    },
    {
-    "league": "NBA",
-    "game": "Thunder at Timberwolves",
-    "start": "2026-12-25T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "ABC/ESPN",
-    "stakes": "Minnesota is without Anthony Edwards; Holmgren is out for OKC.",
+    "league": "NHL",
+    "game": "Maple Leafs at Canadiens",
+    "start": "2026-12-26T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "TVAS/Sportsnet",
+    "stakes": "Montreal puts a six-game point streak on the line.",
     "teams": [
-     "nba-oklahoma-city-thunder",
-     "nba-minnesota-timberwolves"
+     "nhl-toronto-maple-leafs",
+     "nhl-montreal-canadiens"
     ],
     "players": [
-     "Shai Gilgeous-Alexander"
+     "Lane Hutson",
+     "Auston Matthews"
     ],
-    "angle": "Gilgeous-Alexander carries the spotlight.",
+    "angle": "Hutson is four points from a franchise record.",
     "cards": [],
     "links": [
      {
-      "label": "Fort Worth Star-Telegram",
-      "url": "https://www.star-telegram.com/sports/article318724810.html"
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
      },
      {
-      "label": "NBA",
-      "url": "https://pr.nba.com/2026-27-nba-regular-season-schedule"
+      "label": "NHL schedule",
+      "url": "https://www.nhl.com/schedule/2026-12-26"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Islanders at Bruins",
+    "start": "2026-12-26T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "MSGSN/NESN",
+    "stakes": "Boston has lost four straight.",
+    "teams": [
+     "nhl-new-york-islanders",
+     "nhl-boston-bruins"
+    ],
+    "players": [
+     "Matthew Schaefer",
+     "David Pastrnak"
+    ],
+    "angle": "Schaefer is one goal from Housley’s teen record.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+     },
+     {
+      "label": "NHL schedule",
+      "url": "https://www.nhl.com/schedule/2026-12-26"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Devils at Sabres",
+    "start": "2026-12-26T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "MSG-B/MSG",
+    "stakes": "Buffalo goes for a seventh straight win.",
+    "teams": [
+     "nhl-new-jersey-devils",
+     "nhl-buffalo-sabres"
+    ],
+    "players": [
+     "Zach Benson",
+     "Nico Hischier"
+    ],
+    "angle": "Benson has three straight game-winners.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+     },
+     {
+      "label": "NHL schedule",
+      "url": "https://www.nhl.com/schedule/2026-12-26"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Jets at Wild",
+    "start": "2026-12-26T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "Wild+/SNW",
+    "stakes": "Minnesota (24-8-7) hosts Winnipeg.",
+    "teams": [
+     "nhl-winnipeg-jets",
+     "nhl-minnesota-wild"
+    ],
+    "players": [
+     "Quinn Hughes",
+     "Kirill Kaprizov"
+    ],
+    "angle": "Hughes chases a 90-point calendar year.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+     },
+     {
+      "label": "NHL schedule",
+      "url": "https://www.nhl.com/schedule/2026-12-26"
      }
     ]
    },
    {
     "league": "NFL",
-    "game": "Rams at Seahawks",
-    "start": "2026-12-25T20:15:00-05:00",
-    "time": "8:15 PM ET",
-    "tv": "FOX",
-    "stakes": "Davante Adams is out for the Rams.",
+    "game": "Commanders at Vikings",
+    "start": "2026-12-26T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "NFL Network",
+    "stakes": "Washington (6-7-1) faces elimination; Minnesota is 10-4.",
     "teams": [
-     "nfl-los-angeles-rams",
-     "nfl-seattle-seahawks"
+     "nfl-washington-commanders",
+     "nfl-minnesota-vikings"
     ],
     "players": [
-     "Puka Nacua",
-     "Matthew Stafford"
+     "Jayden Daniels"
     ],
-    "angle": "Nacua leads the Rams’ passing game again.",
-    "cards": [],
+    "angle": "Daniels leads the NFL in scramble yards.",
+    "cards": [
+     "p-jayden-daniels"
+    ],
     "links": [
      {
-      "label": "USA Today",
-      "url": "https://www.usatoday.com/story/sports/nfl/2026/12/23/christmas-nfl-schedule-games-nfl-week-16-who-plays-football-christmas-day-game-time-watch-channel-tv/93345772007/"
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
      },
      {
-      "label": "Rams",
-      "url": "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night"
+      "label": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Nuggets at Warriors",
-    "start": "2026-12-25T22:30:00-05:00",
-    "time": "10:30 PM ET",
-    "tv": "ABC/ESPN",
-    "stakes": "Curry is questionable with a sore elbow.",
+    "game": "Suns at Mavericks",
+    "start": "2026-12-26T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "NBA TV",
+    "stakes": "Dallas has won three straight; Kyrie Irving is out.",
     "teams": [
-     "nba-denver-nuggets",
-     "nba-golden-state-warriors"
+     "nba-phoenix-suns",
+     "nba-dallas-mavericks"
     ],
     "players": [
-     "Nikola Jokic",
-     "Stephen Curry",
-     "Jamal Murray"
+     "Cooper Flagg"
     ],
-    "angle": "Curry just passed 27,000 points.",
+    "angle": "Flagg is averaging 38.7 over the streak.",
     "cards": [],
     "links": [
      {
-      "label": "Mercury News",
-      "url": "https://www.mercurynews.com/2026/12/24/steph-curry-injury-nuggets-warriors-christmas-game/"
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261226/"
      },
      {
-      "label": "NBA",
-      "url": "https://pr.nba.com/2026-27-nba-regular-season-schedule"
+      "label": "ESPN",
+      "url": "https://www.espn.com/nba/preview?gameId=401910193"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Golden Knights at Sharks",
+    "start": "2026-12-26T22:00:00-05:00",
+    "time": "10:00 PM ET",
+    "tv": "SCRIPPS/NBCSCA",
+    "stakes": "San Jose has won five straight.",
+    "teams": [
+     "nhl-vegas-golden-knights",
+     "nhl-san-jose-sharks"
+    ],
+    "players": [
+     "Macklin Celebrini"
+    ],
+    "angle": "Celebrini goes for a 14-game point streak.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+     },
+     {
+      "label": "NHL schedule",
+      "url": "https://www.nhl.com/schedule/2026-12-26"
      }
     ]
    }
@@ -241,39 +293,39 @@ window.BPM_EDITION = {
  "quick": [
   {
    "tag": "Basketball",
-   "text": "Doncic is out for 76ers at Lakers (5 PM ET); LeBron James is probable and Embiid is out.",
+   "text": "Spurs 93, Knicks 91: Wembanyama 41 and 13, with 18 in the fourth.",
    "links": [
     {
-     "label": "NBA.com",
-     "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401909097"
     },
     {
-     "label": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/nba/2026/12/24/76ers-lakers-injury-updates-stars-christmas-day-game/93375921007/"
+     "label": "AP",
+     "url": "https://apnews.com/adf4f9accf71b405512b83ab163e4dc2"
     }
    ]
   },
   {
    "tag": "Football",
-   "text": "Netflix doubleheader: Packers at Bears 1 PM, Bills at Broncos 4:30 PM. Rams at Seahawks 8:15 PM on FOX.",
+   "text": "Bills 24, Broncos 20 and Bears 21, Packers 19; Chicago clinches a playoff spot.",
    "links": [
     {
-     "label": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/nfl/2026/12/23/christmas-nfl-schedule-games-nfl-week-16-who-plays-football-christmas-day-game-time-watch-channel-tv/93345772007/"
+     "label": "AP",
+     "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
     }
    ]
   },
   {
    "tag": "Market",
-   "text": "Heritage: Kobe Exquisite Limited Logos 66/75 and 65/75 sold for $317,200 and $292,800.",
+   "text": "Heritage Winter Sports: $30,156,859 total; a 1940 Superman card set a record at $128,100.",
    "links": [
     {
-     "label": "Pop Won",
-     "url": "https://popwon.com/pop-won-brief-dec-24-2026/"
-    },
-    {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/itm/basketball-cards/singles-1980-now-/2003-upper-deck-exquisite-collection-kobe-bryant-limited-logos-kb-bgs-mint-9-beckett-auto-10-d-65-75/a/50089-80890.s"
+     "label": "Collectibles News",
+     "url": "https://collectiblesnews.com/2026/12/25/heritage-reports-30-16-million-in-winter-sports-auction-sales-led-by-michael-jordan-collectibles/"
     }
    ]
   }
@@ -326,59 +378,58 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Christmas without three stars",
-   "body": "Doncic (quad), Edwards (knee) and Embiid (ankle) are all out today, and Curry is questionable. LeBron James is probable for his first game against the Lakers.",
+   "title": "Christmas stars delivered",
+   "body": "Wembanyama scored 41, Gilgeous-Alexander 38, Tatum 30 and Jokic posted a triple-double. LeBron James had 24, 12 and 6 in a loss to Philadelphia.",
+   "cards": [
+    "p-lebron-james",
+    "p-jalen-brunson"
+   ],
+   "effect": "watch",
+   "effectText": "LeBron was up 4.7% and Brunson down 5.0% in our Weekly Movers.",
+   "links": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
+    },
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+    }
+   ]
+  },
+  {
+   "title": "Doncic: bruised, not broken",
+   "body": "The Lakers say his quad has no structural damage, but he also tested positive for the flu.",
    "cards": [
     "p-luka-doncic"
    ],
    "effect": "watch",
-   "effectText": "Doncic was up 9.0% over the past week in our Weekly Movers before the injury.",
+   "effectText": "Doncic was up 9.0% in our Weekly Movers before the injury.",
    "links": [
     {
-     "label": "NBA.com",
-     "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
     },
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-play-christmas-day-191326444.html"
-    },
-    {
-     "label": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/nba/2026/12/24/76ers-lakers-injury-updates-stars-christmas-day-game/93375921007/"
-    },
-    {
-     "label": "Mercury News",
-     "url": "https://www.mercurynews.com/2026/12/24/steph-curry-injury-nuggets-warriors-christmas-game/"
-    }
-   ]
-  },
-  {
-   "title": "Six figures, again and again",
-   "body": "Pop Won counted 56 cards at $100,000 or more across Heritage and Fanatics Collect on Dec. 18, led by the $5,551,000 Jordan and two Kobe Limited Logos.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "The high end closes 2026 strong.",
-   "links": [
-    {
-     "label": "Pop Won",
-     "url": "https://popwon.com/pop-won-brief-dec-24-2026/"
-    },
-    {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/heritage-auctions-press-releases-and-news.s?releaseId=5613"
-    }
-   ]
-  },
-  {
-   "title": "Ertz waits on a record",
-   "body": "Zach Ertz needed one catch for the Eagles’ career record and was not targeted in Philadelphia’s last home game.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Two road games left for the record.",
-   "links": [
     {
      "label": "AP",
-     "url": "https://apnews.com/article/philadelphia-eagles-ertz-b44a0afa3cc21fd13aa1f93126c02ddf"
+     "url": "https://apnews.com/article/lakers-76ers-score-lebron-21b5033c34b21c0cd7becf3d64a2c93a"
+    }
+   ]
+  },
+  {
+   "title": "The top end cooled",
+   "body": "Fanatics Collect’s December Premier fell to $26.8 million from $53.6 million in September, mostly from fewer $250,000-plus lots. The median lot held at $33,450.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Mid-market prices held steady.",
+   "links": [
+    {
+     "label": "HobbyCrunch",
+     "url": "https://hobbycrunch.com/p/they-were-offered-3-000-for-this-jordan-card-in-1998-it-just-sold-for-5-55m"
+    },
+    {
+     "label": "PreGrade",
+     "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026"
     }
    ]
   }
@@ -386,115 +437,121 @@ window.BPM_EDITION = {
  "news": [
   {
    "sport": "Basketball",
-   "type": "Injury",
-   "time": "Last night",
-   "title": "Doncic out for Christmas; LeBron probable",
-   "what": "Right quad contusion, no timetable. Embiid is also out; Quentin Grimes starts for Los Angeles.",
+   "type": "Game",
+   "time": "Yesterday",
+   "title": "Spurs 93, Knicks 91",
+   "what": "Wembanyama 41 and 13; the Knicks have lost four straight.",
    "cards": [
+    "p-jalen-brunson"
+   ],
+   "effect": "neutral",
+   "effectText": "A Christmas showcase.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401909097"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Game",
+   "time": "Yesterday",
+   "title": "76ers 126, Lakers 104",
+   "what": "LeBron 24-12-6 in his record 21st Christmas game; Doncic has a quad bruise and the flu.",
+   "cards": [
+    "p-lebron-james",
     "p-luka-doncic"
    ],
    "effect": "watch",
-   "effectText": "Return timeline pending.",
+   "effectText": "Doncic’s return timing.",
    "links": [
     {
-     "label": "NBA.com",
-     "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
     },
     {
-     "label": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/nba/2026/12/24/76ers-lakers-injury-updates-stars-christmas-day-game/93375921007/"
+     "label": "AP",
+     "url": "https://apnews.com/article/lakers-76ers-score-lebron-21b5033c34b21c0cd7becf3d64a2c93a"
     }
    ]
   },
   {
    "sport": "Basketball",
-   "type": "Injury",
+   "type": "Game",
    "time": "Yesterday",
-   "title": "Edwards out until mid-to-late January",
-   "what": "He is recovering from knee surgery. Holmgren is out for Oklahoma City.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "A long absence for a top young star.",
-   "links": [
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-play-christmas-day-191326444.html"
-    },
-    {
-     "label": "Fort Worth Star-Telegram",
-     "url": "https://www.star-telegram.com/sports/article318724810.html"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Preview",
-   "time": "Today",
-   "title": "Spurs at Knicks: Finals rematch at noon",
-   "what": "San Antonio has the best record; New York is 15-15.",
+   "title": "Celtics, Thunder and Nuggets win",
+   "what": "Tatum 30, Gilgeous-Alexander 38, Jokic’s 205th triple-double.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Wembanyama on the national stage.",
+   "effectText": "Stars on the national stage.",
    "links": [
     {
-     "label": "ABC News",
-     "url": "https://abcnews.com/Sports/wireStory/spurs-soaring-knicks-stumbling-teams-meet-nba-finals-139168699"
+     "label": "AP",
+     "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
+    },
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
     }
    ]
   },
   {
    "sport": "Football",
    "type": "Game",
-   "time": "Last night",
-   "title": "Texans 17, Eagles 13",
-   "what": "Stroud hit Marvin Harrison Jr. for a 29-yard winner in the final minute.",
+   "time": "Yesterday",
+   "title": "Bills 24, Broncos 20",
+   "what": "Allen hit DJ Moore for 46 yards with 1:10 left; Buffalo is 13-2.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "A late moment for Harrison.",
+   "effectText": "Allen in the spotlight.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
+     "label": "AP",
+     "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297"
     }
    ]
   },
   {
    "sport": "Football",
-   "type": "Injury",
+   "type": "Game",
    "time": "Yesterday",
-   "title": "Adams out again; Loveland returns",
-   "what": "Adams misses a ninth straight game; Chicago expects Loveland back against Green Bay.",
+   "title": "Bears 21, Packers 19; Seahawks 20, Rams 13",
+   "what": "Chicago clinched; Smith-Njigba scored Seattle’s winner.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Christmas availability.",
+   "effect": "neutral",
+   "effectText": "Playoff races tighten.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/davante-adams-la-rams-86a216fa8000b6e641e3844ea4662edf"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
     },
     {
-     "label": "Packers.com",
-     "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
+     "label": "AP",
+     "url": "https://apnews.com/4609291faa975be4907bc0f8c0cdbd82"
     }
    ]
   },
   {
-   "sport": "Market",
-   "type": "Auction",
-   "time": "This week",
-   "title": "Kobe Limited Logos K and E bring $610,000",
-   "what": "Both BGS 9 with 10 autographs, sold back to back at Heritage.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Strong demand for Kobe patches.",
+   "sport": "Football",
+   "type": "Preview",
+   "time": "Today",
+   "title": "Burrow plays at Indy; Daniels in Minnesota",
+   "what": "Bengals at Colts 4:30 PM, Commanders at Vikings 8 PM, both NFL Network.",
+   "cards": [
+    "p-joe-burrow",
+    "p-jayden-daniels"
+   ],
+   "effect": "watch",
+   "effectText": "Both fell in our Weekly Movers.",
    "links": [
     {
-     "label": "Pop Won",
-     "url": "https://popwon.com/pop-won-brief-dec-24-2026/"
+     "label": "Bengals",
+     "url": "https://www.bengals.com/news/game-preview-2026-week-16-bengals-colts-what-to-watch-for"
     },
     {
-     "label": "Heritage Auctions",
-     "url": "https://sports.ha.com/itm/basketball-cards/singles-1980-now-/2003-upper-deck-exquisite-collection-kobe-bryant-limited-logos-kb-bgs-mint-9-beckett-auto-10-d-65-75/a/50089-80890.s"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
     }
    ]
   },
@@ -502,55 +559,55 @@ window.BPM_EDITION = {
    "sport": "Baseball",
    "type": "League",
    "time": "This week",
-   "title": "Bobby Shantz dies at 101; lockout letter fallout",
-   "what": "The 1952 AL MVP was the last living Philadelphia Athletic. NBC Sports breaks down MLB’s letter to Congress.",
+   "title": "Lockout day 25: Congress pushes back",
+   "what": "No talks expected until January.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Vintage interest; no labor deal yet.",
+   "effectText": "2027 products wait.",
    "links": [
     {
-     "label": "MLB.com",
-     "url": "https://www.mlb.com/news/bobby-shantz-dies-at-101"
-    },
-    {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/mlb/news/mlbs-letter-to-congress-what-it-says-and-what-it-means-for-mlbs-lockout"
+     "label": "The Comeback",
+     "url": "https://thecomeback.com/mlb/fails-to-answer-the-key-questions-mlb-sparks-outrage-with-unsatisfactory-answer-to-congress.html"
     }
    ]
   },
   {
    "sport": "Hockey",
    "type": "League",
-   "time": "Yesterday",
-   "title": "NHL All-Star fan vote opens",
-   "what": "The league returns Dec. 26 with 11 games.",
+   "time": "Today",
+   "title": "NHL returns; World Juniors begin",
+   "what": "Eleven NHL games, and Canada opens with Landon DuPont at 6 PM ET.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Young stars in the spotlight.",
+   "effectText": "Prospect showcase.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/"
+     "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+    },
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-26-2026"
     }
    ]
   },
   {
    "sport": "Soccer",
    "type": "Preview",
-   "time": "Tomorrow",
-   "title": "Boxing Day: Arsenal at Palace, Forest at United",
-   "what": "Arsenal lead by six. Sam Kerr rejoins Chelsea in January.",
+   "time": "Today",
+   "title": "Boxing Day: Hull v Liverpool, Newcastle v City",
+   "what": "Arsenal at Palace and Forest at United move to Sunday.",
    "cards": [],
    "effect": "neutral",
    "effectText": "Festive results move European demand.",
    "links": [
     {
-     "label": "AP via WTOP",
-     "url": "https://wtop.com/sports/2026/12/no-gifts-first-place-arsenal-visits-scrappy-palace-last-place-man-united-hosts-rising-forest/"
+     "label": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive"
     },
     {
-     "label": "Chelsea FC",
-     "url": "https://www.chelseafc.com/en/news/article/sam-kerr-returns-to-chelsea"
+     "label": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50729845/newcastle-united-vs-manchester-city-team-news-injury-updates"
     }
    ]
   },
@@ -558,15 +615,15 @@ window.BPM_EDITION = {
    "sport": "Golf",
    "type": "Event",
    "time": "Sunday",
-   "title": "Tiger Woods plays the TGL opener",
-   "what": "Jupiter Links face Los Angeles Golf Club on Dec. 27.",
+   "title": "Tiger Woods in the TGL opener",
+   "what": "Jupiter Links vs. Los Angeles, 3 PM ET on ABC.",
    "cards": [],
    "effect": "watch",
    "effectText": "Another Tiger appearance.",
    "links": [
     {
-     "label": "PGA Tour",
-     "url": "https://www.pgatour.com/article/news/tgl/tiger-woods-to-play-tgl-match-season-3"
+     "label": "ESPN Press Room",
+     "url": "https://espnpressroom.com/press-release/tgls-third-season-tees-off-with-marquee-doubleheader-dec-27-on-espn-abc/"
     }
    ]
   },
@@ -574,15 +631,31 @@ window.BPM_EDITION = {
    "sport": "WNBA",
    "type": "League",
    "time": "This week",
-   "title": "New commissioner expected early 2027",
-   "what": "Engelbert leaves at year’s end.",
+   "title": "Wilson’s salary protected under new CBA",
+   "what": "She has not said how much of 2027 she may miss.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Leadership change ahead.",
+   "effect": "watch",
+   "effectText": "Availability question.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner"
+     "label": "NDTV Sports",
+     "url": "https://sports.ndtv.com/us/nba/a-ja-wilson-set-to-receive-full-salary-even-if-pregnancy-keeps-her-out-of-2027-wnba-season-12512952"
+    }
+   ]
+  },
+  {
+   "sport": "Market",
+   "type": "Auction",
+   "time": "This week",
+   "title": "Drake Maye record: $252,000",
+   "what": "His Rookie PREM1ERE Patch Autograph; a Stafford-Allen dual 1-of-1 brought $150,000.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Big-debut patch autos are hot.",
+   "links": [
+    {
+     "label": "AOL",
+     "url": "https://www.aol.com/articles/why-specific-drake-maye-card-131600000.html"
     }
    ]
   }
@@ -629,30 +702,31 @@ window.BPM_EDITION = {
   {
    "when": "Today",
    "time": "12:00 PM ET",
-   "what": "Spurs at Knicks",
-   "why": "NBA Finals rematch"
+   "what": "Five bowl games",
+   "why": "Pinstripe through Cactus"
   },
   {
    "when": "Today",
-   "time": "5:00 PM ET",
-   "what": "76ers at Lakers",
-   "why": "LeBron James returns; Doncic is out"
-  },
-  {
-   "when": "Today",
-   "time": "8:15 PM ET",
-   "what": "Rams at Seahawks",
-   "why": "Christmas night on FOX"
-  },
-  {
-   "when": "Sat Dec 26",
-   "what": "Premier League Boxing Day and the NHL returns",
-   "why": "Arsenal at Crystal Palace"
+   "time": "6:00 PM ET",
+   "what": "World Juniors: Canada vs. Switzerland",
+   "why": "Landon DuPont’s debut"
   },
   {
    "when": "Sun Dec 27",
-   "what": "TGL opener with Tiger Woods",
-   "why": "Jupiter Links vs. Los Angeles Golf Club"
+   "time": "2:00 PM ET",
+   "what": "Crystal Palace v Arsenal",
+   "why": "The leaders visit Selhurst Park"
+  },
+  {
+   "when": "Sun Dec 27",
+   "time": "3:00 PM ET",
+   "what": "TGL: Jupiter Links vs. Los Angeles",
+   "why": "Tiger Woods plays"
+  },
+  {
+   "when": "Thu Dec 31",
+   "what": "Winter Classic: Avalanche at Mammoth",
+   "why": "Outdoor game on TNT"
   }
  ],
  "releases": [
@@ -688,6 +762,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 26,
+  "date": "2026-12-25",
+  "dateLabel": "Fri, Dec 25, 2026",
+  "headline": "Christmas Day: Doncic out, LeBron back in LA, and eight games on the tree",
+  "tags": [
+   "Doncic out",
+   "LeBron returns",
+   "Kobe Logos"
+  ]
+ },
  {
   "number": 25,
   "date": "2026-12-24",

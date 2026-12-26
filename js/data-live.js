@@ -17,129 +17,203 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-25T05:16:00-05:00",
+ "updated": "2026-12-26T05:19:00-05:00",
  "scores": {
-  "date": "2026-12-24",
-  "asOf": "2026-12-25T05:16:00-05:00",
+  "date": "2026-12-25",
+  "asOf": "2026-12-26T05:19:00-05:00",
   "items": [
    {
-    "league": "NFL",
-    "away": "Houston Texans",
-    "awayScore": 17,
-    "home": "Philadelphia Eagles",
-    "homeScore": 13,
+    "league": "NBA",
+    "away": "San Antonio Spurs",
+    "awayScore": 93,
+    "home": "New York Knicks",
+    "homeScore": 91,
     "status": "Final",
     "teams": [
-     "nfl-houston-texans",
-     "nfl-philadelphia-eagles"
+     "nba-san-antonio-spurs",
+     "nba-new-york-knicks"
     ],
-    "note": "Stroud to Harrison late.",
+    "note": "Wembanyama 41 and 13.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nfl/recap?gameId=401873140"
+    "url": "https://www.espn.com/nba/recap?gameId=401909097"
    },
    {
-    "league": "College",
-    "away": "Wyoming",
-    "awayScore": 34,
-    "home": "Tulane",
-    "homeScore": 26,
+    "league": "NFL",
+    "away": "Green Bay Packers",
+    "awayScore": 19,
+    "home": "Chicago Bears",
+    "homeScore": 21,
     "status": "Final",
-    "teams": [],
-    "note": "New Mexico Bowl.",
+    "teams": [
+     "nfl-green-bay-packers",
+     "nfl-chicago-bears"
+    ],
+    "note": "Bears clinch a playoff spot.",
     "source": "ESPN",
-    "url": "https://www.espn.com/college-football/recap/_/gameId/401874415"
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873141"
    },
    {
-    "league": "College",
-    "away": "San Diego State",
-    "awayScore": 25,
-    "home": "UNLV",
-    "homeScore": 47,
+    "league": "NBA",
+    "away": "Miami Heat",
+    "awayScore": 85,
+    "home": "Boston Celtics",
+    "homeScore": 131,
     "status": "Final",
-    "teams": [],
-    "note": "Hawaii Bowl; Arnold 4 TD passes.",
+    "teams": [
+     "nba-miami-heat",
+     "nba-boston-celtics"
+    ],
+    "note": "Tatum 30; 11 straight wins.",
+    "source": "AP",
+    "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
+   },
+   {
+    "league": "NFL",
+    "away": "Buffalo Bills",
+    "awayScore": 24,
+    "home": "Denver Broncos",
+    "homeScore": 20,
+    "status": "Final",
+    "teams": [
+     "nfl-buffalo-bills",
+     "nfl-denver-broncos"
+    ],
+    "note": "Allen to Moore with 1:10 left.",
+    "source": "AP",
+    "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297"
+   },
+   {
+    "league": "NBA",
+    "away": "Philadelphia 76ers",
+    "awayScore": 126,
+    "home": "Los Angeles Lakers",
+    "homeScore": 104,
+    "status": "Final",
+    "teams": [
+     "nba-philadelphia-76ers",
+     "nba-los-angeles-lakers"
+    ],
+    "note": "Maxey 29; LeBron 24-12-6.",
     "source": "ESPN",
-    "url": "https://www.espn.com/college-football/game/_/gameId/401874416/san-diego-st-unlv"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
+   },
+   {
+    "league": "NBA",
+    "away": "Oklahoma City Thunder",
+    "awayScore": 114,
+    "home": "Minnesota Timberwolves",
+    "homeScore": 107,
+    "status": "Final",
+    "teams": [
+     "nba-oklahoma-city-thunder",
+     "nba-minnesota-timberwolves"
+    ],
+    "note": "Gilgeous-Alexander 38.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+   },
+   {
+    "league": "NFL",
+    "away": "Los Angeles Rams",
+    "awayScore": 13,
+    "home": "Seattle Seahawks",
+    "homeScore": 20,
+    "status": "Final",
+    "teams": [
+     "nfl-los-angeles-rams",
+     "nfl-seattle-seahawks"
+    ],
+    "note": "Smith-Njigba go-ahead TD.",
+    "source": "AP",
+    "url": "https://apnews.com/4609291faa975be4907bc0f8c0cdbd82"
+   },
+   {
+    "league": "NBA",
+    "away": "Denver Nuggets",
+    "awayScore": 116,
+    "home": "Golden State Warriors",
+    "homeScore": 108,
+    "status": "Final",
+    "teams": [
+     "nba-denver-nuggets",
+     "nba-golden-state-warriors"
+    ],
+    "note": "Jokic triple-double.",
+    "source": "AP",
+    "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 24",
-   "sport": "NBA",
-   "title": "Lakers rule Luka Doncic out for Christmas against the 76ers",
-   "teams": [
-    "nba-los-angeles-lakers",
-    "nba-philadelphia-76ers"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 24",
+   "when": "Dec 25",
    "sport": "NFL",
-   "title": "Stroud finds Marvin Harrison Jr. late as Houston beats Philadelphia",
+   "title": "Smith-Njigba scores late as Seattle beats the Rams 20-13",
    "teams": [
-    "nfl-houston-texans",
-    "nfl-philadelphia-eagles"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 24",
-   "sport": "NFL",
-   "title": "Zach Ertz is shut out, one catch shy of the Eagles record",
-   "teams": [
-    "nfl-philadelphia-eagles"
+    "nfl-los-angeles-rams",
+    "nfl-seattle-seahawks"
    ],
    "source": "AP",
-   "url": "https://apnews.com/article/philadelphia-eagles-ertz-b44a0afa3cc21fd13aa1f93126c02ddf",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 24",
-   "sport": "College",
-   "title": "Jackson Arnold leads UNLV past San Diego State in the Hawaii Bowl",
-   "teams": [],
-   "source": "AP",
-   "url": "https://apnews.com/article/unlv-san-diego-state-football-score-hawaii-bowl-d18c19a137e6950baad8e5e00a56cb75",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 24",
-   "sport": "NBA",
-   "title": "Anthony Edwards out for Christmas, targeting a January return",
-   "teams": [
-    "nba-minnesota-timberwolves"
-   ],
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-play-christmas-day-191326444.html",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 24",
-   "sport": "NBA",
-   "title": "Curry questionable for Christmas with a sore elbow",
-   "teams": [
-    "nba-golden-state-warriors"
-   ],
-   "source": "Mercury News",
-   "url": "https://www.mercurynews.com/2026/12/24/steph-curry-injury-nuggets-warriors-christmas-game/",
+   "url": "https://apnews.com/4609291faa975be4907bc0f8c0cdbd82",
    "cardAngle": ""
   },
   {
    "when": "Dec 25",
    "sport": "NBA",
-   "title": "LeBron James faces his former team as the 76ers visit the Lakers",
+   "title": "Jokic posts his 205th triple-double as Denver beats Golden State",
+   "teams": [
+    "nba-denver-nuggets",
+    "nba-golden-state-warriors"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 25",
+   "sport": "NBA",
+   "title": "Gilgeous-Alexander scores 38 as the Thunder beat Minnesota",
+   "teams": [
+    "nba-oklahoma-city-thunder",
+    "nba-minnesota-timberwolves"
+   ],
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 25",
+   "sport": "NBA",
+   "title": "76ers beat the Lakers in LeBron James’ record 21st Christmas game",
    "teams": [
     "nba-philadelphia-76ers",
     "nba-los-angeles-lakers"
    ],
-   "source": "Reuters",
-   "url": "https://www.reuters.com/sports/basketball/lebron-james-faces-former-team-son-76ers-visit-lakers--flm-2026-12-25/",
+   "source": "AP",
+   "url": "https://apnews.com/article/lakers-76ers-score-lebron-21b5033c34b21c0cd7becf3d64a2c93a",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 25",
+   "sport": "NBA",
+   "title": "Doncic quad has no structural damage; he also has the flu",
+   "teams": [
+    "nba-los-angeles-lakers"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401909099",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 25",
+   "sport": "NFL",
+   "title": "Allen to DJ Moore late ends Denver’s record one-score streak",
+   "teams": [
+    "nfl-buffalo-bills",
+    "nfl-denver-broncos"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297",
    "cardAngle": ""
   }
  ],

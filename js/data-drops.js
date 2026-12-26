@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -1485,7 +1485,7 @@ window.BPM_DROPS = {
    "group": "TCG",
    "category": "One Piece",
    "date": "2027-01-29",
-   "dateNote": "Upcoming: Jan 29, 2027 in English; Jan 30 in Japan. Card reveals have not started.",
+   "dateNote": "Upcoming: Jan 29, 2027 in English; Jan 30 in Japan. A tracker counted 34 revealed cards as of Dec 23; the full list is not out yet. English packs have a $4.99 suggested price (MSRP), per The Hobby Vault.",
    "summary": "An Extra Booster built around the East Blue saga and early One Piece characters: 67 card types plus 1. Bandai has not started card reveals.",
    "formats": [
     {
@@ -1547,6 +1547,10 @@ window.BPM_DROPS = {
     {
      "name": "Bandai (official)",
      "url": "https://asia-en.onepiece-cardgame.com/products/eb06.html"
+    },
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-26"
     }
    ]
   },
@@ -2126,7 +2130,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Non-sport",
    "date": "2026-12-23",
-   "dateNote": "Released Dec 23. WaxStat showed an average hobby box price of $749.95 on Dec 25, up from $724.95 on Dec 24.",
+   "dateNote": "Released Dec 23. WaxStat showed an average hobby box price (Market) of $749.95 on Dec 26, up 9.8% over 7 days.",
    "summary": "A 200-card Chrome set built around the Marvel Studios films, with Avengers: Doomsday Doctor Doom chase cards and actor autographs.",
    "formats": [
     {
