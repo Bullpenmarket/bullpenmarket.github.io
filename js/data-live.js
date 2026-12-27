@@ -17,203 +17,249 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-26T05:19:00-05:00",
+ "updated": "2026-12-27T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-25",
-  "asOf": "2026-12-26T05:19:00-05:00",
+  "date": "2026-12-26",
+  "asOf": "2026-12-27T05:17:00-05:00",
   "items": [
    {
-    "league": "NBA",
-    "away": "San Antonio Spurs",
-    "awayScore": 93,
-    "home": "New York Knicks",
-    "homeScore": 91,
+    "league": "NFL",
+    "away": "Cincinnati Bengals",
+    "awayScore": 41,
+    "home": "Indianapolis Colts",
+    "homeScore": 23,
     "status": "Final",
     "teams": [
-     "nba-san-antonio-spurs",
-     "nba-new-york-knicks"
+     "nfl-cincinnati-bengals",
+     "nfl-indianapolis-colts"
     ],
-    "note": "Wembanyama 41 and 13.",
+    "note": "Burrow 4 TD passes; Perine 137 yards.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401909097"
+    "url": "https://www.espn.com/nfl/recap?gameId=401873145"
    },
    {
     "league": "NFL",
-    "away": "Green Bay Packers",
-    "awayScore": 19,
-    "home": "Chicago Bears",
-    "homeScore": 21,
+    "away": "Washington Commanders",
+    "awayScore": 17,
+    "home": "Minnesota Vikings",
+    "homeScore": 10,
     "status": "Final",
     "teams": [
-     "nfl-green-bay-packers",
-     "nfl-chicago-bears"
+     "nfl-washington-commanders",
+     "nfl-minnesota-vikings"
     ],
-    "note": "Bears clinch a playoff spot.",
+    "note": "Daniels go-ahead TD with 6:25 left.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873141"
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873147"
    },
    {
     "league": "NBA",
-    "away": "Miami Heat",
-    "awayScore": 85,
-    "home": "Boston Celtics",
-    "homeScore": 131,
+    "away": "Phoenix Suns",
+    "awayScore": 109,
+    "home": "Dallas Mavericks",
+    "homeScore": 117,
     "status": "Final",
     "teams": [
-     "nba-miami-heat",
-     "nba-boston-celtics"
+     "nba-phoenix-suns",
+     "nba-dallas-mavericks"
     ],
-    "note": "Tatum 30; 11 straight wins.",
-    "source": "AP",
-    "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
-   },
-   {
-    "league": "NFL",
-    "away": "Buffalo Bills",
-    "awayScore": 24,
-    "home": "Denver Broncos",
-    "homeScore": 20,
-    "status": "Final",
-    "teams": [
-     "nfl-buffalo-bills",
-     "nfl-denver-broncos"
-    ],
-    "note": "Allen to Moore with 1:10 left.",
-    "source": "AP",
-    "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297"
-   },
-   {
-    "league": "NBA",
-    "away": "Philadelphia 76ers",
-    "awayScore": 126,
-    "home": "Los Angeles Lakers",
-    "homeScore": 104,
-    "status": "Final",
-    "teams": [
-     "nba-philadelphia-76ers",
-     "nba-los-angeles-lakers"
-    ],
-    "note": "Maxey 29; LeBron 24-12-6.",
+    "note": "Flagg 41 points, 15 assists.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910193"
    },
    {
     "league": "NBA",
-    "away": "Oklahoma City Thunder",
-    "awayScore": 114,
-    "home": "Minnesota Timberwolves",
-    "homeScore": 107,
+    "away": "Detroit Pistons",
+    "awayScore": 115,
+    "home": "Chicago Bulls",
+    "homeScore": 106,
     "status": "Final",
     "teams": [
-     "nba-oklahoma-city-thunder",
-     "nba-minnesota-timberwolves"
+     "nba-detroit-pistons",
+     "nba-chicago-bulls"
     ],
-    "note": "Gilgeous-Alexander 38.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+    "note": "Detroit wins in Chicago.",
+    "source": "Sacramento Bee",
+    "url": "https://www.sacbee.com/sports/nba/article318744029.html"
    },
    {
-    "league": "NFL",
-    "away": "Los Angeles Rams",
-    "awayScore": 13,
-    "home": "Seattle Seahawks",
-    "homeScore": 20,
+    "league": "NHL",
+    "away": "Tampa Bay Lightning",
+    "awayScore": 1,
+    "home": "Florida Panthers",
+    "homeScore": 4,
     "status": "Final",
     "teams": [
-     "nfl-los-angeles-rams",
-     "nfl-seattle-seahawks"
+     "nhl-tampa-bay-lightning",
+     "nhl-florida-panthers"
     ],
-    "note": "Smith-Njigba go-ahead TD.",
+    "note": "Florida four points clear.",
     "source": "AP",
-    "url": "https://apnews.com/4609291faa975be4907bc0f8c0cdbd82"
+    "url": "https://infonews.ca/news/8019000/panthers-beat-lightning-4-1-moving-4-points-clear-in-the-atlantic-division/"
    },
    {
-    "league": "NBA",
-    "away": "Denver Nuggets",
-    "awayScore": 116,
-    "home": "Golden State Warriors",
-    "homeScore": 108,
+    "league": "NHL",
+    "away": "Vegas Golden Knights",
+    "awayScore": 3,
+    "home": "San Jose Sharks",
+    "homeScore": 4,
+    "status": "Final/SO",
+    "teams": [
+     "nhl-vegas-golden-knights",
+     "nhl-san-jose-sharks"
+    ],
+    "note": "Celebrini shootout winner.",
+    "source": "AP",
+    "url": "https://infonews.ca/news/8018991/celebrini-scores-lone-shootout-goal-sharks-beat-golden-knights-4-3-for-6th-straight-win/"
+   },
+   {
+    "league": "NHL",
+    "away": "Toronto Maple Leafs",
+    "awayScore": 2,
+    "home": "Montreal Canadiens",
+    "homeScore": 3,
+    "status": "Final/OT",
+    "teams": [
+     "nhl-toronto-maple-leafs",
+     "nhl-montreal-canadiens"
+    ],
+    "note": "Bolduc in overtime.",
+    "source": "AP",
+    "url": "https://fraservalleytoday.ca/2026/12/26/nhl-roundup-panthers-beat-lightning-4-1-moving-4-points-clear-in-atlantic-division/"
+   },
+   {
+    "league": "NHL",
+    "away": "Columbus Blue Jackets",
+    "awayScore": 4,
+    "home": "Washington Capitals",
+    "homeScore": 6,
     "status": "Final",
     "teams": [
-     "nba-denver-nuggets",
-     "nba-golden-state-warriors"
+     "nhl-columbus-blue-jackets",
+     "nhl-washington-capitals"
     ],
-    "note": "Jokic triple-double.",
-    "source": "AP",
-    "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
+    "note": "Tuch hat trick.",
+    "source": "Hockey.com",
+    "url": "https://www.hockey.com/news/nhl-daily-recap-2026-12-26"
+   },
+   {
+    "league": "Soccer",
+    "away": "Manchester City",
+    "awayScore": 2,
+    "home": "Newcastle United",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-manchester-city",
+     "soc-newcastle-united"
+    ],
+    "note": "Haaland and Doku score.",
+    "source": "AFP",
+    "url": "https://www.afp.com/en/man-city-beat-newcastle-close-arsenal-liverpool-held-hull"
+   },
+   {
+    "league": "Soccer",
+    "away": "Liverpool",
+    "awayScore": 1,
+    "home": "Hull City",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "soc-liverpool",
+     "soc-hull-city"
+    ],
+    "note": "Disputed Hull equaliser.",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 25",
-   "sport": "NFL",
-   "title": "Smith-Njigba scores late as Seattle beats the Rams 20-13",
-   "teams": [
-    "nfl-los-angeles-rams",
-    "nfl-seattle-seahawks"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/4609291faa975be4907bc0f8c0cdbd82",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 25",
+   "when": "Dec 26",
    "sport": "NBA",
-   "title": "Jokic posts his 205th triple-double as Denver beats Golden State",
+   "title": "Flagg scores 41 with 15 assists as Dallas rallies past Phoenix",
    "teams": [
-    "nba-denver-nuggets",
-    "nba-golden-state-warriors"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 25",
-   "sport": "NBA",
-   "title": "Gilgeous-Alexander scores 38 as the Thunder beat Minnesota",
-   "teams": [
-    "nba-oklahoma-city-thunder",
-    "nba-minnesota-timberwolves"
-   ],
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 25",
-   "sport": "NBA",
-   "title": "76ers beat the Lakers in LeBron James’ record 21st Christmas game",
-   "teams": [
-    "nba-philadelphia-76ers",
-    "nba-los-angeles-lakers"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/lakers-76ers-score-lebron-21b5033c34b21c0cd7becf3d64a2c93a",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 25",
-   "sport": "NBA",
-   "title": "Doncic quad has no structural damage; he also has the flu",
-   "teams": [
-    "nba-los-angeles-lakers"
+    "nba-phoenix-suns",
+    "nba-dallas-mavericks"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401909099",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910193",
    "cardAngle": ""
   },
   {
-   "when": "Dec 25",
+   "when": "Dec 26",
    "sport": "NFL",
-   "title": "Allen to DJ Moore late ends Denver’s record one-score streak",
+   "title": "Daniels throws the late go-ahead TD as Washington beats Minnesota",
    "teams": [
-    "nfl-buffalo-bills",
-    "nfl-denver-broncos"
+    "nfl-washington-commanders",
+    "nfl-minnesota-vikings"
    ],
    "source": "AP",
-   "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297",
+   "url": "https://apnews.com/c0e78802b78f3ff02cc0cc63ef2257ae",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 26",
+   "sport": "NFL",
+   "title": "Burrow throws four TDs as the Bengals beat the Colts 41-23",
+   "teams": [
+    "nfl-cincinnati-bengals",
+    "nfl-indianapolis-colts"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/cincinnati-bengals-indianapolis-colts-score-8e724be9a60c3de54bf2d2df540d5f67",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 26",
+   "sport": "NHL",
+   "title": "Celebrini wins it in the shootout; Sharks win their sixth straight",
+   "teams": [
+    "nhl-vegas-golden-knights",
+    "nhl-san-jose-sharks"
+   ],
+   "source": "AP",
+   "url": "https://infonews.ca/news/8018991/celebrini-scores-lone-shootout-goal-sharks-beat-golden-knights-4-3-for-6th-straight-win/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 26",
+   "sport": "NHL",
+   "title": "Cootes hat trick, DuPont goal as Canada opens the World Juniors with a win",
+   "teams": [],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-1-december-26-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 26",
+   "sport": "NHL",
+   "title": "Wyttenbach has four points as the U.S. beats Germany 6-3",
+   "teams": [],
+   "source": "AP via Baltimore Sun",
+   "url": "https://www.baltimoresun.com/2026/12/26/us-opens-world-junior-hockey-championship-with-6-3-victory-over-germany/",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 26",
+   "sport": "NHL",
+   "title": "Tuch hat trick leads Washington past Columbus",
+   "teams": [
+    "nhl-columbus-blue-jackets",
+    "nhl-washington-capitals"
+   ],
+   "source": "AP via KP Sports",
+   "url": "https://keithparnell.com/hockey/nhl/scores/?date=2026-12-26",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 26",
+   "sport": "College",
+   "title": "UCF beats Minnesota 24-3 to close a five-bowl Saturday",
+   "teams": [],
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-games-2026-scores-schedule-live-updates/live/",
    "cardAngle": ""
   }
  ],

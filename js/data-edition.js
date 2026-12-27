@@ -1,30 +1,59 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 27,
- "date": "2026-12-26",
- "dateLabel": "Saturday, December 26, 2026",
+ "number": 28,
+ "date": "2026-12-27",
+ "dateLabel": "Sunday, December 27, 2026",
  "readMinutes": 12,
- "headline": "Wembanyama’s 41, Allen’s late strike and a Bears clinch: the Christmas recap",
- "dek": "Victor Wembanyama scored 41 to beat the Knicks, Josh Allen ended Denver’s record one-score streak with 1:10 left, and Chicago clinched on a stopped two-point try. Today brings Boxing Day soccer, the NHL’s return, the World Juniors, five bowls and an NFL doubleheader. In the market, Heritage’s winter sale hit $30.16 million while Fanatics’ December Premier fell to half of September.",
+ "headline": "Flagg’s 41, a LeBron-Bronny 1/1 and a loaded Sunday: 49ers-Chiefs, Arsenal and Tiger’s TGL return",
+ "dek": "Cooper Flagg became the youngest player with 40 points and 15 assists, Burrow threw four touchdowns and Daniels kept Washington alive. Topps put a 1/1 LeBron and Bronny dual autograph into its Christmas Topps NOW card, and PSA’s 2026 report shows TCG cards now dominate grading. Today: a full NFL Sunday, three Premier League matches, the TGL opener and the World Juniors.",
  "tonight": {
-  "label": "Saturday, Dec 26 · Boxing Day",
+  "label": "Sunday, Dec 27",
   "games": [
    {
-    "league": "Soccer",
-    "game": "Hull City v Liverpool",
-    "start": "2026-12-26T12:30:00-05:00",
-    "time": "12:30 PM ET",
-    "tv": "NBC/Peacock/Telemundo",
-    "stakes": "Hull are unbeaten at home; Van Dijk is a doubt.",
+    "league": "NFL",
+    "game": "Browns at Ravens",
+    "start": "2026-12-27T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "CBS",
+    "stakes": "Cleveland (8-6) is tied for the last AFC wild card.",
     "teams": [
-     "soc-hull-city",
-     "soc-liverpool"
+     "nfl-cleveland-browns",
+     "nfl-baltimore-ravens"
     ],
     "players": [
-     "Cody Gakpo",
-     "Virgil van Dijk"
+     "Shedeur Sanders"
     ],
-    "angle": "Liverpool on the big Boxing Day stage.",
+    "angle": "Sanders after a three-turnover game.",
+    "cards": [
+     "p-shedeur-sanders"
+    ],
+    "links": [
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
+     },
+     {
+      "label": "ESPN",
+      "url": "https://www.espn.com/nfl/preview/_/gameId/401873149"
+     }
+    ]
+   },
+   {
+    "league": "Soccer",
+    "game": "Crystal Palace v Arsenal",
+    "start": "2026-12-27T14:00:00-05:00",
+    "time": "2:00 PM ET",
+    "tv": "Sky Sports (UK)",
+    "stakes": "Leaders Arsenal visit an injury-hit Palace; Saka is out.",
+    "teams": [
+     "soc-crystal-palace",
+     "soc-arsenal"
+    ],
+    "players": [
+     "Martin Odegaard",
+     "Kai Havertz"
+    ],
+    "angle": "Arsenal’s title run on the road.",
     "cards": [],
     "links": [
      {
@@ -32,259 +61,186 @@ window.BPM_EDITION = {
       "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive"
      },
      {
-      "label": "This Is Anfield",
-      "url": "https://www.thisisanfield.com/2026/12/hull-vs-liverpool-preview-team-news-lineups-tv-info-more/"
+      "label": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50877726/crystal-palace-vs-arsenal-team-news-injury-updates"
      }
     ]
    },
    {
-    "league": "Soccer",
-    "game": "Newcastle v Manchester City",
-    "start": "2026-12-26T15:00:00-05:00",
+    "league": "Golf",
+    "game": "TGL: Jupiter Links vs. Los Angeles",
+    "start": "2026-12-27T15:00:00-05:00",
     "time": "3:00 PM ET",
-    "tv": "NBC/Peacock/Telemundo",
-    "stakes": "Second-place City try to keep pace with Arsenal.",
+    "tv": "ABC",
+    "stakes": "A rematch of last season’s final.",
     "teams": [
-     "soc-newcastle-united",
-     "soc-manchester-city"
+     "golf-tiger-woods"
     ],
     "players": [
-     "Erling Haaland"
+     "Tiger Woods",
+     "Max Homa",
+     "Tom Kim"
     ],
-    "angle": "Haaland has started all 16 league games.",
+    "angle": "Tiger’s return to the TGL lineup.",
     "cards": [],
     "links": [
      {
-      "label": "Premier League",
-      "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive"
-     },
-     {
-      "label": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50729845/newcastle-united-vs-manchester-city-team-news-injury-updates"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Bengals at Colts",
-    "start": "2026-12-26T16:30:00-05:00",
-    "time": "4:30 PM ET",
-    "tv": "NFL Network",
-    "stakes": "Cincinnati (9-5) leads the AFC North by a half game.",
-    "teams": [
-     "nfl-cincinnati-bengals",
-     "nfl-indianapolis-colts"
-    ],
-    "players": [
-     "Joe Burrow"
-    ],
-    "angle": "Burrow is 174 yards from 25,000.",
-    "cards": [
-     "p-joe-burrow"
-    ],
-    "links": [
-     {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
-     },
-     {
-      "label": "Bengals",
-      "url": "https://www.bengals.com/news/game-preview-2026-week-16-bengals-colts-what-to-watch-for"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Maple Leafs at Canadiens",
-    "start": "2026-12-26T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "TVAS/Sportsnet",
-    "stakes": "Montreal puts a six-game point streak on the line.",
-    "teams": [
-     "nhl-toronto-maple-leafs",
-     "nhl-montreal-canadiens"
-    ],
-    "players": [
-     "Lane Hutson",
-     "Auston Matthews"
-    ],
-    "angle": "Hutson is four points from a franchise record.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
-     },
-     {
-      "label": "NHL schedule",
-      "url": "https://www.nhl.com/schedule/2026-12-26"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Islanders at Bruins",
-    "start": "2026-12-26T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "MSGSN/NESN",
-    "stakes": "Boston has lost four straight.",
-    "teams": [
-     "nhl-new-york-islanders",
-     "nhl-boston-bruins"
-    ],
-    "players": [
-     "Matthew Schaefer",
-     "David Pastrnak"
-    ],
-    "angle": "Schaefer is one goal from Housley’s teen record.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
-     },
-     {
-      "label": "NHL schedule",
-      "url": "https://www.nhl.com/schedule/2026-12-26"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Devils at Sabres",
-    "start": "2026-12-26T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "MSG-B/MSG",
-    "stakes": "Buffalo goes for a seventh straight win.",
-    "teams": [
-     "nhl-new-jersey-devils",
-     "nhl-buffalo-sabres"
-    ],
-    "players": [
-     "Zach Benson",
-     "Nico Hischier"
-    ],
-    "angle": "Benson has three straight game-winners.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
-     },
-     {
-      "label": "NHL schedule",
-      "url": "https://www.nhl.com/schedule/2026-12-26"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Jets at Wild",
-    "start": "2026-12-26T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "Wild+/SNW",
-    "stakes": "Minnesota (24-8-7) hosts Winnipeg.",
-    "teams": [
-     "nhl-winnipeg-jets",
-     "nhl-minnesota-wild"
-    ],
-    "players": [
-     "Quinn Hughes",
-     "Kirill Kaprizov"
-    ],
-    "angle": "Hughes chases a 90-point calendar year.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
-     },
-     {
-      "label": "NHL schedule",
-      "url": "https://www.nhl.com/schedule/2026-12-26"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Commanders at Vikings",
-    "start": "2026-12-26T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "NFL Network",
-    "stakes": "Washington (6-7-1) faces elimination; Minnesota is 10-4.",
-    "teams": [
-     "nfl-washington-commanders",
-     "nfl-minnesota-vikings"
-    ],
-    "players": [
-     "Jayden Daniels"
-    ],
-    "angle": "Daniels leads the NFL in scramble yards.",
-    "cards": [
-     "p-jayden-daniels"
-    ],
-    "links": [
-     {
-      "label": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
-     },
-     {
-      "label": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+      "label": "ESPN Press Room",
+      "url": "https://espnpressroom.com/press-release/tgls-third-season-tees-off-with-marquee-doubleheader-dec-27-on-espn-abc/"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Suns at Mavericks",
-    "start": "2026-12-26T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "NBA TV",
-    "stakes": "Dallas has won three straight; Kyrie Irving is out.",
+    "game": "Thunder at Rockets",
+    "start": "2026-12-27T15:30:00-05:00",
+    "time": "3:30 PM ET",
+    "tv": "See local listings",
+    "stakes": "Sunday’s NBA opener.",
     "teams": [
-     "nba-phoenix-suns",
-     "nba-dallas-mavericks"
+     "nba-oklahoma-city-thunder",
+     "nba-houston-rockets"
     ],
     "players": [
-     "Cooper Flagg"
+     "Shai Gilgeous-Alexander"
     ],
-    "angle": "Flagg is averaging 38.7 over the streak.",
+    "angle": "SGA scored 38 on Christmas.",
     "cards": [],
     "links": [
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261226/"
+      "url": "https://www.cbssports.com/nba/schedule/20261227/"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "49ers at Chiefs",
+    "start": "2026-12-27T16:25:00-05:00",
+    "time": "4:25 PM ET",
+    "tv": "CBS",
+    "stakes": "13-1 San Francisco plays without Evans and Samuel.",
+    "teams": [
+     "nfl-san-francisco-49ers",
+     "nfl-kansas-city-chiefs"
+    ],
+    "players": [
+     "Brock Purdy",
+     "Patrick Mahomes"
+    ],
+    "angle": "Purdy is four TD passes from Steve Young’s record.",
+    "cards": [
+     "p-brock-purdy"
+    ],
+    "links": [
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
      },
      {
-      "label": "ESPN",
-      "url": "https://www.espn.com/nba/preview?gameId=401910193"
+      "label": "49ers.com",
+      "url": "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Nets at Knicks",
+    "start": "2026-12-27T18:00:00-05:00",
+    "time": "6:00 PM ET",
+    "tv": "See local listings",
+    "stakes": "The Knicks have lost four straight.",
+    "teams": [
+     "nba-brooklyn-nets",
+     "nba-new-york-knicks"
+    ],
+    "players": [
+     "Jalen Brunson"
+    ],
+    "angle": "Brunson after 32 on Christmas.",
+    "cards": [
+     "p-jalen-brunson"
+    ],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261227/"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Golden Knights at Sharks",
-    "start": "2026-12-26T22:00:00-05:00",
-    "time": "10:00 PM ET",
-    "tv": "SCRIPPS/NBCSCA",
-    "stakes": "San Jose has won five straight.",
+    "game": "Stars at Canadiens",
+    "start": "2026-12-27T19:00:00-05:00",
+    "time": "7:00 PM ET",
+    "tv": "Prime Video",
+    "stakes": "Montreal has points in seven straight.",
     "teams": [
-     "nhl-vegas-golden-knights",
-     "nhl-san-jose-sharks"
+     "nhl-dallas-stars",
+     "nhl-montreal-canadiens"
     ],
     "players": [
-     "Macklin Celebrini"
+     "Lane Hutson"
     ],
-    "angle": "Celebrini goes for a 14-game point streak.",
+    "angle": "A national Prime Video window.",
     "cards": [],
     "links": [
      {
       "label": "NHL.com",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+      "url": "https://www.nhl.com/schedule/2026-12-27"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Avalanche at Ducks",
+    "start": "2026-12-27T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "Prime Video",
+    "stakes": "Colorado tunes up for the Winter Classic.",
+    "teams": [
+     "nhl-colorado-avalanche",
+     "nhl-anaheim-ducks"
+    ],
+    "players": [
+     "Cutter Gauthier"
+    ],
+    "angle": "Gauthier was up 11.5% in our Weekly Movers.",
+    "cards": [
+     "p-cutter-gauthier"
+    ],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/schedule/2026-12-27"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Jaguars at Cowboys",
+    "start": "2026-12-27T20:20:00-05:00",
+    "time": "8:20 PM ET",
+    "tv": "NBC",
+    "stakes": "Jacksonville (10-4) holds the AFC’s No. 3 seed.",
+    "teams": [
+     "nfl-jacksonville-jaguars",
+     "nfl-dallas-cowboys"
+    ],
+    "players": [
+     "Trevor Lawrence",
+     "Travis Hunter"
+    ],
+    "angle": "Lawrence returns; Hunter is questionable.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
      },
      {
-      "label": "NHL schedule",
-      "url": "https://www.nhl.com/schedule/2026-12-26"
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261227_JAC@DAL/"
      }
     ]
    }
@@ -293,39 +249,35 @@ window.BPM_EDITION = {
  "quick": [
   {
    "tag": "Basketball",
-   "text": "Spurs 93, Knicks 91: Wembanyama 41 and 13, with 18 in the fourth.",
+   "text": "Mavericks 117, Suns 109: Flagg 41 points and 15 assists, the youngest ever to do it.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401909097"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/adf4f9accf71b405512b83ab163e4dc2"
-    }
-   ]
-  },
-  {
-   "tag": "Football",
-   "text": "Bills 24, Broncos 20 and Bears 21, Packers 19; Chicago clinches a playoff spot.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910193"
     }
    ]
   },
   {
    "tag": "Market",
-   "text": "Heritage Winter Sports: $30,156,859 total; a 1940 Superman card set a record at $128,100.",
+   "text": "Topps NOW No. 167 carries a 1/1 LeBron and Bronny dual-autograph redemption; orders close Dec. 28.",
    "links": [
     {
      "label": "Collectibles News",
-     "url": "https://collectiblesnews.com/2026/12/25/heritage-reports-30-16-million-in-winter-sports-auction-sales-led-by-michael-jordan-collectibles/"
+     "url": "https://collectiblesnews.com/2026/12/26/lebron-and-bronny-james-sign-their-first-nba-topps-dual-autograph-card-as-opponents/"
+    }
+   ]
+  },
+  {
+   "tag": "Football",
+   "text": "Bengals 41, Colts 23 and Commanders 17, Vikings 10; 49ers at Chiefs today at 4:25 PM.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873145"
+    },
+    {
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more"
     }
    ]
   }
@@ -378,58 +330,60 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Christmas stars delivered",
-   "body": "Wembanyama scored 41, Gilgeous-Alexander 38, Tatum 30 and Jokic posted a triple-double. LeBron James had 24, 12 and 6 in a loss to Philadelphia.",
-   "cards": [
-    "p-lebron-james",
-    "p-jalen-brunson"
-   ],
+   "title": "Young stars delivered",
+   "body": "Flagg posted 41 and 15, Celebrini tied the Sharks’ point-streak record at 14, and Landon DuPont scored in his World Juniors opener.",
+   "cards": [],
    "effect": "watch",
-   "effectText": "LeBron was up 4.7% and Brunson down 5.0% in our Weekly Movers.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
-    },
-    {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-    }
-   ]
-  },
-  {
-   "title": "Doncic: bruised, not broken",
-   "body": "The Lakers say his quad has no structural damage, but he also tested positive for the flu.",
-   "cards": [
-    "p-luka-doncic"
-   ],
-   "effect": "watch",
-   "effectText": "Doncic was up 9.0% in our Weekly Movers before the injury.",
+   "effectText": "Young names on big nights draw buyers.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910193"
     },
     {
      "label": "AP",
-     "url": "https://apnews.com/article/lakers-76ers-score-lebron-21b5033c34b21c0cd7becf3d64a2c93a"
+     "url": "https://infonews.ca/news/8018991/celebrini-scores-lone-shootout-goal-sharks-beat-golden-knights-4-3-for-6th-straight-win/"
+    },
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-1-december-26-2026"
     }
    ]
   },
   {
-   "title": "The top end cooled",
-   "body": "Fanatics Collect’s December Premier fell to $26.8 million from $53.6 million in September, mostly from fewer $250,000-plus lots. The median lot held at $33,450.",
-   "cards": [],
+   "title": "Quarterbacks bounced back",
+   "body": "Burrow threw four touchdowns and Daniels led a late comeback after both fell in last week’s Weekly Movers.",
+   "cards": [
+    "p-joe-burrow",
+    "p-jayden-daniels"
+   ],
    "effect": "watch",
-   "effectText": "Mid-market prices held steady.",
+   "effectText": "Burrow was down 6.4% and Daniels down 10.9% in our Weekly Movers.",
    "links": [
     {
-     "label": "HobbyCrunch",
-     "url": "https://hobbycrunch.com/p/they-were-offered-3-000-for-this-jordan-card-in-1998-it-just-sold-for-5-55m"
+     "label": "AP",
+     "url": "https://apnews.com/article/cincinnati-bengals-indianapolis-colts-score-8e724be9a60c3de54bf2d2df540d5f67"
     },
     {
-     "label": "PreGrade",
-     "url": "https://pregradecards.com/blog/this-week-in-the-hobby-december-18-2026"
+     "label": "AP",
+     "url": "https://apnews.com/c0e78802b78f3ff02cc0cc63ef2257ae"
+    }
+   ]
+  },
+  {
+   "title": "TCG now runs grading",
+   "body": "PSA graded more than 19 million TCG cards in 2026 versus about 8.5 million sports cards, and One Piece grew 627%.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Grading demand shapes turnaround for every submitter.",
+   "links": [
+    {
+     "label": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-27"
+    },
+    {
+     "label": "Columbia Sports Cards",
+     "url": "https://columbiasportscard.com/blogs/hobby-headlines/psa-graded-more-than-2-8-million-one-piece-cards-in-2026-up-627"
     }
    ]
   }
@@ -439,60 +393,37 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Yesterday",
-   "title": "Spurs 93, Knicks 91",
-   "what": "Wembanyama 41 and 13; the Knicks have lost four straight.",
-   "cards": [
-    "p-jalen-brunson"
-   ],
-   "effect": "neutral",
-   "effectText": "A Christmas showcase.",
+   "title": "Mavericks 117, Suns 109",
+   "what": "Flagg 41 and 15 in a comeback from 14 down; Dallas is 19-11.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "A record night for the hobby’s top young NBA name.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401909097"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910193"
+    },
+    {
+     "label": "NBA.com",
+     "url": "https://www.nba.com/mavs/game/0022600444-suns-vs-mavericks-dallas-tx-12-26-2026/box-score"
     }
    ]
   },
   {
-   "sport": "Basketball",
+   "sport": "Football",
    "type": "Game",
    "time": "Yesterday",
-   "title": "76ers 126, Lakers 104",
-   "what": "LeBron 24-12-6 in his record 21st Christmas game; Doncic has a quad bruise and the flu.",
+   "title": "Bengals 41, Colts 23",
+   "what": "Burrow four TD passes; Perine 137 yards; Cincinnati is 10-5.",
    "cards": [
-    "p-lebron-james",
-    "p-luka-doncic"
+    "p-joe-burrow"
    ],
    "effect": "watch",
-   "effectText": "Doncic’s return timing.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/lakers-76ers-score-lebron-21b5033c34b21c0cd7becf3d64a2c93a"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "Celtics, Thunder and Nuggets win",
-   "what": "Tatum 30, Gilgeous-Alexander 38, Jokic’s 205th triple-double.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Stars on the national stage.",
+   "effectText": "Burrow was down 6.4% in our Weekly Movers.",
    "links": [
     {
      "label": "AP",
-     "url": "https://apnews.com/ebf603924aed352529d5e9efadeb6aba"
-    },
-    {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+     "url": "https://apnews.com/article/cincinnati-bengals-indianapolis-colts-score-8e724be9a60c3de54bf2d2df540d5f67"
     }
    ]
   },
@@ -500,35 +431,17 @@ window.BPM_EDITION = {
    "sport": "Football",
    "type": "Game",
    "time": "Yesterday",
-   "title": "Bills 24, Broncos 20",
-   "what": "Allen hit DJ Moore for 46 yards with 1:10 left; Buffalo is 13-2.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Allen in the spotlight.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/buffalo-bills-denver-broncos-score-b1c35f58c7a9efa6b0b2327a8fa4a297"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "Bears 21, Packers 19; Seahawks 20, Rams 13",
-   "what": "Chicago clinched; Smith-Njigba scored Seattle’s winner.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Playoff races tighten.",
+   "title": "Commanders 17, Vikings 10",
+   "what": "Daniels’ late TD; Chaisson’s goal-line interception sealed it.",
+   "cards": [
+    "p-jayden-daniels"
+   ],
+   "effect": "watch",
+   "effectText": "Daniels was down 10.9% in our Weekly Movers.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/4609291faa975be4907bc0f8c0cdbd82"
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873147"
     }
    ]
   },
@@ -536,58 +449,99 @@ window.BPM_EDITION = {
    "sport": "Football",
    "type": "Preview",
    "time": "Today",
-   "title": "Burrow plays at Indy; Daniels in Minnesota",
-   "what": "Bengals at Colts 4:30 PM, Commanders at Vikings 8 PM, both NFL Network.",
+   "title": "49ers at Chiefs, 4:25 PM CBS",
+   "what": "Evans and Samuel are out for 13-1 San Francisco; Mahomes has no designation.",
    "cards": [
-    "p-joe-burrow",
-    "p-jayden-daniels"
+    "p-brock-purdy"
    ],
    "effect": "watch",
-   "effectText": "Both fell in our Weekly Movers.",
+   "effectText": "Purdy was up 22.2% in our Weekly Movers.",
    "links": [
     {
-     "label": "Bengals",
-     "url": "https://www.bengals.com/news/game-preview-2026-week-16-bengals-colts-what-to-watch-for"
+     "label": "49ers.com",
+     "url": "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc"
     },
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+     "label": "Chiefs Crowd",
+     "url": "https://chiefscrowd.com/chiefs-49ers-final-injury-report-week-16-2026/"
     }
    ]
   },
   {
-   "sport": "Baseball",
-   "type": "League",
-   "time": "This week",
-   "title": "Lockout day 25: Congress pushes back",
-   "what": "No talks expected until January.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "2027 products wait.",
+   "sport": "Football",
+   "type": "Preview",
+   "time": "Today",
+   "title": "Browns at Ravens 1 PM; Jaguars at Cowboys 8:20 PM",
+   "what": "Shedeur Sanders chases a wild card; Trevor Lawrence returns.",
+   "cards": [
+    "p-shedeur-sanders"
+   ],
+   "effect": "watch",
+   "effectText": "Sanders was down 23.7% in our Weekly Movers.",
    "links": [
     {
-     "label": "The Comeback",
-     "url": "https://thecomeback.com/mlb/fails-to-answer-the-key-questions-mlb-sparks-outrage-with-unsatisfactory-answer-to-congress.html"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/preview/_/gameId/401873149"
+    },
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/gametracker/preview/NFL_20261227_JAC@DAL/"
     }
    ]
   },
   {
    "sport": "Hockey",
-   "type": "League",
-   "time": "Today",
-   "title": "NHL returns; World Juniors begin",
-   "what": "Eleven NHL games, and Canada opens with Landon DuPont at 6 PM ET.",
+   "type": "Game",
+   "time": "Yesterday",
+   "title": "Sharks win in a shootout; Panthers four clear",
+   "what": "Celebrini’s 14-game point streak ties a Sharks record.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Prospect showcase.",
+   "effectText": "Young-star streaks drive hockey demand.",
+   "links": [
+    {
+     "label": "AP",
+     "url": "https://infonews.ca/news/8018991/celebrini-scores-lone-shootout-goal-sharks-beat-golden-knights-4-3-for-6th-straight-win/"
+    },
+    {
+     "label": "AP",
+     "url": "https://infonews.ca/news/8019000/panthers-beat-lightning-4-1-moving-4-points-clear-in-the-atlantic-division/"
+    }
+   ]
+  },
+  {
+   "sport": "Hockey",
+   "type": "Event",
+   "time": "Yesterday",
+   "title": "World Juniors: Canada 7, Switzerland 3",
+   "what": "Cootes hat trick, DuPont goal; the U.S. beat Germany 6-3.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "A prospect showcase.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+     "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-1-december-26-2026"
+    }
+   ]
+  },
+  {
+   "sport": "Soccer",
+   "type": "Game",
+   "time": "Yesterday",
+   "title": "City 2-1 at Newcastle; Hull 1-1 Liverpool",
+   "what": "City cut Arsenal’s lead to three points.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "Title race tightens.",
+   "links": [
+    {
+     "label": "AFP",
+     "url": "https://www.afp.com/en/man-city-beat-newcastle-close-arsenal-liverpool-held-hull"
     },
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-26-2026"
+     "label": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t"
     }
    ]
   },
@@ -595,11 +549,11 @@ window.BPM_EDITION = {
    "sport": "Soccer",
    "type": "Preview",
    "time": "Today",
-   "title": "Boxing Day: Hull v Liverpool, Newcastle v City",
-   "what": "Arsenal at Palace and Forest at United move to Sunday.",
+   "title": "Palace v Arsenal 2 PM ET",
+   "what": "Also Coventry v Chelsea 9 AM and Man United v Forest 11:30 AM.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Festive results move European demand.",
+   "effectText": "Leaders on the road.",
    "links": [
     {
      "label": "Premier League",
@@ -607,19 +561,35 @@ window.BPM_EDITION = {
     },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50729845/newcastle-united-vs-manchester-city-team-news-injury-updates"
+     "url": "https://www.espn.com/soccer/story/_/id/50877726/crystal-palace-vs-arsenal-team-news-injury-updates"
+    }
+   ]
+  },
+  {
+   "sport": "Baseball",
+   "type": "League",
+   "time": "This week",
+   "title": "MLB tells Congress it lost money seven straight years",
+   "what": "Lawmakers say the letter left their questions unanswered.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "2027 products wait.",
+   "links": [
+    {
+     "label": "AP via Boston.com",
+     "url": "https://www.boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress/"
     }
    ]
   },
   {
    "sport": "Golf",
    "type": "Event",
-   "time": "Sunday",
-   "title": "Tiger Woods in the TGL opener",
-   "what": "Jupiter Links vs. Los Angeles, 3 PM ET on ABC.",
+   "time": "Today",
+   "title": "TGL opener: Tiger Woods at 3 PM on ABC",
+   "what": "McIlroy vs. Koepka opens at 1 PM on ESPN.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Another Tiger appearance.",
+   "effectText": "Tiger back on TV.",
    "links": [
     {
      "label": "ESPN Press Room",
@@ -631,31 +601,15 @@ window.BPM_EDITION = {
    "sport": "WNBA",
    "type": "League",
    "time": "This week",
-   "title": "Wilson’s salary protected under new CBA",
-   "what": "She has not said how much of 2027 she may miss.",
+   "title": "Free agency opens Jan. 30",
+   "what": "Cunningham, Thomas and Ogwumike sign with Project B for its first season.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Availability question.",
+   "effect": "neutral",
+   "effectText": "Team changes ahead.",
    "links": [
     {
-     "label": "NDTV Sports",
-     "url": "https://sports.ndtv.com/us/nba/a-ja-wilson-set-to-receive-full-salary-even-if-pregnancy-keeps-her-out-of-2027-wnba-season-12512952"
-    }
-   ]
-  },
-  {
-   "sport": "Market",
-   "type": "Auction",
-   "time": "This week",
-   "title": "Drake Maye record: $252,000",
-   "what": "His Rookie PREM1ERE Patch Autograph; a Stafford-Allen dual 1-of-1 brought $150,000.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "Big-debut patch autos are hot.",
-   "links": [
-    {
-     "label": "AOL",
-     "url": "https://www.aol.com/articles/why-specific-drake-maye-card-131600000.html"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/wnba/articles/life-outside-sophie-cunningham-reveals-155200218.html"
     }
    ]
   }
@@ -701,32 +655,30 @@ window.BPM_EDITION = {
  "watch": [
   {
    "when": "Today",
-   "time": "12:00 PM ET",
-   "what": "Five bowl games",
-   "why": "Pinstripe through Cactus"
+   "time": "1:00 PM ET",
+   "what": "NFL Sunday begins",
+   "why": "Browns at Ravens, Patriots at Jets and four more"
   },
   {
    "when": "Today",
-   "time": "6:00 PM ET",
-   "what": "World Juniors: Canada vs. Switzerland",
-   "why": "Landon DuPont’s debut"
-  },
-  {
-   "when": "Sun Dec 27",
-   "time": "2:00 PM ET",
-   "what": "Crystal Palace v Arsenal",
-   "why": "The leaders visit Selhurst Park"
-  },
-  {
-   "when": "Sun Dec 27",
    "time": "3:00 PM ET",
    "what": "TGL: Jupiter Links vs. Los Angeles",
    "why": "Tiger Woods plays"
   },
   {
+   "when": "Mon Dec 28",
+   "what": "Topps NOW LeBron-Bronny card orders close",
+   "why": "1/1 dual-autograph redemption inside"
+  },
+  {
+   "when": "Mon Dec 28",
+   "what": "2026 Topps MLS Black and White Soccer",
+   "why": "Listed release on EQL"
+  },
+  {
    "when": "Thu Dec 31",
    "what": "Winter Classic: Avalanche at Mammoth",
-   "why": "Outdoor game on TNT"
+   "why": "Outdoor game"
   }
  ],
  "releases": [
@@ -747,6 +699,10 @@ window.BPM_EDITION = {
    "name": "Topps Star Wars Masterwork"
   },
   {
+   "date": "2027-01-04",
+   "name": "Topps Chrome WWE (listed date)"
+  },
+  {
    "date": "2027-01-13",
    "name": "Bowman Draft Baseball (pre-orders open Dec 15)"
   },
@@ -762,6 +718,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 27,
+  "date": "2026-12-26",
+  "dateLabel": "Sat, Dec 26, 2026",
+  "headline": "Wembanyama’s 41, Allen’s late strike and a Bears clinch: the Christmas recap",
+  "tags": [
+   "Wemby 41",
+   "Allen late TD",
+   "Heritage $30M"
+  ]
+ },
  {
   "number": 26,
   "date": "2026-12-25",

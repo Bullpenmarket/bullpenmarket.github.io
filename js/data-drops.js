@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2130,7 +2130,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Non-sport",
    "date": "2026-12-23",
-   "dateNote": "Released Dec 23. WaxStat showed an average hobby box price (Market) of $749.95 on Dec 26, up 9.8% over 7 days.",
+   "dateNote": "Released Dec 23. WaxStat showed an average hobby box price (Market) of $749.95 on Dec 27, up 6.6% over 7 days.",
    "summary": "A 200-card Chrome set built around the Marvel Studios films, with Avengers: Doomsday Doctor Doom chase cards and actor autographs.",
    "formats": [
     {
@@ -3067,6 +3067,42 @@ window.BPM_DROPS = {
     {
      "name": "The Hobby Vault",
      "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "topps-chrome-wwe-27",
+   "name": "2027 Topps Chrome WWE",
+   "company": "Topps",
+   "group": "Topps",
+   "category": "Non-sport",
+   "date": "2027-01-04",
+   "dateNote": "Upcoming: hobby listed for Jan 4, 2027, per The Hobby Vault citing the RotoWire release calendar. Release dates can move.",
+   "summary": "A Topps Chrome wrestling release listed for the first week of 2027. Formats and pricing not confirmed yet.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "Not announced",
+     "contents": "Configuration not confirmed.",
+     "s": 2
+    }
+   ],
+   "chase": [
+    {
+     "card": "Checklist pending",
+     "q": "2027 Topps Chrome WWE",
+     "detail": "Checklist and odds not yet published.",
+     "s": 2
+    }
+   ],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-27"
     }
    ]
   }
