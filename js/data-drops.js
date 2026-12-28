@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -3103,6 +3103,88 @@ window.BPM_DROPS = {
     {
      "name": "The Hobby Vault",
      "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "panini-flawless-wc-26",
+   "name": "2026 Panini Flawless World Cup Soccer",
+   "company": "Panini",
+   "group": "Panini",
+   "category": "Soccer",
+   "date": "2026-12-31",
+   "dateNote": "Listed for Dec 31 on a third-party calendar that Panini has not confirmed, per The Hobby Vault. Release dates can move.",
+   "summary": "Panini’s premium World Cup release. Hobby boxes list 6 autograph or autograph-relic cards and 1 relic card in one 10-card pack, per Collectosk.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "Not announced",
+     "contents": "1 pack of 10 cards: 6 autograph or autograph-relic cards, 1 relic card, per Collectosk.",
+     "s": 2
+    },
+    {
+     "name": "First Off The Line Box",
+     "price": "Not announced",
+     "contents": "Configuration listed by Collectosk; not confirmed by Panini.",
+     "s": 2
+    }
+   ],
+   "chase": [
+    {
+     "card": "Checklist pending",
+     "q": "2026 Panini Flawless World Cup",
+     "detail": "Checklist and odds not yet published.",
+     "s": 2
+    }
+   ],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-28"
+    },
+    {
+     "name": "Collectosk",
+     "url": "https://www.collectosk.com/2026-panini-flawless-fifa-world-cup-2026-soccer-cards/"
+    }
+   ]
+  },
+  {
+   "id": "panini-three-and-two-bb-26",
+   "name": "2026 Panini Three and Two Baseball",
+   "company": "Panini",
+   "group": "Panini",
+   "category": "Baseball",
+   "date": "2026-12-30",
+   "dateNote": "Listed for Dec 30 on a third-party calendar that Panini has not confirmed, per The Hobby Vault. Release dates can move.",
+   "summary": "A Panini baseball release listed for the last week of 2026. Formats and pricing not confirmed yet.",
+   "formats": [
+    {
+     "name": "Hobby Box",
+     "price": "Not announced",
+     "contents": "Configuration not confirmed.",
+     "s": 2
+    }
+   ],
+   "chase": [
+    {
+     "card": "Checklist pending",
+     "q": "2026 Panini Three and Two Baseball",
+     "detail": "Checklist and odds not yet published.",
+     "s": 2
+    }
+   ],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-28"
     }
    ]
   }

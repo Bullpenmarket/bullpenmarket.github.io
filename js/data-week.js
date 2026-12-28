@@ -1,7 +1,105 @@
 /* Card & Player of the Week. Updated weekly (Mondays) — see ops/DAILY.md. */
 window.BPM_WEEK = {
- "week": "Week of Dec 21, 2026",
+ "week": "Week of Dec 28, 2026",
  "picks": [
+  {
+   "type": "Card of the Week",
+   "title": "2024-25 Upper Deck Young Guns Macklin Celebrini Rookie",
+   "player": "Macklin Celebrini",
+   "team": "nhl-san-jose-sharks",
+   "teamName": "San Jose Sharks",
+   "league": "NHL",
+   "why": [
+    "Celebrini has a 14-game point streak, tying the Sharks’ franchise record, with six goals and 18 assists in that run, per Sharks Hockey Digest.",
+    "He won Saturday’s game against Vegas with the only shootout goal, and San Jose has won six straight, per AP.",
+    "A point tonight in Winnipeg would set the record outright at 15 games, passing Erik Karlsson’s 2022-23 streak."
+   ],
+   "risk": "Celebrini is already the top young name in hockey cards. If the streak ends tonight the short-term buzz can fade quickly.",
+   "stats": [
+    [
+     "Point streak",
+     "14 games"
+    ],
+    [
+     "Streak points",
+     "6 G, 18 A"
+    ],
+    [
+     "Sharks win streak",
+     "6"
+    ]
+   ],
+   "links": [
+    {
+     "label": "eBay sold: Celebrini Young Guns RC",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=2024-25+Upper+Deck+Young+Guns+Macklin+Celebrini&LH_Sold=1&LH_Complete=1"
+    },
+    {
+     "label": "Card Search",
+     "url": "search.html?q=Macklin+Celebrini"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sharks Hockey Digest",
+     "url": "https://sharkshockeydigest.com/san-jose-sharks-macklin-celebrini-chasing-history-against-winnipeg-jets/"
+    },
+    {
+     "name": "AP",
+     "url": "https://infonews.ca/news/8018991/celebrini-scores-lone-shootout-goal-sharks-beat-golden-knights-4-3-for-6th-straight-win/"
+    }
+   ]
+  },
+  {
+   "type": "Player of the Week",
+   "title": "Joao Pedro",
+   "player": "Joao Pedro",
+   "team": "soc-chelsea",
+   "teamName": "Chelsea",
+   "league": "Soccer",
+   "why": [
+    "Scored all three goals in Chelsea’s 3-1 win at Coventry in his first start in more than two months, per NBC Sports.",
+    "The hat trick took him to eight Premier League goals this season; it was his fourth career hat trick and second for Chelsea.",
+    "Chelsea moved to 26 points, four behind fourth-place Liverpool, with Ipswich next on Wednesday, per NBC Sports and Southern Dispatch."
+   ],
+   "risk": "He is just back from injury, and Chelsea’s form has been uneven, so one big game may not last.",
+   "stats": [
+    [
+     "Goals vs. Coventry",
+     "3"
+    ],
+    [
+     "PL goals",
+     "8"
+    ],
+    [
+     "Career hat tricks",
+     "4"
+    ]
+   ],
+   "links": [
+    {
+     "label": "eBay sold: Joao Pedro cards",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Joao+Pedro+Chelsea+Topps&LH_Sold=1&LH_Complete=1"
+    },
+    {
+     "label": "Card Search",
+     "url": "search.html?q=Joao+Pedro"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
+    },
+    {
+     "name": "Southern Dispatch",
+     "url": "https://stevemcghie.com.au/epl-results-today-arsenal-held-1-1-at-crystal-palace-as-matchweek-17-ends-full-scores-for-26-27-december-2026/"
+    }
+   ]
+  }
+ ],
+ "past": [
   {
    "type": "Card of the Week",
    "title": "2025-26 Topps Chrome Cooper Flagg Rookie",
@@ -48,7 +146,8 @@ window.BPM_WEEK = {
      "name": "Mavs Moneyball",
      "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64702/mavericks-vs-bulls-recap-cooper-flagg-does-it-all-for-dallas-in-128-107-win-over-chicago"
     }
-   ]
+   ],
+   "week": "Week of Dec 21, 2026"
   },
   {
    "type": "Player of the Week",
@@ -100,10 +199,9 @@ window.BPM_WEEK = {
      "name": "ESPN",
      "url": "https://www.espn.com/nhl/recap/_/gameId/401892976"
     }
-   ]
-  }
- ],
- "past": [
+   ],
+   "week": "Week of Dec 21, 2026"
+  },
   {
    "type": "Card of the Week",
    "title": "2018 Panini Prizm Josh Allen Rookie",
