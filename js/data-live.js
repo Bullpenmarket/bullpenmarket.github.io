@@ -17,255 +17,196 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-28T05:18:00-05:00",
+ "updated": "2026-12-29T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-27",
-  "asOf": "2026-12-28T05:18:00-05:00",
+  "date": "2026-12-28",
+  "asOf": "2026-12-29T05:17:00-05:00",
   "items": [
    {
     "league": "NFL",
-    "away": "San Francisco 49ers",
-    "awayScore": 9,
-    "home": "Kansas City Chiefs",
-    "homeScore": 20,
+    "away": "New York Giants",
+    "awayScore": 10,
+    "home": "Detroit Lions",
+    "homeScore": 17,
     "status": "Final",
     "teams": [
-     "nfl-san-francisco-49ers",
-     "nfl-kansas-city-chiefs"
+     "nfl-new-york-giants",
+     "nfl-detroit-lions"
     ],
-    "note": "Mahomes 2 TD passes; Purdy 3 turnovers.",
+    "note": "Gibbs 94 yards, 2 TDs.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873153"
-   },
-   {
-    "league": "NFL",
-    "away": "Jacksonville Jaguars",
-    "awayScore": 30,
-    "home": "Dallas Cowboys",
-    "homeScore": 24,
-    "status": "Final",
-    "teams": [
-     "nfl-jacksonville-jaguars",
-     "nfl-dallas-cowboys"
-    ],
-    "note": "Lawrence 2 TD passes in his return.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873154"
-   },
-   {
-    "league": "NFL",
-    "away": "Cleveland Browns",
-    "awayScore": 20,
-    "home": "Baltimore Ravens",
-    "homeScore": 23,
-    "status": "Final/OT",
-    "teams": [
-     "nfl-cleveland-browns",
-     "nfl-baltimore-ravens"
-    ],
-    "note": "Loop 44-yard winner in OT.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873149"
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873155"
    },
    {
     "league": "NBA",
-    "away": "Memphis Grizzlies",
-    "awayScore": 98,
-    "home": "Los Angeles Lakers",
+    "away": "Cleveland Cavaliers",
+    "awayScore": 120,
+    "home": "Boston Celtics",
+    "homeScore": 134,
+    "status": "Final",
+    "teams": [
+     "nba-cleveland-cavaliers",
+     "nba-boston-celtics"
+    ],
+    "note": "Pritchard 28; 12 straight wins.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910208"
+   },
+   {
+    "league": "NBA",
+    "away": "Golden State Warriors",
+    "awayScore": 107,
+    "home": "Phoenix Suns",
     "homeScore": 110,
     "status": "Final",
     "teams": [
-     "nba-memphis-grizzlies",
-     "nba-los-angeles-lakers"
+     "nba-golden-state-warriors",
+     "nba-phoenix-suns"
     ],
-    "note": "Reaves 40 points.",
+    "note": "Booker 32; Williams 34 off the bench.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910206"
-   },
-   {
-    "league": "NBA",
-    "away": "Philadelphia 76ers",
-    "awayScore": 119,
-    "home": "LA Clippers",
-    "homeScore": 117,
-    "status": "Final",
-    "teams": [
-     "nba-philadelphia-76ers",
-     "nba-la-clippers"
-    ],
-    "note": "Maxey 39 points.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401910205/76ers-clippers"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910209"
    },
    {
     "league": "NBA",
     "away": "Minnesota Timberwolves",
-    "awayScore": 104,
-    "home": "Golden State Warriors",
-    "homeScore": 105,
+    "awayScore": 113,
+    "home": "Denver Nuggets",
+    "homeScore": 101,
     "status": "Final",
     "teams": [
      "nba-minnesota-timberwolves",
-     "nba-golden-state-warriors"
+     "nba-denver-nuggets"
     ],
-    "note": "Lendeborg 28 points.",
+    "note": "McDaniels 25; Gobert 17 and 20.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910204"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910210"
+   },
+   {
+    "league": "NHL",
+    "away": "San Jose Sharks",
+    "awayScore": 5,
+    "home": "Winnipeg Jets",
+    "homeScore": 0,
+    "status": "Final",
+    "teams": [
+     "nhl-san-jose-sharks",
+     "nhl-winnipeg-jets"
+    ],
+    "note": "Celebrini streak hits 15.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026"
    },
    {
     "league": "NHL",
     "away": "Edmonton Oilers",
-    "awayScore": 4,
-    "home": "Columbus Blue Jackets",
-    "homeScore": 3,
-    "status": "Final/OT",
-    "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-columbus-blue-jackets"
-    ],
-    "note": "McDavid OT winner.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/oilers/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026-x8858"
-   },
-   {
-    "league": "NHL",
-    "away": "Colorado Avalanche",
-    "awayScore": 3,
-    "home": "Anaheim Ducks",
+    "awayScore": 2,
+    "home": "Washington Capitals",
     "homeScore": 4,
     "status": "Final",
     "teams": [
-     "nhl-colorado-avalanche",
-     "nhl-anaheim-ducks"
+     "nhl-edmonton-oilers",
+     "nhl-washington-capitals"
     ],
-    "note": "Carlsson goal, 2 assists.",
+    "note": "Ovechkin 1,700th point.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/colorado-avalanche-anaheim-ducks-game-recap-december-27-2026"
-   },
-   {
-    "league": "Soccer",
-    "away": "Arsenal",
-    "awayScore": 1,
-    "home": "Crystal Palace",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "soc-arsenal",
-     "soc-crystal-palace"
-    ],
-    "note": "Disasi equaliser.",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.com/sport/football/live/cqgkk72m5rlnt"
-   },
-   {
-    "league": "Soccer",
-    "away": "Chelsea",
-    "awayScore": 3,
-    "home": "Coventry City",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "soc-chelsea",
-     "soc-coventry-city"
-    ],
-    "note": "Joao Pedro hat trick.",
-    "source": "NBC Sports",
-    "url": "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
+    "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 27",
-   "sport": "NHL",
-   "title": "Maple Leafs fire Jim Hiller and name Gerard Gallant interim coach",
-   "teams": [
-    "nhl-toronto-maple-leafs"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 27",
+   "when": "Dec 28",
    "sport": "NFL",
-   "title": "Lawrence throws two TDs in his return as the Jaguars hold off Dallas 30-24",
+   "title": "Gibbs scores twice as the Lions beat the Giants 17-10 to set up a title game at Chicago",
    "teams": [
-    "nfl-jacksonville-jaguars",
-    "nfl-dallas-cowboys"
+    "nfl-new-york-giants",
+    "nfl-detroit-lions"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nfl/recap/_/gameId/401873154",
+   "url": "https://www.espn.com/nfl/recap/_/gameId/401873155",
    "cardAngle": ""
   },
   {
-   "when": "Dec 27",
+   "when": "Dec 29",
+   "sport": "NFL",
+   "title": "McCarthy hurts his right throwing thumb and has an MRI today",
+   "teams": [
+    "nfl-new-york-giants"
+   ],
+   "source": "ESPN",
+   "url": "https://global.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 28",
+   "sport": "NHL",
+   "title": "Celebrini sets the Sharks record with a 15-game point streak in a 5-0 win",
+   "teams": [
+    "nhl-san-jose-sharks",
+    "nhl-winnipeg-jets"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 28",
+   "sport": "NHL",
+   "title": "Ovechkin gets his 1,700th point as the Capitals beat McDavid and the Oilers",
+   "teams": [
+    "nhl-edmonton-oilers",
+    "nhl-washington-capitals"
+   ],
+   "source": "NHL.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 28",
    "sport": "NBA",
-   "title": "Curry hyperextends his knee and will miss Monday at Phoenix",
+   "title": "Celtics win their 12th straight, 134-120 over the Cavaliers",
+   "teams": [
+    "nba-cleveland-cavaliers",
+    "nba-boston-celtics"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910208",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 29",
+   "sport": "NBA",
+   "title": "Curry’s MRI shows a bone bruise; he is day to day",
    "teams": [
     "nba-golden-state-warriors"
    ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 28",
+   "sport": "NBA",
+   "title": "Gobert has 17 and 20 as the Timberwolves end Denver’s win streak",
+   "teams": [
+    "nba-minnesota-timberwolves",
+    "nba-denver-nuggets"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910210",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 29",
+   "sport": "NBA",
+   "title": "Wembanyama is questionable for tonight at Memphis with a sprained ankle",
+   "teams": [
+    "nba-san-antonio-spurs",
+    "nba-memphis-grizzlies"
+   ],
    "source": "Reuters",
-   "url": "https://www.reuters.com/sports/basketball/warriors-will-be-without-injured-stephen-curry-suns--flm-2026-12-28/",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 27",
-   "sport": "NFL",
-   "title": "Chiefs shut down the 49ers 20-9 as Purdy turns it over three times",
-   "teams": [
-    "nfl-san-francisco-49ers",
-    "nfl-kansas-city-chiefs"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/recap/_/gameId/401873153",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 27",
-   "sport": "NBA",
-   "title": "Reaves scores 40 through illness as the Lakers beat Memphis",
-   "teams": [
-    "nba-memphis-grizzlies",
-    "nba-los-angeles-lakers"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910206",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 27",
-   "sport": "NHL",
-   "title": "McDavid wins it in OT and stretches his point streak to 16",
-   "teams": [
-    "nhl-edmonton-oilers"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026-x8858",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 27",
-   "sport": "NHL",
-   "title": "Carlsson ties for the NHL goal lead as the Ducks beat Colorado",
-   "teams": [
-    "nhl-colorado-avalanche",
-    "nhl-anaheim-ducks"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/colorado-avalanche-anaheim-ducks-game-recap-december-27-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 27",
-   "sport": "NBA",
-   "title": "Maxey scores 39 as the 76ers edge the Clippers without LeBron",
-   "teams": [
-    "nba-philadelphia-76ers",
-    "nba-la-clippers"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910205/76ers-clippers",
+   "url": "https://www.reuters.com/sports/basketball/stingy-spurs-chase-sixth-straight-win-visit-grizzlies--flm-2026-12-29/",
    "cardAngle": ""
   }
  ],

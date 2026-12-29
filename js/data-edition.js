@@ -1,219 +1,219 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 29,
- "date": "2026-12-28",
- "dateLabel": "Monday, December 28, 2026",
+ "number": 30,
+ "date": "2026-12-29",
+ "dateLabel": "Tuesday, December 29, 2026",
  "readMinutes": 12,
- "headline": "Chiefs stop the 49ers, Curry hurts his knee and the Leafs fire their coach; Celebrini chases a record tonight",
- "dek": "Kansas City held the NFL’s top offense to 9 points, Jacksonville clinched the AFC South and rookie Cade Klubnik threw two touchdowns in relief for the Jets. Curry will have an MRI, Wembanyama and Gilgeous-Alexander sat, and Toronto replaced Jim Hiller with Gerard Gallant. On the card side, Flagg now ranks third in basketball card sales, and the LeBron-Bronny Topps NOW card closes today. Tonight: Giants at Lions, Celebrini’s record try and two NBC games.",
+ "headline": "Celebrini sets the Sharks record, Ovechkin reaches 1,700 and Gibbs sets up Lions-Bears; McCarthy has an MRI today",
+ "dek": "Detroit beat the Giants 17-10 to set up an NFC North title game at Chicago, and J.J. McCarthy hurt his throwing thumb late. Celebrini ran his point streak to a franchise-record 15, Ovechkin got his 1,700th point, the Celtics won a 12th straight and Curry’s knee is only a bone bruise. On the card side, a PSA 10 Glaceon LV.X sold for $528,000 and Topps Composite Formula 1 releases today. Tonight: Flagg vs. Giannis, Everton v Man City and the U.S. vs. Finland at the World Juniors.",
  "tonight": {
-  "label": "Monday, Dec 28",
+  "label": "Tuesday, Dec 29",
   "games": [
    {
-    "league": "NHL",
-    "game": "World Juniors: United States vs. Slovakia",
-    "start": "2026-12-28T15:30:00-05:00",
-    "time": "3:30 PM ET",
-    "tv": "NHL Network",
-    "stakes": "The U.S. is 1-0; Slovakia lost to Sweden.",
-    "teams": [],
-    "players": [
-     "Ethan Wyttenbach"
-    ],
-    "angle": "Prospect names on national TV.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "World Juniors: Canada vs. Latvia",
-    "start": "2026-12-28T18:00:00-05:00",
-    "time": "6:00 PM ET",
-    "tv": "NHL Network",
-    "stakes": "Canada opened with a 7-3 win.",
-    "teams": [],
-    "players": [
-     "Landon DuPont",
-     "Braeden Cootes"
-    ],
-    "angle": "DuPont is eligible for the 2027 draft.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Sharks at Jets",
-    "start": "2026-12-28T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "NBCSCA",
-    "stakes": "San Jose has won six straight.",
+    "league": "Soccer",
+    "game": "Tottenham v Brighton",
+    "start": "2026-12-29T14:30:00-05:00",
+    "time": "2:30 PM ET",
+    "tv": "NBCSN, Peacock",
+    "stakes": "Matchweek 18 opener; Hull v Leeds kicks off at the same time on Peacock.",
     "teams": [
-     "nhl-san-jose-sharks",
-     "nhl-winnipeg-jets"
+     "soc-tottenham-hotspur",
+     "soc-brighton"
     ],
-    "players": [
-     "Macklin Celebrini"
-    ],
-    "angle": "A point sets the Sharks’ record at 15 games.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-28"
-     },
-     {
-      "label": "Sharks Hockey Digest",
-      "url": "https://sharkshockeydigest.com/san-jose-sharks-macklin-celebrini-chasing-history-against-winnipeg-jets/"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Oilers at Capitals",
-    "start": "2026-12-28T19:00:00-05:00",
-    "time": "7:00 PM ET",
-    "tv": "MNMT",
-    "stakes": "Edmonton has won four straight to lead the West.",
-    "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-washington-capitals"
-    ],
-    "players": [
-     "Connor McDavid"
-    ],
-    "angle": "McDavid takes a 16-game point streak to D.C.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-28"
-     },
-     {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/nhl/capitals-look-slow-dangerous-oilers-washington--flm-2026-12-28/"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Cavaliers at Celtics",
-    "start": "2026-12-28T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "NBC",
-    "stakes": "Boston leads the East; Cleveland has won four straight.",
-    "teams": [
-     "nba-cleveland-cavaliers",
-     "nba-boston-celtics"
-    ],
-    "players": [
-     "Donovan Mitchell",
-     "Jayson Tatum"
-    ],
-    "angle": "Mitchell scored 34 on Sunday.",
-    "cards": [],
-    "links": [
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261228/"
-     },
-     {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/surging-cavaliers-face-tall-task-against-sizzling-celtics--flm-2026-12-28/"
-     }
-    ]
-   },
-   {
-    "league": "NFL",
-    "game": "Giants at Lions",
-    "start": "2026-12-28T20:15:00-05:00",
-    "time": "8:15 PM ET",
-    "tv": "ESPN, ABC",
-    "stakes": "The Giants lead the NFC East; Detroit is tied atop the North.",
-    "teams": [
-     "nfl-new-york-giants",
-     "nfl-detroit-lions"
-    ],
-    "players": [
-     "Malik Nabers",
-     "Jared Goff",
-     "Amon-Ra St. Brown"
-    ],
-    "angle": "St. Brown is questionable with broken ribs.",
+    "players": [],
+    "angle": "Premier League cards are Europe’s biggest soccer market.",
     "cards": [],
     "links": [
      {
       "label": "ESPN",
-      "url": "https://www.espn.com/nfl/preview/_/gameId/401873155"
+      "url": "https://www.espn.com/soccer/schedule/_/league/ENG.1/season/2026"
      },
      {
-      "label": "Sporting News via Yahoo",
-      "url": "https://ca.sports.yahoo.com/news/plays-monday-night-football-tonight-051001733.html"
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
+     }
+    ]
+   },
+   {
+    "league": "Soccer",
+    "game": "Everton v Manchester City",
+    "start": "2026-12-29T15:15:00-05:00",
+    "time": "3:15 PM ET",
+    "tv": "USA Network",
+    "stakes": "City are four points behind Arsenal.",
+    "teams": [
+     "soc-everton",
+     "soc-manchester-city"
+    ],
+    "players": [],
+    "angle": "Title-race games keep City names in demand.",
+    "cards": [],
+    "links": [
+     {
+      "label": "ESPN",
+      "url": "https://www.espn.com/soccer/schedule/_/league/ENG.1/season/2026"
+     },
+     {
+      "label": "BBC Sport",
+      "url": "https://www.bbc.com/sport/football/live/c6n90j2req39t"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "World Juniors: Finland vs. United States",
+    "start": "2026-12-29T15:30:00-05:00",
+    "time": "3:30 PM ET",
+    "tv": "NHL Network",
+    "stakes": "Both teams are unbeaten.",
+    "teams": [],
+    "players": [
+     "Wyatt Cullen"
+    ],
+    "angle": "Cullen scored the late winner against Slovakia.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv"
+     },
+     {
+      "label": "AP",
+      "url": "https://apnews.com/article/world-junior-hockey-usa-slovakia-canada-latvia-f27ebca06ffd9321c3e201e6b8d582be"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Sharks at Flames",
+    "start": "2026-12-29T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "NBCSCA",
+    "stakes": "San Jose has won seven straight.",
+    "teams": [
+     "nhl-san-jose-sharks",
+     "nhl-calgary-flames"
+    ],
+    "players": [
+     "Macklin Celebrini"
+    ],
+    "angle": "Celebrini takes a 15-game point streak to Calgary.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/schedule/2026-12-29"
+     },
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Warriors at Suns",
-    "start": "2026-12-28T21:00:00-05:00",
-    "time": "9:00 PM ET",
+    "game": "Heat at Mavericks",
+    "start": "2026-12-29T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "NBC, Peacock",
+    "stakes": "Dallas has won four straight; Miami has lost three.",
+    "teams": [
+     "nba-miami-heat",
+     "nba-dallas-mavericks"
+    ],
+    "players": [
+     "Cooper Flagg",
+     "Giannis Antetokounmpo"
+    ],
+    "angle": "Flagg was named the West’s Player of the Week.",
+    "cards": [],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261229/"
+     },
+     {
+      "label": "Mavs.com",
+      "url": "https://mavs.com/mavs/news/mavericks-heat-preview-if-only-cooper-flagg-could-bottle-his-december"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Spurs at Grizzlies",
+    "start": "2026-12-29T20:00:00-05:00",
+    "time": "8:00 PM ET",
     "tv": "See local listings",
-    "stakes": "Curry is out after hurting his knee.",
+    "stakes": "San Antonio (28-6) leads the West.",
     "teams": [
-     "nba-golden-state-warriors",
-     "nba-phoenix-suns"
+     "nba-san-antonio-spurs",
+     "nba-memphis-grizzlies"
     ],
     "players": [
-     "Devin Booker",
-     "Yaxel Lendeborg"
+     "Victor Wembanyama"
     ],
-    "angle": "Booker has averaged 34.1 over the holidays.",
+    "angle": "Wembanyama is questionable with a sprained ankle.",
     "cards": [],
     "links": [
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261228/"
+      "url": "https://www.cbssports.com/nba/schedule/20261229/"
      },
      {
       "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/warriors-will-be-without-injured-stephen-curry-suns--flm-2026-12-28/"
+      "url": "https://www.reuters.com/sports/basketball/stingy-spurs-chase-sixth-straight-win-visit-grizzlies--flm-2026-12-29/"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Maple Leafs at Ducks",
+    "start": "2026-12-29T22:00:00-05:00",
+    "time": "10:00 PM ET",
+    "tv": "Prime Video",
+    "stakes": "Gerard Gallant’s first game as Toronto’s interim coach.",
+    "teams": [
+     "nhl-toronto-maple-leafs",
+     "nhl-anaheim-ducks"
+    ],
+    "players": [
+     "Leo Carlsson",
+     "Cutter Gauthier"
+    ],
+    "angle": "Anaheim’s young scorers vs. a reset Toronto team.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/schedule/2026-12-29"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Timberwolves at Nuggets",
-    "start": "2026-12-28T22:30:00-05:00",
+    "game": "Rockets at Lakers",
+    "start": "2026-12-29T22:30:00-05:00",
     "time": "10:30 PM ET",
-    "tv": "NBC",
-    "stakes": "First meeting of two playoff rivals this season.",
+    "tv": "NBC, Peacock",
+    "stakes": "The West’s second and third seeds meet.",
     "teams": [
-     "nba-minnesota-timberwolves",
-     "nba-denver-nuggets"
+     "nba-houston-rockets",
+     "nba-los-angeles-lakers"
     ],
     "players": [
-     "Nikola Jokic",
-     "Jamal Murray"
+     "Luka Doncic",
+     "Austin Reaves"
     ],
-    "angle": "Denver has won four straight.",
+    "angle": "Doncic is questionable with a quad contusion.",
     "cards": [],
     "links": [
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261228/"
+      "url": "https://www.cbssports.com/nba/schedule/20261229/"
      },
      {
-      "label": "Reuters",
-      "url": "https://www.reuters.com/sports/basketball/timberwolves-nuggets-rekindle-rivalry-with-some-new-faces--flm-2026-12-28/"
+      "label": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/general/articles/lakers-vs-rockets-preview-battle-064637226.html"
      }
     ]
    }
@@ -221,32 +221,32 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Football",
-   "text": "Chiefs 20, 49ers 9: Purdy had three turnovers as San Francisco fell to 13-2.",
+   "tag": "Hockey",
+   "text": "Celebrini’s 15-game point streak is a Sharks record; San Jose has won seven straight.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873153"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026"
     }
    ]
   },
   {
-   "tag": "Basketball",
-   "text": "Curry hyperextended his right knee and misses tonight at Phoenix; MRI on Monday.",
+   "tag": "Football",
+   "text": "McCarthy has an MRI on his right thumb today; the Giants lead the NFC East by one game.",
    "links": [
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/warriors-will-be-without-injured-stephen-curry-suns--flm-2026-12-28/"
+     "label": "ESPN",
+     "url": "https://global.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
     }
    ]
   },
   {
    "tag": "Market",
-   "text": "Flagg ranks third in basketball card sales behind Jordan and Wembanyama over 90 days.",
+   "text": "A PSA 10 Glaceon LV.X sold for $528,000 on Fanatics Collect.",
    "links": [
     {
      "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-27"
+     "url": "https://cardwire.com/wire/2026-12-28"
     }
    ]
   }
@@ -299,61 +299,57 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Stars sat or got hurt",
-   "body": "Curry left late with a knee injury, Wembanyama (ankle) and Gilgeous-Alexander (ankle) sat, and LeBron James missed a game with his back.",
+   "title": "Young stars set records",
+   "body": "Celebrini passed Erik Karlsson for the longest point streak in Sharks history, and Gibbs leads the NFL with 23 total touchdowns before Sunday’s game at Chicago.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Injury updates this week can move these names either way.",
+   "effectText": "Record runs are what the rookie and Topps NOW markets react to.",
    "links": [
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/warriors-will-be-without-injured-stephen-curry-suns--flm-2026-12-28/"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026"
     },
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/spurs-wembanyama-injury-hawks-1661f5fbf9812c174483970ad76395ef"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/nfl/jahmyr-gibbs-2-touchdown-outing-powers-lions-win-over-giants--flm-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "title": "Injury news to track today",
+   "body": "McCarthy’s thumb MRI is today, Curry is day to day with a bone bruise, and Wembanyama, Doncic and LeBron James are all questionable tonight.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Diagnosis and lineup news can move these names either way.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://global.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
     },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers"
+     "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise"
+    },
+    {
+     "label": "NBA injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_04_15AM.pdf"
     }
    ]
   },
   {
-   "title": "Rookie quarterbacks on the spot",
-   "body": "Cade Klubnik threw two touchdowns in relief for the Jets and may start next week, while Will Howard threw four interceptions in his Steelers debut.",
+   "title": "Veterans hit milestones",
+   "body": "Ovechkin became the 10th player with 1,700 points, and McDavid stretched his point streak to 17 games in their last scheduled meeting.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "First starts bring the biggest swings in rookie cards.",
+   "effect": "neutral",
+   "effectText": "Milestones keep veteran cards in the conversation.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/53fcd4ec7cb2b52a1036a3bb32c92c39"
-    },
-    {
-     "label": "Sportsnet",
-     "url": "https://www.sportsnet.ca/nfl/article/nfl-week-16-roundup-ravens-loop-boots-overtime-winner/"
-    }
-   ]
-  },
-  {
-   "title": "Young hockey names keep climbing",
-   "body": "Celebrini goes for the Sharks’ point-streak record tonight, Carlsson tied for the NHL goal lead and McDavid stretched his streak to 16.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Records are what Topps NOW and the rookie market react to.",
-   "links": [
-    {
-     "label": "Sharks Hockey Digest",
-     "url": "https://sharkshockeydigest.com/san-jose-sharks-macklin-celebrini-chasing-history-against-winnipeg-jets/"
-    },
-    {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/colorado-avalanche-anaheim-ducks-game-recap-december-27-2026"
+     "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026"
     },
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/oilers/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026-x8858"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/recap/_/gameId/401893015"
     }
    ]
   }
@@ -362,96 +358,60 @@ window.BPM_EDITION = {
   {
    "sport": "Football",
    "type": "Game",
-   "time": "Yesterday",
-   "title": "Chiefs 20, 49ers 9",
-   "what": "Mahomes threw two TDs; Purdy turned it over three times.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "A tough national-TV game for a hot QB market.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873153"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/430b4baf63885c11ffb4743f0c29e8ea"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "Jaguars 30, Cowboys 24",
-   "what": "Lawrence returned with two TDs; Jacksonville won the AFC South.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Seeding race with Denver.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873154"
-    },
-    {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4?cid=nbcnews"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "Ravens 23, Browns 20 (OT)",
-   "what": "Shedeur Sanders threw for 232 yards, but Cleveland fell to 8-7.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Wild-card hopes slip.",
-   "links": [
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873149"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "Jets 34, Patriots 0",
-   "what": "Rookie Klubnik threw for 260 yards and two TDs after Geno Smith’s knee injury.",
+   "time": "Last night",
+   "title": "Lions 17, Giants 10",
+   "what": "Gibbs scored twice; Detroit plays at Chicago Sunday for the NFC North.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "A possible first start next week.",
+   "effectText": "NFL touchdown leader on a big stage next.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/53fcd4ec7cb2b52a1036a3bb32c92c39"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873155"
     },
     {
-     "label": "Newsday",
-     "url": "https://www.newsday.com/sports/football/jets/cade-klubnik-jets-patriots-score-l117jxt2"
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/nfl/jahmyr-gibbs-2-touchdown-outing-powers-lions-win-over-giants--flm-2026-12-29/"
     }
    ]
   },
   {
    "sport": "Football",
-   "type": "Preview",
-   "time": "Tonight",
-   "title": "Giants at Lions, 8:15 PM ESPN/ABC",
-   "what": "St. Brown is questionable with broken ribs; McCarthy starts for New York.",
+   "type": "Injury",
+   "time": "Today",
+   "title": "McCarthy thumb MRI",
+   "what": "He hurt his throwing hand late; Winston finished the game.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Division stakes for both.",
+   "effect": "watch",
+   "effectText": "Result due today.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nfl/preview/_/gameId/401873155"
+     "url": "https://global.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
     },
     {
-     "label": "Giants.com",
-     "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-lions"
+     "label": "NFL.com",
+     "url": "https://www.nfl.com/news/giants-qb-j-j-mccarthy-exits-late-in-monday-night-loss-to-lions-with-unspecified-hand-injury"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "News",
+   "time": "Yesterday",
+   "title": "Allar to start; Lamar done for 2026",
+   "what": "Pittsburgh turns to its rookie; Brissett starts Baltimore’s last two.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "A rookie QB’s first start.",
+   "links": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://ca.sports.yahoo.com/news/live/nfl-injury-news-live-updates-140206473.html"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/breaking-news/article/ravens-confirm-lamar-jackson-wont-play-again-this-season-as-focus-shifts-to-qbs-future-with-team-002337545.html"
     }
    ]
   },
@@ -459,131 +419,147 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Injury",
    "time": "Yesterday",
-   "title": "Curry hurts his knee in a 105-104 win",
-   "what": "Rookie Lendeborg scored 28; Curry has an MRI today.",
+   "title": "Curry: bone bruise, day to day",
+   "what": "No structural damage; Phoenix beat Golden State 110-107.",
    "cards": [],
-   "effect": "bearish",
-   "effectText": "Out tonight at Phoenix.",
+   "effect": "neutral",
+   "effectText": "Better than feared.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910204"
+     "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise"
     },
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/warriors-will-be-without-injured-stephen-curry-suns--flm-2026-12-28/"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910209"
     }
    ]
   },
   {
-   "sport": "Hockey",
-   "type": "News",
+   "sport": "Basketball",
+   "type": "Game",
    "time": "Last night",
-   "title": "Leafs fire Hiller, hire Gallant",
-   "what": "Toronto is 12-21-7 and has lost seven straight.",
+   "title": "Celtics 134, Cavaliers 120",
+   "what": "Pritchard hit seven 3s as Boston won its 12th straight.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "A big hockey market resets.",
+   "effectText": "NBA’s longest active streak.",
    "links": [
     {
-     "label": "NHL.com",
-     "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant"
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910208"
     }
    ]
   },
   {
    "sport": "Hockey",
-   "type": "Preview",
-   "time": "Tonight",
-   "title": "Celebrini goes for the Sharks record at 7 PM",
-   "what": "A point would make it 15 straight; McDavid (16) plays at Washington.",
+   "type": "Record",
+   "time": "Last night",
+   "title": "Celebrini streak hits 15",
+   "what": "A Sharks record in a 5-0 win at Winnipeg; Calgary is next tonight.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "A record night for the top young hockey name.",
+   "effect": "bullish",
+   "effectText": "The top young name in hockey cards.",
    "links": [
     {
-     "label": "Sharks Hockey Digest",
-     "url": "https://sharkshockeydigest.com/san-jose-sharks-macklin-celebrini-chasing-history-against-winnipeg-jets/"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026"
     },
     {
+     "label": "NHL Public Relations",
+     "url": "https://media.nhl.com/public/news/20306"
+    }
+   ]
+  },
+  {
+   "sport": "Hockey",
+   "type": "Milestone",
+   "time": "Last night",
+   "title": "Ovechkin reaches 1,700 points",
+   "what": "Washington beat Edmonton 4-2; McDavid’s streak is 17.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "10th player ever.",
+   "links": [
+    {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/schedule/2026-12-28"
+     "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026"
     }
    ]
   },
   {
    "sport": "Soccer",
-   "type": "Game",
-   "time": "Yesterday",
-   "title": "Palace 1-1 Arsenal; Joao Pedro hat trick",
-   "what": "Arsenal’s lead is four; Rashford scored as United beat Forest.",
+   "type": "Preview",
+   "time": "Today",
+   "title": "Everton v Man City, 3:15 PM ET",
+   "what": "Spurs v Brighton and Hull v Leeds kick off at 2:30 PM ET.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "No Premier League games today.",
+   "effectText": "City trail Arsenal by four.",
    "links": [
     {
-     "label": "BBC Sport",
-     "url": "https://www.bbc.com/sport/football/live/cqgkk72m5rlnt"
+     "label": "ESPN",
+     "url": "https://www.espn.com/soccer/schedule/_/league/ENG.1/season/2026"
     },
     {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
+     "label": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/live/c6n90j2req39t"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "This week",
-   "title": "Skenes wants free agency",
-   "what": "Pirates fans pushed back on his comments as the lockout continues.",
+   "time": "Day 28",
+   "title": "No lockout talks scheduled",
+   "what": "Spring training games are still set for Feb. 19; no trades allowed.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Team-change talk.",
+   "effect": "bearish",
+   "effectText": "Delays push back the rookie class.",
    "links": [
     {
-     "label": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/mlb/pirates/2026/12/23/paul-skenes-was-not-as-bad-as-many-pirates-fans-are-making-him-sound/93348408007/"
+     "label": "Yardbarker",
+     "url": "https://www.yardbarker.com/mlb/articles/no_mlb_until_summer_why_the_lockout_forecast_could_get_darker/s1_13132_44770647"
     },
     {
-     "label": "Forbes",
-     "url": "https://www.forbes.com/sites/barrymbloom/2026/12/15/paul-skenes-hasnt-engaged-with-the-pirates-about-a-long-term-deal/"
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/"
     }
    ]
   },
   {
    "sport": "Golf",
    "type": "Event",
-   "time": "Yesterday",
-   "title": "TGL: L.A. beats Tiger’s Jupiter 7-5",
-   "what": "Woods says he wants to return to the majors in 2027.",
+   "time": "This week",
+   "title": "Koivun shines in TGL; Tiger turns 51 Wednesday",
+   "what": "Woods did not commit on Riviera’s future as Genesis host.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Tiger’s schedule is the golf card story.",
+   "effectText": "A young name with few cards yet.",
    "links": [
     {
-     "label": "TGL",
-     "url": "https://tglgolf.com/match/2027/266/recap"
+     "label": "Golf Digest",
+     "url": "https://www.golfdigest.com/story/jackson-koivun-tgl-debut-recap"
     },
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/golf/woods-hopes-return-majors-play-more-tournaments-2027-2026-12-27/"
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/golf/news/tiger-woods-pga-tour-riviera-genesis-invitational/"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "League",
-   "time": "This week",
-   "title": "Reese passes Clark in FIBA fan vote",
-   "what": "Reese is third with 20%; Clark fourth with 15%.",
+   "time": "Jan 30",
+   "title": "Free agency opens Jan. 30",
+   "what": "Collier, Plum, Young and Mitchell lead the class.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "The league’s top two card names.",
+   "effect": "watch",
+   "effectText": "Team changes shift card demand.",
    "links": [
     {
-     "label": "Athlon via Yahoo Sports",
-     "url": "https://sports.yahoo.com/wnba/articles/angel-reese-takes-lead-over-035235279.html"
+     "label": "New York Daily News",
+     "url": "https://www.nydailynews.com/2026/12/28/wnba-free-agency-napheesa-collier-kelsey-plum/"
     }
    ]
   }
@@ -629,43 +605,38 @@ window.BPM_EDITION = {
  "watch": [
   {
    "when": "Today",
-   "time": "3:30 PM ET",
-   "what": "World Juniors: United States vs. Slovakia",
-   "why": "Canada vs. Latvia follows at 6 PM"
+   "what": "2026 Topps Composite Formula 1 release",
+   "why": "8 AM PT; Antonelli leads F1 card sales"
   },
   {
    "when": "Today",
-   "time": "7:00 PM ET",
-   "what": "Sharks at Jets",
-   "why": "Celebrini can set the Sharks’ point-streak record"
+   "what": "J.J. McCarthy thumb MRI",
+   "why": "Giants play at Dallas next"
   },
   {
    "when": "Today",
-   "time": "8:15 PM ET",
-   "what": "Giants at Lions",
-   "why": "Monday Night Football on ESPN and ABC"
+   "time": "9:00 PM ET",
+   "what": "Alamo Bowl: Houston vs. Oregon",
+   "why": "ESPN; Pop-Tarts Bowl at 5:30 PM"
   },
   {
-   "when": "Today",
-   "what": "Topps NOW LeBron-Bronny card orders close",
-   "why": "1/1 dual-autograph redemption inside"
-  },
-  {
-   "when": "Tue Dec 29",
-   "what": "2026 Topps Composite Formula 1",
-   "why": "Hobby and Blaster listed"
+   "when": "Wed Dec 30",
+   "what": "Topps Star Wars Masterwork and Triumphant Tennis",
+   "why": "Masterwork EQL at 10 AM PT"
   },
   {
    "when": "Thu Dec 31",
-   "what": "Fiesta Bowl: Miami vs. Utah",
-   "why": "First College Football Playoff quarterfinal"
+   "time": "6:00 PM ET",
+   "what": "NHL Winter Classic: Avalanche vs. Mammoth",
+   "why": "TNT"
+  },
+  {
+   "when": "Jan 27",
+   "what": "Topps MLS Black and White Soccer EQL",
+   "why": "Moved from Dec. 28"
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-28",
-   "name": "Topps MLS Black and White Soccer"
-  },
   {
    "date": "2026-12-29",
    "name": "Topps Composite Formula 1"
@@ -677,6 +648,10 @@ window.BPM_EDITION = {
   {
    "date": "2026-12-30",
    "name": "Topps Star Wars Masterwork"
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Topps Triumphant Tennis"
   },
   {
    "date": "2026-12-31",
@@ -693,6 +668,10 @@ window.BPM_EDITION = {
   {
    "date": "2027-01-22",
    "name": "Topps Chrome Basketball (pre-orders open Dec 29)"
+  },
+  {
+   "date": "2027-01-27",
+   "name": "Topps MLS Black and White Soccer (EQL, moved from Dec 28)"
   }
  ],
  "releasesSource": {
@@ -702,6 +681,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 29,
+  "date": "2026-12-28",
+  "dateLabel": "Mon, Dec 28, 2026",
+  "headline": "Chiefs stop the 49ers, Curry hurts his knee and the Leafs fire their coach; Celebrini chases a record tonight",
+  "tags": [
+   "Chiefs stop 49ers",
+   "Leafs fire Hiller",
+   "Weekly Movers"
+  ]
+ },
  {
   "number": 28,
   "date": "2026-12-27",

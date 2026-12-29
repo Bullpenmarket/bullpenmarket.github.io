@@ -1,15 +1,15 @@
 /* Sealed wax watch: release price vs. current market. Updated daily (see ops/DAILY.md). */
 window.BPM_WAX = {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "watch": [
   {
    "product": "2026 Topps Chrome Update Baseball Hobby",
    "drop": "topps-chrome-update-26",
    "base": 240,
    "baseLabel": "Topps presale",
-   "now": 444.95,
+   "now": 429.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-hobby-box"
@@ -22,7 +22,7 @@ window.BPM_WAX = {
    "baseLabel": "EQL presale",
    "now": 899.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-disney-hobby-box"
@@ -35,7 +35,7 @@ window.BPM_WAX = {
    "baseLabel": "Topps raffle",
    "now": 3419.95,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2025-26-topps-five-star-basketball-hobby-box"
@@ -100,7 +100,7 @@ window.BPM_WAX = {
    "baseLabel": "Presale (approx.)",
    "now": 518.28,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-hobby-box"
@@ -152,7 +152,7 @@ window.BPM_WAX = {
    "baseLabel": "Panini price",
    "now": 146.63,
    "nowLabel": "Avg market",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-panini-prizm-black-nwsl-soccer-hobby-box"
@@ -165,7 +165,7 @@ window.BPM_WAX = {
    "baseLabel": "Topps presale",
    "now": 413.7,
    "nowLabel": "WaxStat avg market",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "src": {
     "name": "WaxStat",
     "url": "https://www.waxstat.com/boxes/2026-bowman-university-signature-football-hobby-box"

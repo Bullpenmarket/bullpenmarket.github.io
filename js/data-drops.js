@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "products": [
   {
    "id": "topps-chrome-fb-26",

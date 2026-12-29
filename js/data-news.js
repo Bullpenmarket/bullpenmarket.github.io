@@ -1,89 +1,77 @@
 /* News feed. Updated daily; see ops/DAILY.md. Every item links to its sources. */
 window.BPM_NEWS = {
- "updated": "2026-12-28",
- "window": "Dec 27 games & news",
+ "updated": "2026-12-29",
+ "window": "Dec 28 games & news",
  "items": [
   {
-   "id": "ncardwire-1228",
-   "date": "2026-12-28",
+   "id": "ncardwire-1229",
+   "date": "2026-12-29",
    "league": "Market",
-   "teams": [
-    "nba-dallas-mavericks"
-   ],
-   "players": [
-    "Cooper Flagg"
-   ],
-   "headline": "Flagg ranks third in basketball card sales, behind only Jordan and Wembanyama",
-   "dek": "His 79,202 tracked sales in 90 days top the next three 2025 rookies combined.",
+   "teams": [],
+   "players": [],
+   "headline": "A PSA 10 Glaceon LV.X sells for $528,000, and Kimi Antonelli is outselling Verstappen and Hamilton combined",
+   "dek": "The 2008 Majestic Dawn card sold on Fanatics Collect.",
    "body": [
-    "CardWire counted 79,202 tracked single-card sales for Cooper Flagg over the past 90 days, more than the next three players from the 2025 rookie class put together. In the TCG market, Pikachu cards outsold Charizard more than 4 to 1 over the same window, even with 30th Celebration removed, per CardWire."
+    "CardWire reported the PSA 10 Glaceon LV.X from 2008 Majestic Dawn sold for $528,000 on Fanatics Collect. In Formula 1 cards, CardWire counted more sales for Mercedes driver Kimi Antonelli than for Max Verstappen and Lewis Hamilton combined, on the day Topps Composite Formula 1 releases."
    ],
-   "cardAngle": "Sales volume this deep gives Flagg one of the most liquid markets in the hobby.",
+   "cardAngle": "Pokemon's high end keeps setting prices, and F1 now has a young name leading volume.",
    "watch": [],
    "sources": [
     {
      "name": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-27"
+     "url": "https://cardwire.com/wire/2026-12-28"
     }
    ]
   },
   {
-   "id": "ntoppsnow-1228",
-   "date": "2026-12-28",
-   "league": "Market",
-   "teams": [
-    "nfl-cincinnati-bengals",
-    "nfl-washington-commanders",
-    "nba-dallas-mavericks"
-   ],
-   "players": [
-    "Joe Burrow",
-    "Jayden Daniels",
-    "Cooper Flagg"
-   ],
-   "headline": "Topps NOW: Burrow, Daniels and Flagg cards are on sale; the LeBron-Bronny card closes today",
-   "dek": "Flagg's record-night card No. 168 closes Tuesday at 2 PM ET.",
-   "body": [
-    "Burrow's four-touchdown game is NFL Topps NOW card 193 and Daniels' game-winner is card 194, each $8.99 from Topps until Dec. 30 at 2:15 PM ET, per Trading Card Nerd. Flagg's 41-and-15 night is NBA card 168 at $8.99, with Gold /50 through FoilFractor 1/1 parallels and Chrome parallels unlocked by print run. Orders for the LeBron and Bronny James dual-autograph card No. 167 close today, per Collectibles News."
-   ],
-   "cardAngle": "Print runs are set by orders, so final counts come out after the windows close.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Trading Card Nerd",
-     "url": "https://tradingcardnerd.com/news/joe-burrow-four-touchdowns-topps-now-card/"
-    },
-    {
-     "name": "Trading Card Nerd",
-     "url": "https://tradingcardnerd.com/news/jayden-daniels-comeback-win-topps-now-card/"
-    },
-    {
-     "name": "Trading Card Nerd",
-     "url": "https://tradingcardnerd.com/news/cooper-flagg-40-15-nba-record-topps-now-card/"
-    },
-    {
-     "name": "Collectibles News",
-     "url": "https://collectiblesnews.com/2026/12/26/lebron-and-bronny-james-sign-their-first-nba-topps-dual-autograph-card-as-opponents/"
-    }
-   ]
-  },
-  {
-   "id": "ntcg-1228",
-   "date": "2026-12-28",
+   "id": "nprod-1229",
+   "date": "2026-12-29",
    "league": "Market",
    "teams": [],
    "players": [],
-   "headline": "TCG: Pokemon Prize Pack Series Ten starts Jan. 1; One Piece East Blue EB-06 is confirmed for Jan. 29",
-   "dek": "No official Pokemon TCG release is dated this week.",
+   "headline": "Release week: Topps Composite F1 today, Star Wars Masterwork and Triumphant Tennis Wednesday; MLS Black and White moves to Jan. 27",
+   "dek": "Pre-orders for 2026-27 Topps Chrome Basketball First Day Issue open today on Topps.com.",
    "body": [
-    "Prize Pack Series Ten packs hold six Play! Pokemon-stamped cards from a pool of more than 100 Mega Evolution cards, including Mega Darkrai ex and Mega Greninja ex, per The Hobby Vault citing Pokemon.com. Bandai lists One Piece Extra Booster East Blue (EB-06) for Jan. 29, tournament legal seven days later, and The Hobby Vault lists a $4.99 suggested pack price. Top 8 players at December One Piece Regionals earned a serial-numbered EB04-061 Monkey.D.Luffy prize card."
+    "2026 Topps Composite Formula 1 releases today at 8 AM PT, and 2026 Topps Star Wars Masterwork (EQL at 10 AM PT) and 2026 Topps Triumphant Tennis follow Wednesday, per CardWire. The 2026 Topps MLS Black and White Soccer EQL drop, first listed for Dec. 28, moved to Jan. 27. 2026 Panini Prizm Football is listed for Dec. 30 and 2026 Panini Flawless World Cup Soccer for Dec. 31 on third-party calendars Panini has not confirmed, per The Hobby Vault."
    ],
-   "cardAngle": "Prize and promo cards with small, fixed supply often trade apart from the main sets.",
+   "cardAngle": "Release dates can move; check our Drops page before buying.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "CardWire",
+     "url": "http://cardwire.info/"
+    },
+    {
+     "name": "CardWire calendar",
+     "url": "https://cardwire.com/calendar"
+    },
+    {
+     "name": "The Hobby Vault",
+     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "ntcg-1229",
+   "date": "2026-12-29",
+   "league": "Market",
+   "teams": [],
+   "players": [],
+   "headline": "TCG: Pokemon's next set, Flowing Fists, is Feb. 6; One Piece East Blue EB-06 lands Jan. 29",
+   "dek": "Prize Pack Series Ten starts at Play! Pokemon stores Jan. 1.",
+   "body": [
+    "No official Pokemon TCG release is dated this week, per The Hobby Vault, and the next English set is Flowing Fists on Feb. 6, 2027, per CardWire. Bandai lists One Piece Extra Booster East Blue (EB-06) for Jan. 29. Non-sport collectors get Topps Star Wars Masterwork on Wednesday."
+   ],
+   "cardAngle": "Quiet release weeks tend to push buyers toward singles and older sealed product.",
    "watch": [],
    "sources": [
     {
      "name": "The Hobby Vault",
      "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-28"
+    },
+    {
+     "name": "CardWire calendar",
+     "url": "https://cardwire.com/calendar"
     },
     {
      "name": "ONE PIECE CARD GAME",
@@ -92,323 +80,149 @@ window.BPM_NEWS = {
    ]
   },
   {
-   "id": "nprod-1228",
-   "date": "2026-12-28",
-   "league": "Market",
-   "teams": [],
-   "players": [],
-   "headline": "Release week: Composite F1 Tuesday, Star Wars Masterwork and Triumphant Tennis Wednesday, Flawless World Cup listed Thursday",
-   "dek": "2026 Topps MLS Black and White Soccer is listed for today on EQL.",
-   "body": [
-    "2026 Panini Prizm Football and 2026 Panini Three and Two Baseball are listed for Dec. 30 and 2026 Panini Flawless World Cup Soccer for Dec. 31 on third-party calendars Panini has not confirmed, per The Hobby Vault. Flawless World Cup hobby boxes list six autograph or autograph-relic cards and one relic card per box, per Collectosk."
-   ],
-   "cardAngle": "Soccer gets a premium release to close the World Cup year.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "The Hobby Vault",
-     "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-28"
-    },
-    {
-     "name": "Collectosk",
-     "url": "https://www.collectosk.com/2026-panini-flawless-fifa-world-cup-2026-soccer-cards/"
-    }
-   ]
-  },
-  {
-   "id": "nkc-1228",
-   "date": "2026-12-28",
-   "league": "NFL",
-   "teams": [
-    "nfl-san-francisco-49ers",
-    "nfl-kansas-city-chiefs"
-   ],
-   "players": [
-    "Patrick Mahomes",
-    "Brock Purdy"
-   ],
-   "headline": "Chiefs 20, 49ers 9: Kansas City shuts down the NFL's top-scoring offense and is 6-0 against Shanahan",
-   "dek": "Purdy turned the ball over three times.",
-   "body": [
-    "Mahomes threw for 196 yards and two touchdowns, to Rashee Rice and Kenneth Walker, per ESPN and AP. Purdy went 20 of 33 for 206 yards, and the Chiefs made two goal-line stands. San Francisco, without Mike Evans and Deebo Samuel, fell to 13-2; Kansas City is 10-5, per Sportsnet."
-   ],
-   "cardAngle": "A rough national-TV game can cool a hot quarterback market for a week.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873153"
-    },
-    {
-     "name": "AP",
-     "url": "https://apnews.com/430b4baf63885c11ffb4743f0c29e8ea"
-    },
-    {
-     "name": "Sportsnet",
-     "url": "https://www.sportsnet.ca/nfl/article/nfl-week-16-roundup-ravens-loop-boots-overtime-winner/"
-    }
-   ]
-  },
-  {
-   "id": "njax-1228",
-   "date": "2026-12-28",
-   "league": "NFL",
-   "teams": [
-    "nfl-jacksonville-jaguars",
-    "nfl-dallas-cowboys"
-   ],
-   "players": [
-    "Trevor Lawrence",
-    "Dak Prescott",
-    "George Pickens"
-   ],
-   "headline": "Jaguars 30, Cowboys 24: Lawrence throws two touchdowns in his return and Jacksonville wins the AFC South",
-   "dek": "Dallas has lost four straight and is 5-10.",
-   "body": [
-    "Lawrence went 12 of 24 for 141 yards after missing a game in concussion protocol, per ESPN and AP. Cam Little made three field goals of 50-plus yards and Montaric Brown intercepted Prescott twice, per NBC Sports. Jacksonville (11-4) clinched its second straight division title and is level with Denver for the AFC's No. 2 seed; Denver holds the tiebreaker."
-   ],
-   "cardAngle": "Playoff seeding keeps Jacksonville on national TV into January.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873154"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4?cid=nbcnews"
-    }
-   ]
-  },
-  {
-   "id": "nbal-1228",
-   "date": "2026-12-28",
-   "league": "NFL",
-   "teams": [
-    "nfl-cleveland-browns",
-    "nfl-baltimore-ravens"
-   ],
-   "players": [
-    "Shedeur Sanders",
-    "Jacoby Brissett"
-   ],
-   "headline": "Ravens 23, Browns 20 (OT): Cleveland's late rally falls short and the wild-card race tightens",
-   "dek": "Tyler Loop's 44-yard kick with six seconds left in overtime ended Baltimore's nine-game winless run.",
-   "body": [
-    "Shedeur Sanders threw for 232 yards, but the Browns did not score a touchdown until 2:12 remained, per ESPN and AP. Cleveland (8-7) missed a chance to pass Pittsburgh and New England for the last two AFC wild-card spots. Brissett threw for 217 yards and Justice Hill ran for 102, per Sportsnet."
-   ],
-   "cardAngle": "Sanders' market has moved with every game; next up is Indianapolis at home.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873149"
-    },
-    {
-     "name": "Cleveland Browns",
-     "url": "https://www.clevelandbrowns.com/news/ravens-23-browns-20-final-score-stats-game-recap"
-    },
-    {
-     "name": "Sportsnet",
-     "url": "https://www.sportsnet.ca/nfl/article/nfl-week-16-roundup-ravens-loop-boots-overtime-winner/"
-    }
-   ]
-  },
-  {
-   "id": "nnyj-1228",
-   "date": "2026-12-28",
-   "league": "NFL",
-   "teams": [
-    "nfl-new-york-jets",
-    "nfl-new-england-patriots",
-    "nfl-carolina-panthers",
-    "nfl-pittsburgh-steelers"
-   ],
-   "players": [
-    "Cade Klubnik",
-    "Will Howard",
-    "Tetairoa McMillan"
-   ],
-   "headline": "Rookie Cade Klubnik leads the Jets past New England 34-0; Will Howard throws four picks in his debut",
-   "dek": "Geno Smith left with a knee injury and will have an MRI.",
-   "body": [
-    "Klubnik went 18 of 27 for 260 yards and two touchdowns and could make his first start next week against Minnesota, per AP and Newsday. In Pittsburgh, Carolina picked off Howard four times in a 16-6 win; Tetairoa McMillan caught 10 passes for 117 yards and the 9-6 Panthers clinched their first winning season since 2017, per Sportsnet."
-   ],
-   "cardAngle": "A rookie quarterback's first start can bring a quick rush on his rookie cards.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://apnews.com/53fcd4ec7cb2b52a1036a3bb32c92c39"
-    },
-    {
-     "name": "Newsday",
-     "url": "https://www.newsday.com/sports/football/jets/cade-klubnik-jets-patriots-score-l117jxt2"
-    },
-    {
-     "name": "Sportsnet",
-     "url": "https://www.sportsnet.ca/nfl/article/nfl-week-16-roundup-ravens-loop-boots-overtime-winner/"
-    }
-   ]
-  },
-  {
-   "id": "nmnf-1228",
-   "date": "2026-12-28",
+   "id": "nlions-1229",
+   "date": "2026-12-29",
    "league": "NFL",
    "teams": [
     "nfl-new-york-giants",
-    "nfl-detroit-lions"
+    "nfl-detroit-lions",
+    "nfl-chicago-bears"
    ],
    "players": [
-    "J.J. McCarthy",
+    "Jahmyr Gibbs",
     "Jared Goff",
-    "Amon-Ra St. Brown",
-    "Malik Nabers"
+    "J.J. McCarthy"
    ],
-   "headline": "Monday night: NFC East-leading Giants at 11-3 Detroit, 8:15 PM on ESPN and ABC",
-   "dek": "Amon-Ra St. Brown is questionable with broken ribs.",
+   "headline": "Lions 17, Giants 10: Gibbs scores twice and Detroit sets up a title game at Chicago",
+   "dek": "The Lions and Bears are both 12-3; Chicago clinches the NFC North with a win Sunday.",
    "body": [
-    "The Giants (8-5-1) are chasing their first division title since 2011 behind J.J. McCarthy, who is 5-3 since his trade from Minnesota; Jaxson Dart is on injured reserve, per ESPN and Giants.com. Detroit has clinched a playoff spot and is tied with Chicago in the NFC North. Malik Nabers has 1,010 receiving yards in his return from a torn ACL."
+    "Gibbs ran for 94 yards and a touchdown and caught a scoring pass from Goff, who threw for 275 yards, per ESPN and Reuters. Gibbs leads the NFL with 20 rushing touchdowns and 23 total scores. Lions safety Brian Branch went to a hospital with a concussion and neck injury after a collision with McCarthy, per AP."
    ],
-   "cardAngle": "The only game on tonight's NFL slate.",
+   "cardAngle": "Gibbs is the NFL's touchdown leader heading into a nationally watched division game.",
    "watch": [],
    "sources": [
     {
      "name": "ESPN",
-     "url": "https://www.espn.com/nfl/preview/_/gameId/401873155"
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873155"
     },
     {
-     "name": "Giants.com",
-     "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-lions"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/sports/nfl/jahmyr-gibbs-2-touchdown-outing-powers-lions-win-over-giants--flm-2026-12-29/"
     },
     {
-     "name": "Sporting News via Yahoo",
-     "url": "https://ca.sports.yahoo.com/news/plays-monday-night-football-tonight-051001733.html"
+     "name": "AP",
+     "url": "https://apnews.com/8c98b903b80f617bde9105b1dadb0a33"
     }
    ]
   },
   {
-   "id": "ncurry-1228",
-   "date": "2026-12-28",
+   "id": "nmcc-1229",
+   "date": "2026-12-29",
+   "league": "NFL",
+   "teams": [
+    "nfl-new-york-giants"
+   ],
+   "players": [
+    "J.J. McCarthy",
+    "Jameis Winston"
+   ],
+   "headline": "McCarthy hurts his throwing thumb and has an MRI today; the Giants' NFC East lead is down to one game",
+   "dek": "Jameis Winston finished the game.",
+   "body": [
+    "McCarthy went 16 of 29 for 182 yards and a touchdown before hitting his right thumb on a helmet late in the game, per ESPN and NFL.com. He had X-rays but did not give results, saying \"we'll know more\" Tuesday. The Giants (8-6-1) lead Washington by one game with two left and play at Dallas next, per Yahoo Sports and AP."
+   ],
+   "cardAngle": "Quarterback injury news can move a market before the diagnosis is known.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://global.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
+    },
+    {
+     "name": "NFL.com",
+     "url": "https://www.nfl.com/news/giants-qb-j-j-mccarthy-exits-late-in-monday-night-loss-to-lions-with-unspecified-hand-injury"
+    },
+    {
+     "name": "ClutchPoints via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/giants-qb-jj-mccarthy-heading-064504426.html"
+    }
+   ]
+  },
+  {
+   "id": "nnfl-1229",
+   "date": "2026-12-29",
+   "league": "NFL",
+   "teams": [
+    "nfl-pittsburgh-steelers",
+    "nfl-baltimore-ravens"
+   ],
+   "players": [
+    "Drew Allar",
+    "Lamar Jackson"
+   ],
+   "headline": "Steelers will start rookie Drew Allar in Week 17; Ravens rule Lamar Jackson out for the season",
+   "dek": "Week 17 opens Thursday with Baltimore at Cincinnati.",
+   "body": [
+    "Pittsburgh is turning to Allar after Will Howard's four-interception debut, per Yahoo Sports' NFL live updates. Ravens coach Jesse Minter said Jackson, out since Week 8 with a broken thumb that needed surgery, will not play again this season; Jacoby Brissett starts the last two games, per Yahoo Sports. Cowboys receiver CeeDee Lamb is dealing with a concussion."
+   ],
+   "cardAngle": "A rookie's first start is the kind of news that draws buyers to his rookie cards.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Yahoo Sports",
+     "url": "https://ca.sports.yahoo.com/news/live/nfl-injury-news-live-updates-140206473.html"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/breaking-news/article/ravens-confirm-lamar-jackson-wont-play-again-this-season-as-focus-shifts-to-qbs-future-with-team-002337545.html"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
+    }
+   ]
+  },
+  {
+   "id": "ncurry-1229",
+   "date": "2026-12-29",
    "league": "NBA",
    "teams": [
     "nba-golden-state-warriors",
-    "nba-minnesota-timberwolves",
     "nba-phoenix-suns"
    ],
    "players": [
     "Stephen Curry",
-    "Yaxel Lendeborg",
     "Devin Booker"
    ],
-   "headline": "Curry hyperextends his right knee and will miss tonight at Phoenix; rookie Lendeborg wins it 105-104",
-   "dek": "Curry will have an MRI on Monday, per Steve Kerr.",
+   "headline": "Curry's MRI shows a bone bruise with no structural damage; the Suns beat Golden State 110-107 without him",
+   "dek": "Curry is day to day; the Warriors host Houston on Wednesday.",
    "body": [
-    "Lendeborg scored 28 points, including the tying and go-ahead free throws with 26 seconds left, and blocked LaMelo Ball's shot on the other end, per ESPN and AP. Curry scored 23 before landing on Draymond Green's foot with 2:40 left, per Reuters. Booker has averaged 34.1 points over the holidays heading into tonight's game."
+    "Booker scored 32 and Brandon Williams had a career-high 34 off the bench for Phoenix, per ESPN. Rookie Yaxel Lendeborg scored 16 on 7-of-20 shooting, and Golden State is 4-10 without Curry, per Field Level Media via the Fresno Bee. The knee news came from ESPN and Reuters."
    ],
-   "cardAngle": "Injury news on a star can move his market before the MRI result is known.",
+   "cardAngle": "Day-to-day is the best-case result after Saturday's scare.",
    "watch": [],
    "sources": [
     {
      "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910204"
+     "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/warriors-will-be-without-injured-stephen-curry-suns--flm-2026-12-28/"
+     "url": "https://www.reuters.com/sports/warriors-star-stephen-curry-day-to-day-with-right-knee-bone-bruise--flm-2026-12-29/"
     },
     {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/warriors-bad-stephen-curry-injury-072752755.html"
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910209"
+    },
+    {
+     "name": "Fresno Bee",
+     "url": "https://www.fresnobee.com/sports/nba/article318771011.html"
     }
    ]
   },
   {
-   "id": "nreaves-1228",
-   "date": "2026-12-28",
-   "league": "NBA",
-   "teams": [
-    "nba-los-angeles-lakers",
-    "nba-memphis-grizzlies",
-    "nba-philadelphia-76ers",
-    "nba-la-clippers"
-   ],
-   "players": [
-    "Austin Reaves",
-    "Tyrese Maxey",
-    "Cameron Boozer"
-   ],
-   "headline": "Reaves scores 40 through illness as the Lakers beat Memphis; Maxey's 39 lifts the 76ers without LeBron",
-   "dek": "LeBron James sat out with lower back issues.",
-   "body": [
-    "Reaves had 40 points and nine assists in a 110-98 win with Luka Doncic out again, per ESPN and SI. Maxey scored a season-high 39 with seven 3-pointers as Philadelphia edged the Clippers 119-117, per ESPN. Rookie Cameron Boozer scored 14 for Memphis."
-   ],
-   "cardAngle": "LeBron's back is worth watching as his Topps NOW card with Bronny closes today.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910206"
-    },
-    {
-     "name": "SI",
-     "url": "https://www.si.com/nba/scoreboard/grizzlies-vs-lakers-12-27-2026-1937"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910205/76ers-clippers"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers"
-    }
-   ]
-  },
-  {
-   "id": "nspurs-1228",
-   "date": "2026-12-28",
-   "league": "NBA",
-   "teams": [
-    "nba-san-antonio-spurs",
-    "nba-atlanta-hawks",
-    "nba-oklahoma-city-thunder",
-    "nba-houston-rockets"
-   ],
-   "players": [
-    "Victor Wembanyama",
-    "Dylan Harper",
-    "Stephon Castle",
-    "Shai Gilgeous-Alexander"
-   ],
-   "headline": "Spurs roll 132-96 without Wembanyama; the Thunder win at Houston without Gilgeous-Alexander",
-   "dek": "Wembanyama's sprained left ankle will be evaluated daily.",
-   "body": [
-    "Dylan Harper scored 26 and Stephon Castle 24 as San Antonio (28-6) won for the 11th time in 12 games, per ESPN and AP. Oklahoma City sat Gilgeous-Alexander (right ankle sprain) and eight others, and Jared McCain scored 29 in a 119-102 win, per ABC13 and the Sporting News."
-   ],
-   "cardAngle": "Two MVP-level names day to day; their next games carry the news.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910202"
-    },
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/spurs-wembanyama-injury-hawks-1661f5fbf9812c174483970ad76395ef"
-    },
-    {
-     "name": "ABC13",
-     "url": "https://abc13.com/post/jared-mccain-scores-29-injury-depleted-thunder-beat-rockets-119-102/20200503/"
-    },
-    {
-     "name": "Sporting News via Yahoo",
-     "url": "https://ca.sports.yahoo.com/news/thunder-rule-shai-gilgeous-alexander-180950429.html"
-    }
-   ]
-  },
-  {
-   "id": "nnbamon-1228",
-   "date": "2026-12-28",
+   "id": "nnbamon-1229",
+   "date": "2026-12-29",
    "league": "NBA",
    "teams": [
     "nba-cleveland-cavaliers",
@@ -417,239 +231,257 @@ window.BPM_NEWS = {
     "nba-denver-nuggets"
    ],
    "players": [
+    "Payton Pritchard",
+    "Jayson Tatum",
     "Nikola Jokic",
-    "Jamal Murray"
+    "Rudy Gobert"
    ],
-   "headline": "Tonight: Cavaliers at Celtics at 8 PM and Timberwolves at Nuggets at 10:30 PM, both on NBC",
-   "dek": "Boston (23-8) leads the East and has won eight straight at home.",
+   "headline": "Celtics win their 12th straight, 134-120 over Cleveland; the Timberwolves end Denver's run",
+   "dek": "Boston (24-8) has the NBA's longest active win streak.",
    "body": [
-    "Cleveland has won four straight, per Reuters and ESPN. Denver has won four in a row behind Jokic and Murray since a Dec. 16 trade that sent Aaron Gordon to the Clippers, and the two rivals meet for the first time this season, per Reuters. New Orleans at Toronto (7:30 PM) and Golden State at Phoenix (9 PM) complete the slate, per CBS Sports."
+    "Pritchard scored 28 with seven 3-pointers, Tatum added 22 and George 20; Donovan Mitchell and James Harden had 24 each for Cleveland, per ESPN and NBC Boston. In Denver, Jaden McDaniels scored 25 and Gobert had 17 points and 20 rebounds in a 113-101 win; Jokic scored 32 but had a season-low two assists, per ESPN and the Denver Post."
    ],
-   "cardAngle": "Two national windows on a four-game night.",
+   "cardAngle": "A long win streak keeps Boston on national TV and in front of buyers.",
    "watch": [],
    "sources": [
     {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/surging-cavaliers-face-tall-task-against-sizzling-celtics--flm-2026-12-28/"
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910208"
+    },
+    {
+     "name": "NBC Boston",
+     "url": "https://www.nbcboston.com/nba/boston-celtics/live-updates-cavaliers-highlights-score-win-streak/4069446/?cardId=1:49:822262"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910210"
+    },
+    {
+     "name": "Denver Post",
+     "url": "https://www.denverpost.com/2026/12/28/nuggets-timberwolves-score-rudy-gobert-nikola-jokic/"
+    }
+   ]
+  },
+  {
+   "id": "nnbatue-1229",
+   "date": "2026-12-29",
+   "league": "NBA",
+   "teams": [
+    "nba-miami-heat",
+    "nba-dallas-mavericks",
+    "nba-houston-rockets",
+    "nba-los-angeles-lakers",
+    "nba-san-antonio-spurs",
+    "nba-memphis-grizzlies"
+   ],
+   "players": [
+    "Cooper Flagg",
+    "Giannis Antetokounmpo",
+    "Victor Wembanyama",
+    "Luka Doncic"
+   ],
+   "headline": "Tonight: Flagg vs. Giannis at 8 PM on NBC; Wembanyama and Doncic are questionable",
+   "dek": "Nine games are on the NBA schedule.",
+   "body": [
+    "Flagg was named the West's Player of the Week on Monday after averaging 36.3 points and 12.3 assists, and Dallas has won four straight, per Mavs.com; Miami has lost three in a row, per ESPN. Wembanyama (left ankle sprain) is questionable at Memphis, per Reuters and Yahoo Sports. Doncic (right quad contusion) is questionable for Rockets at Lakers at 10:30 PM on NBC, and LeBron James (low back) is questionable for the 76ers at Sacramento, per the NBA injury report."
+   ],
+   "cardAngle": "Injury-report updates this afternoon decide which star names actually play.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "Mavs.com",
+     "url": "https://mavs.com/mavs/news/mavericks-heat-preview-if-only-cooper-flagg-could-bottle-his-december"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/sports/basketball/timberwolves-nuggets-rekindle-rivalry-with-some-new-faces--flm-2026-12-28/"
+     "url": "https://www.reuters.com/sports/basketball/stingy-spurs-chase-sixth-straight-win-visit-grizzlies--flm-2026-12-29/"
+    },
+    {
+     "name": "NBA injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_04_15AM.pdf"
     },
     {
      "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/schedule/20261228/"
+     "url": "https://www.cbssports.com/nba/schedule/20261229/"
     }
    ]
   },
   {
-   "id": "ntor-1228",
-   "date": "2026-12-28",
-   "league": "NHL",
-   "teams": [
-    "nhl-toronto-maple-leafs"
-   ],
-   "players": [
-    "Gerard Gallant"
-   ],
-   "headline": "Maple Leafs fire Jim Hiller and hire Gerard Gallant as interim coach",
-   "dek": "Toronto is 12-21-7, last in the East, and has lost seven straight.",
-   "body": [
-    "The Leafs are 4-15-3 in their past 22 games, per NHL.com. Gallant has coached Columbus, Florida, Vegas and the Rangers and won the Jack Adams Award in 2017-18. It is Toronto's second coaching change in less than a calendar year, per AP and the Maple Leafs."
-   ],
-   "cardAngle": "Toronto is one of hockey's biggest card markets, so a turnaround would get noticed.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant"
-    },
-    {
-     "name": "AP",
-     "url": "https://apnews.com/8af51f61032f300f3b78f14a19bce476"
-    },
-    {
-     "name": "Toronto Maple Leafs",
-     "url": "https://www.nhl.com/mapleleafs/news/maple-leafs-announce-changes-to-coaching-staff"
-    }
-   ]
-  },
-  {
-   "id": "nnhl-1228",
-   "date": "2026-12-28",
-   "league": "NHL",
-   "teams": [
-    "nhl-edmonton-oilers",
-    "nhl-anaheim-ducks",
-    "nhl-colorado-avalanche",
-    "nhl-montreal-canadiens",
-    "nhl-dallas-stars"
-   ],
-   "players": [
-    "Connor McDavid",
-    "Leo Carlsson",
-    "Cutter Gauthier",
-    "Nathan MacKinnon"
-   ],
-   "headline": "McDavid's OT winner pushes his streak to 16; Carlsson ties Draisaitl for the goal lead",
-   "dek": "Montreal won its fifth straight overtime game and has points in eight in a row.",
-   "body": [
-    "McDavid scored on the power play 1:21 into overtime and had two assists in a 4-3 win at Columbus, per NHL.com and ESPN. Carlsson had a goal and two assists, his 32nd goal tying Leon Draisaitl for the NHL lead, and Cutter Gauthier scored as Anaheim beat Colorado 4-3 despite two MacKinnon goals, per NHL.com and AP. Zachary Bolduc won it in overtime for Montreal for the second straight night, per NHL.com."
-   ],
-   "cardAngle": "Carlsson and Gauthier give Anaheim two young names in the scoring race.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/oilers/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026-x8858"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/colorado-avalanche-anaheim-ducks-game-recap-december-27-2026"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/dallas-stars-montreal-canadiens-game-recap-december-27-2026"
-    },
-    {
-     "name": "AP via Winnipeg Free Press",
-     "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/27/nhl-roundup-macleans-go-ahead-goal-sends-islanders-past-senators-2-1"
-    }
-   ]
-  },
-  {
-   "id": "nsj-1228",
-   "date": "2026-12-28",
+   "id": "nsj-1229",
+   "date": "2026-12-29",
    "league": "NHL",
    "teams": [
     "nhl-san-jose-sharks",
     "nhl-winnipeg-jets",
-    "nhl-washington-capitals"
+    "nhl-calgary-flames"
    ],
    "players": [
-    "Macklin Celebrini",
-    "Connor McDavid"
+    "Macklin Celebrini"
    ],
-   "headline": "Celebrini can set the Sharks' point-streak record tonight in Winnipeg",
-   "dek": "A point would make it 15 straight games, passing Erik Karlsson's 2022-23 run.",
+   "headline": "Celebrini sets the Sharks' point-streak record at 15 games in a 5-0 win at Winnipeg",
+   "dek": "San Jose has won seven straight and plays at Calgary tonight.",
    "body": [
-    "Celebrini has six goals and 18 assists during the 14-game streak, and San Jose has won six straight, per Sharks Hockey Digest and AP. Puck drop is 7 PM ET, the same time McDavid takes his 16-game streak to Washington, per NHL.com and Reuters."
+    "Celebrini had a goal and an assist, giving him 26 points (7 goals, 19 assists) during the streak, per NHL.com and AP. He passed Erik Karlsson's 14-game run and is the seventh player in NHL history with a 15-game point streak at age 20 or younger, per NHL Public Relations. Alex Nedeljkovic made 29 saves for the shutout."
    ],
-   "cardAngle": "Record nights are what Topps NOW and the rookie-card market react to.",
-   "watch": [],
-   "sources": [
-    {
-     "name": "Sharks Hockey Digest",
-     "url": "https://sharkshockeydigest.com/san-jose-sharks-macklin-celebrini-chasing-history-against-winnipeg-jets/"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/schedule/2026-12-28"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/sports/nhl/capitals-look-slow-dangerous-oilers-washington--flm-2026-12-28/"
-    }
-   ]
-  },
-  {
-   "id": "nwjc-1228",
-   "date": "2026-12-28",
-   "league": "NHL",
-   "teams": [],
-   "players": [],
-   "headline": "World Juniors: Switzerland edges Norway in OT; the U.S. faces Slovakia and Canada plays Latvia today",
-   "dek": "Czechia and Finland are both 2-0.",
-   "body": [
-    "Czechia beat Latvia 4-1, Sweden beat Slovakia 5-2 and Finland beat Germany 5-2 on Sunday, per NHL.com and AP via Newsday. The U.S. plays Slovakia at 3:30 PM ET and Canada plays Latvia at 6 PM ET; all games air on NHL Network in the U.S."
-   ],
-   "cardAngle": "Draft-eligible stars like Landon DuPont get a national TV window.",
+   "cardAngle": "Records like this are what the rookie and Topps NOW markets react to.",
    "watch": [],
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv"
-    },
-    {
-     "name": "NHL.com",
-     "url": "https://www.nhl.com/news/2027-iihf-wjc-roundup-day-2-december-27-2026"
+     "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-recap-december-28-2026"
     },
     {
      "name": "AP via Newsday",
-     "url": "https://www.newsday.com/beta/sports/hockey/world-junior-hockey-u61671"
+     "url": "https://www.newsday.com/sports/hockey/sharks-jets-score-q60626"
+    },
+    {
+     "name": "NHL Public Relations",
+     "url": "https://media.nhl.com/public/news/20306"
     }
    ]
   },
   {
-   "id": "nepl-1228",
-   "date": "2026-12-28",
-   "league": "Soccer",
+   "id": "novi-1229",
+   "date": "2026-12-29",
+   "league": "NHL",
    "teams": [
-    "soc-crystal-palace",
-    "soc-arsenal"
+    "nhl-edmonton-oilers",
+    "nhl-washington-capitals",
+    "nhl-minnesota-wild",
+    "nhl-detroit-red-wings",
+    "nhl-buffalo-sabres"
    ],
    "players": [
-    "Kai Havertz",
-    "Martin Odegaard"
+    "Alex Ovechkin",
+    "Connor McDavid",
+    "Jakob Chychrun"
    ],
-   "headline": "Palace 1, Arsenal 1: Disasi's header cuts the Gunners' lead to four points",
-   "dek": "Palace say Havertz's goal should have been ruled out for handball.",
+   "headline": "Ovechkin reaches 1,700 points in his last scheduled meeting with McDavid; Capitals win 4-2",
+   "dek": "McDavid scored and assisted to run his point streak to 17 games.",
    "body": [
-    "Havertz scored in the 71st minute from an Odegaard assist and Axel Disasi headed in Daichi Kamada's ball in the 80th, per BBC Sport. VAR called the handball check inconclusive. Arsenal (38 points) lead Manchester City (34), and have gone nine games without a clean sheet in all competitions, per ESPN."
+    "Ovechkin assisted on Chychrun's go-ahead power-play goal for his 1,700th point, the 10th player and fifth with one franchise to get there, per NHL.com and NHL Public Relations. McDavid has goals in six straight games, per ESPN and AP. Elsewhere, Matt Boldy won it in overtime as Minnesota beat Vegas 4-3, and Detroit ended Buffalo's seven-game win streak 6-2, per AP via the Winnipeg Free Press."
    ],
-   "cardAngle": "Title-race pressure keeps Arsenal's young core in focus for European buyers.",
+   "cardAngle": "Milestones keep veteran stars' cards in the conversation.",
    "watch": [],
    "sources": [
     {
-     "name": "BBC Sport",
-     "url": "https://www.bbc.com/sport/football/live/cqgkk72m5rlnt"
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026"
     },
     {
      "name": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401878735"
+     "url": "https://www.espn.com/nhl/recap/_/gameId/401893015"
+    },
+    {
+     "name": "NHL Public Relations",
+     "url": "https://media.nhl.com/public/news/20306"
+    },
+    {
+     "name": "AP via Winnipeg Free Press",
+     "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/28/matt-boldys-ot-score-leads-wild-past-golden-knights-4-3"
     }
    ]
   },
   {
-   "id": "nepl2-1228",
-   "date": "2026-12-28",
-   "league": "Soccer",
-   "teams": [
-    "soc-chelsea",
-    "soc-coventry-city",
-    "soc-manchester-united",
-    "soc-nottingham-forest"
-   ],
-   "players": [
-    "Joao Pedro",
-    "Marcus Rashford",
-    "Cole Palmer"
-   ],
-   "headline": "Joao Pedro's hat trick wins it for Chelsea; Rashford scores as Man United climb out of the drop zone",
-   "dek": "Matchweek 18 starts Tuesday with Hull v Leeds, Spurs v Brighton and Everton v Man City.",
+   "id": "nwjc-1229",
+   "date": "2026-12-29",
+   "league": "NHL",
+   "teams": [],
+   "players": [],
+   "headline": "World Juniors: Cullen's late power-play goal lifts the U.S. over Slovakia; Schultz has a hat trick for Canada",
+   "dek": "The U.S. plays unbeaten Finland today at 3:30 PM ET.",
    "body": [
-    "Joao Pedro scored all three in a 3-1 win at Coventry in his first start in over two months, giving him eight league goals, per NBC Sports. Rashford scored his first United goal in more than two years in a 2-0 win over Forest, with Youri Tielemans also scoring, per NBC Sports and ESPN. There are no Premier League games today, per Southern Dispatch."
+    "Wyatt Cullen scored with 1:20 left in a 4-3 win, and Canada beat Latvia 8-1 behind a hat trick and an assist from Maddox Schultz, per AP and NHL.com. Today: Switzerland-Czechia 1 PM, Finland-USA 3:30 PM, Norway-Canada 6 PM and Sweden-Germany 8:30 PM, all ET on NHL Network."
    ],
-   "cardAngle": "Joao Pedro is our Player of the Week.",
+   "cardAngle": "Prospect names get a national TV audience before most have a card.",
    "watch": [],
    "sources": [
     {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
+     "name": "AP",
+     "url": "https://apnews.com/article/world-junior-hockey-usa-slovakia-canada-latvia-f27ebca06ffd9321c3e201e6b8d582be"
     },
     {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-nottingham-forest-live-updates-score-goals-highlights-stats-2026-december-27"
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/2027-iihf-wjc-roundup-day-3-december-28-2026"
     },
     {
-     "name": "Southern Dispatch",
-     "url": "https://stevemcghie.com.au/epl-results-today-arsenal-held-1-1-at-crystal-palace-as-matchweek-17-ends-full-scores-for-26-27-december-2026/"
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv"
     }
    ]
   },
   {
-   "id": "nmlb-1228",
-   "date": "2026-12-28",
+   "id": "nnhltue-1229",
+   "date": "2026-12-29",
+   "league": "NHL",
+   "teams": [
+    "nhl-toronto-maple-leafs",
+    "nhl-anaheim-ducks",
+    "nhl-colorado-avalanche"
+   ],
+   "players": [
+    "Gerard Gallant"
+   ],
+   "headline": "Tonight: Gallant's Maple Leafs debut at Anaheim at 10 PM on Prime Video; 11 NHL games in all",
+   "dek": "The Winter Classic, Avalanche vs. Mammoth, is Thursday at 6 PM ET on TNT.",
+   "body": [
+    "Toronto fired Jim Hiller over the weekend and named Gallant interim coach. The NHL schedule also has Sharks at Flames at 8 PM, Stars at Senators at 7 PM on Prime Video and Red Wings at Rangers at 7 PM, per NHL.com. Ivar Stenberg brought a 13-game point streak into Monday, per NHL.com."
+   ],
+   "cardAngle": "A coaching change in Toronto, one of hockey's biggest card markets, is worth watching.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/schedule/2026-12-29"
+    },
+    {
+     "name": "NHL.com",
+     "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-28-2026"
+    }
+   ]
+  },
+  {
+   "id": "nepl-1229",
+   "date": "2026-12-29",
+   "league": "Soccer",
+   "teams": [
+    "soc-everton",
+    "soc-manchester-city",
+    "soc-tottenham-hotspur",
+    "soc-brighton",
+    "soc-hull-city",
+    "soc-leeds-united"
+   ],
+   "players": [],
+   "headline": "Matchweek 18 starts today: Everton v Man City at 3:15 PM ET on USA, Spurs v Brighton and Hull v Leeds at 2:30",
+   "dek": "City are four points behind leaders Arsenal.",
+   "body": [
+    "Tottenham v Brighton is on NBCSN and Peacock and Hull v Leeds on Peacock, per ESPN and NBC Sports. Arsenal visit Fulham on Wednesday, when Aston Villa host Liverpool and Ipswich host Chelsea. In Portugal, Benfica host Sporting CP at 3:45 PM ET, per Forza Football."
+   ],
+   "cardAngle": "European soccer buyers follow the title race week to week.",
+   "watch": [],
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/soccer/schedule/_/league/ENG.1/season/2026"
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.com/sport/football/live/c6n90j2req39t"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
+    },
+    {
+     "name": "Forza Football",
+     "url": "https://forzafootball.com/gb/play/betting-tips/odds-29-december-3-january-all-the-big-leagues"
+    }
+   ]
+  },
+  {
+   "id": "nmlb-1229",
+   "date": "2026-12-29",
    "league": "MLB",
    "teams": [
     "mlb-pittsburgh-pirates"
@@ -657,119 +489,130 @@ window.BPM_NEWS = {
    "players": [
     "Paul Skenes"
    ],
-   "headline": "Skenes says he wants free agency, and Pittsburgh fans push back as the lockout drags on",
-   "dek": "Skenes told Forbes the Pirates have not engaged him on a long-term deal in over two years.",
+   "headline": "MLB lockout reaches Day 28 with no bargaining date set; a Bloomberg reporter warns of no baseball before summer",
+   "dek": "Spring training games are still scheduled for Feb. 19.",
    "body": [
-    "\"I want to go to free agency at this point. I want to win,\" Skenes said, per USA Today, which reports many Pirates fans took exception. Skenes sits on the players' executive committee and opposes MLB's proposed salary cap and floor, per Forbes. League rules bar clubs from contacting players and their families during the lockout, per USA Today via the Tulsa World."
+    "Talks are expected to resume in January but no date is set, and about Feb. 1 is the rough deadline to keep spring training on time, per Yardbarker. No trades involving major leaguers can happen during the lockout, per CBS Sports. Separately, Pirates ace Paul Skenes and Livvy Dunne announced their engagement, per AP and Reuters."
    ],
-   "cardAngle": "Team-change talk can shift demand for a star's cards toward a new team's colors.",
+   "cardAngle": "A long lockout would delay the 2027 rookie class and slow baseball card demand.",
    "watch": [],
    "sources": [
     {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/mlb/pirates/2026/12/23/paul-skenes-was-not-as-bad-as-many-pirates-fans-are-making-him-sound/93348408007/"
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/mlb/articles/no_mlb_until_summer_why_the_lockout_forecast_could_get_darker/s1_13132_44770647"
     },
     {
-     "name": "Forbes",
-     "url": "https://www.forbes.com/sites/barrymbloom/2026/12/15/paul-skenes-hasnt-engaged-with-the-pirates-about-a-long-term-deal/"
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/"
     },
     {
-     "name": "USA Today via Tulsa World",
-     "url": "https://tulsaworld.com/eedition/page_5b200797-a6e7-5172-aa47-c2fa9c891564.html"
+     "name": "AP",
+     "url": "https://apnews.com/article/f8c901657f1aae91211e7a0ff9d007b6"
     }
    ]
   },
   {
-   "id": "ngolf-1228",
-   "date": "2026-12-28",
+   "id": "ngolf-1229",
+   "date": "2026-12-29",
    "league": "Golf",
    "teams": [
     "golf-tiger-woods",
     "golf-pga-tour"
    ],
    "players": [
+    "Jackson Koivun",
     "Tiger Woods",
-    "Justin Rose",
-    "Sahith Theegala"
+    "Brooks Koepka"
    ],
-   "headline": "TGL: Los Angeles spoils Tiger's return 7-5; Woods says he wants to play the majors in 2027",
-   "dek": "Motor City beat Boston Common 9-3 in the opener.",
+   "headline": "Koivun stars in Koepka's TGL debut; Tiger, 51 on Wednesday, sidesteps questions about Riviera",
+   "dek": "Motor City beat Boston Common 9-3 and made 105 feet of putts.",
    "body": [
-    "Woods made a 5-foot eagle putt at No. 9 to tie the match, but rookie Ben James birdied No. 15 to clinch it for Los Angeles, per TGL and the PGA Tour. Woods, who turns 51 on Wednesday, is exempt for three of the four 2027 majors but not the U.S. Open, and said he wants to play more events to get sharper, per Reuters."
+    "The 21-year-old Koivun, who beat Scottie Scheffler at the 3M Open in July, earned six of Motor City's nine points, per Golf Digest. Woods hopes to play all four majors in 2027, per Reuters, but did not commit on the Genesis Invitational staying at Riviera after 2027, per Golf Digest and CBS Sports. Bryson DeChambeau will open 2027 at the Hero Dubai Desert Classic, per Field Level Media."
    ],
-   "cardAngle": "Any confirmed Tiger start lifts interest in golf's top card name.",
+   "cardAngle": "Koivun is a young golf name with few cards yet, so watch his first products.",
    "watch": [],
    "sources": [
     {
-     "name": "TGL",
-     "url": "https://tglgolf.com/match/2027/266/recap"
-    },
-    {
-     "name": "PGA Tour",
-     "url": "https://www.pgatour.com/article/news/tgl/2026/12/27/tgl-match-2-recap-jupiter-links-golf-club-los-angeles-golf-club-tiger-woods-max-homa-justin-rose-sahith-theegala"
+     "name": "Golf Digest",
+     "url": "https://www.golfdigest.com/story/jackson-koivun-tgl-debut-recap"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/sports/golf/woods-hopes-return-majors-play-more-tournaments-2027-2026-12-27/"
+     "url": "https://www.reuters.com/sports/golf/tiger-woods-eyeing-return-majors-2027-schedule--flm-2026-12-28/"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/golf/news/tiger-woods-pga-tour-riviera-genesis-invitational/"
+    },
+    {
+     "name": "Star-Telegram",
+     "url": "https://www.star-telegram.com/sports/golf/article318761214.html"
     }
    ]
   },
   {
-   "id": "nwnba-1228",
-   "date": "2026-12-28",
+   "id": "nwnba-1229",
+   "date": "2026-12-29",
    "league": "WNBA",
    "teams": [
-    "wnba-atlanta-dream",
-    "wnba-indiana-fever",
-    "wnba-new-york-liberty"
+    "wnba-minnesota-lynx",
+    "wnba-phoenix-mercury",
+    "wnba-las-vegas-aces",
+    "wnba-indiana-fever"
    ],
    "players": [
-    "Angel Reese",
-    "Caitlin Clark"
+    "Napheesa Collier",
+    "Kelsey Plum",
+    "Jackie Young",
+    "Kelsey Mitchell"
    ],
-   "headline": "Angel Reese passes Caitlin Clark in FIBA Player of the Year fan voting",
-   "dek": "Reese moved to third with 20% of votes; Clark is fourth at 15%.",
+   "headline": "WNBA free agency opens Jan. 30, led by Collier, Plum, Young and Mitchell",
+   "dek": "Commissioner Cathy Engelbert retires Thursday; Mark Tatum takes over as interim.",
    "body": [
-    "Reese won 2026 WNBA Defensive Player of the Year with Atlanta, and Clark made All-WNBA First Team, per Athlon via Yahoo Sports. Separately, Liberty GM Jonathan Kolb pleaded not guilty to larceny charges and is due back in court Jan. 5, per CBS New York and ESPN. Free agency opens Jan. 30."
+    "Collier hits unrestricted free agency for the first time after eight seasons in Minnesota, and Mitchell is coming off a career year with Indiana, per the New York Daily News. Engelbert's last day is Dec. 31, and a permanent replacement is not expected until early 2027, per HITC via Yardbarker."
    ],
-   "cardAngle": "Reese and Clark remain the two biggest names in WNBA cards.",
+   "cardAngle": "A star changing teams can shift demand toward new-team cards.",
    "watch": [],
    "sources": [
     {
-     "name": "Athlon via Yahoo Sports",
-     "url": "https://sports.yahoo.com/wnba/articles/angel-reese-takes-lead-over-035235279.html"
+     "name": "New York Daily News",
+     "url": "https://www.nydailynews.com/2026/12/28/wnba-free-agency-napheesa-collier-kelsey-plum/"
     },
     {
-     "name": "CBS New York",
-     "url": "https://www.cbsnews.com/newyork/news/new-york-liberty-general-manager-arrested-amazon-driver-argument/"
-    },
-    {
-     "name": "ESPN",
-     "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver"
+     "name": "Yardbarker",
+     "url": "https://www.yardbarker.com/general_sports/articles/cathy_engelbert_reveals_adam_silvers_advice_on_wnba_players/s1_17664_44771185"
     }
    ]
   },
   {
-   "id": "ncfb-1228",
-   "date": "2026-12-28",
+   "id": "ncfb-1229",
+   "date": "2026-12-29",
    "league": "College",
    "teams": [],
    "players": [],
-   "headline": "Bowls today: Army vs. Virginia Tech at 2 PM on ESPN, then Duke vs. No. 16 Arizona at 5 PM on The CW",
-   "dek": "Miami and Utah open the Playoff quarterfinals Thursday in the Fiesta Bowl.",
+   "headline": "Bowls: Arizona beats Duke in the Holiday Bowl and Army tops Virginia Tech; Houston-Oregon headlines today",
+   "dek": "Today: Birmingham Bowl 2 PM, Pop-Tarts Bowl 5:30 PM and Alamo Bowl 9 PM ET, all on ESPN.",
    "body": [
-    "The Military Bowl is in Annapolis and the Holiday Bowl in San Diego, per FBSchedules. Tuesday brings ECU-South Carolina, Oklahoma State-Clemson and Houston-Oregon in the Alamo Bowl."
+    "No. 16 Arizona won 24-14 with 297 yards from Fifita, and Army beat Virginia Tech 34-18 in the Military Bowl, per CBS Sports and ESPN. Today's games are East Carolina-South Carolina, Oklahoma State-Clemson and Houston-Oregon, per AP and NCAA.com."
    ],
    "cardAngle": "Bowl games are a last look at draft prospects before the combine.",
    "watch": [],
    "sources": [
     {
-     "name": "FBSchedules",
-     "url": "https://fbschedules.com/college-football-bowl-games-2026-schedule-tv-channels-for-dec-28-30/"
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-games-2026-scores-schedule-live-updates/live/"
     },
     {
      "name": "ESPN",
-     "url": "https://www.espn.co.uk/college-football/scoreboard"
+     "url": "https://www.espn.com/college-football/recap?gameId=401874423"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/sports-tv-85cf2868e5189d9a28130b30aab9b71d"
+    },
+    {
+     "name": "NCAA.com",
+     "url": "https://www.ncaa.com/news/football/article/2026-12-28/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
     }
    ]
   }
