@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2843,7 +2843,7 @@ window.BPM_DROPS = {
    "group": "Topps",
    "category": "Tennis",
    "date": "2026-12-30",
-   "dateNote": "Upcoming: Dec 30 through EQL. Release dates can move.",
+   "dateNote": "Release day: Dec 30 through a Topps EQL opening at noon ET. Release dates can move.",
    "summary": "An autograph-focused tennis set with Joao Fonseca and Talia Gibson rookies.",
    "formats": [
     {
