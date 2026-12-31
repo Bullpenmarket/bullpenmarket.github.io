@@ -1,252 +1,239 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 31,
- "date": "2026-12-30",
- "dateLabel": "Wednesday, December 30, 2026",
+ "number": 32,
+ "date": "2026-12-31",
+ "dateLabel": "Thursday, December 31, 2026",
  "readMinutes": 12,
- "headline": "Warriors land Anthony Davis, Flagg and Doncic go off, and McCarthy’s thumb is fractured",
- "dek": "Golden State traded Draymond Green to Washington for Anthony Davis. Cooper Flagg had a 39-point triple-double against Giannis, Doncic scored 40 in his return, Wembanyama came back with seven blocks and SGA scored 40. J.J. McCarthy is out a few weeks with a fractured thumb, and Celebrini’s point streak reached 16. On the card side, Prizm Football, Star Wars Masterwork and Triumphant Tennis release today. Tonight: Arsenal and Liverpool play, McDavid visits Boston and Miami meets unbeaten Utah in the Fiesta Bowl.",
+ "headline": "McDavid hits 18, Panarin reaches 1,000, Arsenal pull six clear, and the Bengals can clinch tonight",
+ "dek": "Connor McDavid stretched his point streak to 18 games and Artemi Panarin reached 1,000 points. Arsenal won at Fulham to go six points clear while Liverpool scored five at Villa. Utah reached the CFP semifinals at 14-0, the Celtics won a 13th straight and Anthony Davis is expected to debut Saturday. On the card side, CardWire named Cooper Flagg’s $4 rookie the most-sold card of the year, and Panini Flawless World Cup drops at noon ET. Tonight brings the Winter Classic and Ravens at Bengals.",
  "tonight": {
-  "label": "Wednesday, Dec 30",
+  "label": "Thursday, Dec 31",
   "games": [
    {
-    "league": "Soccer",
-    "game": "Fulham v Arsenal",
-    "start": "2026-12-30T14:30:00-05:00",
-    "time": "2:30 PM ET",
-    "tv": "NBCSN, Peacock",
-    "stakes": "Arsenal lead the table by three points.",
-    "teams": [
-     "soc-fulham",
-     "soc-arsenal"
-    ],
-    "players": [],
-    "angle": "The leaders’ last game of 2026.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
-     },
-     {
-      "label": "ESPN",
-      "url": "https://www.espn.com/soccer/schedule/_/league/ENG.1/season/2026"
-     }
-    ]
-   },
-   {
-    "league": "Soccer",
-    "game": "Aston Villa v Liverpool",
-    "start": "2026-12-30T15:15:00-05:00",
-    "time": "3:15 PM ET",
-    "tv": "USA Network",
-    "stakes": "Liverpool (30 points) and Villa (28) are chasing the top four.",
-    "teams": [
-     "soc-aston-villa",
-     "soc-liverpool"
-    ],
-    "players": [],
-    "angle": "Liverpool is one of soccer’s biggest card markets.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/soccer/news/premier-league-schedule-for-2026-27-season-released"
-     },
-     {
-      "label": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/live/c34gn2wljzwdt"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Capitals at Islanders",
-    "start": "2026-12-30T16:00:00-05:00",
-    "time": "4:00 PM ET",
-    "tv": "See local listings",
-    "stakes": "Washington has won three straight.",
-    "teams": [
-     "nhl-washington-capitals",
-     "nhl-new-york-islanders"
-    ],
-    "players": [
-     "Matthew Schaefer",
-     "Cole Hutson",
-     "Alex Ovechkin"
-    ],
-    "angle": "Two top young defensemen meet two days after Ovechkin’s 1,700th point.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-30"
-     },
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/islanders/news/game-preview-islanders-vs-capitals-dec-30-2026"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Oilers at Bruins",
-    "start": "2026-12-30T19:30:00-05:00",
-    "time": "7:30 PM ET",
-    "tv": "NESN",
-    "stakes": "Boston has won two straight.",
-    "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-boston-bruins"
-    ],
-    "players": [
-     "Connor McDavid",
-     "Leon Draisaitl"
-    ],
-    "angle": "McDavid brings a 17-game point streak and goals in six straight.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-30"
-     },
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/oilers/news/preview-oilers-at-bruins-12-29-26"
-     }
-    ]
-   },
-   {
-    "league": "College",
-    "game": "Fiesta Bowl (CFP quarterfinal): Miami vs. Utah",
-    "start": "2026-12-30T19:30:00-05:00",
-    "time": "7:30 PM ET",
-    "tv": "TNT, truTV, HBO Max",
-    "stakes": "Utah is 13-0; the winner reaches the semifinals.",
-    "teams": [],
-    "players": [
-     "Darian Mensah",
-     "Devon Dampier"
-    ],
-    "angle": "Two Heisman finalist quarterbacks on a playoff stage.",
-    "cards": [],
-    "links": [
-     {
-      "label": "College Football Playoff",
-      "url": "https://collegefootballplayoff.com/sports/2026/12/20/QF-fiesta-preview"
-     },
-     {
-      "label": "AP",
-      "url": "https://apnews.com/article/fiesta-bowl-miami-utah-cfp-5fbf037f6872440bb5d2922fc56b01f1"
-     }
-    ]
-   },
-   {
     "league": "NBA",
-    "game": "Celtics at Bulls",
-    "start": "2026-12-30T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "See local listings",
-    "stakes": "Boston brings a 12-game win streak.",
+    "game": "Spurs at Hornets",
+    "start": "2026-12-31T13:00:00-05:00",
+    "time": "1:00 PM ET",
+    "tv": "NBA TV",
+    "stakes": "San Antonio (29-6) has won six straight.",
     "teams": [
-     "nba-boston-celtics",
-     "nba-chicago-bulls"
+     "nba-san-antonio-spurs",
+     "nba-charlotte-hornets"
     ],
     "players": [
-     "Jayson Tatum",
-     "Payton Pritchard"
+     "Victor Wembanyama",
+     "Dylan Harper"
     ],
-    "angle": "The NBA’s longest active streak is on the line.",
+    "angle": "An afternoon national-TV look at the Spurs’ young core; De’Aaron Fox is out.",
     "cards": [],
     "links": [
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261230/"
+      "url": "https://www.cbssports.com/nba/schedule/20261231/"
+     },
+     {
+      "label": "Pounding The Rock",
+      "url": "https://www.poundingtherock.com/spurs-game-previews/113013/game-preview-san-antonio-spurs-vs-charlotte-hornets"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "Winter Classic: Avalanche at Mammoth",
+    "start": "2026-12-31T18:00:00-05:00",
+    "time": "6:00 PM ET",
+    "tv": "TNT, truTV, HBO Max",
+    "stakes": "Utah’s first outdoor game, at Rice-Eccles Stadium.",
+    "teams": [
+     "nhl-colorado-avalanche",
+     "nhl-utah-mammoth"
+    ],
+    "players": [
+     "Nathan MacKinnon",
+     "Martin Necas"
+    ],
+    "angle": "MacKinnon is back from injury ahead of schedule.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/2027-nhl-winter-classic-will-be-milestone-moment-for-utah-mammoth"
+     },
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-makes-it-back-for-winter-classic"
+     },
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/colorado-avalanche-utah-mammoth-winter-classic-game-preview-december-31-2026"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "76ers at Suns",
-    "start": "2026-12-30T21:00:00-05:00",
-    "time": "9:00 PM ET",
+    "game": "Heat at Thunder",
+    "start": "2026-12-31T20:00:00-05:00",
+    "time": "8:00 PM ET",
     "tv": "See local listings",
-    "stakes": "Philadelphia won by 43 at Sacramento last night.",
+    "stakes": "Oklahoma City has won four straight despite missing three starters.",
     "teams": [
-     "nba-philadelphia-76ers",
+     "nba-miami-heat",
+     "nba-oklahoma-city-thunder"
+    ],
+    "players": [
+     "Shai Gilgeous-Alexander",
+     "Giannis Antetokounmpo"
+    ],
+    "angle": "SGA has carried a short-handed Thunder team.",
+    "cards": [],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261231/"
+     },
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/basketball/giannis-antetokounmpo-heat-look-snap-losing-streak-vs-thunder--flm-2026-12-31/"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Lakers at Pelicans",
+    "start": "2026-12-31T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "See local listings",
+    "stakes": "The Lakers (25-8) close 2026 against the Pelicans (8-27).",
+    "teams": [
+     "nba-los-angeles-lakers",
+     "nba-new-orleans-pelicans"
+    ],
+    "players": [
+     "Luka Doncic"
+    ],
+    "angle": "Doncic is coming off a 40-point game in his return.",
+    "cards": [],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20261231/"
+     },
+     {
+      "label": "ABC30",
+      "url": "https://abc30.com/post/new-orleans-hosts-los-angeles-doncics-40-point-outing/20211425/"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Ravens at Bengals",
+    "start": "2026-12-31T20:15:00-05:00",
+    "time": "8:15 PM ET",
+    "tv": "Prime Video",
+    "stakes": "A Bengals win clinches the AFC North.",
+    "teams": [
+     "nfl-baltimore-ravens",
+     "nfl-cincinnati-bengals"
+    ],
+    "players": [
+     "Joe Burrow",
+     "Ja’Marr Chase"
+    ],
+    "angle": "Burrow is off the injury report; Baltimore starts Brissett.",
+    "cards": [],
+    "links": [
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/schedule/"
+     },
+     {
+      "label": "NFL.com",
+      "url": "https://fantasy-www.nfl.com/news/ravens-vs-bengals-three-must-know-storylines-for-thursday-s-week-17-prime-time-game"
+     },
+     {
+      "label": "Bengals.com",
+      "url": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "World Juniors: United States vs. Sweden",
+    "start": "2026-12-31T20:30:00-05:00",
+    "time": "8:30 PM ET",
+    "tv": "NHL Network",
+    "stakes": "The final group game for the U.S.",
+    "teams": [],
+    "players": [],
+    "angle": "Prospects play for seeding before the knockout round.",
+    "cards": [],
+    "links": [
+     {
+      "label": "USA Hockey",
+      "url": "https://teamusa.usahockey.com/news_article/show/1371911"
+     },
+     {
+      "label": "NHL.com",
+      "url": "https://www.nhl.com/news/2027-world-junior-championship-group-a-preview"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Knicks at Suns",
+    "start": "2026-12-31T21:00:00-05:00",
+    "time": "9:00 PM ET",
+    "tv": "NBA TV",
+    "stakes": "Both teams won last night.",
+    "teams": [
+     "nba-new-york-knicks",
      "nba-phoenix-suns"
     ],
     "players": [
-     "LeBron James",
-     "VJ Edgecombe",
+     "Jalen Brunson",
      "Devin Booker"
     ],
-    "angle": "LeBron is coming off a triple-double.",
+    "angle": "Booker hit a late 3 to beat Philadelphia.",
     "cards": [],
     "links": [
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261230/"
+      "url": "https://www.cbssports.com/nba/schedule/20261231/"
      },
      {
       "label": "ESPN",
-      "url": "https://www.espn.com/nba/recap/_/gameId/401910218"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Rockets at Warriors",
-    "start": "2026-12-30T22:00:00-05:00",
-    "time": "10:00 PM ET",
-    "tv": "NBA TV",
-    "stakes": "Golden State’s first game since the Davis trade.",
-    "teams": [
-     "nba-houston-rockets",
-     "nba-golden-state-warriors"
-    ],
-    "players": [
-     "Alperen Sengun",
-     "Reed Sheppard"
-    ],
-    "angle": "Curry is out and Davis is not yet available.",
-    "cards": [],
-    "links": [
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20261230/"
-     },
-     {
-      "label": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-remain-sidelined-against-023127504.html"
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910223"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Maple Leafs at Kings",
-    "start": "2026-12-30T22:00:00-05:00",
-    "time": "10:00 PM ET",
-    "tv": "See local listings",
-    "stakes": "Toronto just ended a seven-game skid.",
+    "game": "Rangers at Stars",
+    "start": "2026-12-31T21:00:00-05:00",
+    "time": "9:00 PM ET",
+    "tv": "Prime Video",
+    "stakes": "New York has won three straight; Dallas has lost two in a row.",
     "teams": [
-     "nhl-toronto-maple-leafs",
-     "nhl-los-angeles-kings"
+     "nhl-new-york-rangers",
+     "nhl-dallas-stars"
     ],
     "players": [
-     "Easton Cowan",
-     "William Nylander"
+     "Wyatt Johnston"
     ],
-    "angle": "Cowan scored twice in Gallant’s debut.",
+    "angle": "A national-TV look at one of Dallas’s young scorers.",
     "cards": [],
     "links": [
      {
       "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2026-12-30"
+      "url": "https://www.nhl.com/schedule/2026-12-31"
+     },
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/sports/nhl/rangers-aim-extend-win-streak-vs-slipping-stars--flm-2026-12-31/"
      },
      {
       "label": "NHL.com",
-      "url": "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026"
+      "url": "https://www.nhl.com/stars/news/game-day-guide-new-york-rangers-vs-dallas-stars-123126"
      }
     ]
    }
@@ -254,32 +241,32 @@ window.BPM_EDITION = {
  },
  "quick": [
   {
-   "tag": "Basketball",
-   "text": "The Warriors are trading Draymond Green, Porzingis, Moody and a 2032 first for Anthony Davis, pending league approval.",
+   "tag": "Market",
+   "text": "CardWire: Flagg’s $4 rookie was the most-sold card of the past year, and Prizm FIFA World Cup leads soccer at $18.9 million.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
+     "label": "CardWire",
+     "url": "https://cardwire.com/wire/2026-12-30"
+    }
+   ]
+  },
+  {
+   "tag": "Hockey",
+   "text": "McDavid’s point streak is at 18 games after two assists in a 4-1 win at Boston.",
+   "links": [
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026"
     }
    ]
   },
   {
    "tag": "Football",
-   "text": "McCarthy has a fractured right thumb and is out a few weeks; Winston starts Sunday at Dallas.",
+   "text": "The Bengals clinch the AFC North with a win over the Ravens tonight at 8:15 PM ET on Prime Video.",
    "links": [
     {
-     "label": "Giants.com",
-     "url": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17"
-    }
-   ]
-  },
-  {
-   "tag": "Market",
-   "text": "A PSA 10 McDavid Exquisite rookie patch auto sold for $72,000 at Fanatics Collect on Dec. 27.",
-   "links": [
-    {
-     "label": "Pop Won",
-     "url": "https://popwon.com/sports-card-auction-results-dec-29-2026/"
+     "label": "NFL.com",
+     "url": "https://fantasy-www.nfl.com/news/ravens-vs-bengals-three-must-know-storylines-for-thursday-s-week-17-prime-time-game"
     }
    ]
   }
@@ -332,79 +319,127 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "A star changes teams",
-   "body": "Anthony Davis joins Stephen Curry in Golden State, and Draymond Green leaves after his whole career with the Warriors. The trade still needs league approval.",
+   "title": "Cheap rookies drive volume",
+   "body": "CardWire says Cooper Flagg’s $4 rookie was the most-sold card of the past year, and West All-Star vote leaders outsell the East about 2.5 to 1. LeBron alone outsells the other four East leaders combined.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "New-team demand often follows a big trade.",
+   "effect": "bullish",
+   "effectText": "Volume follows the most-watched young stars.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/anthony-davis-trade-draymond-green-warriors-cbe999b818c2c8c6e2dbb33f99a10174"
+     "label": "CardWire",
+     "url": "https://cardwire.com/wire/2026-12-30"
     }
    ]
   },
   {
-   "title": "Young stars deliver on national TV",
-   "body": "Flagg had 39 points, 11 rebounds and 10 assists with no turnovers against Giannis, and Celebrini became one of three active players with a 16-game point streak at 20 or younger.",
+   "title": "Streaks and milestones",
+   "body": "McDavid has 34 points during his 18-game streak, Panarin reached 1,000 points and the Celtics have won 13 straight.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Big nights keep rookie markets busy.",
+   "effectText": "Long runs keep star names in front of buyers.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/d87d2af444f38992130befa3b4eea48d"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026"
     },
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/sharks/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026-x4078"
+     "url": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910222"
     }
    ]
   },
   {
-   "title": "Injury news, good and bad",
-   "body": "Doncic, Wembanyama and Gilgeous-Alexander all came back with big games, while McCarthy’s fracture leaves the Giants with Winston for the NFC East race.",
+   "title": "Soccer’s big premium release",
+   "body": "Panini Flawless returns to soccer for the first time in a decade with World Cup hobby sales at noon ET today, while Arsenal pull six points clear in the Premier League.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Return dates matter more than one game.",
+   "effectText": "Release-week prices move fast.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/ed2bcc2d63638a6062bdde81e87f45b9"
+     "label": "Collectibles On SI",
+     "url": "https://sports.yahoo.com/collectibles/articles/2026-flawless-world-cup-review-234500155.html"
     },
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910215"
-    },
-    {
-     "label": "Giants.com",
-     "url": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17"
+     "label": "Sky Sports",
+     "url": "https://www.skysports.com/football/fulham-vs-arsenal/report/7628043278470771232"
     }
    ]
   }
  ],
  "news": [
   {
-   "sport": "Basketball",
-   "type": "Trade",
-   "time": "Yesterday",
-   "title": "Anthony Davis to Golden State",
-   "what": "Green, Porzingis, Moody and a 2032 first go to Washington.",
+   "sport": "Football",
+   "type": "Game",
+   "time": "Tonight",
+   "title": "Ravens at Bengals, 8:15 PM ET",
+   "what": "A win clinches the AFC North; Burrow is off the injury report.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Pending NBA approval.",
+   "effectText": "Brissett starts for Baltimore.",
+   "links": [
+    {
+     "label": "NFL.com",
+     "url": "https://fantasy-www.nfl.com/news/ravens-vs-bengals-three-must-know-storylines-for-thursday-s-week-17-prime-time-game"
+    },
+    {
+     "label": "Bengals.com",
+     "url": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "TV",
+   "time": "Christmas",
+   "title": "Bills-Broncos: 36 million on Netflix",
+   "what": "A record for a streamed NFL game.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "More eyes on the league’s stars.",
+   "links": [
+    {
+     "label": "AP via ABC News",
+     "url": "https://abcnews.com/amp/Sports/wireStory/bills-christmas-day-win-draws-36m-us-viewers-139270450"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Trade",
+   "time": "Saturday",
+   "title": "Davis expected to debut vs. Nets",
+   "what": "The Warriors beat Houston 106-105 without Curry and Durant.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Washington still deciding on Green.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
+     "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"
     },
     {
      "label": "AP",
-     "url": "https://apnews.com/article/anthony-davis-trade-draymond-green-warriors-cbe999b818c2c8c6e2dbb33f99a10174"
+     "url": "https://apnews.com/article/anthony-davis-draymond-green-trade-3b2f25f9af6591ed4580244d2acfb368"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Streak",
+   "time": "Last night",
+   "title": "Celtics win 13 straight",
+   "what": "Pritchard scored 27 off the bench in a 115-100 win at Chicago.",
+   "cards": [],
+   "effect": "neutral",
+   "effectText": "The league’s longest active streak.",
+   "links": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910222"
     }
    ]
   },
@@ -412,75 +447,19 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "Flagg triple-double: 39, 11 and 10",
-   "what": "Dallas beat Miami 115-99; Giannis had 12.",
-   "cards": [],
-   "effect": "bullish",
-   "effectText": "The top rookie in the hobby.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/d87d2af444f38992130befa3b4eea48d"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Return",
-   "time": "Last night",
-   "title": "Doncic 40, Wembanyama 25 and 7 blocks",
-   "what": "Both came back from injuries with wins; SGA also scored 40 in his return.",
+   "title": "Barrett 35; Dybantsa 19 and 7",
+   "what": "Toronto beat Washington 113-100; LeBron rested on his 42nd birthday.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Health questions answered.",
+   "effectText": "A top rookie with a solid line.",
    "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/ed2bcc2d63638a6062bdde81e87f45b9"
-    },
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910215"
+     "url": "https://www.espn.com/nba/game/_/gameId/401910221"
     },
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910216"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Yesterday",
-   "title": "McCarthy: fractured thumb",
-   "what": "Out a few weeks; Harbaugh says it looks non-surgical.",
-   "cards": [],
-   "effect": "bearish",
-   "effectText": "Likely misses the regular season.",
-   "links": [
-    {
-     "label": "Giants.com",
-     "url": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17"
-    },
-    {
-     "label": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/giants-j-j-mccarthy-injury-week-17-cowboys/"
-    }
-   ]
-  },
-  {
-   "sport": "Football",
-   "type": "Injury",
-   "time": "Week 17",
-   "title": "Burrow, Mahomes and Daniels practice fully",
-   "what": "Ravens at Bengals opens Week 17 on Thursday.",
-   "cards": [],
-   "effect": "neutral",
-   "effectText": "Star QBs healthy for the stretch.",
-   "links": [
-    {
-     "label": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-injury-updates-latest-league-news-from-tuesday-dec-29?remove_header"
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/birthday-pto-lebron-james-back-out-wednesday"
     }
    ]
   },
@@ -488,35 +467,51 @@ window.BPM_EDITION = {
    "sport": "Hockey",
    "type": "Streak",
    "time": "Last night",
-   "title": "Celebrini point streak hits 16",
-   "what": "Calgary won 5-1 to end San Jose’s seven-game win streak.",
+   "title": "McDavid point streak hits 18",
+   "what": "Two assists in a 4-1 win at Boston; Edmonton has won 12 of 14.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Joins Crosby and Stamkos.",
+   "effectText": "Third-longest streak of his career.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/sharks/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026-x4078"
+     "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026"
     }
    ]
   },
   {
    "sport": "Hockey",
-   "type": "Game",
+   "type": "Milestone",
    "time": "Last night",
-   "title": "Leafs win Gallant’s debut 5-2",
-   "what": "Easton Cowan scored twice; Forsberg reached 800 points in Nashville’s comeback.",
+   "title": "Panarin reaches 1,000 points",
+   "what": "The Kings beat Toronto 3-2 for a fourth straight win.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "Toronto plays at LA tonight.",
+   "effectText": "Milestones bring short bumps.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026"
+     "url": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026"
+    }
+   ]
+  },
+  {
+   "sport": "Hockey",
+   "type": "Event",
+   "time": "Tonight",
+   "title": "Winter Classic: Avalanche at Mammoth",
+   "what": "6 PM ET at Rice-Eccles Stadium; MacKinnon is back.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Utah’s first outdoor game.",
+   "links": [
+    {
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/2027-nhl-winter-classic-will-be-milestone-moment-for-utah-mammoth"
     },
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/nhl/filip-forsbergs-late-heroics-lift-predators-past-lightning-shootout--flm-2026-12-30/"
+     "label": "NHL.com",
+     "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-makes-it-back-for-winter-classic"
     }
    ]
   },
@@ -524,79 +519,71 @@ window.BPM_EDITION = {
    "sport": "Soccer",
    "type": "Game",
    "time": "Yesterday",
-   "title": "City held 0-0 at Everton",
-   "what": "Arsenal lead by three; Spurs and Brighton drew 1-1.",
+   "title": "Arsenal six clear; Liverpool score five",
+   "what": "Arsenal won 2-1 at Fulham; Liverpool won 5-2 at Villa after Mings’ red card.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Arsenal play at Fulham today.",
+   "effect": "bullish",
+   "effectText": "A clear leader in the title race.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/soccer/match/_/gameId/401879192"
+     "label": "Sky Sports",
+     "url": "https://www.skysports.com/football/fulham-vs-arsenal/report/7628043278470771232"
     },
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401879186"
+     "label": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "Day 29",
-   "title": "Lockout rolls into 2027",
-   "what": "No talks set; Dominican trainers protest the delayed Jan. 15 signings.",
+   "time": "Feb 1",
+   "title": "Lockout deadline and $300M in bonuses",
+   "what": "The union must answer MLB’s lawsuit and a ratification bonus expires.",
    "cards": [],
    "effect": "bearish",
    "effectText": "Delays push back the rookie class.",
    "links": [
     {
-     "label": "The Boston Report",
-     "url": "https://thebostonreport.com/2026/12/29/mlb-lockout-day-28-key-dates/"
-    },
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-notes-dr-joining-172945343.html"
+     "label": "Front Office Sports via Yahoo",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-legal-deadline-300m-155540701.html"
     }
    ]
   },
   {
    "sport": "Golf",
-   "type": "News",
+   "type": "Award",
    "time": "Yesterday",
-   "title": "DeChambeau free of LIV",
-   "what": "He dropped a claim of nearly $15 million; Tiger turns 51 today.",
+   "title": "Thitikul wins LPGA Founders Award",
+   "what": "Voted by her fellow LPGA players.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "A possible PGA Tour return.",
+   "effect": "neutral",
+   "effectText": "Women’s golf’s top name.",
    "links": [
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf"
-    },
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/golf/articles/tiger-woods-turns-51-tumultuous-035219704.html"
+     "label": "LPGA",
+     "url": "https://www.lpga.com/news/2026/jeeno-thitikul-honored-with-lpga-founders-award"
     }
    ]
   },
   {
    "sport": "WNBA",
-   "type": "League",
-   "time": "Thu Dec 31",
-   "title": "Engelbert’s last day is Thursday",
-   "what": "Mark Tatum steps in as interim; free agency opens Jan. 30.",
+   "type": "Award",
+   "time": "Yesterday",
+   "title": "Gabby Williams voted FIBA’s best of 2026",
+   "what": "The Valkyries’ Finals MVP edged Angel Reese; Engelbert’s last day is today.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Team changes shift card demand.",
+   "effect": "neutral",
+   "effectText": "A champion builds a following.",
    "links": [
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/cathy-engelbert-says-wnba-just-scratching-surface-exit-interview--flm-2026-12-29/"
+     "label": "FIBA",
+     "url": "https://www.fiba.basketball/en/news/gabby-williams-selected-by-fans-as-best-basketball-player-for-2026"
     },
     {
-     "label": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/wnba/2026/12/29/aces-jackie-young-wnba-free-agency-update/93408849007/"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/wnba/articles/gabby-williams-edges-angel-reese-201112009.html"
     }
    ]
   }
@@ -642,49 +629,39 @@ window.BPM_EDITION = {
  "watch": [
   {
    "when": "Today",
-   "what": "2026 Panini Prizm Football release (listed date)",
-   "why": "First Prizm Football without NFL logos"
+   "time": "12:00 PM ET",
+   "what": "2026 Panini Flawless World Cup hobby release",
+   "why": "Panini’s first soccer Flawless in a decade"
   },
   {
    "when": "Today",
-   "time": "1:00 PM ET",
-   "what": "2026 Topps Star Wars Masterwork EQL",
-   "why": "Triumphant Tennis EQL at noon ET"
+   "what": "Upper Deck Master Collection Wayne Gretzky (estimated ship date)",
+   "why": "$5,999.99 on the Upper Deck Store"
   },
   {
-   "when": "Today",
-   "time": "10:00 PM ET",
-   "what": "2027 NFL Pro Bowl reveal",
-   "why": "ABC"
-  },
-  {
-   "when": "Thu Dec 31",
-   "time": "8:30 PM ET",
-   "what": "World Juniors: United States vs. Sweden",
-   "why": "NHL Network; U.S. leads Group A"
+   "when": "Fri Jan 1",
+   "what": "CFP quarterfinals: Peach (BYU-Georgia, 4 PM) and Rose (Texas-Wake Forest, 8 PM)",
+   "why": "ABC/ESPN and ESPN"
   },
   {
    "when": "Sat Jan 2",
-   "what": "Possible Anthony Davis debut vs. Nets",
-   "why": "If the trade is approved"
+   "what": "Expected Anthony Davis debut vs. Nets",
+   "why": "Warriors expect him to practice Friday"
+  },
+  {
+   "when": "Sat Jan 2",
+   "what": "Premier League: Arsenal v Ipswich, Liverpool v Coventry",
+   "why": "Arsenal lead by six"
   }
  ],
  "releases": [
   {
-   "date": "2026-12-30",
-   "name": "Panini Prizm Football (listed date)"
-  },
-  {
-   "date": "2026-12-30",
-   "name": "Topps Star Wars Masterwork"
-  },
-  {
-   "date": "2026-12-30",
-   "name": "Topps Triumphant Tennis"
+   "date": "2026-12-31",
+   "name": "Panini Flawless World Cup Soccer (noon ET hobby)"
   },
   {
    "date": "2026-12-31",
-   "name": "Panini Flawless World Cup Soccer (listed date)"
+   "name": "Upper Deck Master Collection Wayne Gretzky (estimated ship)"
   },
   {
    "date": "2027-01-04",
@@ -710,6 +687,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 31,
+  "date": "2026-12-30",
+  "dateLabel": "Wed, Dec 30, 2026",
+  "headline": "Warriors land Anthony Davis, Flagg and Doncic go off, and McCarthy’s thumb is fractured",
+  "tags": [
+   "Davis trade",
+   "Flagg triple-double",
+   "McCarthy thumb"
+  ]
+ },
  {
   "number": 30,
   "date": "2026-12-29",

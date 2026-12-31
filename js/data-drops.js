@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2989,13 +2989,13 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Football",
    "date": "2026-12-30",
-   "dateNote": "Upcoming: listed for Dec 30, 2026 by Panini’s distributor GTS, per Rip Nerd. Panini does not publish release dates, so this can move.",
-   "summary": "A mostly unlicensed set of retired pros and college players, without NFL logos, per HUB Sports Cards.",
+   "dateNote": "Released Dec 30, 2026, per Hobby News.",
+   "summary": "A 200-card base set of retired stars and current college players with no NFL license, per Hobby News.",
    "formats": [
     {
      "name": "Hobby Box",
      "price": "Not announced",
-     "contents": "Configuration not confirmed.",
+     "contents": "12 packs of 12 cards (144 cards); 3 autographs and 12 numbered parallels, per Hobby News.",
      "s": 1
     },
     {
@@ -3031,6 +3031,14 @@ window.BPM_DROPS = {
     {
      "name": "Rip Nerd",
      "url": "https://ripnerd.com/2026-panini-prizm-football/"
+    },
+    {
+     "name": "Hobby News",
+     "url": "https://hobby.news/sets/football/2026-panini-prizm"
+    },
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/boxes/2026-panini-prizm-football-hobby-box"
     }
    ]
   },
@@ -3113,7 +3121,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Soccer",
    "date": "2026-12-31",
-   "dateNote": "Listed for Dec 31 on a third-party calendar that Panini has not confirmed, per The Hobby Vault. Release dates can move.",
+   "dateNote": "Release day: hobby sales on Panini’s site at noon ET Dec 31, per Collectibles On SI. Release dates can move.",
    "summary": "Panini’s premium World Cup release. Hobby boxes list 6 autograph or autograph-relic cards and 1 relic card in one 10-card pack, per Collectosk.",
    "formats": [
     {
@@ -3149,6 +3157,10 @@ window.BPM_DROPS = {
     {
      "name": "Collectosk",
      "url": "https://www.collectosk.com/2026-panini-flawless-fifa-world-cup-2026-soccer-cards/"
+    },
+    {
+     "name": "Collectibles On SI via Yahoo",
+     "url": "https://sports.yahoo.com/collectibles/articles/2026-flawless-world-cup-review-234500155.html"
     }
    ]
   },
@@ -3185,6 +3197,41 @@ window.BPM_DROPS = {
     {
      "name": "The Hobby Vault",
      "url": "https://www.thehobbyvaultusa.com/blogs/news/daily-express-2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "ud-master-collection-gretzky-26",
+   "name": "The Upper Deck Master Collection – Wayne Gretzky",
+   "company": "Upper Deck",
+   "group": "Upper Deck",
+   "category": "Hockey",
+   "date": "2026-12-31",
+   "dateNote": "Estimated ship date Dec 31 on the Upper Deck Store. Ship dates can move.",
+   "summary": "A premium Wayne Gretzky collection sold on the Upper Deck Store.",
+   "formats": [
+    {
+     "name": "Master Collection",
+     "price": "$5,999.99 Upper Deck Store",
+     "contents": "",
+     "s": 1
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [
+    "Wayne Gretzky"
+   ],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "Upper Deck Store",
+     "url": "https://upperdeckstore.com/the-upper-deck-master-collection-wayne-gretzky.html"
+    },
+    {
+     "name": "Collectibles On SI",
+     "url": "https://www.si.com/collectibles/upper-deck-master-collection-wayne-gretzky-preview"
     }
    ]
   }
