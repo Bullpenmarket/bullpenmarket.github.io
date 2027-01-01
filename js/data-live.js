@@ -17,224 +17,252 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2026-12-31T05:18:00-05:00",
+ "updated": "2027-01-01T12:39:00-05:00",
  "scores": {
-  "date": "2026-12-30",
-  "asOf": "2026-12-31T05:18:00-05:00",
+  "date": "2026-12-31",
+  "asOf": "2027-01-01T12:39:00-05:00",
   "items": [
    {
-    "league": "NBA",
-    "away": "Boston Celtics",
-    "awayScore": 115,
-    "home": "Chicago Bulls",
-    "homeScore": 100,
-    "status": "Final",
+    "league": "NFL",
+    "away": "Baltimore Ravens",
+    "awayScore": 30,
+    "home": "Cincinnati Bengals",
+    "homeScore": 37,
+    "status": "Final/OT",
     "teams": [
-     "nba-boston-celtics",
-     "nba-chicago-bulls"
+     "nfl-baltimore-ravens",
+     "nfl-cincinnati-bengals"
     ],
-    "note": "Pritchard 27; 13 straight wins.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401910222"
-   },
-   {
-    "league": "NBA",
-    "away": "Houston Rockets",
-    "awayScore": 105,
-    "home": "Golden State Warriors",
-    "homeScore": 106,
-    "status": "Final",
-    "teams": [
-     "nba-houston-rockets",
-     "nba-golden-state-warriors"
-    ],
-    "note": "Podziemski 26, six 3s.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910225"
-   },
-   {
-    "league": "NBA",
-    "away": "Philadelphia 76ers",
-    "awayScore": 117,
-    "home": "Phoenix Suns",
-    "homeScore": 123,
-    "status": "Final",
-    "teams": [
-     "nba-philadelphia-76ers",
-     "nba-phoenix-suns"
-    ],
-    "note": "LeBron rested on his birthday.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910223"
-   },
-   {
-    "league": "NBA",
-    "away": "Washington Wizards",
-    "awayScore": 100,
-    "home": "Toronto Raptors",
-    "homeScore": 113,
-    "status": "Final",
-    "teams": [
-     "nba-washington-wizards",
-     "nba-toronto-raptors"
-    ],
-    "note": "Barrett 35; Dybantsa 19.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401910221"
+    "note": "Burrow 410 yds, 4 TD; clinches AFC North.",
+    "source": "AP",
+    "url": "https://apnews.com/article/ravens-bengals-score-647be4be9ee8ce5595f255007611f1ae"
    },
    {
     "league": "NHL",
-    "away": "Edmonton Oilers",
+    "away": "Colorado Avalanche",
+    "awayScore": 1,
+    "home": "Utah Mammoth",
+    "homeScore": 2,
+    "status": "Final",
+    "teams": [
+     "nhl-colorado-avalanche",
+     "nhl-utah-mammoth"
+    ],
+    "note": "Winter Classic; Trocheck with 44 seconds left.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026"
+   },
+   {
+    "league": "NHL",
+    "away": "Montreal Canadiens",
     "awayScore": 4,
-    "home": "Boston Bruins",
+    "home": "Tampa Bay Lightning",
     "homeScore": 1,
     "status": "Final",
     "teams": [
-     "nhl-edmonton-oilers",
-     "nhl-boston-bruins"
+     "nhl-montreal-canadiens",
+     "nhl-tampa-bay-lightning"
     ],
-    "note": "McDavid point streak hits 18.",
+    "note": "Reinbacher’s first NHL goal.",
+    "source": "AP",
+    "url": "https://apnews.com/article/canadiens-lightning-score-44db5d67dd16379e8d857d5b5af9b6f6"
+   },
+   {
+    "league": "NHL",
+    "away": "New York Rangers",
+    "awayScore": 5,
+    "home": "Dallas Stars",
+    "homeScore": 4,
+    "status": "Final",
+    "teams": [
+     "nhl-new-york-rangers",
+     "nhl-dallas-stars"
+    ],
+    "note": "Lafreniere and Kartye 2 goals each.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026"
+    "url": "https://www.nhl.com/news/new-york-rangers-dallas-stars-game-recap-december-31-2026"
    },
    {
     "league": "NHL",
     "away": "Washington Capitals",
-    "awayScore": 4,
-    "home": "New York Islanders",
-    "homeScore": 2,
+    "awayScore": 8,
+    "home": "Columbus Blue Jackets",
+    "homeScore": 3,
     "status": "Final",
     "teams": [
      "nhl-washington-capitals",
-     "nhl-new-york-islanders"
+     "nhl-columbus-blue-jackets"
     ],
-    "note": "Dubois 2 goals, 1 assist.",
+    "note": "Eighth straight road win.",
     "source": "NHL.com",
-    "url": "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-recap-december-30-2026"
+    "url": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-recap-december-31-2026"
    },
    {
-    "league": "NHL",
-    "away": "Toronto Maple Leafs",
-    "awayScore": 2,
-    "home": "Los Angeles Kings",
-    "homeScore": 3,
+    "league": "NBA",
+    "away": "San Antonio Spurs",
+    "awayScore": 115,
+    "home": "Charlotte Hornets",
+    "homeScore": 93,
     "status": "Final",
     "teams": [
-     "nhl-toronto-maple-leafs",
-     "nhl-los-angeles-kings"
+     "nba-san-antonio-spurs",
+     "nba-charlotte-hornets"
     ],
-    "note": "Panarin 1,000th point.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Seattle Kraken",
-    "awayScore": 1,
-    "home": "Vancouver Canucks",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "nhl-seattle-kraken",
-     "nhl-vancouver-canucks"
-    ],
-    "note": "O’Connor scores 8 seconds in.",
+    "note": "Wembanyama 31; 19 straight 25-point games.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nhl/recap?gameId=401893033"
+    "url": "https://www.espn.com/nba/recap?gameId=401910226"
+   },
+   {
+    "league": "NBA",
+    "away": "Miami Heat",
+    "awayScore": 109,
+    "home": "Oklahoma City Thunder",
+    "homeScore": 114,
+    "status": "Final",
+    "teams": [
+     "nba-miami-heat",
+     "nba-oklahoma-city-thunder"
+    ],
+    "note": "SGA 40 again.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap?gameId=401910233"
+   },
+   {
+    "league": "NBA",
+    "away": "Los Angeles Lakers",
+    "awayScore": 116,
+    "home": "New Orleans Pelicans",
+    "homeScore": 111,
+    "status": "Final",
+    "teams": [
+     "nba-los-angeles-lakers",
+     "nba-new-orleans-pelicans"
+    ],
+    "note": "Doncic 36 and 11.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910232"
+   },
+   {
+    "league": "NBA",
+    "away": "New York Knicks",
+    "awayScore": 102,
+    "home": "Phoenix Suns",
+    "homeScore": 121,
+    "status": "Final",
+    "teams": [
+     "nba-new-york-knicks",
+     "nba-phoenix-suns"
+    ],
+    "note": "Booker 37; Towns 24 and 20.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910234"
+   },
+   {
+    "league": "NBA",
+    "away": "Denver Nuggets",
+    "awayScore": 123,
+    "home": "Minnesota Timberwolves",
+    "homeScore": 114,
+    "status": "Final",
+    "teams": [
+     "nba-denver-nuggets",
+     "nba-minnesota-timberwolves"
+    ],
+    "note": "Murray 32.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910230"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 30",
-   "sport": "NHL",
-   "title": "McDavid stretches his point streak to 18 games as the Oilers win 4-1 in Boston",
+   "when": "Dec 31",
+   "sport": "NFL",
+   "title": "Bengals beat the Ravens 37-30 in overtime to win the AFC North",
    "teams": [
-    "nhl-edmonton-oilers",
-    "nhl-boston-bruins"
+    "nfl-baltimore-ravens",
+    "nfl-cincinnati-bengals"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/ravens-bengals-score-647be4be9ee8ce5595f255007611f1ae",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 31",
+   "sport": "NHL",
+   "title": "Trocheck scores late as the Mammoth win the Winter Classic 2-1 over Colorado",
+   "teams": [
+    "nhl-colorado-avalanche",
+    "nhl-utah-mammoth"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 30",
-   "sport": "NHL",
-   "title": "Panarin reaches 1,000 career points as the Kings beat the Maple Leafs 3-2",
-   "teams": [
-    "nhl-los-angeles-kings",
-    "nhl-toronto-maple-leafs"
-   ],
-   "source": "NHL.com",
-   "url": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 30",
-   "sport": "College",
-   "title": "Utah beats Miami 35-18 in the Fiesta Bowl to reach the CFP semifinals at 14-0",
-   "teams": [],
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/recap/_/gameId/401874299",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 30",
-   "sport": "Soccer",
-   "title": "Liverpool score five at Aston Villa after Mings is sent off",
-   "teams": [
-    "soc-aston-villa",
-    "soc-liverpool"
-   ],
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 30",
-   "sport": "Soccer",
-   "title": "Arsenal win at Fulham and go six points clear at the top",
-   "teams": [
-    "soc-fulham",
-    "soc-arsenal"
-   ],
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/football/fulham-vs-arsenal/report/7628043278470771232",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 30",
-   "sport": "NBA",
-   "title": "Celtics beat the Bulls for a 13th straight win",
-   "teams": [
-    "nba-boston-celtics",
-    "nba-chicago-bulls"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910222",
+   "url": "https://www.nhl.com/news/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026",
    "cardAngle": ""
   },
   {
    "when": "Dec 31",
    "sport": "NBA",
-   "title": "Warriors expect Anthony Davis to debut Saturday against the Nets",
+   "title": "The Anthony Davis trade to Golden State is official",
    "teams": [
-    "nba-golden-state-warriors"
+    "nba-golden-state-warriors",
+    "nba-washington-wizards"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
+   "source": "Warriors.com",
+   "url": "https://warriors.com/news/warriors-acquire-anthony-davis",
    "cardAngle": ""
   },
   {
-   "when": "Dec 30",
-   "sport": "NBA",
-   "title": "LeBron sits out on his 42nd birthday as the Suns beat the 76ers",
+   "when": "Dec 31",
+   "sport": "NHL",
+   "title": "Lightning lose 4-1 to Montreal in their first game since suspending Kucherov",
    "teams": [
-    "nba-philadelphia-76ers",
+    "nhl-montreal-canadiens",
+    "nhl-tampa-bay-lightning"
+   ],
+   "source": "AP",
+   "url": "https://apnews.com/article/canadiens-lightning-score-44db5d67dd16379e8d857d5b5af9b6f6",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 31",
+   "sport": "NBA",
+   "title": "Gilgeous-Alexander scores 40 again as the Thunder beat the Heat",
+   "teams": [
+    "nba-miami-heat",
+    "nba-oklahoma-city-thunder"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap?gameId=401910233",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 31",
+   "sport": "NBA",
+   "title": "Booker scores 37 as the Suns beat the Knicks",
+   "teams": [
+    "nba-new-york-knicks",
     "nba-phoenix-suns"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910223",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910234",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 31",
+   "sport": "NHL",
+   "title": "U.S. beats Sweden 6-2 to win its World Juniors group",
+   "teams": [],
+   "source": "USA Hockey",
+   "url": "https://teamusa.usahockey.com/news_article/show/1372987",
+   "cardAngle": ""
+  },
+  {
+   "when": "Dec 31",
+   "sport": "College",
+   "title": "Ole Miss beats USC 35-24 in the Las Vegas Bowl",
+   "teams": [],
+   "source": "AP",
+   "url": "https://apnews.com/article/usc-ole-miss-football-score-las-vegas-bowl-e28cf6dfe8bbeb22e91c1a6242a8c29d",
    "cardAngle": ""
   }
  ],

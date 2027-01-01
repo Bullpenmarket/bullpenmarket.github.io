@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -3121,7 +3121,7 @@ window.BPM_DROPS = {
    "group": "Panini",
    "category": "Soccer",
    "date": "2026-12-31",
-   "dateNote": "Release day: hobby sales on Panini’s site at noon ET Dec 31, per Collectibles On SI. Release dates can move.",
+   "dateNote": "Hobby release was set for noon ET Dec 31 on Panini’s site, per Breaking Analytics.",
    "summary": "Panini’s premium World Cup release. Hobby boxes list 6 autograph or autograph-relic cards and 1 relic card in one 10-card pack, per Collectosk.",
    "formats": [
     {
@@ -3161,6 +3161,10 @@ window.BPM_DROPS = {
     {
      "name": "Collectibles On SI via Yahoo",
      "url": "https://sports.yahoo.com/collectibles/articles/2026-flawless-world-cup-review-234500155.html"
+    },
+    {
+     "name": "Breaking Analytics",
+     "url": "https://www.breakinganalytics.com/release-calendar/2026-panini-flawless-fifa-world-cup-2026-trading-card-box-hobby/"
     }
    ]
   },
