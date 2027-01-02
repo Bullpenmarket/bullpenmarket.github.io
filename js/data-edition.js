@@ -1,239 +1,242 @@
 /* Today’s edition. Updated daily; see ops/DAILY.md. */
 window.BPM_EDITION = {
- "number": 33,
- "date": "2027-01-01",
- "dateLabel": "Friday, January 1, 2027",
+ "number": 34,
+ "date": "2027-01-02",
+ "dateLabel": "Saturday, January 2, 2027",
  "readMinutes": 12,
- "headline": "Bengals win the AFC North in overtime, Utah takes the Winter Classic, Kucherov is suspended, and the CFP quarterfinals start today",
- "dek": "Joe Burrow threw for 410 yards and Ja’Marr Chase scored three times as Cincinnati won the AFC North. The Mammoth won the Winter Classic with 44 seconds left, Tampa Bay suspended Nikita Kucherov until he is traded, and the Anthony Davis trade is official. Wembanyama set a Spurs record with 19 straight 25-point games. On the card side, CardWire says Caleb Williams leads Pro Bowl card sales but is not among the 15 Pro Bowl Pack signers, and One Piece EB-03 has reached $2.57 million. Today brings three CFP quarterfinals, Leeds v Everton and the opening of the January transfer window.",
+ "headline": "A $762,000 Trophy Pikachu, a postponed Rose Bowl, Anthony Davis’ Warriors debut and two NFL Saturday games",
+ "dek": "Alt sold a 1998 Japanese Trophy Pikachu PSA 8 for $762,000, per Hobby News, and PSA lifted Bulk’s monthly cap for January, per CardWire. The Rose Bowl was postponed for the first time and is now today at 4 PM ET. Notre Dame and Georgia advanced. The Celtics won 14 straight, LeBron posted another triple-double, and Celebrini’s streak ended at 16. Today brings Davis’ Warriors debut, McDavid’s 18-game streak in Detroit, Commanders-Jaguars and Chiefs-Chargers, Arsenal v Ipswich and the Barcelona derby.",
  "tonight": {
-  "label": "Friday, Jan 1",
+  "label": "Saturday, Jan 2",
   "games": [
    {
-    "league": "College",
-    "game": "Cotton Bowl: Iowa vs. Notre Dame",
-    "start": "2027-01-01T12:00:00-05:00",
-    "time": "12:00 PM ET",
-    "tv": "TNT, truTV, HBO Max",
-    "stakes": "No. 11 Iowa vs. No. 3 Notre Dame in a CFP quarterfinal.",
-    "teams": [],
-    "players": [
-     "CJ Carr"
-    ],
-    "angle": "A playoff stage for college quarterbacks who will be in future products.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/college-football/news/college-football-bowl-game-schedule-2026-27-complete-list-scores-matchups-dates-times-tv-channels"
-     },
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/notre-dame-iowa-where-to-watch-tv-channel-stream-kickoff-time-cotton-bowl-2027/"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Panthers at Predators",
-    "start": "2027-01-01T14:00:00-05:00",
-    "time": "2:00 PM ET",
-    "tv": "Scripps",
-    "stakes": "An afternoon New Year’s Day game.",
+    "league": "Soccer",
+    "game": "Arsenal v Ipswich Town",
+    "start": "2027-01-02T10:00:00-05:00",
+    "time": "10:00 AM ET",
+    "tv": "See listings",
+    "stakes": "Leaders Arsenal, six clear, host last-place Ipswich, winless in 12.",
     "teams": [
-     "nhl-florida-panthers",
-     "nhl-nashville-predators"
+     "soc-arsenal",
+     "soc-ipswich-town"
     ],
     "players": [
-     "Matthew Tkachuk"
+     "Christos Tzolis"
     ],
-    "angle": "A daytime look at the Panthers’ stars.",
+    "angle": "Tzolis won it at Fulham on Wednesday; Arteta may rotate with the FA Cup next.",
     "cards": [],
     "links": [
      {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2027-01-01"
+      "label": "Arsenal.com",
+      "url": "https://www.arsenal.com/news/preview-arsenal-v-ipswich-town-aobWx1z4YHI7"
      },
      {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-preview-january-1-2027"
+      "label": "SI",
+      "url": "https://www.si.com/soccer/arsenal-vs-ipswich-preview-predictions-1-2-27"
      }
     ]
    },
    {
     "league": "Soccer",
-    "game": "Leeds v Everton",
-    "start": "2027-01-01T15:00:00-05:00",
+    "game": "Espanyol v Barcelona",
+    "start": "2027-01-02T15:00:00-05:00",
     "time": "3:00 PM ET",
-    "tv": "USA Network",
-    "stakes": "Fifth-place Leeds (30 pts) host Everton (19), winless in six.",
+    "tv": "ESPN Deportes, ESPN+",
+    "stakes": "Barcelona can go 11 points clear in La Liga.",
     "teams": [
-     "soc-leeds-united",
-     "soc-everton"
+     "soc-barcelona"
     ],
-    "players": [],
-    "angle": "The only Premier League match on the first day of the transfer window.",
+    "players": [
+     "Lamine Yamal",
+     "Raphinha"
+    ],
+    "angle": "Yamal’s return could put his market back in focus.",
     "cards": [],
     "links": [
      {
-      "label": "BBC Sport",
-      "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt"
+      "label": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/espanyol-vs-barcelona-la-liga-040000120.html"
      },
      {
-      "label": "The Guardian",
-      "url": "https://www.theguardian.com/football/fixtures/2027/Jan/01"
-     }
-    ]
-   },
-   {
-    "league": "College",
-    "game": "Peach Bowl: BYU vs. Georgia",
-    "start": "2027-01-01T16:00:00-05:00",
-    "time": "4:00 PM ET",
-    "tv": "ABC, ESPN",
-    "stakes": "No. 8 BYU vs. No. 1 Georgia in a CFP quarterfinal.",
-    "teams": [],
-    "players": [],
-    "angle": "Top-seeded Georgia’s playoff opener could spotlight future draft names.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/college-football/news/college-football-bowl-game-schedule-2026-27-complete-list-scores-matchups-dates-times-tv-channels"
+      "label": "SI",
+      "url": "https://www.si.com/soccer/espanyol-vs-barcelona-preview-predictions-1-2-27"
      }
     ]
    },
    {
     "league": "NHL",
-    "game": "Flyers at Sharks",
-    "start": "2027-01-01T16:00:00-05:00",
-    "time": "4:00 PM ET",
-    "tv": "NBCSP, NBCSCA",
-    "stakes": "Celebrini brings a franchise-record 16-game point streak.",
+    "game": "Oilers at Red Wings",
+    "start": "2027-01-02T15:30:00-05:00",
+    "time": "3:30 PM ET",
+    "tv": "Sportsnet",
+    "stakes": "McDavid brings an 18-game point streak.",
     "teams": [
-     "nhl-philadelphia-flyers",
-     "nhl-san-jose-sharks"
+     "nhl-edmonton-oilers",
+     "nhl-detroit-red-wings"
     ],
     "players": [
-     "Macklin Celebrini"
+     "Connor McDavid",
+     "Leon Draisaitl"
     ],
-    "angle": "A streak game could keep Celebrini in front of buyers.",
+    "angle": "A long streak keeps McDavid near the top of hockey demand.",
     "cards": [],
     "links": [
+     {
+      "label": "Edmonton Oilers",
+      "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-at-red-wings-01-02-26"
+     },
      {
       "label": "CBS Sports",
-      "url": "https://scout-origin-www.cbssports.com/nhl/news/macklin-celebrini-puts-streak-on-the-line-as-sharks-host-flyers/"
-     },
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-preview-january-1-2027"
-     }
-    ]
-   },
-   {
-    "league": "NHL",
-    "game": "Devils at Ducks",
-    "start": "2027-01-01T16:00:00-05:00",
-    "time": "4:00 PM ET",
-    "tv": "Prime Video",
-    "stakes": "New Jersey has lost five straight.",
-    "teams": [
-     "nhl-new-jersey-devils",
-     "nhl-anaheim-ducks"
-    ],
-    "players": [
-     "Jack Hughes",
-     "Cutter Gauthier"
-    ],
-    "angle": "Gauthier has seven goals in his last 10 games, per the Devils’ preview.",
-    "cards": [],
-    "links": [
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/devils/news/game-preview-devils-at-ducks-01-01-27"
-     },
-     {
-      "label": "NHL.com",
-      "url": "https://www.nhl.com/schedule/2027-01-01"
-     }
-    ]
-   },
-   {
-    "league": "NBA",
-    "game": "Spurs at Wizards",
-    "start": "2027-01-01T17:00:00-05:00",
-    "time": "5:00 PM ET",
-    "tv": "NBA TV",
-    "stakes": "San Antonio goes for eight straight on the second night of a back-to-back.",
-    "teams": [
-     "nba-san-antonio-spurs",
-     "nba-washington-wizards"
-    ],
-    "players": [
-     "Victor Wembanyama",
-     "AJ Dybantsa"
-    ],
-    "angle": "Two of the hobby’s top young names; Davis is not with Washington.",
-    "cards": [],
-    "links": [
-     {
-      "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20270101/"
-     },
-     {
-      "label": "Pounding The Rock",
-      "url": "https://www.poundingtherock.com/spurs-game-previews/113043/game-preview-san-antonio-spurs-vs-washington-wizards"
+      "url": "https://www.cbssports.com/nhl/news/red-wings-look-to-slow-connor-mcdavid-and-surging-oilers/"
      }
     ]
    },
    {
     "league": "College",
     "game": "Rose Bowl: Texas vs. Wake Forest",
-    "start": "2027-01-01T20:00:00-05:00",
-    "time": "8:00 PM ET",
-    "tv": "ESPN",
-    "stakes": "No. 5 Texas vs. No. 4 Wake Forest in a CFP quarterfinal; rain expected.",
+    "start": "2027-01-02T16:00:00-05:00",
+    "time": "4:00 PM ET",
+    "tv": "ABC",
+    "stakes": "Postponed from Friday; the winner plays Georgia.",
     "teams": [],
     "players": [
      "Arch Manning"
     ],
-    "angle": "Manning on the biggest stage yet could move his market either way.",
+    "angle": "A big playoff stage for Manning could move his market either way.",
     "cards": [],
     "links": [
      {
-      "label": "NBC Sports",
-      "url": "https://www.nbcsports.com/college-football/news/college-football-bowl-game-schedule-2026-27-complete-list-scores-matchups-dates-times-tv-channels"
+      "label": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
      },
      {
+      "label": "ESPN Press Room",
+      "url": "https://espnpressroom.com/press-release/espns-presentation-of-the-cfp-quarterfinal-at-the-rose-bowl-game-shifts-to-saturday-jan-2/"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Commanders at Jaguars",
+    "start": "2027-01-02T16:30:00-05:00",
+    "time": "4:30 PM ET",
+    "tv": "NBC",
+    "stakes": "Jacksonville can finish 6-0 at home; Washington needs a win.",
+    "teams": [
+     "nfl-washington-commanders",
+     "nfl-jacksonville-jaguars"
+    ],
+    "players": [
+     "Jayden Daniels",
+     "Trevor Lawrence"
+    ],
+    "angle": "A national window for both young quarterbacks.",
+    "cards": [],
+    "links": [
+     {
       "label": "AP",
-      "url": "https://apnews.com/article/rose-bowl-texas-wake-forest-aa35c5aaa1489461530054f1a30b8d03"
+      "url": "https://apnews.com/article/commanders-jaguars-preview-e0b3ce327ce6f980eac632be2f445bfc"
+     },
+     {
+      "label": "NFL.com",
+      "url": "https://www.nfl.com/news/week-17-schedule-change"
      }
     ]
    },
    {
     "league": "NBA",
-    "game": "Mavericks at Rockets",
-    "start": "2027-01-01T20:30:00-05:00",
-    "time": "8:30 PM ET",
+    "game": "Knicks at Nuggets",
+    "start": "2027-01-02T17:00:00-05:00",
+    "time": "5:00 PM ET",
     "tv": "NBA TV",
-    "stakes": "Dallas has won five straight.",
+    "stakes": "New York is 17-17; Denver is 19-13.",
     "teams": [
-     "nba-dallas-mavericks",
-     "nba-houston-rockets"
+     "nba-new-york-knicks",
+     "nba-denver-nuggets"
     ],
     "players": [
-     "Cooper Flagg"
+     "Nikola Jokic"
     ],
-    "angle": "Flagg is a game-time decision with an arm contusion; check before buying.",
+    "angle": "Jokic nights tend to keep his market steady.",
+    "cards": [],
+    "links": [
+     {
+      "label": "ESPN",
+      "url": "https://www.espn.com/nba/preview/_/gameId/401910242"
+     },
+     {
+      "label": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/schedule/20270102/"
+     }
+    ]
+   },
+   {
+    "league": "NHL",
+    "game": "World Juniors QF: USA vs. Latvia",
+    "start": "2027-01-02T18:00:00-05:00",
+    "time": "6:00 PM ET",
+    "tv": "See listings",
+    "stakes": "A quarterfinal; Canada plays Slovakia at 8:30 PM ET.",
+    "teams": [],
+    "players": [],
+    "angle": "Prospect tournaments can introduce future rookie-card names.",
+    "cards": [],
+    "links": [
+     {
+      "label": "USA Today",
+      "url": "https://www.usatoday.com/story/sports/hockey/juniors/2027/01/01/world-juniors-hockey-quarterfinals-schedule-how-to-watch/93445551007/"
+     }
+    ]
+   },
+   {
+    "league": "NFL",
+    "game": "Chiefs at Chargers",
+    "start": "2027-01-02T20:00:00-05:00",
+    "time": "8:00 PM ET",
+    "tv": "Peacock",
+    "stakes": "Kansas City clinches a playoff berth with a win or tie.",
+    "teams": [
+     "nfl-kansas-city-chiefs",
+     "nfl-los-angeles-chargers"
+    ],
+    "players": [
+     "Patrick Mahomes",
+     "Justin Herbert"
+    ],
+    "angle": "A clinch night for Mahomes keeps his market in focus.",
+    "cards": [],
+    "links": [
+     {
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/news/how-to-watch-chiefs-vs-chargers-on-peacock-live-stream-info-kickoff-time-preview-for-saturday-night"
+     }
+    ]
+   },
+   {
+    "league": "NBA",
+    "game": "Nets at Warriors",
+    "start": "2027-01-02T20:30:00-05:00",
+    "time": "8:30 PM ET",
+    "tv": "See listings",
+    "stakes": "Anthony Davis’ Warriors debut; Curry is probable.",
+    "teams": [
+     "nba-brooklyn-nets",
+     "nba-golden-state-warriors"
+    ],
+    "players": [
+     "Anthony Davis",
+     "Stephen Curry"
+    ],
+    "angle": "A first game with a new team can lift interest in new-team cards.",
     "cards": [],
     "links": [
      {
       "label": "CBS Sports",
-      "url": "https://www.cbssports.com/nba/schedule/20270101/"
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-set-to-make-warriors-debut-against-nets/"
      },
      {
-      "label": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-dallas-mavericks-050000104.html"
+      "label": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/stephen-curry-knee-probable-saturday-vs-nets"
      }
     ]
    }
@@ -242,31 +245,31 @@ window.BPM_EDITION = {
  "quick": [
   {
    "tag": "Market",
-   "text": "CardWire: Caleb Williams leads Pro Bowl card sales but is not on the autograph checklist of Topps’ $35 Pro Bowl Pack.",
+   "text": "A 1998 Pokémon Japanese Trophy Pikachu #3 PSA 8 sold for $762,000 at Alt on Dec. 31.",
    "links": [
     {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-31"
+     "label": "Hobby News",
+     "url": "https://hobby.news/daily/2027-01-01"
     }
    ]
   },
   {
    "tag": "Football",
-   "text": "Burrow threw for 410 yards and four TDs as the Bengals won the AFC North 37-30 in overtime.",
+   "text": "The Rose Bowl, Texas vs. Wake Forest, moves to today at 4 PM ET on ABC.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/ravens-bengals-score-647be4be9ee8ce5595f255007611f1ae"
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
     }
    ]
   },
   {
-   "tag": "Hockey",
-   "text": "The Lightning suspended Kucherov without pay until he is traded.",
+   "tag": "Basketball",
+   "text": "Anthony Davis debuts for Golden State tonight against Brooklyn at 8:30 PM ET.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/nikita-kucherov-lightning-suspended-733595c294127e11289651cf4e6b9fd1"
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/anthony-davis-set-to-make-warriors-debut-against-nets/"
     }
    ]
   }
@@ -319,45 +322,45 @@ window.BPM_EDITION = {
  },
  "why": [
   {
-   "title": "Checklists decide value",
-   "body": "CardWire counted 49,074 Caleb Williams Pro Bowl card sales, the most of any selection, but only 15 of 88 players sign in Topps’ $35 Pro Bowl Pack. In TCG, One Piece EB-03 (Heroines Edition) has reached $2.57 million in single-card sales.",
+   "title": "Vintage Pokémon sets the top",
+   "body": "A Trophy Pikachu PSA 8 sold for $762,000 and a Neo Genesis 1st Edition Lugia TAG 10 for $324,000 at Alt. Thursday’s tracked sales were $23.4 million, down 40% week over week, per Hobby News.",
    "cards": [],
-   "effect": "watch",
-   "effectText": "Signers carry the premium in a base-heavy product.",
-   "links": [
-    {
-     "label": "CardWire",
-     "url": "https://cardwire.com/wire/2026-12-31"
-    }
-   ]
-  },
-  {
-   "title": "Trades and suspensions move markets",
-   "body": "Kucherov is suspended until traded, and the Davis deal is official with a debut expected Saturday.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "New-team demand follows a move.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/nikita-kucherov-lightning-suspended-733595c294127e11289651cf4e6b9fd1"
-    },
-    {
-     "label": "Warriors.com",
-     "url": "https://warriors.com/news/warriors-acquire-anthony-davis"
-    }
-   ]
-  },
-  {
-   "title": "Shipping risk in breaks",
-   "body": "Two South Jersey breakers report more than $260,000 in missing shipments, and postal inspectors are investigating, per Hobby News.",
-   "cards": [],
-   "effect": "bearish",
-   "effectText": "Track break shipments and keep records.",
+   "effect": "bullish",
+   "effectText": "Rare TCG keeps pulling big money.",
    "links": [
     {
      "label": "Hobby News",
-     "url": "https://hobby.news/daily/2026-12-31"
+     "url": "https://hobby.news/daily/2027-01-01"
+    }
+   ]
+  },
+  {
+   "title": "Cheaper grading supply",
+   "body": "PSA lifted Bulk’s 50-card monthly limit for January and kept the $32 price, per CardWire.",
+   "cards": [],
+   "effect": "bearish",
+   "effectText": "More PSA 10 modern supply could follow.",
+   "links": [
+    {
+     "label": "CardWire",
+     "url": "https://cardwire.com/wire/2027-01-01"
+    }
+   ]
+  },
+  {
+   "title": "New teams, new demand",
+   "body": "Davis debuts for Golden State, and Kucherov is reportedly willing to wait for the right trade.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "Destination changes move player markets.",
+   "links": [
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/anthony-davis-set-to-make-warriors-debut-against-nets/"
+    },
+    {
+     "label": "Spector’s Hockey",
+     "url": "https://www.spectorshockey.net/2027/01/nhl-rumor-mill-january-1-2027/"
     }
    ]
   }
@@ -365,77 +368,101 @@ window.BPM_EDITION = {
  "news": [
   {
    "sport": "Football",
-   "type": "Game",
-   "time": "Last night",
-   "title": "Bengals win the AFC North in OT",
-   "what": "Burrow 410 yards, 4 TD; Chase 12-185-3 ties Chad Johnson’s team TD record.",
+   "type": "College",
+   "time": "Today",
+   "title": "Rose Bowl moves to today, 4 PM ET",
+   "what": "Texas vs. Wake Forest was postponed for the first time in Rose Bowl history; the winner plays Georgia.",
    "cards": [],
-   "effect": "bullish",
-   "effectText": "A playoff spot for Burrow and Chase.",
+   "effect": "watch",
+   "effectText": "Arch Manning on ABC.",
    "links": [
     {
-     "label": "AP",
-     "url": "https://apnews.com/article/ravens-bengals-score-647be4be9ee8ce5595f255007611f1ae"
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
     },
     {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873156"
+     "label": "ESPN Press Room",
+     "url": "https://espnpressroom.com/press-release/espns-presentation-of-the-cfp-quarterfinal-at-the-rose-bowl-game-shifts-to-saturday-jan-2/"
     }
    ]
   },
   {
    "sport": "Football",
    "type": "College",
-   "time": "Today",
-   "title": "CFP quarterfinals: Cotton, Peach and Rose",
-   "what": "Iowa-Notre Dame at noon, BYU-Georgia at 4 and Texas-Wake Forest at 8 PM ET.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Arch Manning plays in the Rose Bowl.",
-   "links": [
-    {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/college-football/news/college-football-bowl-game-schedule-2026-27-complete-list-scores-matchups-dates-times-tv-channels"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/rose-bowl-texas-wake-forest-aa35c5aaa1489461530054f1a30b8d03"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Trade",
    "time": "Yesterday",
-   "title": "Davis trade is official",
-   "what": "Green, Moody, Porzingis and a 2032 first go to Washington.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "Expected debut Saturday vs. Brooklyn.",
-   "links": [
-    {
-     "label": "Warriors.com",
-     "url": "https://warriors.com/news/warriors-acquire-anthony-davis"
-    },
-    {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/nba/news/its-official-anthony-davis-joins-warriors-trade-sending-draymond-green-to-wizards-goes-through"
-    }
-   ]
-  },
-  {
-   "sport": "Basketball",
-   "type": "Record",
-   "time": "Yesterday",
-   "title": "Wembanyama passes Gervin",
-   "what": "31 points for a 19th straight 25-point game; Spurs win seven straight.",
+   "title": "Notre Dame and Georgia advance",
+   "what": "Carr threw for 311 yards and 3 TD in a 34-21 win over Iowa; Georgia beat BYU 31-15.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "A franchise record for the game’s top young star.",
+   "effectText": "Playoff stages for future draft names.",
+   "links": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/notre-dame-iowa-score-cfp-cotton-bowl-1dab4396caedbc4cdf3e19fa20e18b80"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game?gameId=401874342"
+    }
+   ]
+  },
+  {
+   "sport": "Football",
+   "type": "Game",
+   "time": "Today",
+   "title": "Two NFL Saturday games",
+   "what": "Washington at Jacksonville at 4:30 PM ET on NBC; Kansas City at the Chargers at 8 PM ET on Peacock.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "The Chiefs can clinch a playoff spot.",
+   "links": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/commanders-jaguars-preview-e0b3ce327ce6f980eac632be2f445bfc"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/news/how-to-watch-chiefs-vs-chargers-on-peacock-live-stream-info-kickoff-time-preview-for-saturday-night"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Debut",
+   "time": "Tonight",
+   "title": "Davis debuts for Golden State",
+   "what": "Nets at Warriors, 8:30 PM ET; Curry is probable.",
+   "cards": [],
+   "effect": "watch",
+   "effectText": "New-team interest.",
+   "links": [
+    {
+     "label": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/anthony-davis-set-to-make-warriors-debut-against-nets/"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/stephen-curry-knee-probable-saturday-vs-nets"
+    }
+   ]
+  },
+  {
+   "sport": "Basketball",
+   "type": "Streak",
+   "time": "Last night",
+   "title": "Celtics win 14 straight",
+   "what": "George scored 33; LeBron had 17-11-11 in the 76ers’ win at Milwaukee.",
+   "cards": [],
+   "effect": "bullish",
+   "effectText": "Milestone nights for veterans.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910226"
+     "url": "https://www.espn.com/nba/recap?gameId=401910240"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401910238"
     }
    ]
   },
@@ -443,59 +470,35 @@ window.BPM_EDITION = {
    "sport": "Basketball",
    "type": "Game",
    "time": "Last night",
-   "title": "SGA 40 again; Booker 37",
-   "what": "OKC beat Miami; Phoenix beat the Knicks; Mitchell had a season-high 42.",
+   "title": "Harper nearly triple-doubles",
+   "what": "21 points and 12 assists; Spurs win eight straight; Dybantsa scored 23.",
    "cards": [],
-   "effect": "neutral",
-   "effectText": "Hot scoring runs keep stars busy.",
+   "effect": "bullish",
+   "effectText": "Top young names in one game.",
    "links": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910233"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910234"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910228"
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910235"
     }
    ]
   },
   {
    "sport": "Hockey",
-   "type": "Team",
-   "time": "This week",
-   "title": "Lightning suspend Kucherov",
-   "what": "Tampa Bay lost 4-1 to Montreal in its first game since.",
-   "cards": [],
-   "effect": "watch",
-   "effectText": "His trade destination matters.",
-   "links": [
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/nikita-kucherov-lightning-suspended-733595c294127e11289651cf4e6b9fd1"
-    },
-    {
-     "label": "AP",
-     "url": "https://apnews.com/article/canadiens-lightning-score-44db5d67dd16379e8d857d5b5af9b6f6"
-    }
-   ]
-  },
-  {
-   "sport": "Hockey",
-   "type": "Event",
+   "type": "Streak",
    "time": "Last night",
-   "title": "Mammoth win the Winter Classic",
-   "what": "Trocheck scored with 44 seconds left before 50,034.",
+   "title": "Celebrini’s streak ends at 16",
+   "what": "The Flyers won 2-1; he had 27 points during the streak.",
    "cards": [],
    "effect": "neutral",
-   "effectText": "A national moment for Utah.",
+   "effectText": "Still hockey’s top young name.",
    "links": [
     {
      "label": "NHL.com",
-     "url": "https://www.nhl.com/news/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026"
+     "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-recap-january-1-2027"
+    },
+    {
+     "label": "East Bay Times",
+     "url": "https://www.eastbaytimes.com/2027/01/01/san-jose-sharks-macklin-celebrini-will-smith-3/"
     }
    ]
   },
@@ -503,15 +506,19 @@ window.BPM_EDITION = {
    "sport": "Hockey",
    "type": "Streak",
    "time": "Today",
-   "title": "Celebrini’s streak at 16",
-   "what": "A franchise record, on the line vs. the Flyers at 4 PM ET.",
+   "title": "McDavid’s 18-game streak at Detroit",
+   "what": "3:30 PM ET; he leads the NHL with 89 points.",
    "cards": [],
    "effect": "bullish",
-   "effectText": "Top young name in hockey.",
+   "effectText": "The top name in hockey cards.",
    "links": [
     {
+     "label": "Edmonton Oilers",
+     "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-at-red-wings-01-02-26"
+    },
+    {
      "label": "CBS Sports",
-     "url": "https://scout-origin-www.cbssports.com/nhl/news/macklin-celebrini-puts-streak-on-the-line-as-sharks-host-flyers/"
+     "url": "https://www.cbssports.com/nhl/news/red-wings-look-to-slow-connor-mcdavid-and-surging-oilers/"
     }
    ]
   },
@@ -519,79 +526,79 @@ window.BPM_EDITION = {
    "sport": "Soccer",
    "type": "Game",
    "time": "Today",
-   "title": "Leeds v Everton, 3 PM ET",
-   "what": "The only Premier League match; the January window opens.",
+   "title": "Arsenal, Liverpool and the Barcelona derby",
+   "what": "Arsenal v Ipswich and Liverpool v Coventry at 10 AM ET; Espanyol v Barcelona at 3 PM ET.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Transfers can move soccer card demand.",
+   "effectText": "Title races drive soccer demand.",
    "links": [
     {
-     "label": "BBC Sport",
-     "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt"
+     "label": "Arsenal.com",
+     "url": "https://www.arsenal.com/news/preview-arsenal-v-ipswich-town-aobWx1z4YHI7"
     },
     {
-     "label": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4508636/january-2027-transfer-window-all-you-need-to-know/"
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/espanyol-vs-barcelona-la-liga-040000120.html"
     }
    ]
   },
   {
    "sport": "Baseball",
    "type": "League",
-   "time": "Yesterday",
-   "title": "MLB defends lockout to lawmakers",
-   "what": "The league defended its salary cap proposal; Manfred says MLB lost money.",
+   "time": "This week",
+   "title": "Lockout enters its second month",
+   "what": "Opening Night is set for March 24 in Seattle.",
    "cards": [],
    "effect": "bearish",
-   "effectText": "A long lockout delays the rookie class.",
+   "effectText": "No debuts until a deal.",
    "links": [
     {
-     "label": "Civic Media",
-     "url": "https://civicmedia.us/news/2026/12/31/mlb-defends-lockout-and-salary-cap-proposal-to-lawmakers"
+     "label": "The Saratogian",
+     "url": "https://www.saratogian.com/2027/01/01/mlb-lockout-2027-dates-to-know-opening-day/"
     },
     {
      "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/sports-business/articles/rob-manfred-claims-major-league-004244210.html"
+     "url": "https://sports.yahoo.com/mlb/articles/marlins-fellow-mlb-owners-enter-233701284.html"
     }
    ]
   },
   {
    "sport": "Golf",
-   "type": "Business",
-   "time": "Next week",
-   "title": "LIV shutdown near approval",
-   "what": "Rahm opens 2027 at the Hero Dubai Desert Classic.",
+   "type": "Schedule",
+   "time": "Jan 21",
+   "title": "PGA Tour opens at The American Express",
+   "what": "No Hawaii swing in 2027; Reed returns at The AmEx and The Sentry.",
    "cards": [],
    "effect": "watch",
-   "effectText": "Where LIV players land next.",
+   "effectText": "Former LIV names on PGA Tour TV.",
    "links": [
     {
-     "label": "Sports Business Journal",
-     "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/31/bankruptcy-court-expected-to-approve-liv-golf-shutdown-next-week/"
+     "label": "Golfweek",
+     "url": "https://golfweek.usatoday.com/story/sports/golf/2027/01/01/first-golf-tournaments-2027-major-pro-tours-pga-tour-lpga/93387568007/"
     },
     {
-     "label": "DP World Tour",
-     "url": "https://www.europeantour.com/dpworld-tour/article/two-time-major-champion-jon-rahm-confirmed-for-2027-hero-dubai-desert-classic"
+     "label": "PGA Tour",
+     "url": "https://www.pgatour.com/article/news/latest/2026/12/17/patrick-reed-to-play-american-express-the-sentry-to-begin-2027-season"
     }
    ]
   },
   {
    "sport": "WNBA",
    "type": "League",
-   "time": "Yesterday",
-   "title": "Engelbert era ends",
-   "what": "Mark Tatum leads the league on an interim basis.",
+   "time": "Jan 8",
+   "title": "Unrivaled Season 3 opens",
+   "what": "At Intuit Dome; free agency is reported to open Jan. 30.",
    "cards": [],
    "effect": "neutral",
    "effectText": "Free agency is the next card driver.",
    "links": [
     {
-     "label": "Front Office Sports",
-     "url": "https://frontofficesports.com/article/new-year-new-leadership-garber-engelbert-eras-end-mls-wnba/"
+     "label": "Unrivaled",
+     "url": "https://www.unrivaled.basketball/news/unrivaled-announces-slate-of-fan-activations-and-community-events-across-four-markets-for-season-3-opening-weekend-8rfcxan06gug"
     },
     {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/wnba/articles/happens-while-wnba-searches-commissioner-200933686.html"
+     "label": "New York Daily News",
+     "url": "https://www.nydailynews.com/2026/12/28/wnba-free-agency-napheesa-collier-kelsey-plum/"
     }
    ]
   }
@@ -636,29 +643,29 @@ window.BPM_EDITION = {
  ],
  "watch": [
   {
-   "when": "Today",
-   "what": "January transfer window opens",
-   "why": "Closes Feb 1 at 11 PM GMT"
+   "when": "Tue Jan 6",
+   "what": "2026 Topps Museum Collection World Baseball Classic",
+   "why": "Per CardWire’s Topps calendar"
   },
   {
-   "when": "Today",
-   "what": "CFP quarterfinals: Cotton, Peach and Rose Bowls",
-   "why": "Noon, 4 PM and 8 PM ET"
-  },
-  {
-   "when": "Sat Jan 2",
-   "what": "Expected Anthony Davis debut vs. Nets",
-   "why": "Davis is expected to practice Friday"
-  },
-  {
-   "when": "Sat Jan 2",
-   "what": "World Juniors quarterfinals: U.S. vs. Latvia",
-   "why": "U.S. is the top seed in Group A"
+   "when": "Tue Jan 6",
+   "what": "2026-27 Upper Deck SP Game Used Hockey",
+   "why": "Per WaxStat’s release calendar"
   },
   {
    "when": "Next week",
-   "what": "Bankruptcy court ruling on LIV Golf’s shutdown",
-   "why": "Per Sports Business Journal"
+   "what": "Bankruptcy court hearing on LIV Golf’s shutdown",
+   "why": "Per AP and Sports Business Journal"
+  },
+  {
+   "when": "Fri Jan 8",
+   "what": "Unrivaled Season 3 opens",
+   "why": "At Intuit Dome"
+  },
+  {
+   "when": "Sun Jan 3",
+   "what": "NFL Week 17 Sunday, including Broncos at Patriots on SNF",
+   "why": "Playoff seeding"
   }
  ],
  "releases": [
@@ -686,6 +693,17 @@ window.BPM_EDITION = {
 };
 
 window.BPM_ARCHIVE = [
+ {
+  "number": 33,
+  "date": "2027-01-01",
+  "dateLabel": "Fri, Jan 1, 2027",
+  "headline": "Bengals win the AFC North in overtime, Utah takes the Winter Classic, Kucherov is suspended, and the CFP quarterfinals start today",
+  "tags": [
+   "Bengals AFC North",
+   "Winter Classic",
+   "Kucherov suspended"
+  ]
+ },
  {
   "number": 32,
   "date": "2026-12-31",

@@ -1,6 +1,6 @@
 /* Product drops data. Source of truth: edit this file (see ops/DAILY.md for the daily update runbook). */
 window.BPM_DROPS = {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "products": [
   {
    "id": "topps-chrome-fb-26",
@@ -2586,8 +2586,8 @@ window.BPM_DROPS = {
    "company": "Topps",
    "group": "Topps",
    "category": "Baseball",
-   "date": "2026-12-07",
-   "dateNote": "Presale on Topps EQL Dec 7 at noon ET, per ChaseLedger. Ship date not announced.",
+   "date": "2027-01-06",
+   "dateNote": "Listed for Jan 6 at EQL on CardWire’s Topps calendar. Dates can move.",
    "summary": "A premium Museum Collection release built around the World Baseball Classic. Yaykey reports game-used base pieces in the box. Topps has not announced the price or configuration.",
    "formats": [
     {
@@ -2610,6 +2610,10 @@ window.BPM_DROPS = {
     {
      "name": "Yaykey",
      "url": "https://www.yaykey.com/en/knowledge/topps-t205-wbc-museum-release/"
+    },
+    {
+     "name": "CardWire",
+     "url": "https://cardwire.com/calendar/sports/topps"
     }
    ]
   },
@@ -3236,6 +3240,35 @@ window.BPM_DROPS = {
     {
      "name": "Collectibles On SI",
      "url": "https://www.si.com/collectibles/upper-deck-master-collection-wayne-gretzky-preview"
+    }
+   ]
+  },
+  {
+   "id": "ud-sp-game-used-2627",
+   "name": "2026-27 Upper Deck SP Game Used Hockey",
+   "company": "Upper Deck",
+   "group": "Upper Deck",
+   "category": "Hockey",
+   "date": "2027-01-06",
+   "dateNote": "Listed for Jan 6 on WaxStat’s release calendar. Dates can move.",
+   "summary": "Upper Deck’s memorabilia-focused hockey release.",
+   "formats": [
+    {
+     "name": "Hobby",
+     "price": "Price not yet posted",
+     "contents": "",
+     "s": 1
+    }
+   ],
+   "chase": [],
+   "odds": [],
+   "names": [],
+   "checklist": "",
+   "oddsUrl": "",
+   "sources": [
+    {
+     "name": "WaxStat",
+     "url": "https://www.waxstat.com/waxtracker/release-calendar"
     }
    ]
   }

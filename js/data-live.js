@@ -17,252 +17,249 @@
    "LAST NIGHT" until 3 PM ET or until the first run with today's finals replaces it.
    "tonight" (optional): {date, label, games[...]} same schema as BPM_EDITION.tonight; replaces it on that date. */
 window.BPM_LIVE = {
- "updated": "2027-01-01T12:39:00-05:00",
+ "updated": "2027-01-02T05:17:00-05:00",
  "scores": {
-  "date": "2026-12-31",
-  "asOf": "2027-01-01T12:39:00-05:00",
+  "date": "2027-01-01",
+  "asOf": "2027-01-02T05:17:00-05:00",
   "items": [
-   {
-    "league": "NFL",
-    "away": "Baltimore Ravens",
-    "awayScore": 30,
-    "home": "Cincinnati Bengals",
-    "homeScore": 37,
-    "status": "Final/OT",
-    "teams": [
-     "nfl-baltimore-ravens",
-     "nfl-cincinnati-bengals"
-    ],
-    "note": "Burrow 410 yds, 4 TD; clinches AFC North.",
-    "source": "AP",
-    "url": "https://apnews.com/article/ravens-bengals-score-647be4be9ee8ce5595f255007611f1ae"
-   },
-   {
-    "league": "NHL",
-    "away": "Colorado Avalanche",
-    "awayScore": 1,
-    "home": "Utah Mammoth",
-    "homeScore": 2,
-    "status": "Final",
-    "teams": [
-     "nhl-colorado-avalanche",
-     "nhl-utah-mammoth"
-    ],
-    "note": "Winter Classic; Trocheck with 44 seconds left.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Montreal Canadiens",
-    "awayScore": 4,
-    "home": "Tampa Bay Lightning",
-    "homeScore": 1,
-    "status": "Final",
-    "teams": [
-     "nhl-montreal-canadiens",
-     "nhl-tampa-bay-lightning"
-    ],
-    "note": "Reinbacher’s first NHL goal.",
-    "source": "AP",
-    "url": "https://apnews.com/article/canadiens-lightning-score-44db5d67dd16379e8d857d5b5af9b6f6"
-   },
-   {
-    "league": "NHL",
-    "away": "New York Rangers",
-    "awayScore": 5,
-    "home": "Dallas Stars",
-    "homeScore": 4,
-    "status": "Final",
-    "teams": [
-     "nhl-new-york-rangers",
-     "nhl-dallas-stars"
-    ],
-    "note": "Lafreniere and Kartye 2 goals each.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/new-york-rangers-dallas-stars-game-recap-december-31-2026"
-   },
-   {
-    "league": "NHL",
-    "away": "Washington Capitals",
-    "awayScore": 8,
-    "home": "Columbus Blue Jackets",
-    "homeScore": 3,
-    "status": "Final",
-    "teams": [
-     "nhl-washington-capitals",
-     "nhl-columbus-blue-jackets"
-    ],
-    "note": "Eighth straight road win.",
-    "source": "NHL.com",
-    "url": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-recap-december-31-2026"
-   },
    {
     "league": "NBA",
     "away": "San Antonio Spurs",
-    "awayScore": 115,
-    "home": "Charlotte Hornets",
-    "homeScore": 93,
+    "awayScore": 120,
+    "home": "Washington Wizards",
+    "homeScore": 101,
     "status": "Final",
     "teams": [
      "nba-san-antonio-spurs",
-     "nba-charlotte-hornets"
+     "nba-washington-wizards"
     ],
-    "note": "Wembanyama 31; 19 straight 25-point games.",
+    "note": "Harper 21 and 12 assists; eighth straight win.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910226"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910235"
    },
    {
     "league": "NBA",
-    "away": "Miami Heat",
-    "awayScore": 109,
-    "home": "Oklahoma City Thunder",
-    "homeScore": 114,
+    "away": "Boston Celtics",
+    "awayScore": 121,
+    "home": "Utah Jazz",
+    "homeScore": 107,
     "status": "Final",
     "teams": [
-     "nba-miami-heat",
-     "nba-oklahoma-city-thunder"
+     "nba-boston-celtics",
+     "nba-utah-jazz"
     ],
-    "note": "SGA 40 again.",
+    "note": "George 33; 14th straight win.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap?gameId=401910233"
+    "url": "https://www.espn.com/nba/recap?gameId=401910240"
    },
    {
     "league": "NBA",
-    "away": "Los Angeles Lakers",
-    "awayScore": 116,
-    "home": "New Orleans Pelicans",
-    "homeScore": 111,
+    "away": "Philadelphia 76ers",
+    "awayScore": 113,
+    "home": "Milwaukee Bucks",
+    "homeScore": 101,
     "status": "Final",
     "teams": [
-     "nba-los-angeles-lakers",
-     "nba-new-orleans-pelicans"
+     "nba-philadelphia-76ers",
+     "nba-milwaukee-bucks"
     ],
-    "note": "Doncic 36 and 11.",
+    "note": "Brown 30; LeBron 17-11-11.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910232"
+    "url": "https://www.espn.com/nba/recap?gameId=401910238"
    },
    {
     "league": "NBA",
-    "away": "New York Knicks",
-    "awayScore": 102,
-    "home": "Phoenix Suns",
-    "homeScore": 121,
+    "away": "Dallas Mavericks",
+    "awayScore": 114,
+    "home": "Houston Rockets",
+    "homeScore": 104,
     "status": "Final",
     "teams": [
-     "nba-new-york-knicks",
-     "nba-phoenix-suns"
+     "nba-dallas-mavericks",
+     "nba-houston-rockets"
     ],
-    "note": "Booker 37; Towns 24 and 20.",
+    "note": "Aldama 23; sixth straight win.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910234"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910239"
    },
    {
     "league": "NBA",
-    "away": "Denver Nuggets",
-    "awayScore": 123,
-    "home": "Minnesota Timberwolves",
-    "homeScore": 114,
+    "away": "Los Angeles Clippers",
+    "awayScore": 95,
+    "home": "Toronto Raptors",
+    "homeScore": 130,
     "status": "Final",
     "teams": [
-     "nba-denver-nuggets",
-     "nba-minnesota-timberwolves"
+     "nba-la-clippers",
+     "nba-toronto-raptors"
     ],
-    "note": "Murray 32.",
+    "note": "Murray-Boyles 28 and 9 steals.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nba/recap/_/gameId/401910230"
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910237"
+   },
+   {
+    "league": "NHL",
+    "away": "Philadelphia Flyers",
+    "awayScore": 2,
+    "home": "San Jose Sharks",
+    "homeScore": 1,
+    "status": "Final",
+    "teams": [
+     "nhl-philadelphia-flyers",
+     "nhl-san-jose-sharks"
+    ],
+    "note": "Celebrini’s streak ends at 16.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-recap-january-1-2027"
+   },
+   {
+    "league": "NHL",
+    "away": "New Jersey Devils",
+    "awayScore": 1,
+    "home": "Anaheim Ducks",
+    "homeScore": 3,
+    "status": "Final",
+    "teams": [
+     "nhl-new-jersey-devils",
+     "nhl-anaheim-ducks"
+    ],
+    "note": "Luneau winner; Devils lose six straight.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/game/_/gameId/401893044"
+   },
+   {
+    "league": "NHL",
+    "away": "Florida Panthers",
+    "awayScore": 3,
+    "home": "Nashville Predators",
+    "homeScore": 4,
+    "status": "Final/SO",
+    "teams": [
+     "nhl-florida-panthers",
+     "nhl-nashville-predators"
+    ],
+    "note": "Annunen 35 saves.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/gamecenter/fla-vs-nsh/2027/01/01/2026020650/summary"
+   },
+   {
+    "league": "NHL",
+    "away": "Boston Bruins",
+    "awayScore": 2,
+    "home": "Chicago Blackhawks",
+    "homeScore": 3,
+    "status": "Final",
+    "teams": [
+     "nhl-boston-bruins",
+     "nhl-chicago-blackhawks"
+    ],
+    "note": "Oliver Moore 2 goals.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/gamecenter/bos-vs-chi/2027/01/01/2026020651/summary"
+   },
+   {
+    "league": "Soccer",
+    "away": "Everton",
+    "awayScore": 1,
+    "home": "Leeds United",
+    "homeScore": 3,
+    "status": "Final",
+    "teams": [
+     "soc-everton",
+     "soc-leeds-united"
+    ],
+    "note": "Calvert-Lewin scores his 12th.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/report/_/gameId/401879182"
    }
   ]
  },
  "items": [
   {
-   "when": "Dec 31",
-   "sport": "NFL",
-   "title": "Bengals beat the Ravens 37-30 in overtime to win the AFC North",
-   "teams": [
-    "nfl-baltimore-ravens",
-    "nfl-cincinnati-bengals"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/ravens-bengals-score-647be4be9ee8ce5595f255007611f1ae",
+   "when": "Jan 1",
+   "sport": "College",
+   "title": "The Rose Bowl is postponed to Saturday at 4 PM ET on ABC because of a persistent storm",
+   "teams": [],
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
    "cardAngle": ""
   },
   {
-   "when": "Dec 31",
-   "sport": "NHL",
-   "title": "Trocheck scores late as the Mammoth win the Winter Classic 2-1 over Colorado",
+   "when": "Jan 1",
+   "sport": "College",
+   "title": "Georgia beats BYU 31-15 in the Peach Bowl",
+   "teams": [],
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/game?gameId=401874342",
+   "cardAngle": ""
+  },
+  {
+   "when": "Jan 1",
+   "sport": "College",
+   "title": "CJ Carr throws three TDs as Notre Dame beats Iowa 34-21 in the Cotton Bowl",
+   "teams": [],
+   "source": "AP",
+   "url": "https://apnews.com/article/notre-dame-iowa-score-cfp-cotton-bowl-1dab4396caedbc4cdf3e19fa20e18b80",
+   "cardAngle": ""
+  },
+  {
+   "when": "Jan 1",
+   "sport": "NBA",
+   "title": "Celtics win 14 straight as Paul George scores 33 in Utah",
    "teams": [
-    "nhl-colorado-avalanche",
-    "nhl-utah-mammoth"
+    "nba-boston-celtics",
+    "nba-utah-jazz"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap?gameId=401910240",
+   "cardAngle": ""
+  },
+  {
+   "when": "Jan 1",
+   "sport": "NBA",
+   "title": "LeBron James posts a second straight triple-double as the 76ers beat the Bucks",
+   "teams": [
+    "nba-philadelphia-76ers",
+    "nba-milwaukee-bucks"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap?gameId=401910238",
+   "cardAngle": ""
+  },
+  {
+   "when": "Jan 1",
+   "sport": "NBA",
+   "title": "Mavericks beat the Rockets without all five usual starters, including Cooper Flagg",
+   "teams": [
+    "nba-dallas-mavericks",
+    "nba-houston-rockets"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910239",
+   "cardAngle": ""
+  },
+  {
+   "when": "Jan 1",
+   "sport": "NHL",
+   "title": "Celebrini’s franchise-record point streak ends at 16 in a 2-1 loss to the Flyers",
+   "teams": [
+    "nhl-philadelphia-flyers",
+    "nhl-san-jose-sharks"
    ],
    "source": "NHL.com",
-   "url": "https://www.nhl.com/news/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026",
+   "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-recap-january-1-2027",
    "cardAngle": ""
   },
   {
-   "when": "Dec 31",
+   "when": "Jan 1",
    "sport": "NBA",
-   "title": "The Anthony Davis trade to Golden State is official",
+   "title": "Collin Murray-Boyles scores 28 with nine steals as Toronto routs the Clippers",
    "teams": [
-    "nba-golden-state-warriors",
-    "nba-washington-wizards"
-   ],
-   "source": "Warriors.com",
-   "url": "https://warriors.com/news/warriors-acquire-anthony-davis",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 31",
-   "sport": "NHL",
-   "title": "Lightning lose 4-1 to Montreal in their first game since suspending Kucherov",
-   "teams": [
-    "nhl-montreal-canadiens",
-    "nhl-tampa-bay-lightning"
-   ],
-   "source": "AP",
-   "url": "https://apnews.com/article/canadiens-lightning-score-44db5d67dd16379e8d857d5b5af9b6f6",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 31",
-   "sport": "NBA",
-   "title": "Gilgeous-Alexander scores 40 again as the Thunder beat the Heat",
-   "teams": [
-    "nba-miami-heat",
-    "nba-oklahoma-city-thunder"
+    "nba-la-clippers",
+    "nba-toronto-raptors"
    ],
    "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap?gameId=401910233",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 31",
-   "sport": "NBA",
-   "title": "Booker scores 37 as the Suns beat the Knicks",
-   "teams": [
-    "nba-new-york-knicks",
-    "nba-phoenix-suns"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910234",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 31",
-   "sport": "NHL",
-   "title": "U.S. beats Sweden 6-2 to win its World Juniors group",
-   "teams": [],
-   "source": "USA Hockey",
-   "url": "https://teamusa.usahockey.com/news_article/show/1372987",
-   "cardAngle": ""
-  },
-  {
-   "when": "Dec 31",
-   "sport": "College",
-   "title": "Ole Miss beats USC 35-24 in the Las Vegas Bowl",
-   "teams": [],
-   "source": "AP",
-   "url": "https://apnews.com/article/usc-ole-miss-football-score-las-vegas-bowl-e28cf6dfe8bbeb22e91c1a6242a8c29d",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910237",
    "cardAngle": ""
   }
  ],
